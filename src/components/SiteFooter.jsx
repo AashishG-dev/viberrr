@@ -24,7 +24,7 @@ export default function SiteFooter() {
           </span>
           <span className="text-[#cfc6b0]/40">-</span>
           <span className="font-mono text-xs font-semibold text-[#FAF8F5] tracking-wide">
-            By Aashish
+            By Aashish/Kartik Rajesh Gupta
           </span>
         </div>
 
