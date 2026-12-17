@@ -8,6 +8,11 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
+  server: {
+    watch: {
+      ignored: ['**/src-tauri/**', '**/android/**']
+    }
+  },
   build: {
     target: 'esnext',
     sourcemap: false, // Prevents source code reverse-engineering

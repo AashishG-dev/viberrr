@@ -1,40 +1,28 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { useNavigate, useLocation } from 'react-router-dom';
-import { Play, Pause, Settings, Search, Radio, ChevronDown, Check, Sparkles, Activity } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
+import {
+  Search,
+  ChevronDown,
+  Radio,
+  ListMusic,
+  Waves,
+  SlidersHorizontal
+} from 'lucide-react';
 import { STATIONS } from '../data/stationsData';
+import { useAudio } from '../context/AudioContext';
 
-const NAV_ITEMS = [
-  { id: 'deck', code: '01', label: 'DECK', path: '/', hash: '#live-deck' },
-  { id: 'trends', code: '02', label: 'RADAR', path: '/', hash: '#frequency-directory' },
-  { id: 'explore', code: '03', label: 'EXPLORE', path: '/explore' },
-  { id: 'equalizer', code: '04', label: 'DSP MATRIX', path: '/equalizer' },
-  { id: 'library', code: '05', label: 'ARCHIVE', path: '/library' },
-  { id: 'plugins', code: '06', label: 'MODULES', path: '/plugins' },
-  { id: 'about', code: '07', label: 'DISPATCH', path: '/about' }
-];
-
-function TopHeader({
+export default function TopHeader({
   currentStation,
   onSelectStation,
-  volume,
-  isMuted,
-  onChangeVolume,
-  onToggleMute,
-  isFullscreen,
-  onToggleFullscreen,
-  onOpenSupport,
-  onOpenShortcuts,
   onOpenAudioSource,
   onOpenAmbientFx,
   onOpenGlobalSearch,
-  onShareStation,
-  currentAudioSource,
-  onlineCount = 3482,
-  isPlaying,
-  onTogglePlay
+  onToggleQueue,
+  isQueueOpen,
+  currentAudioSource
 }) {
   const navigate = useNavigate();
-  const location = useLocation();
+  const { userQueue, activeEffects } = useAudio();
   const [isStationMenuOpen, setIsStationMenuOpen] = useState(false);
   const [stationSearch, setStationSearch] = useState('');
   const dropdownRef = useRef(null);
@@ -55,193 +43,140 @@ function TopHeader({
       st.tagline?.toLowerCase().includes(stationSearch.toLowerCase())
   );
 
-  const handleNavClick = (item) => {
-    if (item.path === '/') {
-      if (location.pathname === '/') {
-        if (item.hash) {
-          const el = document.querySelector(item.hash);
-          if (el) {
-            el.scrollIntoView({ behavior: 'smooth' });
-          } else {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }
-        } else {
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-      } else {
-        navigate(item.path + (item.hash || ''));
-      }
-    } else {
-      navigate(item.path);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-  };
-
-  const isItemActive = (item) => {
-    if (item.path === '/') {
-      return location.pathname === '/' && (!location.hash || location.hash === item.hash);
-    }
-    return location.pathname === item.path;
-  };
+  const activeEffectsCount = Object.values(activeEffects || {}).filter((v) => v > 0).length;
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 w-full bg-[#0d0e11]/92 backdrop-blur-xl border-b border-[#2b2f33]/80 select-none flex justify-center">
-      <div className="h-16 w-full max-w-[1440px] 2xl:max-w-[1720px] mx-auto px-3 sm:px-6 md:px-8 flex items-center justify-between gap-2 sm:gap-4">
-        
-        {/* Left: Brand Identity with Geometric Cad Glyph */}
-        <div className="flex items-center gap-2 sm:gap-4 relative flex-shrink-0" ref={dropdownRef}>
-          <button
-            onClick={() => setIsStationMenuOpen((prev) => !prev)}
-            className="flex items-center gap-2 text-left cursor-pointer group focus-visible:outline-none flex-shrink-0"
-            title="Sovereign Channels Matrix"
-          >
-            {/* Geometric brand mark */}
-            <div className="w-7 h-7 rounded-[7px] overflow-hidden border border-[#cfc6b0]/40 group-hover:border-[#FAF8F5] transition-colors relative flex items-center justify-center bg-[#0D0D11] flex-shrink-0">
-              <img src="/viberr-icon.svg" alt="Viberr" className="w-full h-full object-cover" />
-            </div>
+    <header className="sticky top-0 z-30 w-full h-14 bg-[#09090b]/85 backdrop-blur-xl border-b border-white/[0.06] px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3 select-none">
+      {/* Left: Mobile Brand + Station Switcher */}
+      <div className="flex items-center gap-3 min-w-0 relative" ref={dropdownRef}>
+        <button
+          onClick={() => navigate('/')}
+          className="md:hidden w-7 h-7 rounded-lg overflow-hidden bg-white/5 border border-white/10 flex-shrink-0 cursor-pointer"
+          aria-label="Viberr Home"
+        >
+          <img src="/viberr-icon.svg" alt="Viberr" className="w-full h-full object-cover" />
+        </button>
 
-            <div className="flex items-baseline gap-1.5 sm:gap-2 whitespace-nowrap">
-              <span className="font-space text-sm sm:text-base tracking-[-0.03em] font-normal text-[#FAF8F5]">
-                viberr<span className="text-[#00f0ff]">.</span>matrix
-              </span>
-              <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-[#cfc6b0]/80 border border-[#2b2f33] px-1.5 py-0.5 rounded-[4px] whitespace-nowrap hidden xs:inline-block">
-                CH // {currentStation?.id ? currentStation.id.slice(0, 3).toUpperCase() : '01'}
-              </span>
-            </div>
-            <ChevronDown className="w-3 h-3 text-[#cfc6b0]/60 group-hover:text-[#FAF8F5] transition-transform duration-200 flex-shrink-0" />
-          </button>
+        <button
+          onClick={() => setIsStationMenuOpen((prev) => !prev)}
+          className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.07] text-xs text-zinc-200 transition-colors cursor-pointer min-w-0"
+          title="Switch Station"
+        >
+          <Radio className="w-3.5 h-3.5 text-zinc-400 flex-shrink-0" />
+          <span className="truncate font-medium max-w-[100px] min-[380px]:max-w-[150px] sm:max-w-[220px]">
+            {currentStation?.name || 'Select Station'}
+          </span>
+          <ChevronDown className="w-3.5 h-3.5 text-zinc-500 flex-shrink-0" />
+        </button>
 
-          {/* Stepped Charcoal Channel Dropdown with Wireframe Border */}
-          {isStationMenuOpen && (
-            <div className="absolute top-12 left-0 w-84 bg-[#121316] border border-[#cfc6b0]/25 rounded-[12px] shadow-2xl overflow-hidden z-50 flex flex-col backdrop-blur-2xl">
-              <div className="p-3 border-b border-[#2b2f33] bg-[#0d0e11]/90 flex items-center justify-between">
-                <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#cfc6b0]">
-                  ARCHIVAL CARRIER NODES
-                </span>
-                <span className="font-mono text-[9px] text-[#8f918c]">[ 28 CHANNELS ]</span>
-              </div>
-              <div className="p-2 border-b border-[#2b2f33]/60">
-                <input
-                  type="text"
-                  value={stationSearch}
-                  onChange={(e) => setStationSearch(e.target.value)}
-                  placeholder="Filter sovereign channels..."
-                  className="w-full px-3 py-1.5 rounded-[6px] bg-[#1b1b1f] border border-[#2b2f33] text-xs text-[#FAF8F5] placeholder-[#8f918c] focus:outline-none focus:border-[#cfc6b0]/60 font-mono"
-                  autoFocus
-                />
-              </div>
-              <div className="overflow-y-auto max-h-72 p-1.5 space-y-1 custom-scroll">
-                {filteredStations.map((station) => {
-                  const isSelected = currentStation?.id === station.id;
-                  return (
-                    <button
-                      key={station.id}
-                      onClick={() => {
-                        onSelectStation(station);
-                        setIsStationMenuOpen(false);
-                      }}
-                      className={`w-full flex items-center justify-between px-3 py-2 rounded-[8px] text-left text-xs transition-all cursor-pointer font-mono ${
-                        isSelected
-                          ? 'bg-[#232529] text-[#FAF8F5] border border-[#cfc6b0]/50'
-                          : 'text-[#8f918c] hover:text-[#FAF8F5] hover:bg-[#1b1b1f]'
-                      }`}
-                    >
-                      <div className="truncate pr-2">
-                        <div className="text-[#FAF8F5] text-[12px] truncate">{station.name}</div>
-                        <div className="text-[10px] text-[#8f918c] tracking-wide truncate">
-                          {station.tagline || 'Lossless Direct Carrier'}
+        {/* Clean Station Dropdown */}
+        {isStationMenuOpen && (
+          <div className="absolute top-12 left-0 w-72 sm:w-80 bg-[#121216] border border-white/[0.1] rounded-xl shadow-2xl overflow-hidden z-50 flex flex-col">
+            <div className="p-2.5 border-b border-white/[0.06]">
+              <input
+                type="text"
+                value={stationSearch}
+                onChange={(e) => setStationSearch(e.target.value)}
+                placeholder="Filter stations..."
+                className="w-full px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.08] text-xs text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-white/25"
+                autoFocus
+              />
+            </div>
+            <div className="overflow-y-auto max-h-72 p-1.5 space-y-0.5 custom-scroll">
+              {filteredStations.map((station) => {
+                const isSelected = currentStation?.id === station.id;
+                return (
+                  <button
+                    key={station.id}
+                    onClick={() => {
+                      onSelectStation(station);
+                      setIsStationMenuOpen(false);
+                    }}
+                    className={`w-full flex items-center justify-between px-3 py-2 rounded-lg text-left text-xs transition-colors cursor-pointer ${
+                      isSelected
+                        ? 'bg-white/[0.1] text-white font-medium'
+                        : 'text-zinc-400 hover:text-zinc-100 hover:bg-white/[0.04]'
+                    }`}
+                  >
+                    <div className="truncate pr-2">
+                      <div className="truncate">{station.name}</div>
+                      {station.tagline && (
+                        <div className="text-[11px] text-zinc-500 truncate mt-0.5">
+                          {station.tagline}
                         </div>
-                      </div>
-                      {isSelected && (
-                        <div className="w-1.5 h-1.5 rounded-full bg-[#00f0ff] shadow-[0_0_8px_#00f0ff]" />
                       )}
-                    </button>
-                  );
-                })}
-              </div>
+                    </div>
+                    {isSelected && (
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 flex-shrink-0" />
+                    )}
+                  </button>
+                );
+              })}
             </div>
-          )}
-        </div>
-
-        {/* Center: Observatory Monospaced Telemetry Navigation */}
-        <nav className="hidden xl:flex items-center gap-5 xl:gap-6">
-          {NAV_ITEMS.map((item) => {
-            const isActive = isItemActive(item);
-            return (
-              <button
-                key={item.id}
-                onClick={() => handleNavClick(item)}
-                className={`font-mono text-[11px] uppercase tracking-[0.16em] transition-all cursor-pointer relative py-1 flex items-center gap-1.5 whitespace-nowrap ${
-                  isActive
-                    ? 'text-[#FAF8F5] font-semibold'
-                    : 'text-[#8f918c] hover:text-[#FAF8F5]'
-                }`}
-              >
-                <span className="text-[9px] text-[#cfc6b0]/60">{item.code}</span>
-                <span>{item.label}</span>
-                {isActive && (
-                  <span className="absolute -bottom-1 left-0 right-0 h-[1.5px] bg-[#cfc6b0]" />
-                )}
-              </button>
-            );
-          })}
-        </nav>
-
-        {/* Right: Technical Readout & Outlined Action Triggers */}
-        <div className="flex items-center gap-2 sm:gap-3 flex-shrink-0">
-          {/* Signal Status Telemetry Badge */}
-          <div className="hidden lg:flex items-center gap-2 px-2.5 py-1 rounded-[6px] border border-[#2b2f33] bg-[#121316] font-mono text-[10px] tracking-[0.14em] uppercase text-[#cfc6b0] whitespace-nowrap">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#00f0ff] animate-pulse" />
-            <span>24-BIT // 96kHz</span>
           </div>
+        )}
+      </div>
 
-          {/* Search Trigger (⌘K) */}
-          <button
-            onClick={onOpenGlobalSearch}
-            className="w-8 h-8 rounded-[8px] border border-[#2b2f33] hover:border-[#cfc6b0]/50 bg-transparent flex items-center justify-center text-[#8f918c] hover:text-[#FAF8F5] transition-all cursor-pointer flex-shrink-0"
-            title="Global Search (⌘K / /)"
-            aria-label="Search"
-          >
-            <Search className="w-3.5 h-3.5" />
-          </button>
+      {/* Right: Search (mobile), Audio Source, Ambient FX, Queue */}
+      <div className="flex items-center gap-2 flex-shrink-0">
+        <button
+          onClick={onOpenGlobalSearch}
+          className="md:hidden flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.07] text-xs text-zinc-300 cursor-pointer"
+          aria-label="Search"
+        >
+          <Search className="w-3.5 h-3.5" />
+        </button>
 
-          {/* DSP & Matrix Config Trigger */}
-          <button
-            onClick={onOpenAudioSource}
-            className="wireframe-btn !py-1.5 !px-2.5 sm:!px-3 hidden md:inline-flex flex-shrink-0"
-            title="Audio Matrix & DSP Configuration"
-          >
-            <Settings className="w-3 h-3 text-[#cfc6b0]" />
-            <span>MATRIX</span>
-          </button>
+        <button
+          onClick={onOpenAudioSource}
+          className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.07] text-xs text-zinc-300 hover:text-white transition-colors cursor-pointer"
+          title="Audio Source"
+        >
+          <SlidersHorizontal className="w-3.5 h-3.5 text-zinc-400" />
+          <span className="truncate max-w-[110px]">
+            {currentAudioSource?.name || 'Lossless CDN'}
+          </span>
+        </button>
 
-          {/* Primary Outlined Action Trigger */}
-          <button
-            onClick={onTogglePlay}
-            className="wireframe-btn-accent !py-1.5 !px-2.5 sm:!px-4 flex items-center gap-1.5 flex-shrink-0 whitespace-nowrap"
-            title={isPlaying ? 'Pause Broadcast (Space)' : 'Start Broadcast (Space)'}
-          >
-            {isPlaying ? (
-              <>
-                <Pause className="w-3 h-3 fill-current" />
-                <span className="hidden sm:inline">DISPATCH ACTIVE</span>
-                <span className="sm:hidden text-[10px] font-mono">PAUSE</span>
-              </>
-            ) : (
-              <>
-                <Play className="w-3 h-3 fill-current" />
-                <span className="hidden sm:inline">INITIALIZE AIRPLAY</span>
-                <span className="sm:hidden text-[10px] font-mono">PLAY</span>
-              </>
-            )}
-          </button>
-        </div>
+        <button
+          onClick={onOpenAmbientFx}
+          className={`relative p-2 rounded-lg border transition-colors cursor-pointer ${
+            activeEffectsCount > 0
+              ? 'bg-white/[0.1] border-white/20 text-white'
+              : 'bg-white/[0.04] border-white/[0.07] text-zinc-400 hover:text-white hover:bg-white/[0.08]'
+          }`}
+          title="Ambient Soundscapes (A)"
+          aria-label="Ambient Soundscapes"
+        >
+          <Waves className="w-4 h-4" />
+          {activeEffectsCount > 0 && (
+            <span className="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-emerald-400" />
+          )}
+        </button>
 
+        <button
+          onClick={onToggleQueue}
+          className={`relative flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs transition-colors cursor-pointer ${
+            isQueueOpen
+              ? 'bg-white text-black border-white font-medium'
+              : 'bg-white/[0.04] border-white/[0.07] text-zinc-300 hover:text-white hover:bg-white/[0.08]'
+          }`}
+          title="Up Next Queue (Q)"
+          aria-label="Toggle Queue"
+        >
+          <ListMusic className="w-3.5 h-3.5" />
+          <span className="hidden sm:inline">Queue</span>
+          {userQueue?.length > 0 && (
+            <span
+              className={`px-1.5 py-0.2 rounded-full text-[10px] font-semibold tabular-nums ${
+                isQueueOpen ? 'bg-black/15 text-black' : 'bg-white/15 text-white'
+              }`}
+            >
+              {userQueue.length}
+            </span>
+          )}
+        </button>
       </div>
     </header>
   );
 }
-
-export default React.memo(TopHeader);
-
-

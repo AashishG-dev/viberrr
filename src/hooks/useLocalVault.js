@@ -62,14 +62,51 @@ function sanitizeText(val, maxLen = 140, fallback = '') {
   return clean.slice(0, maxLen);
 }
 
+function safeJsonParse(raw, fallback) {
+  if (!raw || typeof raw !== 'string') return fallback;
+  try {
+    return JSON.parse(raw, (key, value) => {
+      if (key === '__proto__' || key === 'constructor' || key === 'prototype') {
+        return undefined;
+      }
+      return value;
+    });
+  } catch {
+    return fallback;
+  }
+}
+
 function sanitizeUrl(url, fallback = '') {
   if (!url || typeof url !== 'string') return fallback;
   const trimmed = url.trim();
-  // Strictly allow https://, http://, or relative internal paths (/...)
-  if (/^https?:\/\/[^\s<>"'`]+$/i.test(trimmed) || /^\/[a-zA-Z0-9_\-./%?&=]+$/.test(trimmed)) {
-    // Explicitly reject dangerous executable or script schemes
-    if (/^(javascript|data|vbscript|file|about|blob):/i.test(trimmed)) return fallback;
+  // Explicitly reject dangerous executable or script schemes
+  if (/^(javascript|data|vbscript|file|about|blob):/i.test(trimmed)) return fallback;
+  // Allow safe internal relative paths (/...)
+  if (/^\/[a-zA-Z0-9_\-./%?&=]+$/.test(trimmed)) {
     return trimmed;
+  }
+  // Strictly validate http/https URLs and block private/loopback SSRF targets
+  if (/^https?:\/\/[^\s<>"'`]+$/i.test(trimmed)) {
+    try {
+      const parsed = new URL(trimmed);
+      const host = parsed.hostname.toLowerCase();
+      if (
+        host === 'localhost' ||
+        host === '127.0.0.1' ||
+        host === '::1' ||
+        host === '0.0.0.0' ||
+        host.endsWith('.local') ||
+        /^10\./.test(host) ||
+        /^192\.168\./.test(host) ||
+        /^169\.254\./.test(host) ||
+        /^172\.(1[6-9]|2\d|3[01])\./.test(host)
+      ) {
+        return fallback;
+      }
+      return parsed.href;
+    } catch {
+      return fallback;
+    }
   }
   return fallback;
 }
@@ -127,36 +164,20 @@ export function useLocalVault() {
 
   // 1. Vault / Liked Tracks State
   const [vaultTracks, setVaultTracks] = useState(() => {
-    try {
-      const raw = localStorage.getItem(VAULT_STORAGE_KEY);
-      return raw ? JSON.parse(raw) : [];
-    } catch (e) {
-      return [];
-    }
+    const parsed = safeJsonParse(localStorage.getItem(VAULT_STORAGE_KEY), []);
+    return Array.isArray(parsed) ? parsed : [];
   });
 
   // 2. Custom Playlists ("Crates") State
   const [playlists, setPlaylists] = useState(() => {
-    try {
-      const raw = localStorage.getItem(PLAYLISTS_STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
-      }
-      return DEFAULT_CRATES;
-    } catch (e) {
-      return DEFAULT_CRATES;
-    }
+    const parsed = safeJsonParse(localStorage.getItem(PLAYLISTS_STORAGE_KEY), null);
+    return Array.isArray(parsed) && parsed.length > 0 ? parsed : DEFAULT_CRATES;
   });
 
   // 3. Listening History State (rolling 30 tracks)
   const [history, setHistory] = useState(() => {
-    try {
-      const raw = localStorage.getItem(HISTORY_STORAGE_KEY);
-      return raw ? JSON.parse(raw) : [];
-    } catch (e) {
-      return [];
-    }
+    const parsed = safeJsonParse(localStorage.getItem(HISTORY_STORAGE_KEY), []);
+    return Array.isArray(parsed) ? parsed : [];
   });
 
   // Auto-sync Vault

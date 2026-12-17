@@ -101,9 +101,50 @@ const FALLBACK_TRENDS = [
   }
 ];
 
+const CATEGORY_QUERY_POOLS = {
+  all: [
+    'global top hits 2026 official audio',
+    'billboard hot 100 hits official audio',
+    'trending indie pop soul hits',
+    'most played global songs official audio'
+  ],
+  spotify: [
+    'spotify viral 50 hits 2026',
+    'global viral chart songs official audio',
+    'top streaming hits 2026'
+  ],
+  youtube: [
+    'trending music official audio 2026',
+    'top music charts official audio',
+    'new music releases official audio'
+  ],
+  dhh: [
+    'desi hip hop hits seedhe maut krsna',
+    'indian hip hop divine raftaar talha anjum',
+    'dhh underground bangers official audio'
+  ],
+  phonk: [
+    'drift phonk brazilian phonk hits',
+    'kordhell phonk house official audio',
+    'night drive phonk bass'
+  ],
+  lofi: [
+    'lofi hip hop chill study beats',
+    'chillhop jazzhop instrumental beats',
+    'midnight rain lofi beats'
+  ],
+  bollywood: [
+    'bollywood romantic hits arijit singh prateek kuhad',
+    'hindi indie acoustic anuv jain',
+    'evergreen bollywood classics kk atif aslam'
+  ]
+};
+
 class TrendsService {
   constructor() {
     this.cache = new Map();
+    this.queryIndexMap = new Map();
+    this.sessionOffset = Math.floor(Math.random() * 10);
   }
 
   /**
@@ -179,34 +220,22 @@ class TrendsService {
       }
     }
 
-    // 2. Fetch Category Trends via Piped Music Search (Full-Length Songs)
-    let categorySearchTerm = 'global top hits 2026';
-    let badgeTag = 'Viral Hit';
-
-    if (category === 'spotify') {
-      categorySearchTerm = 'spotify viral 50 hits 2026';
-      badgeTag = '⚡ Neural Radar';
-    } else if (category === 'youtube') {
-      categorySearchTerm = 'trending music videos 2026';
-      badgeTag = '📡 Sovereign Airplay';
-    } else if (category === 'dhh') {
-      categorySearchTerm = 'desi hip hop hits seedhe maut krsna divine';
-      badgeTag = '🎤 DHH Top';
-    } else if (category === 'phonk') {
-      categorySearchTerm = 'drift phonk brazilian phonk hits';
-      badgeTag = '🏎️ Speed Phonk';
-    } else if (category === 'lofi') {
-      categorySearchTerm = 'lofi hip hop chill study beats';
-      badgeTag = '☕ Lo-Fi Zen';
-    } else if (category === 'bollywood') {
-      categorySearchTerm = 'bollywood romantic hits arijit singh prateek kuhad';
-      badgeTag = '✨ Bollywood Gold';
-    }
+    // 2. Fetch Category Trends via Piped Music Search (rotated per session/refresh for freshness)
+    const pool = CATEGORY_QUERY_POOLS[category] || CATEGORY_QUERY_POOLS.all;
+    const prevIdx = this.queryIndexMap.get(category) ?? (this.sessionOffset % pool.length);
+    const nextIdx = forceRefresh ? (prevIdx + 1) % pool.length : prevIdx;
+    this.queryIndexMap.set(category, nextIdx);
+    const categorySearchTerm = pool[nextIdx];
+    const badgeTag = category.toUpperCase();
 
     try {
-      const ytItems = await youtubeProvider.search(categorySearchTerm, 24);
+      const ytItems = await youtubeProvider.search(categorySearchTerm, 28);
       if (ytItems && ytItems.length > 0) {
-        const list = ytItems.map((yt, idx) => ({
+        const qualityFiltered = ytItems.filter((yt) => {
+          const dur = yt.duration || 210;
+          return yt.title && dur >= 60 && dur <= 600;
+        });
+        const list = (qualityFiltered.length >= 6 ? qualityFiltered : ytItems).slice(0, 24).map((yt, idx) => ({
           id: yt.id,
           videoId: yt.videoId,
           rank: idx + 1,
@@ -221,7 +250,7 @@ class TrendsService {
           source: 'youtube',
           sourceLabel: 'Full Length Stream',
           streams: `${Math.floor(95 - idx * 3)}M`,
-          badge: idx === 0 ? '🏆 Global #1' : idx < 3 ? `🔥 Top #${idx + 1}` : badgeTag
+          badge: idx === 0 ? '🏆 #1' : idx < 3 ? `🔥 #${idx + 1}` : badgeTag
         }));
         this.cache.set(cacheKey, list);
         return list;
@@ -230,8 +259,8 @@ class TrendsService {
       console.warn('Category trend search error:', e);
     }
 
-    // 3. Fallback to curated full-length list
-    return FALLBACK_TRENDS;
+    // 3. Fallback to shuffled curated full-length list
+    return [...FALLBACK_TRENDS].sort(() => Math.random() - 0.5);
   }
 }
 

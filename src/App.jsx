@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, useNavigate } from 'react-router-dom';
 import { AudioProvider, useAudio } from './context/AudioContext';
 import { STATIONS } from './data/stationsData';
 import TopHeader from './components/TopHeader';
+import AppSidebar from './components/AppSidebar';
 import PlayerBar from './components/PlayerBar';
 import FloatingMiniPlayer from './components/FloatingMiniPlayer';
 import PlaylistModal from './components/PlaylistModal';
@@ -11,8 +12,6 @@ import SupporterModal from './components/SupporterModal';
 import AudioSourceModal from './components/AudioSourceModal';
 import AmbientEffectsModal from './components/AmbientEffectsModal';
 import AtmosphericOverlay from './components/AtmosphericOverlay';
-import AdBanner from './components/AdBanner';
-import OnboardingModal from './components/OnboardingModal';
 import GlobalSearchModal from './components/GlobalSearchModal';
 import PluginsModal from './components/PluginsModal';
 import RightQueueSidebar from './components/RightQueueSidebar';
@@ -254,66 +253,65 @@ function AppContent() {
 
   return (
     <main
-      className={`w-full min-h-screen relative bg-[#121316] select-none text-[#e3e2e6] flex flex-col items-center ${
+      className={`w-full min-h-screen relative bg-[#09090b] select-none text-zinc-100 flex ${
         isFullscreen ? 'cursor-none' : ''
       }`}
       role="application"
-      aria-label="Viberr Lossless Live Radio & Streaming Platform"
+      aria-label="Viberr Music Studio"
     >
-      {/* Visual Effects & Weather Layer */}
-      <AtmosphericOverlay
-        activeEffects={activeEffects}
-        isRainVisualEnabled={isRainVisualEnabled}
-      />
-
-      {/* Top Header Navigation */}
-      {!isMinimalMode && (
-        <TopHeader
-          currentStation={currentStation}
-          onSelectStation={handleSelectStation}
-          volume={volume}
-          isMuted={isMuted}
-          onChangeVolume={changeVolume}
-          onToggleMute={toggleMute}
-          isFullscreen={isFullscreen}
-          onToggleFullscreen={handleToggleFullscreen}
-          onOpenSupport={() => setIsSupportOpen(true)}
-          onOpenShortcuts={() => setIsShortcutsOpen(true)}
-          onOpenAudioSource={() => setIsAudioSourceOpen(true)}
-          onOpenAmbientFx={() => setIsAmbientOpen(true)}
-          onOpenGlobalSearch={() => setIsGlobalSearchOpen(true)}
-          onShareStation={handleShareStation}
-          currentAudioSource={currentAudioSource}
-          onlineCount={onlineCount}
-          isPlaying={isPlaying}
-          onTogglePlay={togglePlay}
+      {/* Ambient Visual Layer (only when user enables rain/ambient visuals) */}
+      {(isRainVisualEnabled || Object.values(activeEffects || {}).some((v) => v > 0)) && (
+        <AtmosphericOverlay
+          activeEffects={activeEffects}
+          isRainVisualEnabled={isRainVisualEnabled}
         />
       )}
 
-      {/* Multi-Page Routes with Suspense Fallback */}
-      <div className="w-full flex justify-center">
-        <Suspense
-          fallback={
-            <div className="min-h-[70vh] flex items-center justify-center text-white/50 text-xs font-mono">
-              <Loader2 className="w-5 h-5 animate-spin text-[#cfc6b0] mr-2" />
-              <span>[ LOADING VIBERR HI-FI EXPERIENCE... ]</span>
-            </div>
-          }
-        >
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/explore" element={<ExplorePage />} />
-            <Route path="/plugins" element={<PluginsPage />} />
-            <Route path="/library" element={<LibraryPage />} />
-            <Route path="/equalizer" element={<EqualizerPage />} />
-            <Route path="/about" element={<AboutPage />} />
-            {/* Dedicated 404 Error Page */}
-            <Route path="*" element={<NotFoundPage />} />
-          </Routes>
-        </Suspense>
+      {/* Left Sidebar Navigation */}
+      {!isMinimalMode && (
+        <AppSidebar onOpenSearch={() => setIsGlobalSearchOpen(true)} />
+      )}
+
+      {/* Main Content Column */}
+      <div className="flex-1 min-w-0 flex flex-col min-h-screen">
+        {/* Top Utility Header */}
+        {!isMinimalMode && (
+          <TopHeader
+            currentStation={currentStation}
+            onSelectStation={handleSelectStation}
+            onOpenAudioSource={() => setIsAudioSourceOpen(true)}
+            onOpenAmbientFx={() => setIsAmbientOpen(true)}
+            onOpenGlobalSearch={() => setIsGlobalSearchOpen(true)}
+            onToggleQueue={() => setIsQueueSidebarOpen((prev) => !prev)}
+            isQueueOpen={isQueueSidebarOpen}
+            currentAudioSource={currentAudioSource}
+          />
+        )}
+
+        {/* Multi-Page Routes */}
+        <div className="flex-1 w-full">
+          <Suspense
+            fallback={
+              <div className="min-h-[60vh] flex items-center justify-center text-zinc-500 text-xs">
+                <Loader2 className="w-4 h-4 animate-spin text-zinc-300 mr-2" />
+                <span>Loading...</span>
+              </div>
+            }
+          >
+            <Routes>
+              <Route path="/" element={<HomePage />} />
+              <Route path="/explore" element={<ExplorePage />} />
+              <Route path="/plugins" element={<PluginsPage />} />
+              <Route path="/library" element={<LibraryPage />} />
+              <Route path="/equalizer" element={<EqualizerPage />} />
+              <Route path="/about" element={<AboutPage />} />
+              <Route path="*" element={<NotFoundPage />} />
+            </Routes>
+          </Suspense>
+        </div>
       </div>
 
-      {/* Floating Bottom Player Bar */}
+      {/* Persistent Bottom Player Bar */}
       <PlayerBar
         currentTrack={currentTrack}
         isPlaying={isPlaying}
@@ -341,15 +339,6 @@ function AppContent() {
         onChangeVolume={changeVolume}
         onToggleMute={toggleMute}
       />
-
-      {/* Monetization Adsterra Sponsor Banner */}
-      {!isFullscreen && !isMinimalMode && (
-        <AdBanner
-          isVisible={isAdVisible}
-          onClose={dismissAd}
-          cycleId={adCycleId}
-        />
-      )}
 
       {/* Modals & Dialogs */}
       <PlaylistModal
@@ -415,14 +404,6 @@ function AppContent() {
         isOpen={isQueueSidebarOpen}
         onToggle={() => setIsQueueSidebarOpen((prev) => !prev)}
         onClose={() => setIsQueueSidebarOpen(false)}
-      />
-
-      <OnboardingModal
-        isOpen={isOnboardingOpen}
-        onClose={() => setIsOnboardingOpen(false)}
-        onStartPlayback={() => {
-          if (!isPlaying) togglePlay();
-        }}
       />
 
       {/* Always-On-Top Document PiP Floating Window Portal */}

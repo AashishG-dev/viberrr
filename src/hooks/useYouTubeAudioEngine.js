@@ -56,15 +56,15 @@ export function useYouTubeAudioEngine({
       host.id = 'viberr-yt-host';
       host.style.cssText = [
         'position: fixed',
-        'bottom: 74px',
-        'right: 12px',
-        'width: 136px',
-        'height: 82px',
+        'bottom: 18px',
+        'right: 16px',
+        'width: 108px',
+        'height: 64px',
         'z-index: 45',
-        'border-radius: 8px',
+        'border-radius: 12px',
         'overflow: hidden',
-        'box-shadow: 0 8px 24px rgba(0,0,0,0.85)',
-        'border: 1px solid #2b2f33',
+        'box-shadow: 0 12px 32px rgba(0,0,0,0.85)',
+        'border: 1px solid rgba(255,255,255,0.1)',
         'background: #0d0e11',
         'display: none',
         'transition: width 0.2s ease, height 0.2s ease, transform 0.2s ease'

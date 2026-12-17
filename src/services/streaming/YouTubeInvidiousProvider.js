@@ -33,11 +33,16 @@ export class YouTubeInvidiousProvider {
    */
   async search(query, limit = 12) {
     if (!query || !query.trim()) return [];
-    const cleanQuery = encodeURIComponent(query.trim());
+    const cleanQuery = encodeURIComponent(query.trim().slice(0, 120));
 
     // Try Piped first (CORS: * open mirror)
     try {
-      const res = await fetch(`https://api.piped.private.coffee/search?q=${cleanQuery}&filter=music_songs`);
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 5000);
+      const res = await fetch(`https://api.piped.private.coffee/search?q=${cleanQuery}&filter=music_songs`, {
+        signal: controller.signal
+      });
+      clearTimeout(timeoutId);
       if (res.ok) {
         const data = await res.json();
         if (data.items && Array.isArray(data.items)) {

@@ -11,6 +11,12 @@ import { useStudioEqualizer } from '../hooks/useStudioEqualizer';
 import { useAdManager } from '../hooks/useAdManager';
 import { useLocalVault } from '../hooks/useLocalVault';
 import { streamResolver } from '../services/streaming/StreamResolver';
+import {
+  loadTasteProfile,
+  saveTasteProfile,
+  recordTasteSignal,
+  getDashboardRecommendations
+} from '../services/recommendations/RecommendationEngine';
 import { AUDIO_SOURCES } from '../components/AudioSourceModal';
 import { copyShareLink } from '../utils/formatters';
 import AddToPlaylistModal from '../components/AddToPlaylistModal';
@@ -97,6 +103,7 @@ export function AudioProvider({ children }) {
     playNextInUserQueue,
     removeFromUserQueue,
     clearUserQueue,
+    preloadTrack,
     audioElement
   } = useAudioPlayer(currentStation?.songs || []);
 
@@ -133,12 +140,39 @@ export function AudioProvider({ children }) {
     setIsAddToPlaylistOpen(true);
   }, [currentTrack]);
 
-  // Automatic listening history logging
+  // Personalization Taste Profile & Per-Session Refresh Seed
+  const [tasteProfile, setTasteProfile] = useState(loadTasteProfile);
+  const [recommendationSeed, setRecommendationSeed] = useState(() =>
+    Math.floor(Math.random() * 1_000_000_000)
+  );
+
+  // Automatic listening history logging & taste profile learning
   useEffect(() => {
     if (isPlaying && currentTrack && currentTrack.title) {
       recordHistory(currentTrack);
+      setTasteProfile((prev) => {
+        const next = recordTasteSignal(prev, {
+          track: currentTrack,
+          stationId: currentStation?.id,
+          weight: 1.2
+        });
+        saveTasteProfile(next);
+        return next;
+      });
     }
-  }, [isPlaying, currentTrack, recordHistory]);
+  }, [isPlaying, currentTrack, currentStation?.id, recordHistory]);
+
+  const recommendations = useMemo(
+    () =>
+      getDashboardRecommendations({
+        vaultTracks,
+        playlists,
+        history,
+        tasteProfile,
+        sessionSeed: recommendationSeed
+      }),
+    [vaultTracks, playlists, history, tasteProfile, recommendationSeed]
+  );
 
   // Real-time Visualizer Frequency Spectrum Hook
   const { frequencies, audioLevel } = useAudioVisualizer(audioElement, isPlaying);
@@ -152,9 +186,11 @@ export function AudioProvider({ children }) {
     bandGains: eqBandGains,
     preampGain: eqPreampGain,
     isEqEnabled,
+    dspActive,
     selectPreset: handleSelectEqPreset,
     setBandGain: handleSetBandGain,
     setPreampGain: handleSetPreampGain,
+    toggleEq: handleToggleEq,
     resetEq: handleResetEq
   } = useStudioEqualizer(audioElement, currentStation);
 
@@ -173,13 +209,29 @@ export function AudioProvider({ children }) {
     }, 2800);
   }, []);
 
+  const refreshRecommendations = useCallback(() => {
+    setRecommendationSeed(Math.floor(Math.random() * 1_000_000_000));
+    showToast('Refreshed recommendations');
+  }, [showToast]);
+
   const handleToggleLike = useCallback((track) => {
     const target = track || currentTrack;
     if (!target) return;
     const nowLiked = toggleLike(target);
+    if (nowLiked) {
+      setTasteProfile((prev) => {
+        const next = recordTasteSignal(prev, {
+          track: target,
+          stationId: target.stationId || currentStation?.id,
+          weight: 3
+        });
+        saveTasteProfile(next);
+        return next;
+      });
+    }
     showToast(nowLiked ? `Saved "${target.title}" to My Vault` : `Removed "${target.title}" from My Vault`);
     return nowLiked;
-  }, [currentTrack, toggleLike, showToast]);
+  }, [currentTrack, currentStation?.id, toggleLike, showToast]);
 
   const handlePlayNext = useCallback((track) => {
     if (!track) return;
@@ -201,18 +253,18 @@ export function AudioProvider({ children }) {
     }
     showToast(`Generating Smart Radio for "${seedTrack.title}"...`);
     try {
-      const related = await streamResolver.getRelatedTracks(seedTrack);
+      const related = await streamResolver.getRelatedTracks(seedTrack, history);
       if (related && related.length > 0) {
         const radioTracks = [seedTrack, ...related.filter((t) => t.id !== seedTrack.id)];
-        setStationTracks(radioTracks, false);
-        showToast(`✦ Radio Feed Active: ${related.length} curated tracks`);
+        setStationTracks(radioTracks, true);
+        showToast(`Radio active: ${related.length} tracks queued`);
       } else {
         showToast('Radio generator found no immediate matches');
       }
     } catch (e) {
       showToast('Radio generation offline');
     }
-  }, [currentTrack, showToast, setStationTracks]);
+  }, [currentTrack, history, showToast, setStationTracks]);
 
   const handleToggleMinimalMode = useCallback(() => {
     setIsMinimalMode((prev) => {
@@ -248,7 +300,9 @@ export function AudioProvider({ children }) {
   const handleSelectStation = useCallback((newStation) => {
     setCurrentStation(newStation);
     setCurrentAudioSource(AUDIO_SOURCES[0]);
-    setStationTracks(newStation.songs || [], true);
+    const songs = newStation.songs || [];
+    const randomIdx = songs.length > 1 ? Math.floor(Math.random() * songs.length) : 0;
+    setStationTracks(songs, true, randomIdx);
     showToast(`Tuned into ${newStation.name}`);
   }, [setStationTracks, showToast]);
 
@@ -256,8 +310,10 @@ export function AudioProvider({ children }) {
   const handleSelectAudioSource = useCallback((source) => {
     setCurrentAudioSource(source);
     if (source.id === 'viberr-cdn') {
-      setStationTracks(currentStation.songs || [], true);
-      showToast('Switched to Viberr Lossless 320k CDN');
+      const songs = currentStation.songs || [];
+      const randomIdx = songs.length > 1 ? Math.floor(Math.random() * songs.length) : 0;
+      setStationTracks(songs, true, randomIdx);
+      showToast(`Playing ${currentStation.name}`);
     } else {
       setLiveStreamSource(source);
       showToast(`Tuned into ${source.name}`);
@@ -360,6 +416,9 @@ export function AudioProvider({ children }) {
     clearUserQueue,
     handlePlayNext,
     handleAddToQueue,
+    preloadTrack,
+    recommendations,
+    refreshRecommendations,
     vaultTracks,
     isLiked,
     toggleLike,
@@ -392,9 +451,11 @@ export function AudioProvider({ children }) {
     eqBandGains,
     eqPreampGain,
     isEqEnabled,
+    dspActive,
     handleSelectEqPreset,
     handleSetBandGain,
     handleSetPreampGain,
+    handleToggleEq,
     handleResetEq,
     handleSelectStation,
     handleSelectAudioSource,
@@ -461,6 +522,9 @@ export function AudioProvider({ children }) {
     clearUserQueue,
     handlePlayNext,
     handleAddToQueue,
+    preloadTrack,
+    recommendations,
+    refreshRecommendations,
     vaultTracks,
     isLiked,
     toggleLike,
@@ -491,9 +555,11 @@ export function AudioProvider({ children }) {
     eqBandGains,
     eqPreampGain,
     isEqEnabled,
+    dspActive,
     handleSelectEqPreset,
     handleSetBandGain,
     handleSetPreampGain,
+    handleToggleEq,
     handleResetEq,
     handleSelectStation,
     handleSelectAudioSource,

@@ -110,6 +110,51 @@ export function useAudioPlayer(initialTracks = []) {
     ytEngine.setMuted(isMuted);
   }, [volume, isMuted, ytEngine]);
 
+  const preloadTrack = useCallback((candidate, targetIndex = -1) => {
+    if (!candidate || isPreloadingRef.current) return;
+    if (preloadedTrackRef.current && preloadedTrackRef.current.id === candidate.id && preloadedTrackRef.current.targetIndex === targetIndex) {
+      return;
+    }
+
+    isPreloadingRef.current = true;
+    streamResolver
+      .resolvePlayableTrack(candidate)
+      .then((resolved) => {
+        if (resolved) {
+          preloadedTrackRef.current = { ...resolved, targetIndex };
+          if (resolved.url && !resolved.isYouTubeEngine) {
+            if (!preloadAudioRef.current && typeof Audio !== 'undefined') {
+              preloadAudioRef.current = new Audio();
+              preloadAudioRef.current.preload = 'auto';
+            }
+            if (preloadAudioRef.current) {
+              preloadAudioRef.current.src = resolved.url;
+              preloadAudioRef.current.load();
+            }
+          }
+        }
+      })
+      .catch(() => {})
+      .finally(() => {
+        isPreloadingRef.current = false;
+      });
+  }, []);
+
+  // Proactive preloading for the next track (handles both userQueue and station tracks, including YouTube)
+  useEffect(() => {
+    if (!isPlaying || isLiveStream) return;
+    const nextCandidate = userQueue.length > 0
+      ? userQueue[0]
+      : (tracks.length > 1 ? tracks[(currentTrackIndex + 1) % tracks.length] : null);
+    const targetIdx = userQueue.length > 0 ? -1 : (currentTrackIndex + 1) % Math.max(1, tracks.length);
+
+    if (!nextCandidate) return;
+    const timer = setTimeout(() => {
+      preloadTrack(nextCandidate, targetIdx);
+    }, 1200);
+    return () => clearTimeout(timer);
+  }, [isPlaying, isLiveStream, userQueue, tracks, currentTrackIndex, preloadTrack]);
+
   // Audio Event Listeners
   useEffect(() => {
     const audio = audioRef.current;
@@ -122,29 +167,13 @@ export function useAudioPlayer(initialTracks = []) {
       updateBuffered();
 
       // Next-Track Pre-Resolution & Pre-Buffering: 15-20s before end for 0ms Android switch
-      if (!isPreloadingRef.current && tracks.length > 1 && !isLiveStream && audio.duration > 15) {
+      if (!isPreloadingRef.current && !isLiveStream && audio.duration > 15) {
         if (cur >= audio.duration - 20 || (cur / audio.duration > 0.8)) {
-          const nextIdx = (currentTrackIndex + 1) % tracks.length;
-          const nextCandidate = tracks[nextIdx];
-          if (nextCandidate && (!preloadedTrackRef.current || preloadedTrackRef.current.targetIndex !== nextIdx)) {
-            isPreloadingRef.current = true;
-            streamResolver.resolvePlayableTrack(nextCandidate).then((resolved) => {
-              if (resolved) {
-                preloadedTrackRef.current = { ...resolved, targetIndex: nextIdx };
-                if (resolved.url && !resolved.isYouTubeEngine) {
-                  if (!preloadAudioRef.current && typeof Audio !== 'undefined') {
-                    preloadAudioRef.current = new Audio();
-                    preloadAudioRef.current.preload = 'auto';
-                  }
-                  if (preloadAudioRef.current) {
-                    preloadAudioRef.current.src = resolved.url;
-                    preloadAudioRef.current.load();
-                  }
-                }
-              }
-            }).catch(() => {}).finally(() => {
-              isPreloadingRef.current = false;
-            });
+          if (userQueue.length > 0) {
+            preloadTrack(userQueue[0], -1);
+          } else if (tracks.length > 1) {
+            const nextIdx = (currentTrackIndex + 1) % tracks.length;
+            preloadTrack(tracks[nextIdx], nextIdx);
           }
         }
       }
@@ -209,7 +238,7 @@ export function useAudioPlayer(initialTracks = []) {
       audio.removeEventListener('ended', handleEnded);
       audio.removeEventListener('error', handleError);
     };
-  }, [isCurrentTrackYouTube, currentTrackIndex, tracks, isLiveStream]);
+  }, [isCurrentTrackYouTube, currentTrackIndex, tracks, isLiveStream, userQueue, preloadTrack]);
 
   // MediaSession integration with high-res absolute PNG artwork for Android OS Lockscreen
   useEffect(() => {
@@ -268,17 +297,19 @@ export function useAudioPlayer(initialTracks = []) {
   }, [isPlaying]);
 
   // Station Switching Handler
-  const setStationTracks = useCallback((newTracks, shouldAutoPlay = false) => {
+  const setStationTracks = useCallback((newTracks, shouldAutoPlay = false, startIndex = 0) => {
     setIsLiveStream(false);
     ytEngine.pauseVideo();
+    const safeIdx = newTracks.length > 0 ? Math.max(0, Math.min(startIndex, newTracks.length - 1)) : 0;
     setTracks(newTracks);
     setOriginalTracks(newTracks);
-    setCurrentTrackIndex(0);
+    setCurrentTrackIndex(safeIdx);
     setCurrentTime(0);
 
-    if (newTracks.length > 0 && newTracks[0]?.url && audioRef.current) {
+    if (newTracks.length > 0 && newTracks[safeIdx]?.url && audioRef.current) {
       const audio = audioRef.current;
-      audio.src = newTracks[0].url;
+      audio.removeAttribute('crossOrigin');
+      audio.src = newTracks[safeIdx].url;
       audio.load();
       if (shouldAutoPlay) {
         setIsLoading(true);
@@ -318,6 +349,11 @@ export function useAudioPlayer(initialTracks = []) {
 
     if (audioRef.current) {
       const audio = audioRef.current;
+      if (streamConfig.cors) {
+        audio.crossOrigin = 'anonymous';
+      } else {
+        audio.removeAttribute('crossOrigin');
+      }
       audio.src = streamConfig.url;
       audio.load();
       audio.play().then(() => setIsPlaying(true)).catch(() => setIsPlaying(false));
@@ -702,6 +738,7 @@ export function useAudioPlayer(initialTracks = []) {
     playNextInUserQueue,
     removeFromUserQueue,
     clearUserQueue,
+    preloadTrack,
     audioElement: audioRef.current
   };
 }

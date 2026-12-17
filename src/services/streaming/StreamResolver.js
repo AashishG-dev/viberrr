@@ -2,6 +2,7 @@ import { STATIONS } from '../../data/stationsData';
 import { youtubeProvider } from './YouTubeInvidiousProvider';
 import { spotifyProvider } from './SpotifyProvider';
 import { pluginManager } from '../plugins/PluginManager';
+import { getLocalRelatedTracks } from '../recommendations/RecommendationEngine';
 
 /**
  * StreamResolver (Nuclear-style architecture)
@@ -266,19 +267,36 @@ class StreamResolver {
   }
 
   /**
-   * Get related tracks for Infinite Autoplay Smart Queue
+   * Get related tracks for Infinite Autoplay Smart Queue & Personalized Radio.
+   * Blends instant curated matches with live Spotify catalog results and filters out recent plays.
    */
-  async getRelatedTracks(trackItem) {
+  async getRelatedTracks(trackItem, history = []) {
     if (!trackItem) return [];
+    const localMatches = getLocalRelatedTracks(trackItem, history, 10);
+    const recentIds = new Set(history.slice(0, 15).map((t) => t?.id).filter(Boolean));
+    const seenKeys = new Set(
+      localMatches.map((t) => `${(t.title || '').toLowerCase()}::${(t.artist || '').toLowerCase()}`)
+    );
+
+    let liveMatches = [];
     try {
-      const q = trackItem.artist && trackItem.artist !== 'YouTube' && trackItem.artist !== 'Unknown Artist'
-        ? trackItem.artist
-        : trackItem.title;
-      const res = await spotifyProvider.search(q, 20);
-      return res.filter((t) => t.id !== trackItem.id);
-    } catch (e) {
-      return [];
+      const q =
+        trackItem.artist && trackItem.artist !== 'YouTube' && trackItem.artist !== 'Unknown Artist'
+          ? trackItem.artist
+          : trackItem.title;
+      const res = await spotifyProvider.search(q, 14);
+      liveMatches = (res || []).filter((t) => {
+        if (!t || t.id === trackItem.id || recentIds.has(t.id)) return false;
+        const key = `${(t.title || '').toLowerCase()}::${(t.artist || '').toLowerCase()}`;
+        if (seenKeys.has(key)) return false;
+        seenKeys.add(key);
+        return true;
+      });
+    } catch {
+      liveMatches = [];
     }
+
+    return [...localMatches, ...liveMatches].slice(0, 20);
   }
 }
 

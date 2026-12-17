@@ -15,12 +15,16 @@ export class SpotifyProvider {
    */
   async search(query, limit = 15) {
     if (!query || !query.trim()) return [];
-    const cleanQuery = encodeURIComponent(query.trim());
+    const cleanQuery = encodeURIComponent(query.trim().slice(0, 120));
 
     try {
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 5000);
       const res = await fetch(
-        `https://itunes.apple.com/search?term=${cleanQuery}&media=music&entity=song&limit=${limit}`
+        `https://itunes.apple.com/search?term=${cleanQuery}&media=music&entity=song&limit=${limit}`,
+        { signal: controller.signal }
       );
+      clearTimeout(timeoutId);
 
       if (!res.ok) return [];
 

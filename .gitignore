@@ -34,3 +34,13 @@ dist-ssr
 *.sln
 *.sw?
 
+# Native Desktop (Tauri) & Android Build Outputs
+src-tauri/target/
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/
+android/local.properties
+*.apk
+
+
