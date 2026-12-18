@@ -1,40 +1,39 @@
-const CACHE_NAME = 'viberr-cache-v1';
-const STATIC_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/android-chrome-192x192.png',
-  '/android-chrome-512x512.png',
-  '/favicon.ico'
-];
+const CACHE_NAME = 'viberr-cache-v2';
+const isNativeContainer =
+  self.location.hostname === 'tauri.localhost' ||
+  self.location.hostname === 'appassets.androidplatform.net';
 
 self.addEventListener('install', (event) => {
+  self.skipWaiting();
+  if (isNativeContainer) return;
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(STATIC_ASSETS).catch(() => {});
+      return cache.addAll(['/manifest.json', '/favicon.ico']).catch(() => {});
     })
   );
-  self.skipWaiting();
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) => {
-      return Promise.all(
-        keys.map((key) => {
-          if (key !== CACHE_NAME) {
-            return caches.delete(key);
-          }
-        })
-      );
-    }).then(() => self.clients.claim())
+    caches
+      .keys()
+      .then((keys) =>
+        Promise.all(
+          keys.map((key) => {
+            if (isNativeContainer || key !== CACHE_NAME) {
+              return caches.delete(key);
+            }
+          })
+        )
+      )
+      .then(() => (isNativeContainer ? self.registration.unregister() : self.clients.claim()))
   );
 });
 
 self.addEventListener('fetch', (event) => {
-  const url = new URL(event.request.url);
+  if (isNativeContainer) return;
 
-  // Do not intercept or cache streaming audio or dynamic search API queries
+  const url = new URL(event.request.url);
   if (
     url.pathname.endsWith('.mp3') ||
     url.pathname.endsWith('.m4a') ||
@@ -47,20 +46,33 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // Network-first for HTML navigations so deployments never serve stale bundle hashes
+  if (event.request.mode === 'navigate') {
+    event.respondWith(
+      fetch(event.request)
+        .then((res) => {
+          const copy = res.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(event.request, copy).catch(() => {}));
+          return res;
+        })
+        .catch(() => caches.match(event.request).then((r) => r || caches.match('/')))
+    );
+    return;
+  }
+
   event.respondWith(
     caches.match(event.request).then((cachedResponse) => {
       if (cachedResponse) {
         return cachedResponse;
       }
       return fetch(event.request).then((networkResponse) => {
-        // Cache successful image and static asset requests
         if (
           networkResponse &&
           networkResponse.status === 200 &&
           (event.request.destination === 'image' ||
-           event.request.destination === 'style' ||
-           event.request.destination === 'script' ||
-           event.request.destination === 'font')
+            event.request.destination === 'style' ||
+            event.request.destination === 'script' ||
+            event.request.destination === 'font')
         ) {
           const responseToCache = networkResponse.clone();
           caches.open(CACHE_NAME).then((cache) => {
@@ -68,11 +80,6 @@ self.addEventListener('fetch', (event) => {
           });
         }
         return networkResponse;
-      }).catch(() => {
-        // Fallback for navigation requests
-        if (event.request.mode === 'navigate') {
-          return caches.match('/');
-        }
       });
     })
   );

@@ -15,7 +15,9 @@ import {
   Check,
   ListMusic,
   HardDrive,
-  FolderOpen
+  FolderOpen,
+  X,
+  RotateCw
 } from 'lucide-react';
 import { useAudio } from '../context/AudioContext';
 import { formatTime } from '../utils/formatters';
@@ -24,7 +26,7 @@ import { nativeBridge } from '../services/native/nativeBridge';
 const TABS = [
   { id: 'vault', label: 'Liked Songs' },
   { id: 'crates', label: 'Playlists' },
-  { id: 'offline', label: 'Offline' },
+  { id: 'offline', label: 'Downloads' },
   { id: 'history', label: 'History' },
   { id: 'backup', label: 'Backup' }
 ];
@@ -51,6 +53,9 @@ export default function LibraryPage() {
     togglePlay,
     showToast,
     offlineTracks,
+    activeDownloads,
+    cancelDownload,
+    retryDownload,
     importLocalAudioFiles,
     deleteOfflineTrack,
     clearOfflineLibrary
@@ -183,11 +188,16 @@ export default function LibraryPage() {
                   setActiveTab(tab.id);
                   setSelectedCrateId(null);
                 }}
-                className={`px-3 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-colors cursor-pointer ${
+                className={`px-3 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-colors cursor-pointer flex items-center gap-1.5 ${
                   active ? 'bg-white text-black' : 'text-zinc-400 hover:text-white'
                 }`}
               >
-                {tab.label}
+                <span>{tab.label}</span>
+                {tab.id === 'offline' && activeDownloads.length > 0 && (
+                  <span className="px-1.5 py-0.5 rounded-full bg-cyan-500 text-black text-[10px] font-bold leading-none animate-pulse">
+                    {activeDownloads.length}
+                  </span>
+                )}
               </button>
             );
           })}
@@ -558,6 +568,88 @@ export default function LibraryPage() {
             </div>
           </div>
 
+          {/* Active Downloads Progress Queue */}
+          {activeDownloads.length > 0 && (
+            <div className="bg-[#111114] border border-cyan-500/20 rounded-2xl p-4 space-y-3">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2">
+                  <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping" />
+                  <h3 className="text-xs font-semibold uppercase tracking-wider text-zinc-200">
+                    Active Downloads ({activeDownloads.length})
+                  </h3>
+                </div>
+              </div>
+              <div className="space-y-2.5">
+                {activeDownloads.map((dl) => {
+                  const loadedMb = ((dl.loadedBytes || 0) / (1024 * 1024)).toFixed(1);
+                  const totalMb = dl.totalBytes > 0 ? ((dl.totalBytes || 0) / (1024 * 1024)).toFixed(1) : null;
+                  const isErr = dl.status === 'error';
+                  return (
+                    <div
+                      key={dl.id}
+                      className="flex items-center gap-3 p-3 rounded-xl bg-[#09090b] border border-white/[0.06]"
+                    >
+                      <img
+                        src={dl.thumbnail || '/viberr-icon.svg'}
+                        alt={dl.title}
+                        className="w-10 h-10 rounded-lg object-cover bg-zinc-900 flex-shrink-0"
+                        onError={(e) => {
+                          e.target.src = '/viberr-icon.svg';
+                        }}
+                      />
+                      <div className="min-w-0 flex-1 space-y-1.5">
+                        <div className="flex items-center justify-between gap-2">
+                          <div className="min-w-0">
+                            <div className="text-sm font-medium text-white truncate">{dl.title}</div>
+                            <div className="text-xs text-zinc-400 truncate">{dl.artist}</div>
+                          </div>
+                          <span className={`text-xs font-mono tabular-nums flex-shrink-0 ${isErr ? 'text-rose-400' : 'text-cyan-400'}`}>
+                            {isErr ? 'Failed' : `${dl.progress}%`}
+                          </span>
+                        </div>
+                        {isErr ? (
+                          <p className="text-[11px] text-rose-400 truncate">{dl.error || 'Download failed'}</p>
+                        ) : (
+                          <>
+                            <div className="w-full h-1.5 rounded-full bg-white/[0.08] overflow-hidden">
+                              <div
+                                className="h-full bg-cyan-400 transition-all duration-200"
+                                style={{ width: `${Math.max(4, dl.progress || 0)}%` }}
+                              />
+                            </div>
+                            <div className="text-[11px] font-mono text-zinc-500">
+                              {totalMb ? `${loadedMb} MB / ${totalMb} MB` : `${loadedMb} MB downloaded`}
+                            </div>
+                          </>
+                        )}
+                      </div>
+                      <div className="flex items-center gap-1 flex-shrink-0">
+                        {isErr && (
+                          <button
+                            onClick={() => retryDownload(dl.id)}
+                            className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white text-black hover:bg-zinc-200 text-xs font-medium cursor-pointer"
+                            title="Retry download"
+                          >
+                            <RotateCw className="w-3.5 h-3.5" />
+                            <span>Retry</span>
+                          </button>
+                        )}
+                        <button
+                          onClick={() => cancelDownload(dl.id)}
+                          className="p-1.5 rounded-lg text-zinc-500 hover:text-rose-400 hover:bg-white/[0.05] cursor-pointer"
+                          title={isErr ? 'Dismiss failed download' : 'Cancel download'}
+                          aria-label={isErr ? 'Dismiss failed download' : 'Cancel download'}
+                        >
+                          <X className="w-4 h-4" />
+                        </button>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
           {/* Folder Filter Pills */}
           <div className="flex items-center gap-1.5 flex-wrap">
             {offlineFolders.map((folder) => (
@@ -612,6 +704,7 @@ export default function LibraryPage() {
                       <div className="text-sm font-medium text-zinc-100 truncate">{track.title}</div>
                       <div className="text-xs text-zinc-400 truncate">
                         {track.artist} · {track.folder || 'Offline'}
+                        {track.sizeBytes > 0 ? ` · ${(track.sizeBytes / (1024 * 1024)).toFixed(1)} MB` : ''}
                       </div>
                     </div>
                     <span className="hidden sm:inline text-xs font-mono text-zinc-500 tabular-nums">

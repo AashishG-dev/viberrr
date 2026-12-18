@@ -74,11 +74,21 @@ class MainActivity : ComponentActivity() {
                         null
                     )
                 }
+            },
+            onNotifyDownloadProgress = { progressJson ->
+                runOnUiThread {
+                    webViewInstance?.evaluateJavascript(
+                        "window.__viberrDownloadProgress && window.__viberrDownloadProgress($progressJson);",
+                        null
+                    )
+                }
             }
         )
 
         MediaPlaybackService.onMediaAction = { action, pos ->
             runOnUiThread {
+                webViewInstance?.onResume()
+                webViewInstance?.resumeTimers()
                 val arg = pos?.toString() ?: "null"
                 webViewInstance?.evaluateJavascript(
                     "window.__viberrNativeAction && window.__viberrNativeAction('$action', $arg);",
@@ -115,8 +125,8 @@ class MainActivity : ComponentActivity() {
 
     override fun onPause() {
         super.onPause()
-        // Keep JS timers & audio active in background when media is playing
-        if (!MediaPlaybackService.isCurrentlyPlaying) {
+        // Keep JS timers & audio active in background when media session is active
+        if (!MediaPlaybackService.isCurrentlyPlaying && !MediaPlaybackService.hasActiveSession) {
             webViewInstance?.onPause()
         }
     }

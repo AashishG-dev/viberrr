@@ -47,10 +47,13 @@ export default function PlayerBar({
     userQueue,
     spawnRadioFeed,
     isTrackOffline,
-    downloadTrackForOffline
+    getTrackDownloadState,
+    downloadTrackForOffline,
+    cancelDownload
   } = useAudio();
   const liked = isLiked(currentTrack?.id || currentTrack?.title);
   const downloaded = isTrackOffline(currentTrack?.id);
+  const downloadState = getTrackDownloadState?.(currentTrack?.id);
 
   const scrubBarRef = useRef(null);
   const safeDuration = duration > 0 ? duration : 100;
@@ -75,7 +78,7 @@ export default function PlayerBar({
   const currentVol = isMuted ? 0 : (volume !== undefined ? volume : 0.8);
 
   return (
-    <aside className="fixed bottom-0 left-0 right-0 md:bottom-4 md:left-64 lg:left-68 md:right-6 md:max-w-[780px] md:mx-auto z-40 bg-[#0d0d11]/92 backdrop-blur-2xl border-t md:border border-white/[0.1] md:rounded-2xl md:shadow-[0_16px_48px_rgba(0,0,0,0.75)] select-none pb-[env(safe-area-inset-bottom,0px)] md:pb-0">
+    <aside className="fixed bottom-[calc(3.5rem+env(safe-area-inset-bottom,0px))] left-0 right-0 md:bottom-4 md:left-64 lg:left-68 md:right-6 md:max-w-[780px] md:mx-auto z-40 bg-[#0d0d11]/92 backdrop-blur-2xl border-t md:border border-white/[0.1] md:rounded-2xl md:shadow-[0_16px_48px_rgba(0,0,0,0.75)] select-none">
       {/* Top Edge-to-Edge Seek Bar on Mobile */}
       <div
         onClick={handleScrubClick}
@@ -127,16 +130,37 @@ export default function PlayerBar({
               </button>
               {!currentTrack.isLive && (
                 <button
-                  onClick={() => downloadTrackForOffline(currentTrack)}
-                  className={`p-1.5 rounded-lg transition-colors cursor-pointer ${
-                    downloaded
-                      ? 'text-emerald-400'
-                      : 'text-zinc-500 hover:text-zinc-200'
+                  onClick={() =>
+                    downloadState?.status === 'downloading'
+                      ? cancelDownload(currentTrack.id)
+                      : downloadTrackForOffline(currentTrack)
+                  }
+                  className={`relative p-1.5 rounded-lg transition-colors cursor-pointer ${
+                    downloadState?.status === 'downloading'
+                      ? 'text-cyan-400 hover:text-rose-400'
+                      : downloaded
+                        ? 'text-emerald-400'
+                        : 'text-zinc-500 hover:text-zinc-200'
                   }`}
-                  title={downloaded ? 'Saved Offline' : 'Download for Offline'}
+                  title={
+                    downloadState?.status === 'downloading'
+                      ? `Downloading ${downloadState.progress}% (Click to cancel)`
+                      : downloaded
+                        ? 'Saved Offline'
+                        : 'Download for Offline'
+                  }
                   aria-label="Download for Offline"
                 >
-                  {downloaded ? <Check className="w-4 h-4" /> : <Download className="w-4 h-4" />}
+                  {downloadState?.status === 'downloading' ? (
+                    <span className="flex items-center gap-1 text-[10px] font-mono font-semibold">
+                      <span className="w-2.5 h-2.5 rounded-full border-2 border-cyan-400 border-t-transparent animate-spin" />
+                      <span>{downloadState.progress}%</span>
+                    </span>
+                  ) : downloaded ? (
+                    <Check className="w-4 h-4" />
+                  ) : (
+                    <Download className="w-4 h-4" />
+                  )}
                 </button>
               )}
             </div>
@@ -178,7 +202,10 @@ export default function PlayerBar({
                 <Play className="w-4 h-4 fill-current ml-0.5" />
               )}
               {isLoading && (
-                <span className="absolute -inset-1 rounded-full border-2 border-white/40 border-t-white animate-spin pointer-events-none" />
+                <span className="absolute -inset-1.5 rounded-full border-2 border-white/50 border-t-transparent animate-spin pointer-events-none" />
+              )}
+              {isLoading && (
+                <span className="absolute -inset-2.5 rounded-full bg-white/15 animate-ping pointer-events-none" />
               )}
             </button>
 

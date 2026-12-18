@@ -171,7 +171,7 @@ export default function AppSidebar({ onOpenSearch }) {
 
       {/* Mobile Bottom Navigation Bar */}
       <nav
-        className="md:hidden fixed bottom-[72px] left-0 right-0 z-30 bg-[#0b0b0e]/95 backdrop-blur-xl border-t border-white/[0.06] flex items-center justify-around h-12 px-1 sm:px-2"
+        className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#0b0b0e]/95 backdrop-blur-xl border-t border-white/[0.08] flex items-center justify-around h-14 pb-[env(safe-area-inset-bottom,0px)] px-1 sm:px-2"
         aria-label="Mobile Navigation"
       >
         {PRIMARY_NAV.map((item) => {

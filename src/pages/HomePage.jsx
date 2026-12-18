@@ -24,12 +24,14 @@ function TrackTile({
   isPlaying,
   liked,
   downloaded,
+  downloadState,
   onPlay,
   onPreload,
   onToggleLike,
   onPlayNext,
   onAddToPlaylist,
-  onDownload
+  onDownload,
+  onCancelDownload
 }) {
   return (
     <div
@@ -111,14 +113,34 @@ function TrackTile({
           <button
             onClick={(e) => {
               e.stopPropagation();
-              onDownload?.(track);
+              if (downloadState?.status === 'downloading') {
+                onCancelDownload?.(track.id);
+              } else {
+                onDownload?.(track);
+              }
             }}
             className={`p-1 rounded-md transition-colors cursor-pointer ${
-              downloaded ? 'text-emerald-400' : 'text-zinc-500 hover:text-white'
+              downloadState?.status === 'downloading'
+                ? 'text-cyan-400 hover:text-rose-400'
+                : downloaded
+                  ? 'text-emerald-400'
+                  : 'text-zinc-500 hover:text-white'
             }`}
-            title={downloaded ? 'Saved Offline' : 'Download Offline'}
+            title={
+              downloadState?.status === 'downloading'
+                ? `Downloading ${downloadState.progress}% (Click to cancel)`
+                : downloaded
+                  ? 'Saved Offline'
+                  : 'Download Offline'
+            }
           >
-            {downloaded ? <Check className="w-3.5 h-3.5" /> : <Download className="w-3.5 h-3.5" />}
+            {downloadState?.status === 'downloading' ? (
+              <span className="text-[10px] font-mono font-semibold">{downloadState.progress}%</span>
+            ) : downloaded ? (
+              <Check className="w-3.5 h-3.5" />
+            ) : (
+              <Download className="w-3.5 h-3.5" />
+            )}
           </button>
           <button
             onClick={(e) => {
@@ -156,7 +178,9 @@ export default function HomePage() {
     spawnRadioFeed,
     setStationTracks,
     isTrackOffline,
-    downloadTrackForOffline
+    getTrackDownloadState,
+    downloadTrackForOffline,
+    cancelDownload
   } = useAudio();
 
   const {
@@ -322,12 +346,14 @@ export default function HomePage() {
               isPlaying={isPlaying}
               liked={isLiked(track.id || track.title)}
               downloaded={isTrackOffline(track.id)}
+              downloadState={getTrackDownloadState?.(track.id)}
               onPlay={handlePlayTrack}
               onPreload={preloadTrack}
               onToggleLike={handleToggleLike}
               onPlayNext={handlePlayNext}
               onAddToPlaylist={openAddToPlaylist}
               onDownload={downloadTrackForOffline}
+              onCancelDownload={cancelDownload}
             />
           ))}
         </div>

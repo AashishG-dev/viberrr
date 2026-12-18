@@ -71,6 +71,26 @@ export const nativeBridge = {
     }
   },
 
+  cancelDownloadNative(trackId) {
+    const bridge = getAndroidBridge();
+    if (!bridge?.cancelDownload) return false;
+    try {
+      return Boolean(bridge.cancelDownload(String(trackId)));
+    } catch {
+      return false;
+    }
+  },
+
+  clearOfflineTracksNative() {
+    const bridge = getAndroidBridge();
+    if (!bridge?.clearOfflineTracks) return false;
+    try {
+      return Boolean(bridge.clearOfflineTracks());
+    } catch {
+      return false;
+    }
+  },
+
   deleteOfflineTrackNative(trackId) {
     const bridge = getAndroidBridge();
     if (!bridge?.deleteOfflineTrack) return false;

@@ -4,6 +4,10 @@ const DB_NAME = 'viberr_offline_db';
 const DB_VERSION = 1;
 const STORE_TRACKS = 'offline_tracks';
 
+function isTauriDesktop() {
+  return typeof window !== 'undefined' && Boolean(window.__TAURI_INTERNALS__?.invoke);
+}
+
 function openDb() {
   return new Promise((resolve, reject) => {
     if (typeof indexedDB === 'undefined') {
@@ -56,6 +60,17 @@ class OfflineStore {
   constructor() {
     this.objectUrlCache = new Map();
     this.listeners = new Set();
+    this.progressListeners = new Set();
+    this.activeDownloads = new Map();
+    this.downloadPayloads = new Map();
+    this.webAbortControllers = new Map();
+
+    if (typeof window !== 'undefined') {
+      window.__viberrDownloadProgress = (payload) => {
+        if (!payload?.id) return;
+        this.handleProgressUpdate(payload);
+      };
+    }
   }
 
   subscribe(fn) {
@@ -63,12 +78,78 @@ class OfflineStore {
     return () => this.listeners.delete(fn);
   }
 
+  subscribeProgress(fn) {
+    this.progressListeners.add(fn);
+    return () => this.progressListeners.delete(fn);
+  }
+
   notify() {
     this.listeners.forEach((fn) => fn());
   }
 
+  notifyProgress() {
+    const list = this.getActiveDownloads();
+    this.progressListeners.forEach((fn) => fn(list));
+  }
+
+  getActiveDownloads() {
+    return Array.from(this.activeDownloads.values());
+  }
+
+  handleProgressUpdate(payload) {
+    const { id, status } = payload;
+    if (status === 'completed') {
+      this.activeDownloads.delete(id);
+      this.downloadPayloads.delete(id);
+      this.notifyProgress();
+      this.notify();
+      return;
+    }
+    if (status === 'cancelled') {
+      this.activeDownloads.delete(id);
+      this.downloadPayloads.delete(id);
+      this.notifyProgress();
+      return;
+    }
+    if (status === 'error') {
+      const savedTrack = this.downloadPayloads.get(id) || null;
+      this.activeDownloads.set(id, {
+        ...payload,
+        track: savedTrack,
+        progress: 0,
+        status: 'error'
+      });
+      this.notifyProgress();
+      return;
+    }
+
+    this.activeDownloads.set(id, {
+      id,
+      title: payload.title || 'Downloading...',
+      artist: payload.artist || 'Viberrr',
+      thumbnail: payload.thumbnail || '',
+      progress: Number(payload.progress) || 0,
+      loadedBytes: Number(payload.loadedBytes) || 0,
+      totalBytes: Number(payload.totalBytes) || 0,
+      status: status || 'downloading',
+      error: null
+    });
+    this.notifyProgress();
+  }
+
   async getAllTracks() {
     const nativeList = nativeBridge.isAndroidApp() ? nativeBridge.getOfflineTracksNative() : [];
+    let desktopList = [];
+    if (isTauriDesktop()) {
+      try {
+        const raw = await window.__TAURI_INTERNALS__.invoke('get_desktop_offline_tracks');
+        const parsed = raw ? JSON.parse(raw) : [];
+        desktopList = Array.isArray(parsed) ? parsed : [];
+      } catch {
+        desktopList = [];
+      }
+    }
+
     let idbList = [];
     try {
       const db = await openDb();
@@ -99,7 +180,7 @@ class OfflineStore {
     }
 
     const merged = new Map();
-    for (const item of [...idbList, ...nativeList]) {
+    for (const item of [...idbList, ...desktopList, ...nativeList]) {
       if (item?.id) merged.set(item.id, { ...item, isOffline: true, source: 'offline' });
     }
     return Array.from(merged.values()).sort((a, b) => (b.downloadedAt || 0) - (a.downloadedAt || 0));
@@ -108,7 +189,6 @@ class OfflineStore {
   async getPlayableUrl(trackId) {
     if (!trackId) return null;
 
-    // Check native Android offline tracks first
     if (nativeBridge.isAndroidApp()) {
       const nativeTracks = nativeBridge.getOfflineTracksNative();
       const match = nativeTracks.find((t) => t.id === trackId);
@@ -117,6 +197,20 @@ class OfflineStore {
 
     if (this.objectUrlCache.has(trackId)) {
       return this.objectUrlCache.get(trackId);
+    }
+
+    if (isTauriDesktop()) {
+      try {
+        const buf = await window.__TAURI_INTERNALS__.invoke('read_desktop_offline_track', {
+          trackId
+        });
+        if (buf) {
+          const blob = new Blob([buf], { type: 'audio/mpeg' });
+          const objUrl = URL.createObjectURL(blob);
+          this.objectUrlCache.set(trackId, objUrl);
+          return objUrl;
+        }
+      } catch {}
     }
 
     try {
@@ -148,9 +242,23 @@ class OfflineStore {
     }
 
     const trackId = track.id || `dl_${Date.now()}`;
+    if (this.activeDownloads.get(trackId)?.status === 'downloading') {
+      return { ok: true, alreadyDownloading: true };
+    }
+    this.downloadPayloads.set(trackId, { ...track, id: trackId });
 
-    // On Android APK, use native downloader (bypasses CORS and fires download notification)
+    // Android APK: native downloader with progress + MediaStore/internal disk storage + notification
     if (nativeBridge.isAndroidApp()) {
+      this.handleProgressUpdate({
+        id: trackId,
+        title: track.title || 'Untitled',
+        artist: track.artist || 'Viberrr',
+        thumbnail: track.thumbnail || '',
+        progress: 0,
+        loadedBytes: 0,
+        totalBytes: 0,
+        status: 'downloading'
+      });
       const started = nativeBridge.downloadTrackNative({
         id: trackId,
         title: track.title || 'Untitled',
@@ -160,24 +268,114 @@ class OfflineStore {
         url: track.url
       });
       if (started) {
-        this.notify();
         return { ok: true, native: true };
+      }
+      this.activeDownloads.delete(trackId);
+      this.notifyProgress();
+    }
+
+    // Desktop EXE (Tauri v2): stream directly to local appDataDir/offline_tracks with progress & cancel
+    if (isTauriDesktop()) {
+      try {
+        this.handleProgressUpdate({
+          id: trackId,
+          title: track.title || 'Untitled',
+          artist: track.artist || 'Viberrr',
+          thumbnail: track.thumbnail || '',
+          progress: 0,
+          loadedBytes: 0,
+          totalBytes: 0,
+          status: 'downloading'
+        });
+
+        await window.__TAURI_INTERNALS__.invoke('download_audio_track', {
+          trackJson: JSON.stringify({
+            id: trackId,
+            url: track.url,
+            title: track.title || 'Untitled',
+            artist: track.artist || 'Viberrr',
+            thumbnail: track.thumbnail || '',
+            duration: Math.round(track.duration || 210)
+          })
+        });
+
+        this.activeDownloads.delete(trackId);
+        this.notifyProgress();
+        this.notify();
+        return { ok: true };
+      } catch (e) {
+        const msg = typeof e === 'string' ? e : e?.message || 'Desktop download failed';
+        if (msg.toLowerCase().includes('cancel')) {
+          this.activeDownloads.delete(trackId);
+          this.notifyProgress();
+          return { ok: false, cancelled: true, reason: 'Download cancelled' };
+        }
+        this.handleProgressUpdate({
+          id: trackId,
+          title: track.title || 'Untitled',
+          artist: track.artist || 'Viberrr',
+          thumbnail: track.thumbnail || '',
+          progress: 0,
+          status: 'error',
+          error: msg
+        });
+        return { ok: false, reason: msg };
       }
     }
 
-    // Desktop EXE (Tauri v2) & Web / IndexedDB download
+    // Web browser: streaming fetch + IndexedDB
+    const controller = new AbortController();
+    this.webAbortControllers.set(trackId, controller);
     try {
+      this.handleProgressUpdate({
+        id: trackId,
+        title: track.title || 'Untitled',
+        artist: track.artist || 'Viberrr',
+        thumbnail: track.thumbnail || '',
+        progress: 0,
+        loadedBytes: 0,
+        totalBytes: 0,
+        status: 'downloading'
+      });
+
+      const res = await fetch(track.url, { signal: controller.signal });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+      const totalBytes = Number(res.headers.get('content-length')) || 0;
       let blob;
-      if (typeof window !== 'undefined' && window.__TAURI_INTERNALS__?.invoke) {
-        const bytes = await window.__TAURI_INTERNALS__.invoke('download_audio_bytes', {
-          url: track.url
-        });
-        blob = new Blob([new Uint8Array(bytes)], { type: 'audio/mpeg' });
+
+      if (res.body?.getReader) {
+        const reader = res.body.getReader();
+        const chunks = [];
+        let loadedBytes = 0;
+        let lastPct = -1;
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          if (value) {
+            chunks.push(value);
+            loadedBytes += value.byteLength;
+            const pct = totalBytes > 0 ? Math.min(99, Math.floor((loadedBytes * 100) / totalBytes)) : 50;
+            if (pct !== lastPct) {
+              lastPct = pct;
+              this.handleProgressUpdate({
+                id: trackId,
+                title: track.title || 'Untitled',
+                artist: track.artist || 'Viberrr',
+                thumbnail: track.thumbnail || '',
+                progress: pct,
+                loadedBytes,
+                totalBytes,
+                status: 'downloading'
+              });
+            }
+          }
+        }
+        blob = new Blob(chunks, { type: res.headers.get('content-type') || 'audio/mpeg' });
       } else {
-        const res = await fetch(track.url);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         blob = await res.blob();
       }
+
       const db = await openDb();
       await new Promise((resolve, reject) => {
         const tx = db.transaction(STORE_TRACKS, 'readwrite');
@@ -196,14 +394,71 @@ class OfflineStore {
         tx.oncomplete = () => resolve();
         tx.onerror = () => reject(tx.error);
       });
-      this.notify();
+
+      this.handleProgressUpdate({
+        id: trackId,
+        title: track.title || 'Untitled',
+        artist: track.artist || 'Viberrr',
+        thumbnail: track.thumbnail || '',
+        progress: 100,
+        loadedBytes: blob.size,
+        totalBytes: blob.size,
+        status: 'completed'
+      });
       return { ok: true };
     } catch (e) {
-      return {
-        ok: false,
-        reason: 'Browser CORS blocked direct download for this stream; use Android APK or CORS-enabled tracks.'
-      };
+      if (e?.name === 'AbortError') {
+        this.activeDownloads.delete(trackId);
+        this.notifyProgress();
+        return { ok: false, cancelled: true, reason: 'Download cancelled' };
+      }
+      const msg = e?.message || 'Browser CORS blocked direct download for this stream; use Desktop EXE or Android APK.';
+      this.handleProgressUpdate({
+        id: trackId,
+        title: track.title || 'Untitled',
+        artist: track.artist || 'Viberrr',
+        thumbnail: track.thumbnail || '',
+        progress: 0,
+        status: 'error',
+        error: msg
+      });
+      return { ok: false, reason: msg };
+    } finally {
+      this.webAbortControllers.delete(trackId);
     }
+  }
+
+  async cancelDownload(trackId) {
+    if (!trackId) return false;
+    const current = this.activeDownloads.get(trackId);
+    if (current?.status === 'error') {
+      this.activeDownloads.delete(trackId);
+      this.downloadPayloads.delete(trackId);
+      this.notifyProgress();
+      return true;
+    }
+    if (nativeBridge.isAndroidApp()) {
+      nativeBridge.cancelDownloadNative(trackId);
+    } else if (isTauriDesktop()) {
+      try {
+        await window.__TAURI_INTERNALS__.invoke('cancel_audio_download', { trackId });
+      } catch {}
+    } else {
+      const controller = this.webAbortControllers.get(trackId);
+      if (controller) controller.abort();
+    }
+    this.activeDownloads.delete(trackId);
+    this.downloadPayloads.delete(trackId);
+    this.notifyProgress();
+    return true;
+  }
+
+  async retryDownload(trackId) {
+    const saved = this.downloadPayloads.get(trackId) || this.activeDownloads.get(trackId)?.track;
+    if (!saved) return { ok: false, reason: 'Track metadata missing for retry' };
+    this.activeDownloads.delete(trackId);
+    this.notifyProgress();
+    return this.downloadTrack(saved);
   }
 
   async importLocalFiles(fileList, folderName = 'Local Files') {
@@ -268,6 +523,11 @@ class OfflineStore {
     if (nativeBridge.isAndroidApp()) {
       nativeBridge.deleteOfflineTrackNative(trackId);
     }
+    if (isTauriDesktop()) {
+      try {
+        await window.__TAURI_INTERNALS__.invoke('delete_desktop_offline_track', { trackId });
+      } catch {}
+    }
     try {
       const db = await openDb();
       await new Promise((resolve) => {
@@ -285,6 +545,14 @@ class OfflineStore {
       URL.revokeObjectURL(url);
     }
     this.objectUrlCache.clear();
+    if (nativeBridge.isAndroidApp()) {
+      nativeBridge.clearOfflineTracksNative();
+    }
+    if (isTauriDesktop()) {
+      try {
+        await window.__TAURI_INTERNALS__.invoke('clear_desktop_offline_tracks');
+      } catch {}
+    }
     try {
       const db = await openDb();
       await new Promise((resolve) => {

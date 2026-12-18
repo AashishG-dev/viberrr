@@ -296,14 +296,17 @@ function AppContent() {
         <div className="flex-1 w-full">
           <Suspense
             fallback={
-              <div className="min-h-[60vh] flex items-center justify-center text-zinc-500 text-xs">
-                <Loader2 className="w-4 h-4 animate-spin text-zinc-300 mr-2" />
-                <span>Loading...</span>
+              <div className="min-h-[65vh] flex flex-col items-center justify-center gap-3 text-zinc-400 text-xs">
+                <div className="w-10 h-10 rounded-xl bg-white/[0.06] border border-white/[0.1] flex items-center justify-center animate-pulse">
+                  <Loader2 className="w-5 h-5 animate-spin text-zinc-200" />
+                </div>
+                <span className="animate-pulse tracking-wide">Loading studio...</span>
               </div>
             }
           >
             <Routes>
               <Route path="/" element={<HomePage />} />
+              <Route path="/index.html" element={<HomePage />} />
               <Route path="/explore" element={<ExplorePage />} />
               <Route path="/plugins" element={<PluginsPage />} />
               <Route path="/library" element={<LibraryPage />} />

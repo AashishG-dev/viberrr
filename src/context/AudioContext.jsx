@@ -228,6 +228,7 @@ export function AudioProvider({ children }) {
 
   // Offline Downloads & Local Audio Files State
   const [offlineTracks, setOfflineTracks] = useState([]);
+  const [activeDownloads, setActiveDownloads] = useState([]);
 
   const reloadOfflineTracks = useCallback(async () => {
     const list = await offlineStore.getAllTracks();
@@ -237,7 +238,11 @@ export function AudioProvider({ children }) {
   useEffect(() => {
     reloadOfflineTracks();
     const unsub = offlineStore.subscribe(reloadOfflineTracks);
-    return unsub;
+    const unsubProg = offlineStore.subscribeProgress((list) => setActiveDownloads(list));
+    return () => {
+      unsub();
+      unsubProg();
+    };
   }, [reloadOfflineTracks]);
 
   const isTrackOffline = useCallback(
@@ -245,10 +250,34 @@ export function AudioProvider({ children }) {
     [offlineTracks]
   );
 
+  const getTrackDownloadState = useCallback(
+    (trackId) => (trackId ? activeDownloads.find((d) => d.id === trackId) || null : null),
+    [activeDownloads]
+  );
+
+  const cancelDownload = useCallback(
+    async (trackId) => {
+      await offlineStore.cancelDownload(trackId);
+      showToast('Download dismissed');
+    },
+    [showToast]
+  );
+
+  const retryDownload = useCallback(
+    async (trackId) => {
+      const res = await offlineStore.retryDownload(trackId);
+      if (!res?.ok && !res?.cancelled && res?.reason) {
+        showToast(res.reason);
+      }
+      return Boolean(res?.ok);
+    },
+    [showToast]
+  );
+
   const downloadTrackForOffline = useCallback(
     async (track) => {
       if (!track) return false;
-      showToast(`Downloading "${track.title}"...`);
+      showToast(`Starting download: "${track.title}"`);
       const resolved = track.url ? track : await streamResolver.resolvePlayableTrack(track);
       if (!resolved?.url) {
         showToast('Direct audio stream unavailable for offline download');
@@ -256,11 +285,15 @@ export function AudioProvider({ children }) {
       }
       const res = await offlineStore.downloadTrack({ ...track, url: resolved.url });
       if (res.ok) {
-        showToast(res.native ? `Downloading "${track.title}" in background` : `Saved "${track.title}" offline`);
-        nativeBridge.notifyEvent('Offline Ready', `${track.title} saved for offline listening`);
+        if (!res.native && !res.alreadyDownloading) {
+          showToast(`Saved "${track.title}" offline`);
+          nativeBridge.notifyEvent('Offline Ready', `${track.title} saved for offline listening`);
+        }
         return true;
       }
-      showToast(res.reason || 'Offline download failed');
+      if (!res.cancelled) {
+        showToast(res.reason || 'Offline download failed');
+      }
       return false;
     },
     [showToast]
@@ -293,6 +326,10 @@ export function AudioProvider({ children }) {
   }, [showToast]);
 
   // Sync playback state to Android Native Foreground Service & MediaSession
+  // Only re-sync on metadata/playState/duration changes (not every currentTime tick!) to keep notification controls lag-free.
+  const latestPosRef = useRef(0);
+  latestPosRef.current = currentTime;
+
   useEffect(() => {
     nativeBridge.updatePlaybackState({
       title: currentTrack?.title,
@@ -301,9 +338,9 @@ export function AudioProvider({ children }) {
       thumbnail: currentTrack?.thumbnail,
       isPlaying,
       duration,
-      position: currentTime
+      position: latestPosRef.current
     });
-  }, [currentTrack, currentStation?.name, isPlaying, duration, currentTime]);
+  }, [currentTrack?.id, currentTrack?.title, currentTrack?.artist, currentTrack?.thumbnail, currentStation?.name, isPlaying, duration]);
 
   // Register Android Native Notification -> JS Action Bridge
   useEffect(() => {
@@ -534,8 +571,12 @@ export function AudioProvider({ children }) {
     refreshRecommendations,
     resetTasteProfile,
     offlineTracks,
+    activeDownloads,
     isTrackOffline,
+    getTrackDownloadState,
     downloadTrackForOffline,
+    cancelDownload,
+    retryDownload,
     importLocalAudioFiles,
     deleteOfflineTrack,
     clearOfflineLibrary,
@@ -647,8 +688,12 @@ export function AudioProvider({ children }) {
     refreshRecommendations,
     resetTasteProfile,
     offlineTracks,
+    activeDownloads,
     isTrackOffline,
+    getTrackDownloadState,
     downloadTrackForOffline,
+    cancelDownload,
+    retryDownload,
     importLocalAudioFiles,
     deleteOfflineTrack,
     clearOfflineLibrary,
