@@ -11,8 +11,6 @@ import android.content.Intent
 import android.content.IntentFilter
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
-import android.media.AudioAttributes
-import android.media.AudioFocusRequest
 import android.media.AudioManager
 import android.net.wifi.WifiManager
 import android.os.Build
@@ -135,13 +133,11 @@ class MediaPlaybackService : Service() {
     }
 
     private lateinit var mediaSession: MediaSessionCompat
-    private lateinit var audioManager: AudioManager
     private val mainHandler = Handler(Looper.getMainLooper())
     private val artworkExecutor = Executors.newSingleThreadExecutor()
 
     private var wakeLock: PowerManager.WakeLock? = null
     private var wifiLock: WifiManager.WifiLock? = null
-    private var focusRequest: AudioFocusRequest? = null
 
     private var currentTitle = "Viberrr"
     private var currentArtist = "Viberrr Radio"
@@ -167,7 +163,6 @@ class MediaPlaybackService : Service() {
     override fun onCreate() {
         super.onCreate()
         ensureChannels(this)
-        audioManager = getSystemService(Context.AUDIO_SERVICE) as AudioManager
 
         mediaSession = MediaSessionCompat(this, "ViberrrMediaSession").apply {
             setCallback(object : MediaSessionCompat.Callback() {
@@ -226,7 +221,6 @@ class MediaPlaybackService : Service() {
         when (intent?.action) {
             ACTION_PLAY -> {
                 isCurrentlyPlaying = true
-                requestAudioFocus()
                 acquireLocks()
                 updateMediaSession()
                 postMediaNotification(force = true)
@@ -243,14 +237,13 @@ class MediaPlaybackService : Service() {
                 val nextPlaying = !isCurrentlyPlaying
                 isCurrentlyPlaying = nextPlaying
                 if (nextPlaying) {
-                    requestAudioFocus()
                     acquireLocks()
                 } else {
                     releaseLocks()
                 }
                 updateMediaSession()
                 postMediaNotification(force = true)
-                onMediaAction?.invoke("toggle", null)
+                onMediaAction?.invoke(if (nextPlaying) "play" else "pause", null)
             }
             ACTION_NEXT -> onMediaAction?.invoke("next", null)
             ACTION_PREV -> onMediaAction?.invoke("prev", null)
@@ -288,7 +281,6 @@ class MediaPlaybackService : Service() {
                 isCurrentlyPlaying = playing
 
                 if (playing) {
-                    requestAudioFocus()
                     acquireLocks()
                 } else {
                     releaseLocks()
@@ -408,6 +400,7 @@ class MediaPlaybackService : Service() {
 
         val toggleIcon = if (playing) android.R.drawable.ic_media_pause else android.R.drawable.ic_media_play
         val toggleLabel = if (playing) "Pause" else "Play"
+        val toggleAction = if (playing) ACTION_PAUSE else ACTION_PLAY
 
         val builder = NotificationCompat.Builder(this, CHANNEL_MEDIA)
             .setSmallIcon(R.drawable.ic_stat_viberr)
@@ -423,7 +416,7 @@ class MediaPlaybackService : Service() {
             .setColorized(true)
             .setOngoing(playing)
             .addAction(android.R.drawable.ic_media_previous, "Previous", serviceAction(ACTION_PREV, 1))
-            .addAction(toggleIcon, toggleLabel, serviceAction(ACTION_TOGGLE, 2))
+            .addAction(toggleIcon, toggleLabel, serviceAction(toggleAction, 2))
             .addAction(android.R.drawable.ic_media_next, "Next", serviceAction(ACTION_NEXT, 3))
             .setStyle(
                 MediaStyle()
@@ -436,30 +429,6 @@ class MediaPlaybackService : Service() {
         }
 
         return builder.build()
-    }
-
-    private fun requestAudioFocus() {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            if (focusRequest == null) {
-                focusRequest = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN)
-                    .setAudioAttributes(
-                        AudioAttributes.Builder()
-                            .setUsage(AudioAttributes.USAGE_MEDIA)
-                            .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC)
-                            .build()
-                    )
-                    .setOnAudioFocusChangeListener { change ->
-                        if (change == AudioManager.AUDIOFOCUS_LOSS || change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT) {
-                            isCurrentlyPlaying = false
-                            updateMediaSession()
-                            postMediaNotification(force = true)
-                            onMediaAction?.invoke("pause", null)
-                        }
-                    }
-                    .build()
-            }
-            focusRequest?.let { audioManager.requestAudioFocus(it) }
-        }
     }
 
     private fun acquireLocks() {

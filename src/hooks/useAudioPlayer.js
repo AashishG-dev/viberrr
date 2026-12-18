@@ -210,6 +210,12 @@ export function useAudioPlayer(initialTracks = []) {
       setIsLoading(false);
       setIsPlaying(true);
     };
+    const handlePaused = () => {
+      if (!audio.ended && !isCurrentTrackYouTube) {
+        setIsLoading(false);
+        setIsPlaying(false);
+      }
+    };
 
     const handleEnded = () => {
       // Keep isPlaying alive across track switches so Android OS never drops the notification
@@ -226,6 +232,7 @@ export function useAudioPlayer(initialTracks = []) {
     audio.addEventListener('progress', updateBuffered);
     audio.addEventListener('waiting', handleWaiting);
     audio.addEventListener('playing', handlePlaying);
+    audio.addEventListener('pause', handlePaused);
     audio.addEventListener('ended', handleEnded);
     audio.addEventListener('error', handleError);
 
@@ -235,13 +242,16 @@ export function useAudioPlayer(initialTracks = []) {
       audio.removeEventListener('progress', updateBuffered);
       audio.removeEventListener('waiting', handleWaiting);
       audio.removeEventListener('playing', handlePlaying);
+      audio.removeEventListener('pause', handlePaused);
       audio.removeEventListener('ended', handleEnded);
       audio.removeEventListener('error', handleError);
     };
   }, [isCurrentTrackYouTube, currentTrackIndex, tracks, isLiveStream, userQueue, preloadTrack]);
 
-  // MediaSession integration with high-res absolute PNG artwork for Android OS Lockscreen
+  // MediaSession integration with high-res absolute PNG artwork for Web/Desktop
+  // (Android APK uses native MediaPlaybackService MediaSessionCompat to avoid duplicate notifications)
   useEffect(() => {
+    if (typeof window !== 'undefined' && window.ViberrNative) return;
     if ('mediaSession' in navigator && currentTrack) {
       try {
         const origin = typeof window !== 'undefined' ? window.location.origin : '';
@@ -287,8 +297,9 @@ export function useAudioPlayer(initialTracks = []) {
     }
   }, [currentTrack, isLiveStream, duration, currentTime]);
 
-  // Keep OS Lockscreen / Notification PlaybackState in lockstep
+  // Keep OS Lockscreen / Notification PlaybackState in lockstep (Web/Desktop only)
   useEffect(() => {
+    if (typeof window !== 'undefined' && window.ViberrNative) return;
     if ('mediaSession' in navigator) {
       try {
         navigator.mediaSession.playbackState = isPlaying ? 'playing' : 'paused';
@@ -557,7 +568,11 @@ export function useAudioPlayer(initialTracks = []) {
 
     if (currentTrack?.url) {
       audio.volume = isMuted ? 0 : volume;
-      if (!audio.src || audio.src === window.location.href || !audio.src.endsWith(currentTrack.url.slice(-15))) {
+      let targetUrl = currentTrack.url;
+      try {
+        targetUrl = new URL(currentTrack.url, window.location.href).href;
+      } catch {}
+      if (!audio.src || audio.src === window.location.href || audio.src !== targetUrl) {
         audio.src = currentTrack.url;
         audio.load();
       }
