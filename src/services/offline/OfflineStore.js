@@ -70,6 +70,28 @@ class OfflineStore {
         if (!payload?.id) return;
         this.handleProgressUpdate(payload);
       };
+      if (nativeBridge.isAndroidApp()) {
+        const pending = nativeBridge.getPendingDownloadsNative();
+        for (const item of pending) {
+          if (item?.id) {
+            this.downloadPayloads.set(item.id, item);
+            this.activeDownloads.set(item.id, {
+              id: item.id,
+              title: item.title || 'Untitled',
+              artist: item.artist || 'Viberrr',
+              thumbnail: item.thumbnail || '',
+              progress: item.progress || 0,
+              loadedBytes: item.loadedBytes || 0,
+              totalBytes: item.totalBytes || 0,
+              status: 'downloading',
+              error: null
+            });
+          }
+        }
+        if (pending.length > 0) {
+          nativeBridge.resumePendingDownloadsNative();
+        }
+      }
     }
   }
 

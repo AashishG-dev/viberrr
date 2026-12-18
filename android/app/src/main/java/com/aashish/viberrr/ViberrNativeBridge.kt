@@ -35,6 +35,7 @@ class ViberrNativeBridge(
     private val stateDir = File(context.filesDir, "viberr_state").apply { mkdirs() }
     val offlineDir = File(context.filesDir, "offline_tracks").apply { mkdirs() }
     private val offlineIndexFile = File(offlineDir, "index.json")
+    private val pendingIndexFile = File(offlineDir, "pending_downloads.json")
 
     @JavascriptInterface
     fun updatePlaybackState(jsonStr: String) {
@@ -47,6 +48,7 @@ class ViberrNativeBridge(
                 putExtra("station", obj.optString("station", ""))
                 putExtra("thumbnail", obj.optString("thumbnail", ""))
                 putExtra("isPlaying", obj.optBoolean("isPlaying", false))
+                putExtra("isLoading", obj.optBoolean("isLoading", false))
                 putExtra("duration", obj.optLong("duration", 0L))
                 putExtra("position", obj.optLong("position", 0L))
             }
@@ -55,6 +57,21 @@ class ViberrNativeBridge(
             } else {
                 context.startService(intent)
             }
+        } catch (_: Exception) {}
+    }
+
+    @JavascriptInterface
+    fun updatePlaybackPosition(jsonStr: String) {
+        try {
+            val obj = JSONObject(jsonStr)
+            val intent = Intent(context, MediaPlaybackService::class.java).apply {
+                action = MediaPlaybackService.ACTION_POSITION
+                putExtra("isPlaying", obj.optBoolean("isPlaying", false))
+                putExtra("isLoading", obj.optBoolean("isLoading", false))
+                putExtra("duration", obj.optLong("duration", 0L))
+                putExtra("position", obj.optLong("position", 0L))
+            }
+            context.startService(intent)
         } catch (_: Exception) {}
     }
 
@@ -151,6 +168,14 @@ class ViberrNativeBridge(
 
             val cancelFlag = AtomicBoolean(false)
             activeCancels[rawId] = cancelFlag
+            upsertPendingDownload(obj.apply {
+                put("id", rawId)
+                put("title", title)
+                put("artist", artist)
+                put("thumbnail", thumbnail)
+                put("duration", duration)
+                put("url", urlStr)
+            })
 
             emitProgress(rawId, title, artist, thumbnail, 0, 0L, 0L, "downloading")
             MediaPlaybackService.showDownloadProgressNotification(context, notifId, title, 0, true)
@@ -287,6 +312,7 @@ class ViberrNativeBridge(
                     )
 
                     MediaPlaybackService.cancelNotification(context, notifId)
+                    removePendingDownload(rawId)
                     MediaPlaybackService.showEventNotification(
                         context,
                         "Offline Ready",
@@ -296,6 +322,7 @@ class ViberrNativeBridge(
                     onNotifyJsOfflineUpdated()
                 } catch (e: InterruptedException) {
                     partFile.delete()
+                    removePendingDownload(rawId)
                     MediaPlaybackService.cancelNotification(context, notifId)
                     emitProgress(rawId, title, artist, thumbnail, 0, 0L, 0L, "cancelled")
                 } catch (e: Exception) {
@@ -323,6 +350,7 @@ class ViberrNativeBridge(
 
     @JavascriptInterface
     fun cancelDownload(trackId: String): Boolean {
+        removePendingDownload(trackId)
         val flag = activeCancels[trackId]
         if (flag != null) {
             flag.set(true)
@@ -332,6 +360,67 @@ class ViberrNativeBridge(
         val partFile = File(offlineDir, "$safeId.mp3.part")
         if (partFile.exists()) partFile.delete()
         return true
+    }
+
+    @Synchronized
+    private fun readPendingDownloadsArray(): JSONArray {
+        return try {
+            if (pendingIndexFile.exists()) JSONArray(pendingIndexFile.readText()) else JSONArray()
+        } catch (_: Exception) {
+            JSONArray()
+        }
+    }
+
+    @Synchronized
+    private fun upsertPendingDownload(entry: JSONObject) {
+        val arr = readPendingDownloadsArray()
+        val next = JSONArray()
+        val id = entry.optString("id")
+        for (i in 0 until arr.length()) {
+            val item = arr.optJSONObject(i) ?: continue
+            if (item.optString("id") != id) next.put(item)
+        }
+        next.put(entry)
+        pendingIndexFile.writeText(next.toString())
+    }
+
+    @Synchronized
+    private fun removePendingDownload(trackId: String) {
+        val arr = readPendingDownloadsArray()
+        val next = JSONArray()
+        for (i in 0 until arr.length()) {
+            val item = arr.optJSONObject(i) ?: continue
+            if (item.optString("id") != trackId) next.put(item)
+        }
+        pendingIndexFile.writeText(next.toString())
+    }
+
+    @JavascriptInterface
+    fun getPendingDownloads(): String {
+        val arr = readPendingDownloadsArray()
+        val out = JSONArray()
+        for (i in 0 until arr.length()) {
+            val item = arr.optJSONObject(i) ?: continue
+            val rawId = item.optString("id")
+            val safeId = rawId.replace(Regex("[^a-zA-Z0-9_-]"), "_")
+            val partFile = File(offlineDir, "$safeId.mp3.part")
+            val loaded = if (partFile.exists()) partFile.length() else 0L
+            item.put("loadedBytes", loaded)
+            out.put(item)
+        }
+        return out.toString()
+    }
+
+    @JavascriptInterface
+    fun resumePendingDownloads() {
+        val arr = readPendingDownloadsArray()
+        for (i in 0 until arr.length()) {
+            val item = arr.optJSONObject(i) ?: continue
+            val id = item.optString("id")
+            if (id.isNotEmpty() && !activeCancels.containsKey(id)) {
+                downloadTrack(item.toString())
+            }
+        }
     }
 
     fun importLocalUri(uri: Uri) {

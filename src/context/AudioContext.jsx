@@ -228,7 +228,7 @@ export function AudioProvider({ children }) {
 
   // Offline Downloads & Local Audio Files State
   const [offlineTracks, setOfflineTracks] = useState([]);
-  const [activeDownloads, setActiveDownloads] = useState([]);
+  const [activeDownloads, setActiveDownloads] = useState(() => offlineStore.getActiveDownloads());
 
   const reloadOfflineTracks = useCallback(async () => {
     const list = await offlineStore.getAllTracks();
@@ -326,21 +326,38 @@ export function AudioProvider({ children }) {
   }, [showToast]);
 
   // Sync playback state to Android Native Foreground Service & MediaSession
-  // Only re-sync on metadata/playState/duration changes (not every currentTime tick!) to keep notification controls lag-free.
+  // Only re-sync full notification on metadata/playState/loading/duration changes;
+  // use lightweight updatePlaybackPosition for seek/drift sync so controls stay lag-free.
   const latestPosRef = useRef(0);
+  const lastSyncedPosRef = useRef(-10);
   latestPosRef.current = currentTime;
 
   useEffect(() => {
+    lastSyncedPosRef.current = latestPosRef.current;
     nativeBridge.updatePlaybackState({
       title: currentTrack?.title,
       artist: currentTrack?.artist,
       station: currentStation?.name,
       thumbnail: currentTrack?.thumbnail,
       isPlaying,
+      isLoading,
       duration,
       position: latestPosRef.current
     });
-  }, [currentTrack?.id, currentTrack?.title, currentTrack?.artist, currentTrack?.thumbnail, currentStation?.name, isPlaying, duration]);
+  }, [currentTrack?.id, currentTrack?.title, currentTrack?.artist, currentTrack?.thumbnail, currentStation?.name, isPlaying, isLoading, duration]);
+
+  useEffect(() => {
+    if (!nativeBridge.isAndroidApp()) return;
+    if (Math.abs(currentTime - lastSyncedPosRef.current) >= 4) {
+      lastSyncedPosRef.current = currentTime;
+      nativeBridge.updatePlaybackPosition({
+        isPlaying,
+        isLoading,
+        duration,
+        position: currentTime
+      });
+    }
+  }, [currentTime, isPlaying, isLoading, duration]);
 
   // Register Android Native Notification -> JS Action Bridge
   useEffect(() => {

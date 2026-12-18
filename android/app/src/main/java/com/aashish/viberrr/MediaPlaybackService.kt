@@ -42,9 +42,13 @@ class MediaPlaybackService : Service() {
         const val ACTION_PREV = "com.aashish.viberrr.ACTION_PREV"
         const val ACTION_STOP = "com.aashish.viberrr.ACTION_STOP"
         const val ACTION_UPDATE = "com.aashish.viberrr.ACTION_UPDATE"
+        const val ACTION_POSITION = "com.aashish.viberrr.ACTION_POSITION"
 
         @Volatile
         var isCurrentlyPlaying: Boolean = false
+
+        @Volatile
+        var isCurrentlyBuffering: Boolean = false
 
         @Volatile
         var hasActiveSession: Boolean = false
@@ -264,6 +268,7 @@ class MediaPlaybackService : Service() {
                 val newDuration = intent.getLongExtra("duration", currentDuration)
                 val newPosition = intent.getLongExtra("position", currentPosition)
                 val playing = intent.getBooleanExtra("isPlaying", isCurrentlyPlaying)
+                val loading = intent.getBooleanExtra("isLoading", false)
 
                 val metadataChanged =
                     newTitle != currentTitle ||
@@ -271,7 +276,7 @@ class MediaPlaybackService : Service() {
                     newStation != currentStation ||
                     newDuration != currentDuration
                 val thumbChanged = newThumb != currentThumbnailUrl && newThumb.startsWith("http")
-                val stateChanged = playing != isCurrentlyPlaying
+                val stateChanged = playing != isCurrentlyPlaying || loading != isCurrentlyBuffering
 
                 currentTitle = newTitle
                 currentArtist = newArtist
@@ -279,6 +284,7 @@ class MediaPlaybackService : Service() {
                 currentDuration = newDuration
                 currentPosition = newPosition
                 isCurrentlyPlaying = playing
+                isCurrentlyBuffering = loading
 
                 if (playing) {
                     acquireLocks()
@@ -301,6 +307,13 @@ class MediaPlaybackService : Service() {
                     lastPostedKey = key
                     postMediaNotification(force = true)
                 }
+            }
+            ACTION_POSITION -> {
+                currentDuration = intent.getLongExtra("duration", currentDuration)
+                currentPosition = intent.getLongExtra("position", currentPosition)
+                isCurrentlyPlaying = intent.getBooleanExtra("isPlaying", isCurrentlyPlaying)
+                isCurrentlyBuffering = intent.getBooleanExtra("isLoading", isCurrentlyBuffering)
+                updateMediaSession(updateMetadata = false)
             }
         }
         return START_STICKY
@@ -345,7 +358,12 @@ class MediaPlaybackService : Service() {
     }
 
     private fun updateMediaSession(updateMetadata: Boolean = true) {
-        val state = if (isCurrentlyPlaying) PlaybackStateCompat.STATE_PLAYING else PlaybackStateCompat.STATE_PAUSED
+        val state = when {
+            isCurrentlyBuffering -> PlaybackStateCompat.STATE_BUFFERING
+            isCurrentlyPlaying -> PlaybackStateCompat.STATE_PLAYING
+            else -> PlaybackStateCompat.STATE_PAUSED
+        }
+        val speed = if (isCurrentlyPlaying && !isCurrentlyBuffering) 1f else 0f
         val actions = PlaybackStateCompat.ACTION_PLAY or
             PlaybackStateCompat.ACTION_PAUSE or
             PlaybackStateCompat.ACTION_PLAY_PAUSE or
@@ -356,7 +374,7 @@ class MediaPlaybackService : Service() {
         mediaSession.setPlaybackState(
             PlaybackStateCompat.Builder()
                 .setActions(actions)
-                .setState(state, currentPosition, if (isCurrentlyPlaying) 1f else 0f)
+                .setState(state, currentPosition, speed)
                 .build()
         )
 

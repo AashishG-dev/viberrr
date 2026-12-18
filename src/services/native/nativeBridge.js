@@ -16,7 +16,7 @@ export const nativeBridge = {
     return Boolean(getAndroidBridge());
   },
 
-  updatePlaybackState({ title, artist, station, thumbnail, isPlaying, duration, position }) {
+  updatePlaybackState({ title, artist, station, thumbnail, isPlaying, isLoading, duration, position }) {
     const bridge = getAndroidBridge();
     if (!bridge?.updatePlaybackState) return;
     try {
@@ -27,6 +27,22 @@ export const nativeBridge = {
           station: station || '',
           thumbnail: thumbnail || '',
           isPlaying: Boolean(isPlaying),
+          isLoading: Boolean(isLoading),
+          duration: Math.round((duration || 0) * 1000),
+          position: Math.round((position || 0) * 1000)
+        })
+      );
+    } catch {}
+  },
+
+  updatePlaybackPosition({ isPlaying, isLoading, duration, position }) {
+    const bridge = getAndroidBridge();
+    if (!bridge?.updatePlaybackPosition) return;
+    try {
+      bridge.updatePlaybackPosition(
+        JSON.stringify({
+          isPlaying: Boolean(isPlaying),
+          isLoading: Boolean(isLoading),
           duration: Math.round((duration || 0) * 1000),
           position: Math.round((position || 0) * 1000)
         })
@@ -111,6 +127,26 @@ export const nativeBridge = {
     } catch {
       return [];
     }
+  },
+
+  getPendingDownloadsNative() {
+    const bridge = getAndroidBridge();
+    if (!bridge?.getPendingDownloads) return [];
+    try {
+      const raw = bridge.getPendingDownloads();
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  },
+
+  resumePendingDownloadsNative() {
+    const bridge = getAndroidBridge();
+    if (!bridge?.resumePendingDownloads) return;
+    try {
+      bridge.resumePendingDownloads();
+    } catch {}
   },
 
   pickLocalAudioFiles() {
