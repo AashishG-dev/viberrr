@@ -9,6 +9,7 @@ import {
   getLocalRelatedTracks
 } from '../src/services/recommendations/RecommendationEngine.js';
 import { sanitizeAudioUrl, sanitizeInputText } from '../src/utils/formatters.js';
+import { nativeBridge } from '../src/services/native/nativeBridge.js';
 
 test('getTimeContext returns appropriate time-of-day windows', () => {
   assert.equal(getTimeContext(8).id, 'morning');
@@ -126,4 +127,12 @@ test('sanitizeAudioUrl blocks XSS and private/SSRF targets while allowing valid 
     'https://stream.nightride.fm/nightride.mp3'
   );
   assert.equal(sanitizeInputText('<script>My Radio</script>'), 'scriptMy Radio/script');
+});
+
+test('nativeBridge degrades gracefully outside Android WebView', () => {
+  assert.equal(nativeBridge.isAndroidApp(), false);
+  assert.equal(nativeBridge.loadAppData('missing'), null);
+  assert.deepEqual(nativeBridge.getOfflineTracksNative(), []);
+  assert.equal(nativeBridge.isBatteryOptimizationIgnored(), true);
+  assert.equal(nativeBridge.hasNotificationPermission(), true);
 });

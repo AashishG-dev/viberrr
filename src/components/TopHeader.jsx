@@ -6,7 +6,8 @@ import {
   Radio,
   ListMusic,
   Waves,
-  SlidersHorizontal
+  SlidersHorizontal,
+  Settings
 } from 'lucide-react';
 import { STATIONS } from '../data/stationsData';
 import { useAudio } from '../context/AudioContext';
@@ -17,6 +18,7 @@ export default function TopHeader({
   onOpenAudioSource,
   onOpenAmbientFx,
   onOpenGlobalSearch,
+  onOpenSettings,
   onToggleQueue,
   isQueueOpen,
   currentAudioSource
@@ -152,6 +154,15 @@ export default function TopHeader({
           {activeEffectsCount > 0 && (
             <span className="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-emerald-400" />
           )}
+        </button>
+
+        <button
+          onClick={onOpenSettings}
+          className="p-2 rounded-lg bg-white/[0.04] border border-white/[0.07] text-zinc-400 hover:text-white hover:bg-white/[0.08] transition-colors cursor-pointer"
+          title="Settings"
+          aria-label="Settings"
+        >
+          <Settings className="w-4 h-4" />
         </button>
 
         <button

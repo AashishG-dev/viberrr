@@ -47,6 +47,48 @@ export function useYouTubeAudioEngine({
   const [ytCurrentTime, setYtCurrentTime] = useState(0);
   const [isMinimized, setIsMinimized] = useState(false);
 
+  // Apply stealth (invisible, non-blocking) or docked style while keeping compositor active
+  const applyHostStyle = useCallback((host) => {
+    if (!host) return;
+    let showDock = false;
+    try {
+      showDock = localStorage.getItem('viberr_show_yt_dock') === 'true';
+    } catch {}
+
+    if (showDock) {
+      host.style.cssText = [
+        'position: fixed',
+        'bottom: 18px',
+        'right: 16px',
+        'width: 120px',
+        'height: 72px',
+        'z-index: 45',
+        'border-radius: 12px',
+        'overflow: hidden',
+        'box-shadow: 0 12px 32px rgba(0,0,0,0.85)',
+        'border: 1px solid rgba(255,255,255,0.1)',
+        'background: #0d0e11',
+        'opacity: 1',
+        'pointer-events: auto',
+        'display: block'
+      ].join(';');
+    } else {
+      // Invisible & non-blocking, but non-zero size + opacity > 0 so browsers never throttle audio
+      host.style.cssText = [
+        'position: fixed',
+        'bottom: 0',
+        'left: 0',
+        'width: 2px',
+        'height: 2px',
+        'z-index: -1',
+        'opacity: 0.001',
+        'pointer-events: none',
+        'overflow: hidden',
+        'display: block'
+      ].join(';');
+    }
+  }, []);
+
   // Create or get the docked YouTube host element
   const getOrCreateHost = useCallback(() => {
     if (typeof document === 'undefined') return null;
@@ -54,21 +96,9 @@ export function useYouTubeAudioEngine({
     if (!host) {
       host = document.createElement('div');
       host.id = 'viberr-yt-host';
-      host.style.cssText = [
-        'position: fixed',
-        'bottom: 18px',
-        'right: 16px',
-        'width: 108px',
-        'height: 64px',
-        'z-index: 45',
-        'border-radius: 12px',
-        'overflow: hidden',
-        'box-shadow: 0 12px 32px rgba(0,0,0,0.85)',
-        'border: 1px solid rgba(255,255,255,0.1)',
-        'background: #0d0e11',
-        'display: none',
-        'transition: width 0.2s ease, height 0.2s ease, transform 0.2s ease'
-      ].join(';');
+      host.setAttribute('aria-hidden', 'true');
+      applyHostStyle(host);
+      host.style.display = 'none';
 
       // Sleek micro header with minimize and hide controls
       const header = document.createElement('div');
@@ -177,7 +207,7 @@ export function useYouTubeAudioEngine({
 
     const host = getOrCreateHost();
     if (host) {
-      host.style.display = 'block';
+      applyHostStyle(host);
     }
 
     setYtDuration(duration || 240);
@@ -288,7 +318,7 @@ export function useYouTubeAudioEngine({
       // Timeout fallback in case callback already fired
       setTimeout(initPlayer, 400);
     }
-  }, [getOrCreateHost, startTimeSync, stopTimeSync]);
+  }, [getOrCreateHost, applyHostStyle, startTimeSync, stopTimeSync]);
 
   const playVideo = useCallback(() => {
     if (playerRef.current && typeof playerRef.current.playVideo === 'function') {

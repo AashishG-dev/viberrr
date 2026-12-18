@@ -2,7 +2,6 @@ import React, { useState, useMemo } from 'react';
 import {
   Heart,
   Play,
-  Pause,
   Trash2,
   Clock,
   FolderPlus,
@@ -14,14 +13,18 @@ import {
   Shuffle,
   ArrowLeft,
   Check,
-  ListMusic
+  ListMusic,
+  HardDrive,
+  FolderOpen
 } from 'lucide-react';
 import { useAudio } from '../context/AudioContext';
 import { formatTime } from '../utils/formatters';
+import { nativeBridge } from '../services/native/nativeBridge';
 
 const TABS = [
   { id: 'vault', label: 'Liked Songs' },
   { id: 'crates', label: 'Playlists' },
+  { id: 'offline', label: 'Offline' },
   { id: 'history', label: 'History' },
   { id: 'backup', label: 'Backup' }
 ];
@@ -46,11 +49,17 @@ export default function LibraryPage() {
     currentTrack,
     isPlaying,
     togglePlay,
-    showToast
+    showToast,
+    offlineTracks,
+    importLocalAudioFiles,
+    deleteOfflineTrack,
+    clearOfflineLibrary
   } = useAudio();
 
   const [activeTab, setActiveTab] = useState('vault');
   const [vaultSearch, setVaultSearch] = useState('');
+  const [offlineSearch, setOfflineSearch] = useState('');
+  const [offlineFolderFilter, setOfflineFolderFilter] = useState('All');
   const [selectedCrateId, setSelectedCrateId] = useState(null);
   const [isCreatingCrate, setIsCreatingCrate] = useState(false);
   const [newCrateName, setNewCrateName] = useState('');
@@ -69,6 +78,30 @@ export default function LibraryPage() {
     () => playlists.find((p) => p.id === selectedCrateId) || null,
     [playlists, selectedCrateId]
   );
+
+  const offlineFolders = useMemo(() => {
+    const set = new Set(['All']);
+    for (const t of offlineTracks || []) {
+      set.add(t.folder || (t.isLocalFile ? 'Local Files' : 'Downloads'));
+    }
+    return Array.from(set);
+  }, [offlineTracks]);
+
+  const filteredOffline = useMemo(() => {
+    return (offlineTracks || []).filter((t) => {
+      const folder = t.folder || (t.isLocalFile ? 'Local Files' : 'Downloads');
+      const matchesFolder = offlineFolderFilter === 'All' || folder === offlineFolderFilter;
+      const q = offlineSearch.trim().toLowerCase();
+      const matchesQuery =
+        !q || t.title?.toLowerCase().includes(q) || t.artist?.toLowerCase().includes(q);
+      return matchesFolder && matchesQuery;
+    });
+  }, [offlineTracks, offlineFolderFilter, offlineSearch]);
+
+  const offlineSizeMb = useMemo(() => {
+    const bytes = (offlineTracks || []).reduce((sum, t) => sum + (t.sizeBytes || 0), 0);
+    return (bytes / (1024 * 1024)).toFixed(1);
+  }, [offlineTracks]);
 
   const handlePlayAllVault = (shuffle = false) => {
     if (vaultTracks.length === 0) return;
@@ -461,7 +494,158 @@ export default function LibraryPage() {
         </div>
       )}
 
-      {/* Tab 3: History */}
+      {/* Tab 3: Offline Downloads & Local Music Files */}
+      {activeTab === 'offline' && (
+        <div className="space-y-4">
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+            <div className="relative flex-1 max-w-md">
+              <Search className="w-4 h-4 text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={offlineSearch}
+                onChange={(e) => setOfflineSearch(e.target.value)}
+                placeholder="Search offline downloads & local files..."
+                className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#111114] border border-white/[0.08] text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-white/25"
+              />
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              {nativeBridge.isAndroidApp() ? (
+                <button
+                  onClick={() => nativeBridge.pickLocalAudioFiles()}
+                  className="flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white text-black hover:bg-zinc-200 text-xs font-medium cursor-pointer"
+                >
+                  <FolderOpen className="w-3.5 h-3.5" />
+                  <span>Import Device Audio</span>
+                </button>
+              ) : (
+                <label className="flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white text-black hover:bg-zinc-200 text-xs font-medium cursor-pointer">
+                  <FolderOpen className="w-3.5 h-3.5" />
+                  <span>Import Local Audio</span>
+                  <input
+                    type="file"
+                    accept="audio/*"
+                    multiple
+                    onChange={(e) => {
+                      if (e.target.files?.length) importLocalAudioFiles(e.target.files, 'Local Files');
+                      e.target.value = '';
+                    }}
+                    className="hidden"
+                  />
+                </label>
+              )}
+
+              {filteredOffline.length > 0 && (
+                <>
+                  <button
+                    onClick={() => {
+                      setStationTracks(filteredOffline, false);
+                      playDirectTrack(filteredOffline[0], filteredOffline);
+                    }}
+                    className="flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#111114] hover:bg-[#18181d] border border-white/[0.08] text-zinc-200 text-xs font-medium cursor-pointer"
+                  >
+                    <Play className="w-3.5 h-3.5 fill-current" />
+                    <span>Play All ({filteredOffline.length})</span>
+                  </button>
+                  <button
+                    onClick={clearOfflineLibrary}
+                    className="px-3 py-2 rounded-full bg-[#111114] hover:bg-rose-500/10 border border-white/[0.08] text-zinc-400 hover:text-rose-400 text-xs cursor-pointer"
+                  >
+                    Clear ({offlineSizeMb} MB)
+                  </button>
+                </>
+              )}
+            </div>
+          </div>
+
+          {/* Folder Filter Pills */}
+          <div className="flex items-center gap-1.5 flex-wrap">
+            {offlineFolders.map((folder) => (
+              <button
+                key={folder}
+                onClick={() => setOfflineFolderFilter(folder)}
+                className={`px-3 py-1 rounded-full text-xs font-medium cursor-pointer transition-colors ${
+                  offlineFolderFilter === folder
+                    ? 'bg-white text-black'
+                    : 'bg-[#111114] text-zinc-400 hover:text-white border border-white/[0.07]'
+                }`}
+              >
+                {folder}
+              </button>
+            ))}
+          </div>
+
+          {filteredOffline.length === 0 ? (
+            <div className="py-16 text-center rounded-2xl bg-[#111114] border border-white/[0.06] space-y-2">
+              <HardDrive className="w-8 h-8 text-zinc-600 mx-auto" />
+              <p className="text-sm text-zinc-300 font-medium">No offline tracks yet</p>
+              <p className="text-xs text-zinc-500 max-w-sm mx-auto">
+                Download tracks from Home or Explore, or import your own MP3, FLAC, WAV, or M4A files to play offline anytime.
+              </p>
+            </div>
+          ) : (
+            <div className="bg-[#111114] border border-white/[0.06] rounded-2xl divide-y divide-white/[0.05]">
+              {filteredOffline.map((track, idx) => {
+                const isCurrent = currentTrack?.id === track.id;
+                return (
+                  <div
+                    key={track.id || idx}
+                    onClick={() =>
+                      isCurrent ? togglePlay() : playDirectTrack(track, filteredOffline)
+                    }
+                    className={`flex items-center gap-3 px-4 py-2.5 transition-colors cursor-pointer ${
+                      isCurrent ? 'bg-white/[0.07]' : 'hover:bg-white/[0.04]'
+                    }`}
+                  >
+                    <span className="w-6 text-xs font-mono text-zinc-500 text-right tabular-nums">
+                      {isCurrent && isPlaying ? '▶' : idx + 1}
+                    </span>
+                    <img
+                      src={track.thumbnail || '/viberr-icon.svg'}
+                      alt={track.title}
+                      className="w-10 h-10 rounded-lg object-cover flex-shrink-0 bg-zinc-900"
+                      onError={(e) => {
+                        e.target.src = '/viberr-icon.svg';
+                      }}
+                    />
+                    <div className="min-w-0 flex-1">
+                      <div className="text-sm font-medium text-zinc-100 truncate">{track.title}</div>
+                      <div className="text-xs text-zinc-400 truncate">
+                        {track.artist} · {track.folder || 'Offline'}
+                      </div>
+                    </div>
+                    <span className="hidden sm:inline text-xs font-mono text-zinc-500 tabular-nums">
+                      {formatTime(track.duration || 210)}
+                    </span>
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        openAddToPlaylist(track);
+                      }}
+                      className="p-1.5 rounded-lg text-zinc-500 hover:text-white cursor-pointer"
+                      title="Add to playlist"
+                    >
+                      <FolderPlus className="w-4 h-4" />
+                    </button>
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        deleteOfflineTrack(track.id);
+                      }}
+                      className="p-1.5 rounded-lg text-zinc-500 hover:text-rose-400 cursor-pointer"
+                      title="Delete offline copy"
+                    >
+                      <Trash2 className="w-4 h-4" />
+                    </button>
+                  </div>
+                );
+              })}
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Tab 4: History */}
       {activeTab === 'history' && (
         <div className="space-y-4">
           <div className="flex items-center justify-between">

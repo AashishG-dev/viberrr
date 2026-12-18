@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
+import { nativeBridge } from '../services/native/nativeBridge';
 
 const VAULT_STORAGE_KEY = 'viberr_local_vault';
 const PLAYLISTS_STORAGE_KEY = 'viberr_local_playlists';
@@ -162,42 +163,63 @@ function sanitizeTrack(t, idx = 0) {
 export function useLocalVault() {
   const [nodeId] = useState(getOrCreateNodeId);
 
-  // 1. Vault / Liked Tracks State
+  // 1. Vault / Liked Tracks State (with native APK fallback hydration)
   const [vaultTracks, setVaultTracks] = useState(() => {
-    const parsed = safeJsonParse(localStorage.getItem(VAULT_STORAGE_KEY), []);
+    let raw = localStorage.getItem(VAULT_STORAGE_KEY);
+    if (!raw && nativeBridge.isAndroidApp()) {
+      raw = nativeBridge.loadAppData(VAULT_STORAGE_KEY);
+      if (raw) localStorage.setItem(VAULT_STORAGE_KEY, raw);
+    }
+    const parsed = safeJsonParse(raw, []);
     return Array.isArray(parsed) ? parsed : [];
   });
 
   // 2. Custom Playlists ("Crates") State
   const [playlists, setPlaylists] = useState(() => {
-    const parsed = safeJsonParse(localStorage.getItem(PLAYLISTS_STORAGE_KEY), null);
+    let raw = localStorage.getItem(PLAYLISTS_STORAGE_KEY);
+    if (!raw && nativeBridge.isAndroidApp()) {
+      raw = nativeBridge.loadAppData(PLAYLISTS_STORAGE_KEY);
+      if (raw) localStorage.setItem(PLAYLISTS_STORAGE_KEY, raw);
+    }
+    const parsed = safeJsonParse(raw, null);
     return Array.isArray(parsed) && parsed.length > 0 ? parsed : DEFAULT_CRATES;
   });
 
   // 3. Listening History State (rolling 30 tracks)
   const [history, setHistory] = useState(() => {
-    const parsed = safeJsonParse(localStorage.getItem(HISTORY_STORAGE_KEY), []);
+    let raw = localStorage.getItem(HISTORY_STORAGE_KEY);
+    if (!raw && nativeBridge.isAndroidApp()) {
+      raw = nativeBridge.loadAppData(HISTORY_STORAGE_KEY);
+      if (raw) localStorage.setItem(HISTORY_STORAGE_KEY, raw);
+    }
+    const parsed = safeJsonParse(raw, []);
     return Array.isArray(parsed) ? parsed : [];
   });
 
   // Auto-sync Vault
   useEffect(() => {
     try {
-      localStorage.setItem(VAULT_STORAGE_KEY, JSON.stringify(vaultTracks));
+      const json = JSON.stringify(vaultTracks);
+      localStorage.setItem(VAULT_STORAGE_KEY, json);
+      nativeBridge.saveAppData(VAULT_STORAGE_KEY, json);
     } catch (e) {}
   }, [vaultTracks]);
 
   // Auto-sync Playlists
   useEffect(() => {
     try {
-      localStorage.setItem(PLAYLISTS_STORAGE_KEY, JSON.stringify(playlists));
+      const json = JSON.stringify(playlists);
+      localStorage.setItem(PLAYLISTS_STORAGE_KEY, json);
+      nativeBridge.saveAppData(PLAYLISTS_STORAGE_KEY, json);
     } catch (e) {}
   }, [playlists]);
 
   // Auto-sync History
   useEffect(() => {
     try {
-      localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(history));
+      const json = JSON.stringify(history);
+      localStorage.setItem(HISTORY_STORAGE_KEY, json);
+      nativeBridge.saveAppData(HISTORY_STORAGE_KEY, json);
     } catch (e) {}
   }, [history]);
 

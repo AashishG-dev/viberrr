@@ -12,7 +12,9 @@ import {
   ListMusic,
   PictureInPicture2,
   Heart,
-  Sparkles
+  Sparkles,
+  Download,
+  Check
 } from 'lucide-react';
 import { formatTime } from '../utils/formatters';
 import { useAudio } from '../context/AudioContext';
@@ -39,8 +41,16 @@ export default function PlayerBar({
   onToggleMute
 }) {
   const navigate = useNavigate();
-  const { isLiked, handleToggleLike, userQueue, spawnRadioFeed } = useAudio();
+  const {
+    isLiked,
+    handleToggleLike,
+    userQueue,
+    spawnRadioFeed,
+    isTrackOffline,
+    downloadTrackForOffline
+  } = useAudio();
   const liked = isLiked(currentTrack?.id || currentTrack?.title);
+  const downloaded = isTrackOffline(currentTrack?.id);
 
   const scrubBarRef = useRef(null);
   const safeDuration = duration > 0 ? duration : 100;
@@ -102,18 +112,34 @@ export default function PlayerBar({
           </div>
 
           {currentTrack && (
-            <button
-              onClick={() => handleToggleLike(currentTrack)}
-              className={`p-1.5 rounded-lg transition-colors cursor-pointer flex-shrink-0 ${
-                liked
-                  ? 'text-rose-400 hover:text-rose-300'
-                  : 'text-zinc-500 hover:text-zinc-200'
-              }`}
-              title={liked ? 'Remove from Vault' : 'Save to Vault'}
-              aria-label={liked ? 'Liked' : 'Like'}
-            >
-              <Heart className={`w-4 h-4 ${liked ? 'fill-current' : ''}`} />
-            </button>
+            <div className="flex items-center gap-0.5 flex-shrink-0">
+              <button
+                onClick={() => handleToggleLike(currentTrack)}
+                className={`p-1.5 rounded-lg transition-colors cursor-pointer ${
+                  liked
+                    ? 'text-rose-400 hover:text-rose-300'
+                    : 'text-zinc-500 hover:text-zinc-200'
+                }`}
+                title={liked ? 'Remove from Vault' : 'Save to Vault'}
+                aria-label={liked ? 'Liked' : 'Like'}
+              >
+                <Heart className={`w-4 h-4 ${liked ? 'fill-current' : ''}`} />
+              </button>
+              {!currentTrack.isLive && (
+                <button
+                  onClick={() => downloadTrackForOffline(currentTrack)}
+                  className={`p-1.5 rounded-lg transition-colors cursor-pointer ${
+                    downloaded
+                      ? 'text-emerald-400'
+                      : 'text-zinc-500 hover:text-zinc-200'
+                  }`}
+                  title={downloaded ? 'Saved Offline' : 'Download for Offline'}
+                  aria-label="Download for Offline"
+                >
+                  {downloaded ? <Check className="w-4 h-4" /> : <Download className="w-4 h-4" />}
+                </button>
+              )}
+            </div>
           )}
         </div>
 

@@ -9,7 +9,9 @@ import {
   Heart,
   Plus,
   LayoutGrid,
-  List
+  List,
+  Download,
+  Check
 } from 'lucide-react';
 import { STATIONS } from '../data/stationsData';
 import { useAudio } from '../context/AudioContext';
@@ -49,7 +51,9 @@ export default function ExplorePage() {
     isLiked,
     handleToggleLike,
     handlePlayNext,
-    vaultCount
+    vaultCount,
+    isTrackOffline,
+    downloadTrackForOffline
   } = useAudio();
 
   const loadCategoryData = useCallback(async (cat, query, force = false) => {
@@ -347,7 +351,7 @@ export default function ExplorePage() {
                 <div className="text-sm font-medium text-zinc-100 truncate">{track.title}</div>
                 <div className="text-xs text-zinc-400 truncate mt-0.5">{track.artist}</div>
 
-                <div className="flex items-center justify-between mt-2 pt-2 border-t border-white/[0.04] opacity-0 group-hover:opacity-100 transition-opacity">
+                <div className="flex items-center justify-between mt-2 pt-2 border-t border-white/[0.04] opacity-80 sm:opacity-60 group-hover:opacity-100 transition-opacity">
                   <span className="text-[10px] font-mono text-zinc-500 tabular-nums">
                     {track.duration ? formatTime(track.duration) : '3:30'}
                   </span>
@@ -373,6 +377,22 @@ export default function ExplorePage() {
                       title="Play Next"
                     >
                       <Plus className="w-3.5 h-3.5" />
+                    </button>
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        downloadTrackForOffline(track);
+                      }}
+                      className={`p-1 rounded-md cursor-pointer ${
+                        isTrackOffline(track.id) ? 'text-emerald-400' : 'text-zinc-500 hover:text-white'
+                      }`}
+                      title={isTrackOffline(track.id) ? 'Saved Offline' : 'Download Offline'}
+                    >
+                      {isTrackOffline(track.id) ? (
+                        <Check className="w-3.5 h-3.5" />
+                      ) : (
+                        <Download className="w-3.5 h-3.5" />
+                      )}
                     </button>
                   </div>
                 </div>

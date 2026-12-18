@@ -1,7 +1,9 @@
 package com.aashish.viberrr
 
+import android.Manifest
 import android.annotation.SuppressLint
 import android.graphics.Color
+import android.os.Build
 import android.os.Bundle
 import android.view.ViewGroup
 import android.webkit.WebChromeClient
@@ -15,6 +17,7 @@ import androidx.activity.SystemBarStyle
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -34,12 +37,67 @@ import androidx.compose.ui.viewinterop.AndroidView
 import androidx.webkit.WebViewAssetLoader
 
 class MainActivity : ComponentActivity() {
+
+    private var webViewInstance: WebView? = null
+    private lateinit var nativeBridge: ViberrNativeBridge
+
+    private val notificationPermLauncher = registerForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { }
+
+    private val audioPickerLauncher = registerForActivityResult(
+        ActivityResultContracts.OpenMultipleDocuments()
+    ) { uris ->
+        uris.forEach { uri -> nativeBridge.importLocalUri(uri) }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        MediaPlaybackService.ensureChannels(this)
+
+        nativeBridge = ViberrNativeBridge(
+            context = this,
+            onRequestNotificationPermission = {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                    notificationPermLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                }
+            },
+            onPickLocalAudio = {
+                runOnUiThread {
+                    audioPickerLauncher.launch(arrayOf("audio/*"))
+                }
+            },
+            onNotifyJsOfflineUpdated = {
+                runOnUiThread {
+                    webViewInstance?.evaluateJavascript(
+                        "window.__viberrOfflineUpdated && window.__viberrOfflineUpdated();",
+                        null
+                    )
+                }
+            }
+        )
+
+        MediaPlaybackService.onMediaAction = { action, pos ->
+            runOnUiThread {
+                val arg = pos?.toString() ?: "null"
+                webViewInstance?.evaluateJavascript(
+                    "window.__viberrNativeAction && window.__viberrNativeAction('$action', $arg);",
+                    null
+                )
+            }
+        }
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            if (!nativeBridge.hasNotificationPermission()) {
+                notificationPermLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+            }
+        }
+
         enableEdgeToEdge(
             statusBarStyle = SystemBarStyle.dark(Color.parseColor("#09090B")),
             navigationBarStyle = SystemBarStyle.dark(Color.parseColor("#09090B"))
         )
+
         setContent {
             MaterialTheme(
                 colorScheme = darkColorScheme(
@@ -47,15 +105,35 @@ class MainActivity : ComponentActivity() {
                     surface = ComposeColor(0xFF111114)
                 )
             ) {
-                ViberrrApp(activity = this)
+                ViberrrApp(
+                    bridge = nativeBridge,
+                    onWebViewReady = { webViewInstance = it }
+                )
             }
         }
+    }
+
+    override fun onPause() {
+        super.onPause()
+        // Keep JS timers & audio active in background when media is playing
+        if (!MediaPlaybackService.isCurrentlyPlaying) {
+            webViewInstance?.onPause()
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        webViewInstance?.onResume()
+        webViewInstance?.resumeTimers()
     }
 }
 
 @SuppressLint("SetJavaScriptEnabled")
 @Composable
-fun ViberrrApp(activity: ComponentActivity) {
+fun ViberrrApp(
+    bridge: ViberrNativeBridge,
+    onWebViewReady: (WebView) -> Unit
+) {
     var webViewRef by remember { mutableStateOf<WebView?>(null) }
     var isLoading by remember { mutableStateOf(true) }
 
@@ -73,6 +151,10 @@ fun ViberrrApp(activity: ComponentActivity) {
             modifier = Modifier.fillMaxSize(),
             factory = { context ->
                 val assetLoader = WebViewAssetLoader.Builder()
+                    .addPathHandler(
+                        "/offline/",
+                        WebViewAssetLoader.InternalStoragePathHandler(context, bridge.offlineDir)
+                    )
                     .addPathHandler("/", WebViewAssetLoader.AssetsPathHandler(context))
                     .build()
 
@@ -93,6 +175,8 @@ fun ViberrrApp(activity: ComponentActivity) {
                         allowContentAccess = true
                     }
 
+                    addJavascriptInterface(bridge, "ViberrNative")
+
                     webChromeClient = WebChromeClient()
                     webViewClient = object : WebViewClient() {
                         override fun shouldInterceptRequest(
@@ -110,6 +194,7 @@ fun ViberrrApp(activity: ComponentActivity) {
 
                     loadUrl("https://appassets.androidplatform.net/index.html")
                     webViewRef = this
+                    onWebViewReady(this)
                 }
             },
             update = { webView ->

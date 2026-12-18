@@ -1,4 +1,5 @@
 import { STATIONS } from '../../data/stationsData.js';
+import { nativeBridge } from '../native/nativeBridge.js';
 
 const TASTE_STORAGE_KEY = 'viberr_taste_profile';
 
@@ -107,7 +108,11 @@ export function getTimeContext(hour = new Date().getHours()) {
 export function loadTasteProfile() {
   try {
     if (typeof localStorage === 'undefined') return createEmptyTasteProfile();
-    const raw = localStorage.getItem(TASTE_STORAGE_KEY);
+    let raw = localStorage.getItem(TASTE_STORAGE_KEY);
+    if (!raw && nativeBridge.isAndroidApp()) {
+      raw = nativeBridge.loadAppData(TASTE_STORAGE_KEY);
+      if (raw) localStorage.setItem(TASTE_STORAGE_KEY, raw);
+    }
     if (!raw) return createEmptyTasteProfile();
     const parsed = JSON.parse(raw);
     return {
@@ -135,7 +140,9 @@ export function createEmptyTasteProfile() {
 export function saveTasteProfile(profile) {
   try {
     if (typeof localStorage === 'undefined') return;
-    localStorage.setItem(TASTE_STORAGE_KEY, JSON.stringify({ ...profile, updatedAt: Date.now() }));
+    const serialized = JSON.stringify({ ...profile, updatedAt: Date.now() });
+    localStorage.setItem(TASTE_STORAGE_KEY, serialized);
+    nativeBridge.saveAppData(TASTE_STORAGE_KEY, serialized);
   } catch {
     // Ignore storage quota errors
   }

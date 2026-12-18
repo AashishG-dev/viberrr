@@ -47,4 +47,5 @@ dependencies {
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.webkit:webkit:1.12.1")
+    implementation("androidx.media:media:1.7.0")
 }

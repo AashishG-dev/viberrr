@@ -14,6 +14,7 @@ import AmbientEffectsModal from './components/AmbientEffectsModal';
 import AtmosphericOverlay from './components/AtmosphericOverlay';
 import GlobalSearchModal from './components/GlobalSearchModal';
 import PluginsModal from './components/PluginsModal';
+import SettingsModal from './components/SettingsModal';
 import RightQueueSidebar from './components/RightQueueSidebar';
 import Toast from './components/Toast';
 import ErrorBoundary from './components/ErrorBoundary';
@@ -52,6 +53,8 @@ function AppContent() {
     setIsPluginsOpen,
     isOnboardingOpen,
     setIsOnboardingOpen,
+    isSettingsOpen,
+    setIsSettingsOpen,
     isRainVisualEnabled,
     setIsRainVisualEnabled,
     isFullscreen,
@@ -282,6 +285,7 @@ function AppContent() {
             onOpenAudioSource={() => setIsAudioSourceOpen(true)}
             onOpenAmbientFx={() => setIsAmbientOpen(true)}
             onOpenGlobalSearch={() => setIsGlobalSearchOpen(true)}
+            onOpenSettings={() => setIsSettingsOpen(true)}
             onToggleQueue={() => setIsQueueSidebarOpen((prev) => !prev)}
             isQueueOpen={isQueueSidebarOpen}
             currentAudioSource={currentAudioSource}
@@ -397,6 +401,11 @@ function AppContent() {
       <PluginsModal
         isOpen={isPluginsOpen}
         onClose={() => setIsPluginsOpen(false)}
+      />
+
+      <SettingsModal
+        isOpen={isSettingsOpen}
+        onClose={() => setIsSettingsOpen(false)}
       />
 
       {/* Right Side Queue & Playlist Slide-out Drawer */}

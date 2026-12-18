@@ -10,7 +10,9 @@ import {
   ArrowRight,
   Clock,
   FolderPlus,
-  RefreshCw
+  RefreshCw,
+  Download,
+  Check
 } from 'lucide-react';
 import { useAudio } from '../context/AudioContext';
 import { formatTime } from '../utils/formatters';
@@ -21,11 +23,13 @@ function TrackTile({
   isCurrent,
   isPlaying,
   liked,
+  downloaded,
   onPlay,
   onPreload,
   onToggleLike,
   onPlayNext,
-  onAddToPlaylist
+  onAddToPlaylist,
+  onDownload
 }) {
   return (
     <div
@@ -77,7 +81,7 @@ function TrackTile({
         )}
       </div>
 
-      <div className="flex items-center justify-between mt-2.5 pt-2 border-t border-white/[0.04] opacity-0 group-hover:opacity-100 transition-opacity">
+      <div className="flex items-center justify-between mt-2.5 pt-2 border-t border-white/[0.04] opacity-80 sm:opacity-60 group-hover:opacity-100 transition-opacity">
         <span className="text-[10px] font-mono text-zinc-500 tabular-nums">
           {track.duration ? formatTime(track.duration) : '3:30'}
         </span>
@@ -103,6 +107,18 @@ function TrackTile({
             title="Play Next"
           >
             <Plus className="w-3.5 h-3.5" />
+          </button>
+          <button
+            onClick={(e) => {
+              e.stopPropagation();
+              onDownload?.(track);
+            }}
+            className={`p-1 rounded-md transition-colors cursor-pointer ${
+              downloaded ? 'text-emerald-400' : 'text-zinc-500 hover:text-white'
+            }`}
+            title={downloaded ? 'Saved Offline' : 'Download Offline'}
+          >
+            {downloaded ? <Check className="w-3.5 h-3.5" /> : <Download className="w-3.5 h-3.5" />}
           </button>
           <button
             onClick={(e) => {
@@ -138,7 +154,9 @@ export default function HomePage() {
     handlePlayNext,
     openAddToPlaylist,
     spawnRadioFeed,
-    setStationTracks
+    setStationTracks,
+    isTrackOffline,
+    downloadTrackForOffline
   } = useAudio();
 
   const {
@@ -303,11 +321,13 @@ export default function HomePage() {
               isCurrent={currentTrack?.id === track.id}
               isPlaying={isPlaying}
               liked={isLiked(track.id || track.title)}
+              downloaded={isTrackOffline(track.id)}
               onPlay={handlePlayTrack}
               onPreload={preloadTrack}
               onToggleLike={handleToggleLike}
               onPlayNext={handlePlayNext}
               onAddToPlaylist={openAddToPlaylist}
+              onDownload={downloadTrackForOffline}
             />
           ))}
         </div>

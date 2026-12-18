@@ -8,7 +8,9 @@ import {
   Play,
   Loader2,
   FolderPlus,
-  Heart
+  Heart,
+  Download,
+  Check
 } from 'lucide-react';
 import { streamResolver } from '../services/streaming/StreamResolver';
 import { formatTime } from '../utils/formatters';
@@ -20,7 +22,14 @@ export default function GlobalSearchModal({
   onPlayTrack,
   onSelectStation
 }) {
-  const { openAddToPlaylist, handleToggleLike, isLiked, preloadTrack } = useAudio();
+  const {
+    openAddToPlaylist,
+    handleToggleLike,
+    isLiked,
+    preloadTrack,
+    isTrackOffline,
+    downloadTrackForOffline
+  } = useAudio();
   const [query, setQuery] = useState('');
   const [results, setResults] = useState({
     curated: [],
@@ -301,6 +310,25 @@ export default function GlobalSearchModal({
                           <button
                             onClick={(e) => {
                               e.stopPropagation();
+                              downloadTrackForOffline(results.topMatch);
+                            }}
+                            className={`p-2 rounded-lg cursor-pointer ${
+                              isTrackOffline(results.topMatch.id)
+                                ? 'text-emerald-400'
+                                : 'text-zinc-400 hover:text-white'
+                            }`}
+                            title="Download Offline"
+                            aria-label="Download Offline"
+                          >
+                            {isTrackOffline(results.topMatch.id) ? (
+                              <Check className="w-4 h-4" />
+                            ) : (
+                              <Download className="w-4 h-4" />
+                            )}
+                          </button>
+                          <button
+                            onClick={(e) => {
+                              e.stopPropagation();
                               openAddToPlaylist(results.topMatch);
                             }}
                             className="p-2 rounded-lg text-zinc-400 hover:text-white cursor-pointer"
@@ -357,6 +385,25 @@ export default function GlobalSearchModal({
                             aria-label="Like"
                           >
                             <Heart className={`w-3.5 h-3.5 ${liked ? 'fill-current' : ''}`} />
+                          </button>
+                          <button
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              downloadTrackForOffline(track);
+                            }}
+                            className={`p-1.5 rounded-lg cursor-pointer ${
+                              isTrackOffline(track.id)
+                                ? 'text-emerald-400'
+                                : 'text-zinc-500 hover:text-white'
+                            }`}
+                            title="Download Offline"
+                            aria-label="Download Offline"
+                          >
+                            {isTrackOffline(track.id) ? (
+                              <Check className="w-3.5 h-3.5" />
+                            ) : (
+                              <Download className="w-3.5 h-3.5" />
+                            )}
                           </button>
                           <button
                             onClick={(e) => {

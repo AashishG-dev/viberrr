@@ -3,6 +3,7 @@ import { youtubeProvider } from './YouTubeInvidiousProvider';
 import { spotifyProvider } from './SpotifyProvider';
 import { pluginManager } from '../plugins/PluginManager';
 import { getLocalRelatedTracks } from '../recommendations/RecommendationEngine';
+import { offlineStore } from '../offline/OfflineStore';
 
 /**
  * StreamResolver (Nuclear-style architecture)
@@ -157,6 +158,22 @@ class StreamResolver {
    */
   async resolvePlayableTrack(trackItem) {
     if (!trackItem) return null;
+
+    // 0. Offline-first: play downloaded or imported local audio immediately
+    if (trackItem.id) {
+      try {
+        const offlineUrl = await offlineStore.getPlayableUrl(trackItem.id);
+        if (offlineUrl) {
+          return {
+            ...trackItem,
+            url: offlineUrl,
+            isYouTubeEngine: false,
+            isFullTrack: true,
+            isOffline: true
+          };
+        }
+      } catch {}
+    }
 
     const cacheKey = trackItem.id || `${trackItem.title}_${trackItem.artist}`;
     const cached = this.streamCache.get(cacheKey);

@@ -14,9 +14,12 @@ import { streamResolver } from '../services/streaming/StreamResolver';
 import {
   loadTasteProfile,
   saveTasteProfile,
+  createEmptyTasteProfile,
   recordTasteSignal,
   getDashboardRecommendations
 } from '../services/recommendations/RecommendationEngine';
+import { offlineStore } from '../services/offline/OfflineStore';
+import { nativeBridge } from '../services/native/nativeBridge';
 import { AUDIO_SOURCES } from '../components/AudioSourceModal';
 import { copyShareLink } from '../utils/formatters';
 import AddToPlaylistModal from '../components/AddToPlaylistModal';
@@ -48,6 +51,7 @@ export function AudioProvider({ children }) {
   const [isGlobalSearchOpen, setIsGlobalSearchOpen] = useState(false);
   const [isPluginsOpen, setIsPluginsOpen] = useState(false);
   const [isOnboardingOpen, setIsOnboardingOpen] = useState(false);
+  const [isSettingsOpen, setIsSettingsOpen] = useState(false);
   const [isRainVisualEnabled, setIsRainVisualEnabled] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [isMinimalMode, setIsMinimalMode] = useState(() => {
@@ -214,6 +218,113 @@ export function AudioProvider({ children }) {
     showToast('Refreshed recommendations');
   }, [showToast]);
 
+  const resetTasteProfile = useCallback(() => {
+    const empty = createEmptyTasteProfile();
+    setTasteProfile(empty);
+    saveTasteProfile(empty);
+    setRecommendationSeed(Math.floor(Math.random() * 1_000_000_000));
+    showToast('Personalization profile reset');
+  }, [showToast]);
+
+  // Offline Downloads & Local Audio Files State
+  const [offlineTracks, setOfflineTracks] = useState([]);
+
+  const reloadOfflineTracks = useCallback(async () => {
+    const list = await offlineStore.getAllTracks();
+    setOfflineTracks(list);
+  }, []);
+
+  useEffect(() => {
+    reloadOfflineTracks();
+    const unsub = offlineStore.subscribe(reloadOfflineTracks);
+    return unsub;
+  }, [reloadOfflineTracks]);
+
+  const isTrackOffline = useCallback(
+    (trackId) => Boolean(trackId && offlineTracks.some((t) => t.id === trackId)),
+    [offlineTracks]
+  );
+
+  const downloadTrackForOffline = useCallback(
+    async (track) => {
+      if (!track) return false;
+      showToast(`Downloading "${track.title}"...`);
+      const resolved = track.url ? track : await streamResolver.resolvePlayableTrack(track);
+      if (!resolved?.url) {
+        showToast('Direct audio stream unavailable for offline download');
+        return false;
+      }
+      const res = await offlineStore.downloadTrack({ ...track, url: resolved.url });
+      if (res.ok) {
+        showToast(res.native ? `Downloading "${track.title}" in background` : `Saved "${track.title}" offline`);
+        nativeBridge.notifyEvent('Offline Ready', `${track.title} saved for offline listening`);
+        return true;
+      }
+      showToast(res.reason || 'Offline download failed');
+      return false;
+    },
+    [showToast]
+  );
+
+  const importLocalAudioFiles = useCallback(
+    async (fileList, folderName = 'Local Files') => {
+      const added = await offlineStore.importLocalFiles(fileList, folderName);
+      if (added.length > 0) {
+        showToast(`Imported ${added.length} local audio file${added.length > 1 ? 's' : ''}`);
+      } else {
+        showToast('No supported audio files found');
+      }
+      return added;
+    },
+    [showToast]
+  );
+
+  const deleteOfflineTrack = useCallback(
+    async (trackId) => {
+      await offlineStore.deleteTrack(trackId);
+      showToast('Removed from Offline Library');
+    },
+    [showToast]
+  );
+
+  const clearOfflineLibrary = useCallback(async () => {
+    await offlineStore.clearAll();
+    showToast('Offline storage cleared');
+  }, [showToast]);
+
+  // Sync playback state to Android Native Foreground Service & MediaSession
+  useEffect(() => {
+    nativeBridge.updatePlaybackState({
+      title: currentTrack?.title,
+      artist: currentTrack?.artist,
+      station: currentStation?.name,
+      thumbnail: currentTrack?.thumbnail,
+      isPlaying,
+      duration,
+      position: currentTime
+    });
+  }, [currentTrack, currentStation?.name, isPlaying, duration, currentTime]);
+
+  // Register Android Native Notification -> JS Action Bridge
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    window.__viberrNativeAction = (action, value) => {
+      if (action === 'play') play();
+      else if (action === 'pause') pause();
+      else if (action === 'toggle') togglePlay();
+      else if (action === 'next') handleNextTrack();
+      else if (action === 'prev') handlePrevTrack();
+      else if (action === 'seek' && typeof value === 'number') seek(value);
+    };
+    window.__viberrOfflineUpdated = () => {
+      offlineStore.notify();
+    };
+    return () => {
+      delete window.__viberrNativeAction;
+      delete window.__viberrOfflineUpdated;
+    };
+  }, [play, pause, togglePlay, handleNextTrack, handlePrevTrack, seek]);
+
   const handleToggleLike = useCallback((track) => {
     const target = track || currentTrack;
     if (!target) return;
@@ -368,6 +479,8 @@ export function AudioProvider({ children }) {
     setIsPluginsOpen,
     isOnboardingOpen,
     setIsOnboardingOpen,
+    isSettingsOpen,
+    setIsSettingsOpen,
     isRainVisualEnabled,
     setIsRainVisualEnabled,
     isFullscreen,
@@ -419,6 +532,13 @@ export function AudioProvider({ children }) {
     preloadTrack,
     recommendations,
     refreshRecommendations,
+    resetTasteProfile,
+    offlineTracks,
+    isTrackOffline,
+    downloadTrackForOffline,
+    importLocalAudioFiles,
+    deleteOfflineTrack,
+    clearOfflineLibrary,
     vaultTracks,
     isLiked,
     toggleLike,
@@ -525,6 +645,13 @@ export function AudioProvider({ children }) {
     preloadTrack,
     recommendations,
     refreshRecommendations,
+    resetTasteProfile,
+    offlineTracks,
+    isTrackOffline,
+    downloadTrackForOffline,
+    importLocalAudioFiles,
+    deleteOfflineTrack,
+    clearOfflineLibrary,
     vaultTracks,
     isLiked,
     toggleLike,
