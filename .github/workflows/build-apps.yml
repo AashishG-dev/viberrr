@@ -67,22 +67,22 @@ jobs:
           cache: true
 
       - name: Configure Flutter JDK
-        working-directory: bloomee_android
+        working-directory: viberrr_android
         run: flutter config --jdk-dir="$JAVA_HOME"
 
       - name: Setup Rust Toolchain
         uses: dtolnay/rust-toolchain@stable
 
       - name: Install Flutter Dependencies
-        working-directory: bloomee_android
+        working-directory: viberrr_android
         run: flutter pub get
 
       - name: Build Universal Release APK
-        working-directory: bloomee_android
+        working-directory: viberrr_android
         run: flutter build apk --release --build-number "${{ github.run_number }}"
 
       - name: Stage Viberrr-Android.apk
-        run: cp bloomee_android/build/app/outputs/flutter-apk/app-release.apk Viberrr-Android.apk
+        run: cp viberrr_android/build/app/outputs/flutter-apk/app-release.apk Viberrr-Android.apk
 
       - name: Upload Android APK artifact
         uses: actions/upload-artifact@v4
