@@ -2,7 +2,15 @@
 
 A minimal, distraction-free music studio and live radio experience built for seamless listening across desktop, tablet, foldable, and mobile screens.
 
-**Live App:** [https://viberrr.pages.dev/](https://viberrr.pages.dev/)
+**Live Web App:** [https://viberrr.pages.dev/](https://viberrr.pages.dev/)  
+**Download Apps (Android APK & Windows EXE):** [GitHub Releases](https://github.com/AashishG-dev/viberrr/releases)
+
+---
+
+## Downloads
+
+- **Android APK:** Download `Viberrr-Android.apk` from [GitHub Releases](https://github.com/AashishG-dev/viberrr/releases)
+- **Windows Desktop (.exe):** Download `Viberrr_1.0.0_x64-setup.exe` from [GitHub Releases](https://github.com/AashishG-dev/viberrr/releases)
 
 ---
 
