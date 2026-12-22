@@ -49,7 +49,8 @@ export default function PlayerBar({
     isTrackOffline,
     getTrackDownloadState,
     downloadTrackForOffline,
-    cancelDownload
+    cancelDownload,
+    setIsNowPlayingOpen
   } = useAudio();
   const liked = isLiked(currentTrack?.id || currentTrack?.title);
   const downloaded = isTrackOffline(currentTrack?.id);
@@ -92,13 +93,17 @@ export default function PlayerBar({
       </div>
 
       <div className="w-full px-2.5 sm:px-5 h-[72px] md:h-[74px] flex items-center justify-between gap-2 sm:gap-3 md:gap-4">
-        {/* Left: Track Info */}
-        <div className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1 md:flex-initial md:w-44 lg:w-56">
+        {/* Left: Track Info (Tap to open Fullscreen Bloomee-style Player) */}
+        <div
+          onClick={() => currentTrack && setIsNowPlayingOpen?.(true)}
+          className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1 md:flex-initial md:w-44 lg:w-56 cursor-pointer group"
+          title="Open Now Playing"
+        >
           <div className="w-9 h-9 lg:w-11 lg:h-11 rounded-lg bg-zinc-900 border border-white/[0.08] flex-shrink-0 overflow-hidden">
             <img
               src={currentTrack?.thumbnail || 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=200&q=80'}
               alt={currentTrack?.title || 'Track Artwork'}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover group-hover:scale-105 transition-transform"
               onError={(e) => {
                 e.target.src = 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=200&q=80';
               }}
@@ -115,7 +120,10 @@ export default function PlayerBar({
           </div>
 
           {currentTrack && (
-            <div className="flex items-center gap-0.5 flex-shrink-0">
+            <div
+              onClick={(e) => e.stopPropagation()}
+              className="flex items-center gap-0.5 flex-shrink-0"
+            >
               <button
                 onClick={() => handleToggleLike(currentTrack)}
                 className={`p-1.5 rounded-lg transition-colors cursor-pointer ${

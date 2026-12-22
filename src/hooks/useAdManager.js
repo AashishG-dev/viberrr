@@ -1,19 +1,30 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 
+function isNativeAppContainer() {
+  if (typeof window === 'undefined') return false;
+  return Boolean(
+    window.ViberrNative ||
+      window.__TAURI_INTERNALS__ ||
+      window.location.hostname === 'tauri.localhost' ||
+      window.location.hostname === 'appassets.androidplatform.net'
+  );
+}
+
 /**
  * useAdManager
  * Ad Lifecycle Manager:
- * - Keeps ads visible until user manually closes them with [X] (no auto-close)
- * - Injects Desktop Social Bar placement for maximum monetization
- * - Re-triggers fresh impression cycle when user navigates or after cooldown
+ * - Completely disabled in Android APK & Desktop EXE (ad-free native experience)
+ * - Keeps ads visible on Web until user manually closes them with [X]
  */
 export function useAdManager() {
-  const [isAdVisible, setIsAdVisible] = useState(true);
+  const isNative = isNativeAppContainer();
+  const [isAdVisible, setIsAdVisible] = useState(!isNative);
   const [adCycleId, setAdCycleId] = useState(1);
   const cooldownTimerRef = useRef(null);
 
-  // Inject Social Bar Ad script for desktop monetization
+  // Inject Social Bar Ad script ONLY on public Web (never in Android APK / Desktop EXE)
   useEffect(() => {
+    if (isNative) return;
     try {
       const socialScriptId = 'adsterra-social-bar-script';
       if (!document.getElementById(socialScriptId)) {
@@ -26,21 +37,20 @@ export function useAdManager() {
         document.body.appendChild(socialScript);
       }
     } catch (e) {}
-  }, []);
+  }, [isNative]);
 
   // Dismiss ad manually via [X]
   const dismissAd = useCallback(() => {
+    if (isNative) return;
     setIsAdVisible(false);
 
-    // Schedule next fresh ad appearance 30 seconds after user closes
     if (cooldownTimerRef.current) clearTimeout(cooldownTimerRef.current);
     cooldownTimerRef.current = setTimeout(() => {
       setAdCycleId((prev) => prev + 1);
       setIsAdVisible(true);
     }, 30 * 1000);
-  }, []);
+  }, [isNative]);
 
-  // Cleanup on unmount
   useEffect(() => {
     return () => {
       if (cooldownTimerRef.current) clearTimeout(cooldownTimerRef.current);
@@ -48,9 +58,8 @@ export function useAdManager() {
   }, []);
 
   return {
-    isAdVisible,
+    isAdVisible: isNative ? false : isAdVisible,
     adCycleId,
     dismissAd
   };
 }
-

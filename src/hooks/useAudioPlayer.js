@@ -29,9 +29,13 @@ export function useAudioPlayer(initialTracks = []) {
   });
   const [isMuted, setIsMuted] = useState(false);
   const [isShuffled, setIsShuffled] = useState(false);
+  const [repeatMode, setRepeatMode] = useState('off'); // 'off' | 'all' | 'one'
   const [isLoading, setIsLoading] = useState(false);
   const [isLiveStream, setIsLiveStream] = useState(false);
   const [userQueue, setUserQueue] = useState([]);
+  const repeatModeRef = useRef('off');
+  repeatModeRef.current = repeatMode;
+  const retriedTrackIdRef = useRef(null);
 
   // Maintain continuous Android audio wake lock to prevent background tab death
   useAudioKeepAlive(isPlaying);
@@ -218,11 +222,40 @@ export function useAudioPlayer(initialTracks = []) {
     };
 
     const handleEnded = () => {
+      if (repeatModeRef.current === 'one' && !isCurrentTrackYouTube && audioRef.current) {
+        audioRef.current.currentTime = 0;
+        audioRef.current.play().catch(() => {});
+        return;
+      }
       // Keep isPlaying alive across track switches so Android OS never drops the notification
       handleNextTrackRef.current?.();
     };
 
     const handleError = () => {
+      const active = tracks[currentTrackIndex];
+      if (active && retriedTrackIdRef.current !== active.id && !isLiveStream) {
+        retriedTrackIdRef.current = active.id;
+        streamResolver.resolvePlayableTrack(active).then((resolved) => {
+          if (resolved?.url && audioRef.current) {
+            audioRef.current.src = resolved.url;
+            audioRef.current.load();
+            audioRef.current.play().then(() => {
+              setIsLoading(false);
+              setIsPlaying(true);
+            }).catch(() => {
+              setIsLoading(false);
+              setIsPlaying(false);
+            });
+            return;
+          }
+          setIsLoading(false);
+          setIsPlaying(false);
+        }).catch(() => {
+          setIsLoading(false);
+          setIsPlaying(false);
+        });
+        return;
+      }
       setIsLoading(false);
       setIsPlaying(false);
     };
@@ -721,6 +754,10 @@ export function useAudioPlayer(initialTracks = []) {
     });
   }, [currentTrack, originalTracks]);
 
+  const cycleRepeatMode = useCallback(() => {
+    setRepeatMode((prev) => (prev === 'off' ? 'all' : prev === 'all' ? 'one' : 'off'));
+  }, []);
+
   return {
     currentTrack,
     currentTrackIndex,
@@ -732,6 +769,7 @@ export function useAudioPlayer(initialTracks = []) {
     volume,
     isMuted,
     isShuffled,
+    repeatMode,
     isLoading,
     isLiveStream,
     isCurrentTrackYouTube,
@@ -745,6 +783,7 @@ export function useAudioPlayer(initialTracks = []) {
     changeVolume,
     toggleMute,
     toggleShuffle,
+    cycleRepeatMode,
     setStationTracks,
     setLiveStreamSource,
     playDirectTrack,

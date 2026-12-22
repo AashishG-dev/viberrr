@@ -52,6 +52,9 @@ export function AudioProvider({ children }) {
   const [isPluginsOpen, setIsPluginsOpen] = useState(false);
   const [isOnboardingOpen, setIsOnboardingOpen] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
+  const [isNowPlayingOpen, setIsNowPlayingOpen] = useState(false);
+  const [sleepTimerMinutes, setSleepTimerMinutes] = useState(0);
+  const [sleepTimerRemainingSec, setSleepTimerRemainingSec] = useState(0);
   const [isRainVisualEnabled, setIsRainVisualEnabled] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [isMinimalMode, setIsMinimalMode] = useState(() => {
@@ -87,6 +90,7 @@ export function AudioProvider({ children }) {
     volume,
     isMuted,
     isShuffled,
+    repeatMode,
     isLoading,
     isLiveStream,
     togglePlay,
@@ -99,6 +103,7 @@ export function AudioProvider({ children }) {
     changeVolume,
     toggleMute,
     toggleShuffle,
+    cycleRepeatMode,
     setStationTracks,
     setLiveStreamSource,
     playDirectTrack,
@@ -494,6 +499,33 @@ export function AudioProvider({ children }) {
   }, [currentStation, showToast]);
 
   // Fullscreen Screensaver Handler
+  const setSleepTimer = useCallback(
+    (minutes) => {
+      const m = Number(minutes) || 0;
+      setSleepTimerMinutes(m);
+      setSleepTimerRemainingSec(m > 0 ? m * 60 : 0);
+      showToast(m > 0 ? `Sleep timer set for ${m} min` : 'Sleep timer turned off');
+    },
+    [showToast]
+  );
+
+  useEffect(() => {
+    if (sleepTimerRemainingSec <= 0) return;
+    const timer = setInterval(() => {
+      setSleepTimerRemainingSec((prev) => {
+        if (prev <= 1) {
+          pause();
+          setSleepTimerMinutes(0);
+          showToast('Sleep timer ended — playback paused');
+          nativeBridge.notifyEvent('Sleep Timer', 'Playback paused');
+          return 0;
+        }
+        return prev - 1;
+      });
+    }, 1000);
+    return () => clearInterval(timer);
+  }, [sleepTimerRemainingSec, pause, showToast]);
+
   const handleToggleFullscreen = useCallback(() => {
     if (!document.fullscreenElement) {
       document.documentElement.requestFullscreen().then(() => {
@@ -535,6 +567,11 @@ export function AudioProvider({ children }) {
     setIsOnboardingOpen,
     isSettingsOpen,
     setIsSettingsOpen,
+    isNowPlayingOpen,
+    setIsNowPlayingOpen,
+    sleepTimerMinutes,
+    sleepTimerRemainingSec,
+    setSleepTimer,
     isRainVisualEnabled,
     setIsRainVisualEnabled,
     isFullscreen,
@@ -563,6 +600,7 @@ export function AudioProvider({ children }) {
     volume,
     isMuted,
     isShuffled,
+    repeatMode,
     isLoading,
     isLiveStream,
     togglePlay,
@@ -573,6 +611,7 @@ export function AudioProvider({ children }) {
     changeVolume,
     toggleMute,
     toggleShuffle,
+    cycleRepeatMode,
     setStationTracks,
     setLiveStreamSource,
     playDirectTrack,
@@ -652,6 +691,11 @@ export function AudioProvider({ children }) {
     isGlobalSearchOpen,
     isPluginsOpen,
     isOnboardingOpen,
+    isSettingsOpen,
+    isNowPlayingOpen,
+    sleepTimerMinutes,
+    sleepTimerRemainingSec,
+    setSleepTimer,
     isRainVisualEnabled,
     isFullscreen,
     isMinimalMode,
@@ -678,6 +722,7 @@ export function AudioProvider({ children }) {
     volume,
     isMuted,
     isShuffled,
+    repeatMode,
     isLoading,
     isLiveStream,
     togglePlay,
@@ -690,6 +735,7 @@ export function AudioProvider({ children }) {
     changeVolume,
     toggleMute,
     toggleShuffle,
+    cycleRepeatMode,
     setStationTracks,
     setLiveStreamSource,
     playDirectTrack,
