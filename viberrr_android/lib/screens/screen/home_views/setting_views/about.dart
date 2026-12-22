@@ -258,7 +258,7 @@ class _AboutState extends State<About> {
               borderRadius: BorderRadius.circular(8),
               onTap: () {
                 launchUrl(
-                    Uri.parse("https://hemantkarya.github.io/BloomeeTunes/"),
+                    Uri.parse("https://viberrr.pages.dev/"),
                     mode: LaunchMode.externalApplication);
               },
               child: Row(

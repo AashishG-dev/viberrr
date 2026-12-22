@@ -25,7 +25,7 @@ class DiscordService {
   DiscordService._();
 
   static const _clientId = '1512528534667661443';
-  static const _repoUrl = 'https://github.com/HemantKArya/BloomeeTunes';
+  static const _repoUrl = 'https://github.com/AashishG-dev/viberrr';
   static const pauseGrace = Duration(minutes: 5);
 
   /// Seek / resume larger than this re-anchors Discord's time bar.
@@ -238,7 +238,7 @@ class DiscordService {
     );
   }
 
-  static const getBloomeeLabel = 'Get Bloomee 🌸';
+  static const getBloomeeLabel = 'Get Viberrr';
 
   /// Artist names for the second line. Some sources pad the artist list
   /// with the album or release year ("Artist, Album, 2025"); those, blanks
