@@ -1,4 +1,4 @@
-// ignore: unused_import
+﻿// ignore: unused_import
 import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
@@ -9,10 +9,10 @@ class AppLocalizationsTr extends AppLocalizations {
   AppLocalizationsTr([String locale = 'tr']) : super(locale);
 
   @override
-  String get onboardingTitle => 'Bloomee\'ye hoş geldiniz';
+  String get onboardingTitle => 'Viberrr\'ye hoÅŸ geldiniz';
 
   @override
-  String get onboardingSubtitle => 'Dilinizi ve bölgenizi seçin.';
+  String get onboardingSubtitle => 'Dilinizi ve bÃ¶lgenizi seÃ§in.';
 
   @override
   String get continueButton => 'Devam';
@@ -21,80 +21,80 @@ class AppLocalizationsTr extends AppLocalizations {
   String get navHome => 'Ana sayfa';
 
   @override
-  String get navLibrary => 'Kitaplık';
+  String get navLibrary => 'KitaplÄ±k';
 
   @override
   String get navSearch => 'Ara';
 
   @override
-  String get navLocal => 'Cihazdaki müzikler';
+  String get navLocal => 'Cihazdaki mÃ¼zikler';
 
   @override
-  String get navOffline => 'Çevrimdışı';
+  String get navOffline => 'Ã‡evrimdÄ±ÅŸÄ±';
 
   @override
-  String get playerEnjoyingFrom => 'Çalınan kaynak';
+  String get playerEnjoyingFrom => 'Ã‡alÄ±nan kaynak';
 
   @override
-  String get playerPlayWithMix => 'Otomatik karışımla çal';
+  String get playerPlayWithMix => 'Otomatik karÄ±ÅŸÄ±mla Ã§al';
 
   @override
-  String get playerPlayNext => 'Sıradaki olarak çal';
+  String get playerPlayNext => 'SÄ±radaki olarak Ã§al';
 
   @override
-  String get playerAddToQueue => 'Sıraya ekle';
+  String get playerAddToQueue => 'SÄ±raya ekle';
 
   @override
   String get playerAddToFavorites => 'Favorilere ekle';
 
   @override
-  String get playerNoLyricsFound => 'Şarkı sözü bulunamadı';
+  String get playerNoLyricsFound => 'ÅžarkÄ± sÃ¶zÃ¼ bulunamadÄ±';
 
   @override
   String get playerLyricsNoPlugin =>
-      'Şarkı sözü sağlayıcısı ayarlanmamış. Yüklemek için Ayarlar → Eklentiler bölümüne gidin.';
+      'ÅžarkÄ± sÃ¶zÃ¼ saÄŸlayÄ±cÄ±sÄ± ayarlanmamÄ±ÅŸ. YÃ¼klemek iÃ§in Ayarlar â†’ Eklentiler bÃ¶lÃ¼mÃ¼ne gidin.';
 
   @override
-  String get localMusicTitle => 'Cihazdaki müzikler';
+  String get localMusicTitle => 'Cihazdaki mÃ¼zikler';
 
   @override
-  String get localMusicGrantPermission => 'İzin ver';
+  String get localMusicGrantPermission => 'Ä°zin ver';
 
   @override
-  String get localMusicStorageAccessRequired => 'Depolama erişimi gerekli';
+  String get localMusicStorageAccessRequired => 'Depolama eriÅŸimi gerekli';
 
   @override
   String get localMusicStorageAccessDesc =>
-      'Cihazınızdaki ses dosyalarını taramak ve çalmak için erişim izni verin.';
+      'CihazÄ±nÄ±zdaki ses dosyalarÄ±nÄ± taramak ve Ã§almak iÃ§in eriÅŸim izni verin.';
 
   @override
-  String get localMusicAddFolder => 'Müzik klasörü ekle';
+  String get localMusicAddFolder => 'MÃ¼zik klasÃ¶rÃ¼ ekle';
 
   @override
-  String get localMusicScanNow => 'Şimdi tara';
+  String get localMusicScanNow => 'Åžimdi tara';
 
   @override
   String localMusicScanFailed(String message) {
-    return 'Tarama başarısız: $message';
+    return 'Tarama baÅŸarÄ±sÄ±z: $message';
   }
 
   @override
-  String get localMusicScanning => 'Cihazdaki ses dosyaları taranıyor…';
+  String get localMusicScanning => 'Cihazdaki ses dosyalarÄ± taranÄ±yorâ€¦';
 
   @override
-  String get localMusicShuffle => 'Karıştır';
+  String get localMusicShuffle => 'KarÄ±ÅŸtÄ±r';
 
   @override
-  String get localMusicPlayAll => 'Tümünü çal';
+  String get localMusicPlayAll => 'TÃ¼mÃ¼nÃ¼ Ã§al';
 
   @override
-  String get localMusicSearchHint => 'Cihazdaki müziklerde ara…';
+  String get localMusicSearchHint => 'Cihazdaki mÃ¼ziklerde araâ€¦';
 
   @override
-  String get localMusicRescanDevice => 'Cihazı yeniden tara';
+  String get localMusicRescanDevice => 'CihazÄ± yeniden tara';
 
   @override
-  String get buttonCancel => 'İptal';
+  String get buttonCancel => 'Ä°ptal';
 
   @override
   String get buttonDelete => 'Sil';
@@ -103,10 +103,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get buttonOk => 'Tamam';
 
   @override
-  String get buttonUpdate => 'Güncelle';
+  String get buttonUpdate => 'GÃ¼ncelle';
 
   @override
-  String get buttonDownload => 'İndir';
+  String get buttonDownload => 'Ä°ndir';
 
   @override
   String get buttonLater => 'Daha sonra';
@@ -115,105 +115,105 @@ class AppLocalizationsTr extends AppLocalizations {
   String get buttonInfo => 'Bilgi';
 
   @override
-  String get buttonMore => 'Diğer';
+  String get buttonMore => 'DiÄŸer';
 
   @override
-  String get dialogDeleteTrack => 'Parçayı sil';
+  String get dialogDeleteTrack => 'ParÃ§ayÄ± sil';
 
   @override
   String dialogDeleteTrackMessage(String title) {
-    return '“$title” cihazınızdan silinsin mi? Bu işlem geri alınamaz.';
+    return 'â€œ$titleâ€ cihazÄ±nÄ±zdan silinsin mi? Bu iÅŸlem geri alÄ±namaz.';
   }
 
   @override
   String get dialogDeleteTrackLinkedPlaylists =>
-      'Bu parça şuralardan da kaldırılacak:';
+      'Bu parÃ§a ÅŸuralardan da kaldÄ±rÄ±lacak:';
 
   @override
   String get dialogDontAskAgain => 'Bir daha sorma';
 
   @override
-  String get dialogUpdateAvailable => 'Güncelleme mevcut';
+  String get dialogUpdateAvailable => 'GÃ¼ncelleme mevcut';
 
   @override
-  String get dialogUpdateNow => 'Şimdi güncelle';
+  String get dialogUpdateNow => 'Åžimdi gÃ¼ncelle';
 
   @override
-  String get dialogDownloadPlaylist => 'Çalma listesini indir';
+  String get dialogDownloadPlaylist => 'Ã‡alma listesini indir';
 
   @override
   String dialogDownloadPlaylistMessage(int count, String title) {
-    return '“$title” listesindeki $count şarkı indirilsin mi? Şarkılar indirme sırasına eklenecek.';
+    return 'â€œ$titleâ€ listesindeki $count ÅŸarkÄ± indirilsin mi? ÅžarkÄ±lar indirme sÄ±rasÄ±na eklenecek.';
   }
 
   @override
-  String get dialogDownloadAll => 'Tümünü indir';
+  String get dialogDownloadAll => 'TÃ¼mÃ¼nÃ¼ indir';
 
   @override
-  String get playlistEdit => 'Çalma listesini düzenle';
+  String get playlistEdit => 'Ã‡alma listesini dÃ¼zenle';
 
   @override
-  String get playlistShareFile => 'Dosyayı paylaş';
+  String get playlistShareFile => 'DosyayÄ± paylaÅŸ';
 
   @override
-  String get playlistExportFile => 'Dosyayı dışa aktar';
+  String get playlistExportFile => 'DosyayÄ± dÄ±ÅŸa aktar';
 
   @override
-  String get playlistPlay => 'Çal';
+  String get playlistPlay => 'Ã‡al';
 
   @override
-  String get playlistAddToQueue => 'Çalma listesini sıraya ekle';
+  String get playlistAddToQueue => 'Ã‡alma listesini sÄ±raya ekle';
 
   @override
-  String get playlistShare => 'Çalma listesini paylaş';
+  String get playlistShare => 'Ã‡alma listesini paylaÅŸ';
 
   @override
-  String get playlistDelete => 'Çalma listesini sil';
+  String get playlistDelete => 'Ã‡alma listesini sil';
 
   @override
-  String get playlistEmptyState => 'Henüz şarkı yok';
+  String get playlistEmptyState => 'HenÃ¼z ÅŸarkÄ± yok';
 
   @override
-  String get playlistAvailableOffline => 'Çevrimdışı kullanılabilir';
+  String get playlistAvailableOffline => 'Ã‡evrimdÄ±ÅŸÄ± kullanÄ±labilir';
 
   @override
-  String get playlistShuffle => 'Karıştır';
+  String get playlistShuffle => 'KarÄ±ÅŸtÄ±r';
 
   @override
-  String get playlistNoMatchSearch => 'Aramanızla eşleşen çalma listesi yok';
+  String get playlistNoMatchSearch => 'AramanÄ±zla eÅŸleÅŸen Ã§alma listesi yok';
 
   @override
-  String get playlistCreateNew => 'Çalma listesi oluştur';
+  String get playlistCreateNew => 'Ã‡alma listesi oluÅŸtur';
 
   @override
   String get playlistCreateFirstOne =>
-      'Henüz çalma listesi yok. Başlamak için bir tane oluşturun.';
+      'HenÃ¼z Ã§alma listesi yok. BaÅŸlamak iÃ§in bir tane oluÅŸturun.';
 
   @override
-  String get addToPlaylistNoSongSelected => 'Şarkı seçilmedi';
+  String get addToPlaylistNoSongSelected => 'ÅžarkÄ± seÃ§ilmedi';
 
   @override
   String get createPlaylistDialogBarrierLabel =>
-      'Çalma listesi oluşturma penceresi';
+      'Ã‡alma listesi oluÅŸturma penceresi';
 
   @override
-  String get createPlaylistDialogNameHint => 'Yaz şarkıları';
+  String get createPlaylistDialogNameHint => 'Yaz ÅŸarkÄ±larÄ±';
 
   @override
-  String get createPlaylistDialogCreate => 'Oluştur';
+  String get createPlaylistDialogCreate => 'OluÅŸtur';
 
   @override
   String playlistSongCount(int count) {
-    return '$count şarkı';
+    return '$count ÅŸarkÄ±';
   }
 
   @override
   String playlistRemovedTrack(String title, String playlist) {
-    return '$title, $playlist listesinden kaldırıldı';
+    return '$title, $playlist listesinden kaldÄ±rÄ±ldÄ±';
   }
 
   @override
-  String get playlistFailedToLoad => 'Çalma listesi yüklenemedi';
+  String get playlistFailedToLoad => 'Ã‡alma listesi yÃ¼klenemedi';
 
   @override
   String get settingsTitle => 'Ayarlar';
@@ -223,138 +223,138 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get settingsPluginsSubtitle =>
-      'Eklentileri yükleyin, etkinleştirin ve yönetin.';
+      'Eklentileri yÃ¼kleyin, etkinleÅŸtirin ve yÃ¶netin.';
 
   @override
-  String get settingsDownloads => 'İndirilenler';
+  String get settingsDownloads => 'Ä°ndirilenler';
 
   @override
   String get settingsDownloadsSubtitle =>
-      'İndirme klasörü, ses kalitesi ve diğer seçenekler';
+      'Ä°ndirme klasÃ¶rÃ¼, ses kalitesi ve diÄŸer seÃ§enekler';
 
   @override
-  String get settingsLocalTracks => 'Cihazdaki parçalar';
+  String get settingsLocalTracks => 'Cihazdaki parÃ§alar';
 
   @override
   String get settingsLocalTracksSubtitle =>
-      'Müzik taraması, klasörler ve otomatik tarama ayarları';
+      'MÃ¼zik taramasÄ±, klasÃ¶rler ve otomatik tarama ayarlarÄ±';
 
   @override
-  String get settingsPlayer => 'Oynatıcı ayarları';
+  String get settingsPlayer => 'OynatÄ±cÄ± ayarlarÄ±';
 
   @override
   String get settingsPlayerSubtitle =>
-      'Ses kalitesi, otomatik oynatma ve diğer seçenekler';
+      'Ses kalitesi, otomatik oynatma ve diÄŸer seÃ§enekler';
 
   @override
-  String get settingsPluginDefaults => 'Varsayılan eklentiler';
+  String get settingsPluginDefaults => 'VarsayÄ±lan eklentiler';
 
   @override
   String get settingsPluginDefaultsSubtitle =>
-      'Keşfet kaynağı ve kaynak çözümleyici önceliği';
+      'KeÅŸfet kaynaÄŸÄ± ve kaynak Ã§Ã¶zÃ¼mleyici Ã¶nceliÄŸi';
 
   @override
-  String get settingsUIElements => 'Arayüz ve hizmetler';
+  String get settingsUIElements => 'ArayÃ¼z ve hizmetler';
 
   @override
   String get settingsUIElementsSubtitle =>
-      'Otomatik kaydırma ve arayüz ayarları';
+      'Otomatik kaydÄ±rma ve arayÃ¼z ayarlarÄ±';
 
   @override
-  String get settingsLastFM => 'Last.fm ayarları';
+  String get settingsLastFM => 'Last.fm ayarlarÄ±';
 
   @override
   String get settingsLastFMSubtitle =>
-      'API anahtarları ve dinleme geçmişi gönderimi';
+      'API anahtarlarÄ± ve dinleme geÃ§miÅŸi gÃ¶nderimi';
 
   @override
   String get settingsStorage => 'Depolama';
 
   @override
   String get settingsStorageSubtitle =>
-      'Yedekleme, önbellek, geçmiş ve geri yükleme';
+      'Yedekleme, Ã¶nbellek, geÃ§miÅŸ ve geri yÃ¼kleme';
 
   @override
-  String get settingsLanguageCountry => 'Dil ve ülke';
+  String get settingsLanguageCountry => 'Dil ve Ã¼lke';
 
   @override
-  String get settingsLanguageCountrySubtitle => 'Dilinizi ve ülkenizi seçin.';
+  String get settingsLanguageCountrySubtitle => 'Dilinizi ve Ã¼lkenizi seÃ§in.';
 
   @override
-  String get settingsAbout => 'Hakkında';
+  String get settingsAbout => 'HakkÄ±nda';
 
   @override
   String get settingsAboutSubtitle =>
-      'Uygulama, sürüm ve geliştirici bilgileri';
+      'Uygulama, sÃ¼rÃ¼m ve geliÅŸtirici bilgileri';
 
   @override
   String get settingsScanning => 'Tarama';
 
   @override
-  String get settingsMusicFolders => 'Müzik klasörleri';
+  String get settingsMusicFolders => 'MÃ¼zik klasÃ¶rleri';
 
   @override
   String get settingsQuality => 'Kalite';
 
   @override
-  String get settingsHistory => 'Geçmiş';
+  String get settingsHistory => 'GeÃ§miÅŸ';
 
   @override
-  String get settingsBackupRestore => 'Yedekleme ve geri yükleme';
+  String get settingsBackupRestore => 'Yedekleme ve geri yÃ¼kleme';
 
   @override
   String get settingsAutomatic => 'Otomatik';
 
   @override
-  String get settingsDangerZone => 'Sıfırlama işlemleri';
+  String get settingsDangerZone => 'SÄ±fÄ±rlama iÅŸlemleri';
 
   @override
-  String get settingsScrobbling => 'Dinleme geçmişi gönderimi';
+  String get settingsScrobbling => 'Dinleme geÃ§miÅŸi gÃ¶nderimi';
 
   @override
-  String get settingsAuthentication => 'Kimlik doğrulama';
+  String get settingsAuthentication => 'Kimlik doÄŸrulama';
 
   @override
   String get settingsHomeScreen => 'Ana ekran';
 
   @override
-  String get settingsChartVisibility => 'Liste görünürlüğü';
+  String get settingsChartVisibility => 'Liste gÃ¶rÃ¼nÃ¼rlÃ¼ÄŸÃ¼';
 
   @override
-  String get dialogAddingToDownloadQueue => 'İndirme sırasına ekleniyor';
+  String get dialogAddingToDownloadQueue => 'Ä°ndirme sÄ±rasÄ±na ekleniyor';
 
   @override
-  String get emptyNoInternet => 'İnternet bağlantısı yok';
+  String get emptyNoInternet => 'Ä°nternet baÄŸlantÄ±sÄ± yok';
 
   @override
   String get emptyNoContentPlugin =>
-      'Etkin içerik çözümleyici yok. Eklenti yöneticisinden birini etkinleştirin.';
+      'Etkin iÃ§erik Ã§Ã¶zÃ¼mleyici yok. Eklenti yÃ¶neticisinden birini etkinleÅŸtirin.';
 
   @override
   String get emptyRefreshingSource =>
-      'Keşfet kaynağı yenileniyor… Önceki kaynak artık kullanılamıyor.';
+      'KeÅŸfet kaynaÄŸÄ± yenileniyorâ€¦ Ã–nceki kaynak artÄ±k kullanÄ±lamÄ±yor.';
 
   @override
-  String get emptyNoTracks => 'Kullanılabilir parça yok';
+  String get emptyNoTracks => 'KullanÄ±labilir parÃ§a yok';
 
   @override
-  String get emptyNoResults => 'Eşleşme bulunamadı';
+  String get emptyNoResults => 'EÅŸleÅŸme bulunamadÄ±';
 
   @override
   String snackbarDeletedTrack(String title) {
-    return '“$title” silindi';
+    return 'â€œ$titleâ€ silindi';
   }
 
   @override
   String snackbarDeleteFailed(String title) {
-    return '“$title” silinemedi';
+    return 'â€œ$titleâ€ silinemedi';
   }
 
   @override
-  String get snackbarAddedToNextQueue => 'Sıradaki olarak eklendi';
+  String get snackbarAddedToNextQueue => 'SÄ±radaki olarak eklendi';
 
   @override
-  String get snackbarAddedToQueue => 'Sıraya eklendi';
+  String get snackbarAddedToQueue => 'SÄ±raya eklendi';
 
   @override
   String snackbarAddedToLiked(String title) {
@@ -363,89 +363,89 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String snackbarNowPlaying(String name) {
-    return 'Çalınıyor: $name';
+    return 'Ã‡alÄ±nÄ±yor: $name';
   }
 
   @override
   String snackbarPlaylistAddedToQueue(String name) {
-    return '$name sıraya eklendi';
+    return '$name sÄ±raya eklendi';
   }
 
   @override
-  String get snackbarPlaylistUpdated => 'Çalma listesi güncellendi';
+  String get snackbarPlaylistUpdated => 'Ã‡alma listesi gÃ¼ncellendi';
 
   @override
-  String get snackbarLinkCopied => 'Bağlantı kopyalandı';
+  String get snackbarLinkCopied => 'BaÄŸlantÄ± kopyalandÄ±';
 
   @override
-  String get snackbarCouldNotOpenLink => 'Bağlantı açılamadı';
+  String get snackbarCouldNotOpenLink => 'BaÄŸlantÄ± aÃ§Ä±lamadÄ±';
 
   @override
   String snackbarSongsAddedToQueue(int count) {
-    return 'İndirme sırasına $count şarkı eklendi';
+    return 'Ä°ndirme sÄ±rasÄ±na $count ÅŸarkÄ± eklendi';
   }
 
   @override
   String get searchHintExplore => 'Ne dinlemek istersiniz?';
 
   @override
-  String get searchHintLibrary => 'Kitaplıkta ara…';
+  String get searchHintLibrary => 'KitaplÄ±kta araâ€¦';
 
   @override
-  String get searchHintPlaylists => 'Çalma listelerinde ara…';
+  String get searchHintPlaylists => 'Ã‡alma listelerinde araâ€¦';
 
   @override
-  String get searchStartTyping => 'Aramak için yazmaya başlayın';
+  String get searchStartTyping => 'Aramak iÃ§in yazmaya baÅŸlayÄ±n';
 
   @override
-  String get searchNoSuggestions => 'Öneri bulunamadı';
+  String get searchNoSuggestions => 'Ã–neri bulunamadÄ±';
 
   @override
   String get searchNoResults =>
-      'Sonuç bulunamadı.\nBaşka bir sözcük veya kaynak deneyin.';
+      'SonuÃ§ bulunamadÄ±.\nBaÅŸka bir sÃ¶zcÃ¼k veya kaynak deneyin.';
 
   @override
-  String get searchFailed => 'Arama başarısız';
+  String get searchFailed => 'Arama baÅŸarÄ±sÄ±z';
 
   @override
-  String get searchDiscover => 'Yeni müzikler keşfedin';
+  String get searchDiscover => 'Yeni mÃ¼zikler keÅŸfedin';
 
   @override
   String get searchSources => 'Kaynaklar';
 
   @override
-  String get searchNoPlugins => 'Yüklü eklenti yok';
+  String get searchNoPlugins => 'YÃ¼klÃ¼ eklenti yok';
 
   @override
-  String get searchTracks => 'Parçalar';
+  String get searchTracks => 'ParÃ§alar';
 
   @override
-  String get searchAlbums => 'Albümler';
+  String get searchAlbums => 'AlbÃ¼mler';
 
   @override
-  String get searchArtists => 'Sanatçılar';
+  String get searchArtists => 'SanatÃ§Ä±lar';
 
   @override
-  String get searchPlaylists => 'Çalma listeleri';
+  String get searchPlaylists => 'Ã‡alma listeleri';
 
   @override
-  String get exploreDiscover => 'Keşfet';
+  String get exploreDiscover => 'KeÅŸfet';
 
   @override
   String get exploreRecently => 'Son dinlenenler';
 
   @override
-  String get exploreLastFmPicks => 'Last.fm önerileri';
+  String get exploreLastFmPicks => 'Last.fm Ã¶nerileri';
 
   @override
-  String get exploreFailedToLoad => 'Ana sayfa bölümleri yüklenemedi.';
+  String get exploreFailedToLoad => 'Ana sayfa bÃ¶lÃ¼mleri yÃ¼klenemedi.';
 
   @override
-  String get libraryTitle => 'Kitaplık';
+  String get libraryTitle => 'KitaplÄ±k';
 
   @override
   String get libraryEmptyState =>
-      'Kitaplığınız henüz boş. Buraya şarkı ve çalma listesi ekleyebilirsiniz.';
+      'KitaplÄ±ÄŸÄ±nÄ±z henÃ¼z boÅŸ. Buraya ÅŸarkÄ± ve Ã§alma listesi ekleyebilirsiniz.';
 
   @override
   String libraryIn(String playlistName) {
@@ -453,199 +453,199 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get menuAddToPlaylist => 'Çalma listesine ekle';
+  String get menuAddToPlaylist => 'Ã‡alma listesine ekle';
 
   @override
-  String get menuSmartReplace => 'Eşleşen parçayla değiştir';
+  String get menuSmartReplace => 'EÅŸleÅŸen parÃ§ayla deÄŸiÅŸtir';
 
   @override
-  String get menuShare => 'Paylaş';
+  String get menuShare => 'PaylaÅŸ';
 
   @override
-  String get menuAvailableOffline => 'Çevrimdışı kullanılabilir';
+  String get menuAvailableOffline => 'Ã‡evrimdÄ±ÅŸÄ± kullanÄ±labilir';
 
   @override
-  String get menuDownload => 'İndir';
+  String get menuDownload => 'Ä°ndir';
 
   @override
-  String get menuOpenOriginalLink => 'Orijinal bağlantıyı aç';
+  String get menuOpenOriginalLink => 'Orijinal baÄŸlantÄ±yÄ± aÃ§';
 
   @override
   String get menuDeleteTrack => 'Sil';
 
   @override
-  String get tooltipRemoveFromLibrary => 'Kitaplıktan kaldır';
+  String get tooltipRemoveFromLibrary => 'KitaplÄ±ktan kaldÄ±r';
 
   @override
-  String get tooltipSaveToLibrary => 'Kitaplığa kaydet';
+  String get tooltipSaveToLibrary => 'KitaplÄ±ÄŸa kaydet';
 
   @override
-  String get tooltipOpenOriginalLink => 'Orijinal bağlantıyı aç';
+  String get tooltipOpenOriginalLink => 'Orijinal baÄŸlantÄ±yÄ± aÃ§';
 
   @override
-  String get tooltipAvailableOffline => 'Çevrimdışı kullanılabilir';
+  String get tooltipAvailableOffline => 'Ã‡evrimdÄ±ÅŸÄ± kullanÄ±labilir';
 
   @override
-  String get tooltipMoreOptions => 'Diğer seçenekler';
+  String get tooltipMoreOptions => 'DiÄŸer seÃ§enekler';
 
   @override
-  String get appuiTitle => 'Arayüz ve hizmetler';
+  String get appuiTitle => 'ArayÃ¼z ve hizmetler';
 
   @override
-  String get appuiAutoSlideCharts => 'Listeleri otomatik kaydır';
+  String get appuiAutoSlideCharts => 'Listeleri otomatik kaydÄ±r';
 
   @override
   String get appuiAutoSlideChartsSubtitle =>
-      'Ana ekrandaki listeleri otomatik kaydır.';
+      'Ana ekrandaki listeleri otomatik kaydÄ±r.';
 
   @override
   String get appuiLastFmPicksSubtitle =>
-      'Last.fm önerilerini göster. Oturum açıp uygulamayı yeniden başlatmanız gerekir.';
+      'Last.fm Ã¶nerilerini gÃ¶ster. Oturum aÃ§Ä±p uygulamayÄ± yeniden baÅŸlatmanÄ±z gerekir.';
 
   @override
   String get appuiNoChartsAvailable =>
-      'Kullanılabilir liste yok. Bir liste sağlayıcısı eklentisini etkinleştirin.';
+      'KullanÄ±labilir liste yok. Bir liste saÄŸlayÄ±cÄ±sÄ± eklentisini etkinleÅŸtirin.';
 
   @override
-  String get appuiLoginToLastFm => 'Önce Last.fm hesabınıza giriş yapın.';
+  String get appuiLoginToLastFm => 'Ã–nce Last.fm hesabÄ±nÄ±za giriÅŸ yapÄ±n.';
 
   @override
-  String get appuiShowInCarousel => 'Ana ekrandaki dönen bölümde göster.';
+  String get appuiShowInCarousel => 'Ana ekrandaki dÃ¶nen bÃ¶lÃ¼mde gÃ¶ster.';
 
   @override
-  String get countrySettingTitle => 'Ülke ve dil';
+  String get countrySettingTitle => 'Ãœlke ve dil';
 
   @override
-  String get countrySettingAutoDetect => 'Ülkeyi otomatik algıla';
+  String get countrySettingAutoDetect => 'Ãœlkeyi otomatik algÄ±la';
 
   @override
   String get countrySettingAutoDetectSubtitle =>
-      'Uygulama açıldığında ülkenizi otomatik algıla.';
+      'Uygulama aÃ§Ä±ldÄ±ÄŸÄ±nda Ã¼lkenizi otomatik algÄ±la.';
 
   @override
-  String get countrySettingCountryLabel => 'Ülke';
+  String get countrySettingCountryLabel => 'Ãœlke';
 
   @override
   String get countrySettingLanguageLabel => 'Dil';
 
   @override
-  String get countrySettingSystemDefault => 'Sistem varsayılanı';
+  String get countrySettingSystemDefault => 'Sistem varsayÄ±lanÄ±';
 
   @override
-  String get downloadSettingTitle => 'İndirilenler';
+  String get downloadSettingTitle => 'Ä°ndirilenler';
 
   @override
-  String get downloadSettingQuality => 'İndirme kalitesi';
+  String get downloadSettingQuality => 'Ä°ndirme kalitesi';
 
   @override
   String get downloadSettingQualitySubtitle =>
-      'İndirilen tüm parçalar için tercih edilen ses kalitesi.';
+      'Ä°ndirilen tÃ¼m parÃ§alar iÃ§in tercih edilen ses kalitesi.';
 
   @override
-  String get downloadSettingFolder => 'İndirme klasörü';
+  String get downloadSettingFolder => 'Ä°ndirme klasÃ¶rÃ¼';
 
   @override
-  String get downloadSettingResetFolder => 'İndirme klasörünü sıfırla';
+  String get downloadSettingResetFolder => 'Ä°ndirme klasÃ¶rÃ¼nÃ¼ sÄ±fÄ±rla';
 
   @override
   String get downloadSettingResetFolderSubtitle =>
-      'Varsayılan indirme konumunu geri yükle.';
+      'VarsayÄ±lan indirme konumunu geri yÃ¼kle.';
 
   @override
   String get lastfmTitle => 'Last.fm';
 
   @override
-  String get lastfmScrobbleTracks => 'Dinleme geçmişini gönder';
+  String get lastfmScrobbleTracks => 'Dinleme geÃ§miÅŸini gÃ¶nder';
 
   @override
   String get lastfmScrobbleTracksSubtitle =>
-      'Dinlediğiniz parçaları Last.fm profilinize gönder.';
+      'DinlediÄŸiniz parÃ§alarÄ± Last.fm profilinize gÃ¶nder.';
 
   @override
-  String get lastfmAuthFirst => 'Önce Last.fm API erişimini doğrulayın.';
+  String get lastfmAuthFirst => 'Ã–nce Last.fm API eriÅŸimini doÄŸrulayÄ±n.';
 
   @override
-  String get lastfmAuthenticatedAs => 'Giriş yapılan hesap';
+  String get lastfmAuthenticatedAs => 'GiriÅŸ yapÄ±lan hesap';
 
   @override
-  String get lastfmAuthFailed => 'Kimlik doğrulama başarısız:';
+  String get lastfmAuthFailed => 'Kimlik doÄŸrulama baÅŸarÄ±sÄ±z:';
 
   @override
-  String get lastfmNotAuthenticated => 'Kimlik doğrulanmadı';
+  String get lastfmNotAuthenticated => 'Kimlik doÄŸrulanmadÄ±';
 
   @override
   String get lastfmSteps =>
-      'Kimlik doğrulama adımları:\n1. last.fm üzerinden hesap açın veya giriş yapın.\n2. last.fm/api/account/create adresinden bir API anahtarı oluşturun.\n3. API anahtarını ve gizli anahtarı aşağıya girin.\n4. “1. Yetkilendirmeyi başlat” düğmesine dokunup tarayıcıda onaylayın.\n5. “2. Oturum anahtarını al ve kaydet” düğmesine dokunun.';
+      'Kimlik doÄŸrulama adÄ±mlarÄ±:\n1. last.fm Ã¼zerinden hesap aÃ§Ä±n veya giriÅŸ yapÄ±n.\n2. last.fm/api/account/create adresinden bir API anahtarÄ± oluÅŸturun.\n3. API anahtarÄ±nÄ± ve gizli anahtarÄ± aÅŸaÄŸÄ±ya girin.\n4. â€œ1. Yetkilendirmeyi baÅŸlatâ€ dÃ¼ÄŸmesine dokunup tarayÄ±cÄ±da onaylayÄ±n.\n5. â€œ2. Oturum anahtarÄ±nÄ± al ve kaydetâ€ dÃ¼ÄŸmesine dokunun.';
 
   @override
-  String get lastfmApiKey => 'API anahtarı';
+  String get lastfmApiKey => 'API anahtarÄ±';
 
   @override
-  String get lastfmApiSecret => 'Gizli API anahtarı';
+  String get lastfmApiSecret => 'Gizli API anahtarÄ±';
 
   @override
-  String get lastfmStartAuth => '1. Yetkilendirmeyi başlat';
+  String get lastfmStartAuth => '1. Yetkilendirmeyi baÅŸlat';
 
   @override
-  String get lastfmGetSession => '2. Oturum anahtarını al ve kaydet';
+  String get lastfmGetSession => '2. Oturum anahtarÄ±nÄ± al ve kaydet';
 
   @override
-  String get lastfmRemoveKeys => 'Anahtarları kaldır';
+  String get lastfmRemoveKeys => 'AnahtarlarÄ± kaldÄ±r';
 
   @override
   String get lastfmStartAuthFirst =>
-      'Önce yetkilendirmeyi başlatın, ardından tarayıcıda onaylayın.';
+      'Ã–nce yetkilendirmeyi baÅŸlatÄ±n, ardÄ±ndan tarayÄ±cÄ±da onaylayÄ±n.';
 
   @override
-  String get localSettingTitle => 'Cihazdaki parçalar';
+  String get localSettingTitle => 'Cihazdaki parÃ§alar';
 
   @override
-  String get localSettingAutoScan => 'Başlangıçta otomatik tara';
+  String get localSettingAutoScan => 'BaÅŸlangÄ±Ã§ta otomatik tara';
 
   @override
   String get localSettingAutoScanSubtitle =>
-      'Uygulama başladığında cihazdaki yeni parçaları otomatik tara.';
+      'Uygulama baÅŸladÄ±ÄŸÄ±nda cihazdaki yeni parÃ§alarÄ± otomatik tara.';
 
   @override
   String get localSettingLastScan => 'Son tarama';
 
   @override
-  String get localSettingNeverScanned => 'Hiç taranmadı';
+  String get localSettingNeverScanned => 'HiÃ§ taranmadÄ±';
 
   @override
-  String get localSettingScanInProgress => 'Tarama sürüyor…';
+  String get localSettingScanInProgress => 'Tarama sÃ¼rÃ¼yorâ€¦';
 
   @override
-  String get localSettingScanNowSubtitle => 'Tüm kitaplığı şimdi tara.';
+  String get localSettingScanNowSubtitle => 'TÃ¼m kitaplÄ±ÄŸÄ± ÅŸimdi tara.';
 
   @override
   String get localSettingNoFolders =>
-      'Henüz klasör eklenmedi. Taramak için bir klasör ekleyin.';
+      'HenÃ¼z klasÃ¶r eklenmedi. Taramak iÃ§in bir klasÃ¶r ekleyin.';
 
   @override
-  String get localSettingAddFolder => 'Klasör ekle';
+  String get localSettingAddFolder => 'KlasÃ¶r ekle';
 
   @override
-  String get playerSettingTitle => 'Oynatıcı ayarları';
+  String get playerSettingTitle => 'OynatÄ±cÄ± ayarlarÄ±';
 
   @override
-  String get playerSettingStreamingHeader => 'Çevrimiçi ses';
+  String get playerSettingStreamingHeader => 'Ã‡evrimiÃ§i ses';
 
   @override
-  String get playerSettingStreamQuality => 'Çevrimiçi ses kalitesi';
+  String get playerSettingStreamQuality => 'Ã‡evrimiÃ§i ses kalitesi';
 
   @override
   String get playerSettingStreamQualitySubtitle =>
-      'Çevrimiçi oynatmada kullanılan ses bit hızı.';
+      'Ã‡evrimiÃ§i oynatmada kullanÄ±lan ses bit hÄ±zÄ±.';
 
   @override
-  String get playerSettingQualityLow => 'Düşük';
+  String get playerSettingQualityLow => 'DÃ¼ÅŸÃ¼k';
 
   @override
   String get playerSettingQualityMedium => 'Orta';
 
   @override
-  String get playerSettingQualityHigh => 'Yüksek';
+  String get playerSettingQualityHigh => 'YÃ¼ksek';
 
   @override
   String get playerSettingPlaybackHeader => 'Oynatma';
@@ -655,105 +655,105 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get playerSettingAutoPlaySubtitle =>
-      'Sıra bittiğinde benzer şarkılar ekle.';
+      'SÄ±ra bittiÄŸinde benzer ÅŸarkÄ±lar ekle.';
 
   @override
-  String get playerSettingAutoFallback => 'Alternatif kaynakla çal';
+  String get playerSettingAutoFallback => 'Alternatif kaynakla Ã§al';
 
   @override
   String get playerSettingAutoFallbackSubtitle =>
-      'Eklenti eksikse veya ses akışı sağlamazsa yalnızca oynatma için uyumlu bir çözümleyici dene.';
+      'Eklenti eksikse veya ses akÄ±ÅŸÄ± saÄŸlamazsa yalnÄ±zca oynatma iÃ§in uyumlu bir Ã§Ã¶zÃ¼mleyici dene.';
 
   @override
-  String get playerSettingCrossfade => 'Parçalar arası geçiş';
+  String get playerSettingCrossfade => 'ParÃ§alar arasÄ± geÃ§iÅŸ';
 
   @override
-  String get playerSettingCrossfadeOff => 'Kapalı';
+  String get playerSettingCrossfadeOff => 'KapalÄ±';
 
   @override
-  String get playerSettingCrossfadeInstant => 'Parçalar arası anında geçiş';
+  String get playerSettingCrossfadeInstant => 'ParÃ§alar arasÄ± anÄ±nda geÃ§iÅŸ';
 
   @override
   String playerSettingCrossfadeBlend(int seconds) {
-    return 'Parçalar arasında $seconds sn geçiş';
+    return 'ParÃ§alar arasÄ±nda $seconds sn geÃ§iÅŸ';
   }
 
   @override
-  String get playerSettingEqualizer => 'Ekolayzır';
+  String get playerSettingEqualizer => 'EkolayzÄ±r';
 
   @override
   String get playerSettingEqualizerActive => 'Etkin';
 
   @override
   String playerSettingEqualizerActivePreset(String preset) {
-    return 'Etkin — $preset';
+    return 'Etkin â€” $preset';
   }
 
   @override
   String get playerSettingEqualizerSubtitle =>
-      'FFmpeg ile 10 bantlı parametrik ekolayzır.';
+      'FFmpeg ile 10 bantlÄ± parametrik ekolayzÄ±r.';
 
   @override
-  String get pluginDefaultsTitle => 'Varsayılan eklentiler';
+  String get pluginDefaultsTitle => 'VarsayÄ±lan eklentiler';
 
   @override
-  String get pluginDefaultsDiscoverHeader => 'Keşfet kaynağı';
+  String get pluginDefaultsDiscoverHeader => 'KeÅŸfet kaynaÄŸÄ±';
 
   @override
   String get pluginDefaultsNoResolver =>
-      'Etkin içerik çözümleyici yok. Keşfet kaynağı seçmek için bir eklentiyi etkinleştirin.';
+      'Etkin iÃ§erik Ã§Ã¶zÃ¼mleyici yok. KeÅŸfet kaynaÄŸÄ± seÃ§mek iÃ§in bir eklentiyi etkinleÅŸtirin.';
 
   @override
   String get pluginDefaultsAutomaticSubtitle =>
-      'Kullanılabilir ilk içerik çözümleyiciyi kullan.';
+      'KullanÄ±labilir ilk iÃ§erik Ã§Ã¶zÃ¼mleyiciyi kullan.';
 
   @override
-  String get pluginDefaultsPriorityHeader => 'Çözümleyici önceliği';
+  String get pluginDefaultsPriorityHeader => 'Ã‡Ã¶zÃ¼mleyici Ã¶nceliÄŸi';
 
   @override
   String get pluginDefaultsNoPriority =>
-      'Etkin içerik çözümleyici yok. Eklentiler etkinleştirildiğinde burada sıralayabilirsiniz.';
+      'Etkin iÃ§erik Ã§Ã¶zÃ¼mleyici yok. Eklentiler etkinleÅŸtirildiÄŸinde burada sÄ±ralayabilirsiniz.';
 
   @override
   String get pluginDefaultsPriorityDesc =>
-      'Sıralamak için sürükleyin. Listelerdeki veya içe aktarılan parçalar için çalınabilir eşleşme aranırken önceliği yüksek çözümleyiciler önce denenir.';
+      'SÄ±ralamak iÃ§in sÃ¼rÃ¼kleyin. Listelerdeki veya iÃ§e aktarÄ±lan parÃ§alar iÃ§in Ã§alÄ±nabilir eÅŸleÅŸme aranÄ±rken Ã¶nceliÄŸi yÃ¼ksek Ã§Ã¶zÃ¼mleyiciler Ã¶nce denenir.';
 
   @override
-  String get pluginDefaultsLyricsHeader => 'Şarkı sözü önceliği';
+  String get pluginDefaultsLyricsHeader => 'ÅžarkÄ± sÃ¶zÃ¼ Ã¶nceliÄŸi';
 
   @override
-  String get pluginDefaultsLyricsNone => 'Etkin şarkı sözü sağlayıcısı yok.';
+  String get pluginDefaultsLyricsNone => 'Etkin ÅŸarkÄ± sÃ¶zÃ¼ saÄŸlayÄ±cÄ±sÄ± yok.';
 
   @override
   String get pluginDefaultsLyricsDesc =>
-      'Şarkı sözü sağlayıcılarını sürükleyerek sıralayın. İlk sağlayıcı önce denenir.';
+      'ÅžarkÄ± sÃ¶zÃ¼ saÄŸlayÄ±cÄ±larÄ±nÄ± sÃ¼rÃ¼kleyerek sÄ±ralayÄ±n. Ä°lk saÄŸlayÄ±cÄ± Ã¶nce denenir.';
 
   @override
-  String get pluginDefaultsSuggestionsHeader => 'Arama önerileri';
+  String get pluginDefaultsSuggestionsHeader => 'Arama Ã¶nerileri';
 
   @override
-  String get pluginDefaultsSuggestionsNone => 'Etkin öneri sağlayıcısı yok.';
+  String get pluginDefaultsSuggestionsNone => 'Etkin Ã¶neri saÄŸlayÄ±cÄ±sÄ± yok.';
 
   @override
   String get pluginDefaultsSuggestionsHistoryOnlyTitle => 'Yok';
 
   @override
   String get pluginDefaultsSuggestionsHistoryOnlySubtitle =>
-      'Yalnızca arama geçmişini kullan.';
+      'YalnÄ±zca arama geÃ§miÅŸini kullan.';
 
   @override
   String get storageSettingTitle => 'Depolama';
 
   @override
-  String get storageClearHistoryEvery => 'Geçmişi temizleme aralığı';
+  String get storageClearHistoryEvery => 'GeÃ§miÅŸi temizleme aralÄ±ÄŸÄ±';
 
   @override
   String get storageClearHistorySubtitle =>
-      'Seçilen süre sonunda dinleme geçmişini temizle.';
+      'SeÃ§ilen sÃ¼re sonunda dinleme geÃ§miÅŸini temizle.';
 
   @override
   String storageDays(int count) {
-    return '$count gün';
+    return '$count gÃ¼n';
   }
 
   @override
@@ -763,104 +763,104 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String storageBackupShareFailed(String error) {
-    return 'Yedek paylaşılamadı: $error';
+    return 'Yedek paylaÅŸÄ±lamadÄ±: $error';
   }
 
   @override
-  String get storageRestoreBackup => 'Yedeği geri yükle';
+  String get storageRestoreBackup => 'YedeÄŸi geri yÃ¼kle';
 
   @override
   String get storageRestoreBackupSubtitle =>
-      'Ayarlarınızı ve verilerinizi bir yedek dosyasından geri yükleyin.';
+      'AyarlarÄ±nÄ±zÄ± ve verilerinizi bir yedek dosyasÄ±ndan geri yÃ¼kleyin.';
 
   @override
   String get storageAutoBackup => 'Otomatik yedekleme';
 
   @override
-  String get storageAutoLyrics => 'Şarkı sözlerini otomatik kaydet';
+  String get storageAutoLyrics => 'ÅžarkÄ± sÃ¶zlerini otomatik kaydet';
 
   @override
   String get storageAutoLyricsSubtitle =>
-      'Şarkı çalarken sözlerini otomatik kaydet.';
+      'ÅžarkÄ± Ã§alarken sÃ¶zlerini otomatik kaydet.';
 
   @override
-  String get storageResetApp => 'Bloomee\'yi sıfırla';
+  String get storageResetApp => 'Viberrr\'yi sÄ±fÄ±rla';
 
   @override
-  String get storageResetConfirmTitle => 'Sıfırlamayı onayla';
+  String get storageResetConfirmTitle => 'SÄ±fÄ±rlamayÄ± onayla';
 
   @override
-  String get storageResetButton => 'Sıfırla';
+  String get storageResetButton => 'SÄ±fÄ±rla';
 
   @override
-  String get storageRestoreOptionsTitle => 'Geri yükleme seçenekleri';
+  String get storageRestoreOptionsTitle => 'Geri yÃ¼kleme seÃ§enekleri';
 
   @override
   String get storageRestoreContinue => 'Devam';
 
   @override
-  String get storageRestoreConfirmTitle => 'Geri yüklemeyi onayla';
+  String get storageRestoreConfirmTitle => 'Geri yÃ¼klemeyi onayla';
 
   @override
-  String get storageRestoreYes => 'Evet, geri yükle';
+  String get storageRestoreYes => 'Evet, geri yÃ¼kle';
 
   @override
   String get storageRestoring =>
-      'Seçilen veriler geri yükleniyor…\nİşlem tamamlanana kadar bekleyin.';
+      'SeÃ§ilen veriler geri yÃ¼kleniyorâ€¦\nÄ°ÅŸlem tamamlanana kadar bekleyin.';
 
   @override
-  String get storageRestoreFailedTitle => 'Geri yükleme başarısız';
+  String get storageRestoreFailedTitle => 'Geri yÃ¼kleme baÅŸarÄ±sÄ±z';
 
   @override
-  String get updateSettingTitle => 'Güncellemeler';
+  String get updateSettingTitle => 'GÃ¼ncellemeler';
 
   @override
-  String get updateCheckForUpdates => 'Güncellemeleri denetle';
+  String get updateCheckForUpdates => 'GÃ¼ncellemeleri denetle';
 
   @override
   String get updateCheckSubtitle =>
-      'Yeni bir Bloomee sürümü olup olmadığını denetleyin.';
+      'Yeni bir Viberrr sÃ¼rÃ¼mÃ¼ olup olmadÄ±ÄŸÄ±nÄ± denetleyin.';
 
   @override
-  String get updateAutoNotify => 'Güncellemeleri bildir';
+  String get updateAutoNotify => 'GÃ¼ncellemeleri bildir';
 
   @override
   String get updateAutoNotifySubtitle =>
-      'Uygulama açıldığında yeni güncellemelerden haberdar ol.';
+      'Uygulama aÃ§Ä±ldÄ±ÄŸÄ±nda yeni gÃ¼ncellemelerden haberdar ol.';
 
   @override
-  String get updateCheckTitle => 'Güncellemeleri denetle';
+  String get updateCheckTitle => 'GÃ¼ncellemeleri denetle';
 
   @override
-  String get updateUpToDate => 'Bloomee güncel';
+  String get updateUpToDate => 'Viberrr gÃ¼ncel';
 
   @override
-  String get updateViewPreRelease => 'En son ön sürümü görüntüle';
+  String get updateViewPreRelease => 'En son Ã¶n sÃ¼rÃ¼mÃ¼ gÃ¶rÃ¼ntÃ¼le';
 
   @override
   String updateCurrentVersion(String curr, String build) {
-    return 'Geçerli sürüm: $curr + $build';
+    return 'GeÃ§erli sÃ¼rÃ¼m: $curr + $build';
   }
 
   @override
-  String get updateNewVersionAvailable => 'Yeni bir Bloomee sürümü mevcut';
+  String get updateNewVersionAvailable => 'Yeni bir Viberrr sÃ¼rÃ¼mÃ¼ mevcut';
 
   @override
   String updateVersion(String ver, String build) {
-    return 'Sürüm: $ver+$build';
+    return 'SÃ¼rÃ¼m: $ver+$build';
   }
 
   @override
-  String get updateDownloadNow => 'Şimdi indir';
+  String get updateDownloadNow => 'Åžimdi indir';
 
   @override
-  String get updateChecking => 'Güncellemeler denetleniyor…';
+  String get updateChecking => 'GÃ¼ncellemeler denetleniyorâ€¦';
 
   @override
-  String get timerTitle => 'Uyku zamanlayıcısı';
+  String get timerTitle => 'Uyku zamanlayÄ±cÄ±sÄ±';
 
   @override
-  String get timerInterludeMessage => 'Oynatma şu süre sonra duracak:';
+  String get timerInterludeMessage => 'Oynatma ÅŸu sÃ¼re sonra duracak:';
 
   @override
   String get timerHours => 'Saat';
@@ -872,29 +872,29 @@ class AppLocalizationsTr extends AppLocalizations {
   String get timerSeconds => 'Saniye';
 
   @override
-  String get timerStop => 'Zamanlayıcıyı durdur';
+  String get timerStop => 'ZamanlayÄ±cÄ±yÄ± durdur';
 
   @override
-  String get timerFinishedMessage => 'Uyku zamanlayıcısı oynatmayı durdurdu.';
+  String get timerFinishedMessage => 'Uyku zamanlayÄ±cÄ±sÄ± oynatmayÄ± durdurdu.';
 
   @override
   String get timerGotIt => 'Tamam';
 
   @override
-  String get timerSetTimeError => 'Lütfen bir süre belirleyin';
+  String get timerSetTimeError => 'LÃ¼tfen bir sÃ¼re belirleyin';
 
   @override
-  String get timerStart => 'Zamanlayıcıyı başlat';
+  String get timerStart => 'ZamanlayÄ±cÄ±yÄ± baÅŸlat';
 
   @override
   String get notificationsTitle => 'Bildirimler';
 
   @override
-  String get recentsTitle => 'Geçmiş';
+  String get recentsTitle => 'GeÃ§miÅŸ';
 
   @override
   String playlistByCreator(String creator) {
-    return 'Hazırlayan: $creator';
+    return 'HazÄ±rlayan: $creator';
   }
 
   @override
@@ -905,104 +905,104 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get pluginManagerEmpty =>
-      'Yüklü eklenti yok.\n.bex dosyası eklemek için + düğmesine dokunun.';
+      'YÃ¼klÃ¼ eklenti yok.\n.bex dosyasÄ± eklemek iÃ§in + dÃ¼ÄŸmesine dokunun.';
 
   @override
-  String get pluginManagerFilterAll => 'Tümü';
+  String get pluginManagerFilterAll => 'TÃ¼mÃ¼';
 
   @override
-  String get pluginManagerFilterContent => 'İçerik çözümleyiciler';
+  String get pluginManagerFilterContent => 'Ä°Ã§erik Ã§Ã¶zÃ¼mleyiciler';
 
   @override
-  String get pluginManagerFilterCharts => 'Liste sağlayıcıları';
+  String get pluginManagerFilterCharts => 'Liste saÄŸlayÄ±cÄ±larÄ±';
 
   @override
-  String get pluginManagerFilterLyrics => 'Şarkı sözü sağlayıcıları';
+  String get pluginManagerFilterLyrics => 'ÅžarkÄ± sÃ¶zÃ¼ saÄŸlayÄ±cÄ±larÄ±';
 
   @override
-  String get pluginManagerFilterSuggestions => 'Öneri sağlayıcıları';
+  String get pluginManagerFilterSuggestions => 'Ã–neri saÄŸlayÄ±cÄ±larÄ±';
 
   @override
-  String get pluginManagerFilterImporters => 'İçerik içe aktarıcıları';
+  String get pluginManagerFilterImporters => 'Ä°Ã§erik iÃ§e aktarÄ±cÄ±larÄ±';
 
   @override
   String get pluginManagerTooltipRefresh => 'Yenile';
 
   @override
-  String get pluginManagerTooltipInstall => 'Eklenti yükle';
+  String get pluginManagerTooltipInstall => 'Eklenti yÃ¼kle';
 
   @override
-  String get pluginManagerNoMatch => 'Bu filtreyle eşleşen eklenti yok';
+  String get pluginManagerNoMatch => 'Bu filtreyle eÅŸleÅŸen eklenti yok';
 
   @override
   String pluginManagerPickFailed(String error) {
-    return 'Dosya seçilemedi: $error';
+    return 'Dosya seÃ§ilemedi: $error';
   }
 
   @override
-  String get pluginManagerInstalling => 'Eklenti yükleniyor…';
+  String get pluginManagerInstalling => 'Eklenti yÃ¼kleniyorâ€¦';
 
   @override
-  String get pluginManagerTypeContentResolver => 'İçerik çözümleyici';
+  String get pluginManagerTypeContentResolver => 'Ä°Ã§erik Ã§Ã¶zÃ¼mleyici';
 
   @override
-  String get pluginManagerTypeChartProvider => 'Liste sağlayıcısı';
+  String get pluginManagerTypeChartProvider => 'Liste saÄŸlayÄ±cÄ±sÄ±';
 
   @override
-  String get pluginManagerTypeLyricsProvider => 'Şarkı sözü sağlayıcısı';
+  String get pluginManagerTypeLyricsProvider => 'ÅžarkÄ± sÃ¶zÃ¼ saÄŸlayÄ±cÄ±sÄ±';
 
   @override
-  String get pluginManagerTypeSuggestionProvider => 'Arama önerileri';
+  String get pluginManagerTypeSuggestionProvider => 'Arama Ã¶nerileri';
 
   @override
-  String get pluginManagerTypeContentImporter => 'İçerik içe aktarıcısı';
+  String get pluginManagerTypeContentImporter => 'Ä°Ã§erik iÃ§e aktarÄ±cÄ±sÄ±';
 
   @override
   String get pluginManagerDeleteTitle => 'Eklenti silinsin mi?';
 
   @override
   String pluginManagerDeleteMessage(String name) {
-    return '“$name” silinsin mi? Eklenti dosyaları kalıcı olarak silinecek.';
+    return 'â€œ$nameâ€ silinsin mi? Eklenti dosyalarÄ± kalÄ±cÄ± olarak silinecek.';
   }
 
   @override
   String get pluginManagerDeleteAction => 'Sil';
 
   @override
-  String get pluginManagerCancel => 'İptal';
+  String get pluginManagerCancel => 'Ä°ptal';
 
   @override
-  String get pluginManagerEnablePlugin => 'Eklentiyi etkinleştir';
+  String get pluginManagerEnablePlugin => 'Eklentiyi etkinleÅŸtir';
 
   @override
-  String get pluginManagerUnloadPlugin => 'Eklentiyi devre dışı bırak';
+  String get pluginManagerUnloadPlugin => 'Eklentiyi devre dÄ±ÅŸÄ± bÄ±rak';
 
   @override
-  String get pluginManagerDeleting => 'Siliniyor…';
+  String get pluginManagerDeleting => 'Siliniyorâ€¦';
 
   @override
-  String get pluginManagerApiKeysTitle => 'API anahtarları';
+  String get pluginManagerApiKeysTitle => 'API anahtarlarÄ±';
 
   @override
-  String get pluginManagerApiKeysSaved => 'API anahtarları kaydedildi';
+  String get pluginManagerApiKeysSaved => 'API anahtarlarÄ± kaydedildi';
 
   @override
   String get pluginManagerSave => 'Kaydet';
 
   @override
-  String get pluginManagerDetailVersion => 'Sürüm';
+  String get pluginManagerDetailVersion => 'SÃ¼rÃ¼m';
 
   @override
-  String get pluginManagerDetailType => 'Tür';
+  String get pluginManagerDetailType => 'TÃ¼r';
 
   @override
-  String get pluginManagerDetailPublisher => 'Yayıncı';
+  String get pluginManagerDetailPublisher => 'YayÄ±ncÄ±';
 
   @override
-  String get pluginManagerDetailLastUpdated => 'Son güncelleme';
+  String get pluginManagerDetailLastUpdated => 'Son gÃ¼ncelleme';
 
   @override
-  String get pluginManagerDetailCreated => 'Oluşturulma';
+  String get pluginManagerDetailCreated => 'OluÅŸturulma';
 
   @override
   String get pluginManagerDetailHomepage => 'Web sitesi';
@@ -1012,7 +1012,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String pluginManagerDeleteStorageMessage(String name) {
-    return '“$name” için kaydedilen API anahtarları ve ayarlar da silinsin mi?';
+    return 'â€œ$nameâ€ iÃ§in kaydedilen API anahtarlarÄ± ve ayarlar da silinsin mi?';
   }
 
   @override
@@ -1022,50 +1022,50 @@ class AppLocalizationsTr extends AppLocalizations {
   String get pluginManagerDeleteStorageRemove => 'Verileri sil';
 
   @override
-  String get segmentsSheetTitle => 'Bölümler';
+  String get segmentsSheetTitle => 'BÃ¶lÃ¼mler';
 
   @override
-  String get segmentsSheetEmpty => 'Kullanılabilir bölüm yok';
+  String get segmentsSheetEmpty => 'KullanÄ±labilir bÃ¶lÃ¼m yok';
 
   @override
-  String get segmentsSheetUntitled => 'Adsız bölüm';
+  String get segmentsSheetUntitled => 'AdsÄ±z bÃ¶lÃ¼m';
 
   @override
-  String get smartReplaceTitle => 'Eşleşen parçayla değiştir';
+  String get smartReplaceTitle => 'EÅŸleÅŸen parÃ§ayla deÄŸiÅŸtir';
 
   @override
   String smartReplaceSubtitle(String title) {
-    return '“$title” için çalınabilir bir alternatif seçin ve kayıtlı çalma listelerindeki bağlantılarını güncelleyin.';
+    return 'â€œ$titleâ€ iÃ§in Ã§alÄ±nabilir bir alternatif seÃ§in ve kayÄ±tlÄ± Ã§alma listelerindeki baÄŸlantÄ±larÄ±nÄ± gÃ¼ncelleyin.';
   }
 
   @override
   String get smartReplaceClose => 'Kapat';
 
   @override
-  String get smartReplaceNoMatch => 'Alternatif bulunamadı';
+  String get smartReplaceNoMatch => 'Alternatif bulunamadÄ±';
 
   @override
   String get smartReplaceNoMatchSubtitle =>
-      'Etkin çözümleyici eklentileri yeterince yakın bir eşleşme bulamadı.';
+      'Etkin Ã§Ã¶zÃ¼mleyici eklentileri yeterince yakÄ±n bir eÅŸleÅŸme bulamadÄ±.';
 
   @override
-  String get smartReplaceBestMatch => 'En yakın eşleşme';
+  String get smartReplaceBestMatch => 'En yakÄ±n eÅŸleÅŸme';
 
   @override
-  String get smartReplaceSearchFailed => 'Arama başarısız';
+  String get smartReplaceSearchFailed => 'Arama baÅŸarÄ±sÄ±z';
 
   @override
   String smartReplaceApplyFailed(String error) {
-    return 'Parça değiştirilemedi: $error';
+    return 'ParÃ§a deÄŸiÅŸtirilemedi: $error';
   }
 
   @override
   String smartReplaceApplied(String queue) {
-    return 'Parça değiştirildi$queue.';
+    return 'ParÃ§a deÄŸiÅŸtirildi$queue.';
   }
 
   @override
-  String get smartReplaceQueueUpdated => ' ve sıra güncellendi';
+  String get smartReplaceQueueUpdated => ' ve sÄ±ra gÃ¼ncellendi';
 
   @override
   String get playerUnknownQueue => 'Bilinmiyor';
@@ -1077,290 +1077,290 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String playerUnliked(String title) {
-    return '$title favorilerden kaldırıldı';
+    return '$title favorilerden kaldÄ±rÄ±ldÄ±';
   }
 
   @override
-  String get offlineNoDownloads => 'İndirilen parça yok';
+  String get offlineNoDownloads => 'Ä°ndirilen parÃ§a yok';
 
   @override
-  String get offlineTitle => 'Çevrimdışı';
+  String get offlineTitle => 'Ã‡evrimdÄ±ÅŸÄ±';
 
   @override
-  String get offlineSearchHint => 'Şarkılarınızda ara…';
+  String get offlineSearchHint => 'ÅžarkÄ±larÄ±nÄ±zda araâ€¦';
 
   @override
-  String get offlineRefreshTooltip => 'İndirilenleri yenile';
+  String get offlineRefreshTooltip => 'Ä°ndirilenleri yenile';
 
   @override
-  String get offlineCloseSearch => 'Aramayı kapat';
+  String get offlineCloseSearch => 'AramayÄ± kapat';
 
   @override
   String get offlineSearchTooltip => 'Ara';
 
   @override
   String get offlineOpenFailed =>
-      'Bu çevrimdışı parça açılamadı. İndirilenleri yenilemeyi deneyin.';
+      'Bu Ã§evrimdÄ±ÅŸÄ± parÃ§a aÃ§Ä±lamadÄ±. Ä°ndirilenleri yenilemeyi deneyin.';
 
   @override
   String get offlinePlayFailed =>
-      'Bu çevrimdışı şarkı çalınamadı. Lütfen yeniden deneyin.';
+      'Bu Ã§evrimdÄ±ÅŸÄ± ÅŸarkÄ± Ã§alÄ±namadÄ±. LÃ¼tfen yeniden deneyin.';
 
   @override
   String albumViewTrackCount(int count) {
-    return '$count parça';
+    return '$count parÃ§a';
   }
 
   @override
-  String get albumViewLoadFailed => 'Albüm yüklenemedi';
+  String get albumViewLoadFailed => 'AlbÃ¼m yÃ¼klenemedi';
 
   @override
-  String get aboutCraftingSubtitle => 'Müzik için geliştirildi.';
+  String get aboutCraftingSubtitle => 'MÃ¼zik iÃ§in geliÅŸtirildi.';
 
   @override
   String get aboutFollowGitHub => 'GitHub\'da takip et';
 
   @override
-  String get aboutSendInquiry => 'İş için iletişime geç';
+  String get aboutSendInquiry => 'Ä°ÅŸ iÃ§in iletiÅŸime geÃ§';
 
   @override
-  String get aboutCreativeHighlights => 'Güncellemeler ve projeler';
+  String get aboutCreativeHighlights => 'GÃ¼ncellemeler ve projeler';
 
   @override
   String get aboutTipQuote =>
-      'Bloomee\'yi beğeniyor musunuz? Geliştirmeye destek olabilirsiniz.';
+      'Viberrr\'yi beÄŸeniyor musunuz? GeliÅŸtirmeye destek olabilirsiniz.';
 
   @override
   String get aboutTipButton => 'Destek ol';
 
   @override
   String get aboutTipDesc =>
-      'Katkınız Bloomee\'nin geliştirilmesine yardımcı olur.';
+      'KatkÄ±nÄ±z Viberrr\'nin geliÅŸtirilmesine yardÄ±mcÄ± olur.';
 
   @override
   String get aboutGitHub => 'GitHub';
 
   @override
-  String get songInfoSectionDetails => 'Şarkı bilgileri';
+  String get songInfoSectionDetails => 'ÅžarkÄ± bilgileri';
 
   @override
   String get songInfoSectionTechnical => 'Teknik bilgiler';
 
   @override
-  String get songInfoSectionActions => 'İşlemler';
+  String get songInfoSectionActions => 'Ä°ÅŸlemler';
 
   @override
-  String get songInfoLabelTitle => 'Başlık';
+  String get songInfoLabelTitle => 'BaÅŸlÄ±k';
 
   @override
-  String get songInfoLabelArtist => 'Sanatçı';
+  String get songInfoLabelArtist => 'SanatÃ§Ä±';
 
   @override
-  String get songInfoLabelAlbum => 'Albüm';
+  String get songInfoLabelAlbum => 'AlbÃ¼m';
 
   @override
-  String get songInfoLabelDuration => 'Süre';
+  String get songInfoLabelDuration => 'SÃ¼re';
 
   @override
   String get songInfoLabelSource => 'Kaynak';
 
   @override
-  String get songInfoLabelMediaId => 'Medya kimliği';
+  String get songInfoLabelMediaId => 'Medya kimliÄŸi';
 
   @override
-  String get songInfoLabelPluginId => 'Eklenti kimliği';
+  String get songInfoLabelPluginId => 'Eklenti kimliÄŸi';
 
   @override
-  String get songInfoCopyId => 'Kimliği kopyala';
+  String get songInfoCopyId => 'KimliÄŸi kopyala';
 
   @override
-  String get songInfoCopyLink => 'Bağlantıyı kopyala';
+  String get songInfoCopyLink => 'BaÄŸlantÄ±yÄ± kopyala';
 
   @override
-  String get songInfoOpenBrowser => 'Tarayıcıda aç';
+  String get songInfoOpenBrowser => 'TarayÄ±cÄ±da aÃ§';
 
   @override
-  String get songInfoIdCopied => 'Medya kimliği kopyalandı';
+  String get songInfoIdCopied => 'Medya kimliÄŸi kopyalandÄ±';
 
   @override
-  String get songInfoLinkCopied => 'Bağlantı kopyalandı';
+  String get songInfoLinkCopied => 'BaÄŸlantÄ± kopyalandÄ±';
 
   @override
-  String get songInfoNoLink => 'Kullanılabilir bağlantı yok';
+  String get songInfoNoLink => 'KullanÄ±labilir baÄŸlantÄ± yok';
 
   @override
-  String get songInfoOpenFailed => 'Bağlantı açılamadı';
+  String get songInfoOpenFailed => 'BaÄŸlantÄ± aÃ§Ä±lamadÄ±';
 
   @override
-  String get songInfoUpdateMetadata => 'Parça bilgilerini güncelle';
+  String get songInfoUpdateMetadata => 'ParÃ§a bilgilerini gÃ¼ncelle';
 
   @override
-  String get songInfoMetadataUpdated => 'Parça bilgileri güncellendi';
+  String get songInfoMetadataUpdated => 'ParÃ§a bilgileri gÃ¼ncellendi';
 
   @override
-  String get songInfoMetadataUpdateFailed => 'Parça bilgileri güncellenemedi';
+  String get songInfoMetadataUpdateFailed => 'ParÃ§a bilgileri gÃ¼ncellenemedi';
 
   @override
   String get songInfoMetadataUnavailable =>
-      'Bu kaynak için parça bilgileri güncellenemiyor';
+      'Bu kaynak iÃ§in parÃ§a bilgileri gÃ¼ncellenemiyor';
 
   @override
-  String get songInfoSearchTitle => 'Bu şarkıyı Bloomee\'de ara';
+  String get songInfoSearchTitle => 'Bu ÅŸarkÄ±yÄ± Viberrr\'de ara';
 
   @override
-  String get songInfoSearchArtist => 'Bu sanatçıyı Bloomee\'de ara';
+  String get songInfoSearchArtist => 'Bu sanatÃ§Ä±yÄ± Viberrr\'de ara';
 
   @override
-  String get songInfoSearchAlbum => 'Bu albümü Bloomee\'de ara';
+  String get songInfoSearchAlbum => 'Bu albÃ¼mÃ¼ Viberrr\'de ara';
 
   @override
-  String get eqTitle => 'Ekolayzır';
+  String get eqTitle => 'EkolayzÄ±r';
 
   @override
-  String get chartNoItems => 'Bu listede öğe yok';
+  String get chartNoItems => 'Bu listede Ã¶ÄŸe yok';
 
   @override
-  String get chartLoadFailed => 'Liste yüklenemedi';
+  String get chartLoadFailed => 'Liste yÃ¼klenemedi';
 
   @override
-  String get chartPlay => 'Çal';
+  String get chartPlay => 'Ã‡al';
 
   @override
-  String get chartResolving => 'Eşleşme aranıyor';
+  String get chartResolving => 'EÅŸleÅŸme aranÄ±yor';
 
   @override
-  String get chartReady => 'Hazır';
+  String get chartReady => 'HazÄ±r';
 
   @override
-  String get chartAddToPlaylist => 'Çalma listesine ekle';
+  String get chartAddToPlaylist => 'Ã‡alma listesine ekle';
 
   @override
   String get chartNoResolver =>
-      'Etkin içerik çözümleyici yok. Çalmak için bir eklenti yükleyin.';
+      'Etkin iÃ§erik Ã§Ã¶zÃ¼mleyici yok. Ã‡almak iÃ§in bir eklenti yÃ¼kleyin.';
 
   @override
-  String get chartResolveFailed => 'Eşleşme bulunamadı. Aramaya geçiliyor…';
+  String get chartResolveFailed => 'EÅŸleÅŸme bulunamadÄ±. Aramaya geÃ§iliyorâ€¦';
 
   @override
-  String get chartNoResolverAdd => 'Etkin içerik çözümleyici yok.';
+  String get chartNoResolverAdd => 'Etkin iÃ§erik Ã§Ã¶zÃ¼mleyici yok.';
 
   @override
-  String get chartNoMatch => 'Eşleşme bulunamadı. Elle aramayı deneyin.';
+  String get chartNoMatch => 'EÅŸleÅŸme bulunamadÄ±. Elle aramayÄ± deneyin.';
 
   @override
-  String get chartStatPeak => 'En yüksek sıra';
+  String get chartStatPeak => 'En yÃ¼ksek sÄ±ra';
 
   @override
   String get chartStatWeeks => 'Hafta';
 
   @override
-  String get chartStatChange => 'Değişim';
+  String get chartStatChange => 'DeÄŸiÅŸim';
 
   @override
   String menuSharePreparing(String title) {
-    return '$title paylaşım için hazırlanıyor.';
+    return '$title paylaÅŸÄ±m iÃ§in hazÄ±rlanÄ±yor.';
   }
 
   @override
-  String get menuOpenLinkFailed => 'Bağlantı açılamadı';
+  String get menuOpenLinkFailed => 'BaÄŸlantÄ± aÃ§Ä±lamadÄ±';
 
   @override
-  String get localMusicFolders => 'Müzik klasörleri';
+  String get localMusicFolders => 'MÃ¼zik klasÃ¶rleri';
 
   @override
-  String get localMusicRemoveFolder => 'Klasörü kaldır';
+  String get localMusicRemoveFolder => 'KlasÃ¶rÃ¼ kaldÄ±r';
 
   @override
-  String get localMusicCloseSearch => 'Aramayı kapat';
+  String get localMusicCloseSearch => 'AramayÄ± kapat';
 
   @override
   String get localMusicOpenSearch => 'Ara';
 
   @override
-  String get localMusicNoMusicFound => 'Cihazda müzik bulunamadı';
+  String get localMusicNoMusicFound => 'Cihazda mÃ¼zik bulunamadÄ±';
 
   @override
   String get localMusicNoSearchResults =>
-      'Aramanızla eşleşen parça bulunamadı.';
+      'AramanÄ±zla eÅŸleÅŸen parÃ§a bulunamadÄ±.';
 
   @override
   String localMusicTrackCount(int count) {
-    return '$count parça';
+    return '$count parÃ§a';
   }
 
   @override
-  String get importSongsTitle => 'Şarkı içe aktar';
+  String get importSongsTitle => 'ÅžarkÄ± iÃ§e aktar';
 
   @override
   String get importNoPluginsLoaded =>
-      'Etkin içerik içe aktarıcısı yok.\nDiğer hizmetlerden çalma listesi almak için bir içe aktarma eklentisi yükleyin.';
+      'Etkin iÃ§erik iÃ§e aktarÄ±cÄ±sÄ± yok.\nDiÄŸer hizmetlerden Ã§alma listesi almak iÃ§in bir iÃ§e aktarma eklentisi yÃ¼kleyin.';
 
   @override
-  String get importBloomeeFiles => 'Bloomee dosyalarını içe aktar';
+  String get importViberrrFiles => 'Viberrr dosyalarÄ±nÄ± iÃ§e aktar';
 
   @override
-  String get importM3UFiles => 'M3U çalma listesini içe aktar';
+  String get importM3UFiles => 'M3U Ã§alma listesini iÃ§e aktar';
 
   @override
-  String get importM3UNameDialogTitle => 'Çalma listesi adı';
+  String get importM3UNameDialogTitle => 'Ã‡alma listesi adÄ±';
 
   @override
-  String get importM3UNameHint => 'Bu çalma listesi için bir ad girin';
+  String get importM3UNameHint => 'Bu Ã§alma listesi iÃ§in bir ad girin';
 
   @override
-  String get importM3UNoTracks => 'M3U dosyasında geçerli parça bulunamadı.';
+  String get importM3UNoTracks => 'M3U dosyasÄ±nda geÃ§erli parÃ§a bulunamadÄ±.';
 
   @override
   String get importNoteTitle => 'Bilgi';
 
   @override
   String get importNoteMessage =>
-      'Yalnızca Bloomee\'nin oluşturduğu dosyalar içe aktarılabilir.\nBaşka bir kaynaktan alınan dosyalar çalışmaz. Yine de devam edilsin mi?';
+      'YalnÄ±zca Viberrr\'nin oluÅŸturduÄŸu dosyalar iÃ§e aktarÄ±labilir.\nBaÅŸka bir kaynaktan alÄ±nan dosyalar Ã§alÄ±ÅŸmaz. Yine de devam edilsin mi?';
 
   @override
-  String get importTitle => 'İçe aktar';
+  String get importTitle => 'Ä°Ã§e aktar';
 
   @override
-  String get importCheckingUrl => 'Bağlantı denetleniyor…';
+  String get importCheckingUrl => 'BaÄŸlantÄ± denetleniyorâ€¦';
 
   @override
-  String get importFetchingTracks => 'Parçalar alınıyor…';
+  String get importFetchingTracks => 'ParÃ§alar alÄ±nÄ±yorâ€¦';
 
   @override
-  String get importSavingToLibrary => 'Kitaplığa kaydediliyor…';
+  String get importSavingToLibrary => 'KitaplÄ±ÄŸa kaydediliyorâ€¦';
 
   @override
   String get importPasteUrlHint =>
-      'İçe aktarmak için çalma listesi veya albüm bağlantısı yapıştırın';
+      'Ä°Ã§e aktarmak iÃ§in Ã§alma listesi veya albÃ¼m baÄŸlantÄ±sÄ± yapÄ±ÅŸtÄ±rÄ±n';
 
   @override
-  String get importAction => 'İçe aktar';
+  String get importAction => 'Ä°Ã§e aktar';
 
   @override
   String importTrackCount(int count) {
-    return '$count parça';
+    return '$count parÃ§a';
   }
 
   @override
   String importResolvingProgress(int done, int total) {
-    return 'Parçalar eşleştiriliyor: $done / $total';
+    return 'ParÃ§alar eÅŸleÅŸtiriliyor: $done / $total';
   }
 
   @override
   String importSaveTracks(int count) {
-    return '$count parçayı kaydet';
+    return '$count parÃ§ayÄ± kaydet';
   }
 
   @override
   String importTracksSaved(int count) {
-    return '$count parça kaydedildi';
+    return '$count parÃ§a kaydedildi';
   }
 
   @override
-  String get importDone => 'Tamamlandı';
+  String get importDone => 'TamamlandÄ±';
 
   @override
-  String get importMore => 'Başka içerik aktar';
+  String get importMore => 'BaÅŸka iÃ§erik aktar';
 
   @override
   String get importUnknownError => 'Bilinmeyen hata';
@@ -1369,105 +1369,105 @@ class AppLocalizationsTr extends AppLocalizations {
   String get importTryAgain => 'Yeniden dene';
 
   @override
-  String get importSkipTrack => 'Bu parçayı atla';
+  String get importSkipTrack => 'Bu parÃ§ayÄ± atla';
 
   @override
-  String get importMatchOptions => 'Eşleşme seçenekleri';
+  String get importMatchOptions => 'EÅŸleÅŸme seÃ§enekleri';
 
   @override
-  String get importSkipped => 'Atlandı';
+  String get importSkipped => 'AtlandÄ±';
 
   @override
   String get importReorderTip =>
-      'Sıralamayı değiştirmek için bir çalma listesine basılı tutun';
+      'SÄ±ralamayÄ± deÄŸiÅŸtirmek iÃ§in bir Ã§alma listesine basÄ±lÄ± tutun';
 
   @override
   String get importErrorCannotHandleUrl =>
-      'Bu eklenti verilen bağlantıyı desteklemiyor.';
+      'Bu eklenti verilen baÄŸlantÄ±yÄ± desteklemiyor.';
 
   @override
   String get importErrorUnexpectedResponse =>
-      'Eklentiden beklenmeyen yanıt alındı.';
+      'Eklentiden beklenmeyen yanÄ±t alÄ±ndÄ±.';
 
   @override
   String importErrorFailedToCheck(String error) {
-    return 'Bağlantı denetlenemedi: $error';
+    return 'BaÄŸlantÄ± denetlenemedi: $error';
   }
 
   @override
   String importErrorFailedToFetchInfo(String error) {
-    return 'Koleksiyon bilgileri alınamadı: $error';
+    return 'Koleksiyon bilgileri alÄ±namadÄ±: $error';
   }
 
   @override
   String importErrorFailedToFetchTracks(String error) {
-    return 'Parçalar alınamadı: $error';
+    return 'ParÃ§alar alÄ±namadÄ±: $error';
   }
 
   @override
   String importErrorFailedToSave(String error) {
-    return 'Çalma listesi kaydedilemedi: $error';
+    return 'Ã‡alma listesi kaydedilemedi: $error';
   }
 
   @override
-  String get playlistPinToTop => 'En üste sabitle';
+  String get playlistPinToTop => 'En Ã¼ste sabitle';
 
   @override
-  String get playlistUnpin => 'Sabitlemeyi kaldır';
+  String get playlistUnpin => 'Sabitlemeyi kaldÄ±r';
 
   @override
-  String get snackbarInvalidFileFormat => 'Geçersiz dosya biçimi';
+  String get snackbarInvalidFileFormat => 'GeÃ§ersiz dosya biÃ§imi';
 
   @override
-  String get snackbarProcessingFile => 'Dosya işleniyor…';
+  String get snackbarProcessingFile => 'Dosya iÅŸleniyorâ€¦';
 
   @override
-  String get pluginManagerTabInstalled => 'Yüklü';
+  String get pluginManagerTabInstalled => 'YÃ¼klÃ¼';
 
   @override
-  String get pluginManagerTabStore => 'Eklenti mağazası';
+  String get pluginManagerTabStore => 'Eklenti maÄŸazasÄ±';
 
   @override
-  String get pluginManagerSelectPackage => 'Eklenti paketi seçin (.bex)';
+  String get pluginManagerSelectPackage => 'Eklenti paketi seÃ§in (.bex)';
 
   @override
   String get pluginManagerOutdatedManifest =>
-      'Eklenti eski bir bildirim biçimi kullanıyor. Bazı özellikler çalışmayabilir. Güncellemeyi deneyin.';
+      'Eklenti eski bir bildirim biÃ§imi kullanÄ±yor. BazÄ± Ã¶zellikler Ã§alÄ±ÅŸmayabilir. GÃ¼ncellemeyi deneyin.';
 
   @override
   String get pluginManagerStatusActive => 'Etkin';
 
   @override
-  String get pluginManagerStatusInactive => 'Devre dışı';
+  String get pluginManagerStatusInactive => 'Devre dÄ±ÅŸÄ±';
 
   @override
   String get pluginRepositoryAddTitle => 'Depo ekle';
 
   @override
   String get pluginRepositoryAddSubtitle =>
-      'Geçerli bir eklenti deposunun JSON dosyası bağlantısını girin.';
+      'GeÃ§erli bir eklenti deposunun JSON dosyasÄ± baÄŸlantÄ±sÄ±nÄ± girin.';
 
   @override
   String get pluginRepositoryAddAction => 'Depo ekle';
 
   @override
-  String get pluginRepositoryTitle => 'Eklenti depoları';
+  String get pluginRepositoryTitle => 'Eklenti depolarÄ±';
 
   @override
   String get pluginRepositorySubtitle =>
-      'Eklentilere göz atmak için bir JSON kaynağı ekleyin.';
+      'Eklentilere gÃ¶z atmak iÃ§in bir JSON kaynaÄŸÄ± ekleyin.';
 
   @override
-  String get pluginRepositoryEmpty => 'Henüz depo eklenmedi.';
+  String get pluginRepositoryEmpty => 'HenÃ¼z depo eklenmedi.';
 
   @override
-  String get pluginRepositoryUnknownUpdate => 'Güncelleme bilgisi yok';
+  String get pluginRepositoryUnknownUpdate => 'GÃ¼ncelleme bilgisi yok';
 
   @override
-  String get pluginRepositoryNoDescription => 'Açıklama belirtilmemiş.';
+  String get pluginRepositoryNoDescription => 'AÃ§Ä±klama belirtilmemiÅŸ.';
 
   @override
-  String get pluginRepositoryUrlCopied => 'Depo bağlantısı panoya kopyalandı';
+  String get pluginRepositoryUrlCopied => 'Depo baÄŸlantÄ±sÄ± panoya kopyalandÄ±';
 
   @override
   String pluginRepositoryPluginsCount(int count) {
@@ -1476,38 +1476,38 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String pluginRepositoryUpdatedOn(String date) {
-    return 'Güncelleme: $date';
+    return 'GÃ¼ncelleme: $date';
   }
 
   @override
   String pluginRepositoryAvailableCount(int count) {
-    return '$count eklenti kullanılabilir';
+    return '$count eklenti kullanÄ±labilir';
   }
 
   @override
   String get pluginRepositoryOutdatedManifest =>
-      'Eski bildirim biçimi. Bazı özellikler çalışmayabilir.';
+      'Eski bildirim biÃ§imi. BazÄ± Ã¶zellikler Ã§alÄ±ÅŸmayabilir.';
 
   @override
-  String get pluginRepositoryUnknownPublisher => 'Bilinmeyen yayıncı';
+  String get pluginRepositoryUnknownPublisher => 'Bilinmeyen yayÄ±ncÄ±';
 
   @override
   String get pluginRepositoryActionRetry => 'Yeniden dene';
 
   @override
-  String get pluginRepositoryActionOutdated => 'Eski sürüm';
+  String get pluginRepositoryActionOutdated => 'Eski sÃ¼rÃ¼m';
 
   @override
-  String get pluginRepositoryActionInstalled => 'Yüklü';
+  String get pluginRepositoryActionInstalled => 'YÃ¼klÃ¼';
 
   @override
-  String get pluginRepositoryActionInstall => 'Yükle';
+  String get pluginRepositoryActionInstall => 'YÃ¼kle';
 
   @override
-  String get pluginRepositoryActionUnavailable => 'Kullanılamıyor';
+  String get pluginRepositoryActionUnavailable => 'KullanÄ±lamÄ±yor';
 
   @override
-  String get pluginRepositoryInstallFailed => 'Yükleme başarısız.';
+  String get pluginRepositoryInstallFailed => 'YÃ¼kleme baÅŸarÄ±sÄ±z.';
 
   @override
   String pluginRepositoryDownloadFailed(String name) {
@@ -1515,347 +1515,347 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get pluginRepositoryErrorLoad => 'Depolar yüklenemedi.';
+  String get pluginRepositoryErrorLoad => 'Depolar yÃ¼klenemedi.';
 
   @override
   String get pluginRepositoryErrorInvalid =>
-      'Depo bağlantısı veya dosyası geçersiz.';
+      'Depo baÄŸlantÄ±sÄ± veya dosyasÄ± geÃ§ersiz.';
 
   @override
-  String get pluginRepositoryErrorRemove => 'Depo kaldırılamadı.';
+  String get pluginRepositoryErrorRemove => 'Depo kaldÄ±rÄ±lamadÄ±.';
 
   @override
   String smartReplaceAppliedPlaylistsSummary(int count, String queue) {
-    return '$count çalma listesinde değiştirildi$queue.';
+    return '$count Ã§alma listesinde deÄŸiÅŸtirildi$queue.';
   }
 
   @override
-  String get lyricsSearchFieldLabel => 'Şarkı sözü ara…';
+  String get lyricsSearchFieldLabel => 'ÅžarkÄ± sÃ¶zÃ¼ araâ€¦';
 
   @override
   String get lyricsSearchEmptyPrompt =>
-      'Şarkı sözü bulmak için şarkı veya sanatçı adı yazın.';
+      'ÅžarkÄ± sÃ¶zÃ¼ bulmak iÃ§in ÅŸarkÄ± veya sanatÃ§Ä± adÄ± yazÄ±n.';
 
   @override
   String lyricsSearchNoResults(String query) {
-    return '“$query” için şarkı sözü bulunamadı';
+    return 'â€œ$queryâ€ iÃ§in ÅŸarkÄ± sÃ¶zÃ¼ bulunamadÄ±';
   }
 
   @override
-  String get lyricsSearchApplied => 'Şarkı sözleri uygulandı';
+  String get lyricsSearchApplied => 'ÅžarkÄ± sÃ¶zleri uygulandÄ±';
 
   @override
-  String get lyricsSearchFetchFailed => 'Şarkı sözleri alınamadı';
+  String get lyricsSearchFetchFailed => 'ÅžarkÄ± sÃ¶zleri alÄ±namadÄ±';
 
   @override
-  String get lyricsSearchPreview => 'Önizleme';
+  String get lyricsSearchPreview => 'Ã–nizleme';
 
   @override
-  String get lyricsSearchPreviewTooltip => 'Şarkı sözlerini önizle';
+  String get lyricsSearchPreviewTooltip => 'ÅžarkÄ± sÃ¶zlerini Ã¶nizle';
 
   @override
-  String get lyricsSearchSynced => 'Eşzamanlı';
+  String get lyricsSearchSynced => 'EÅŸzamanlÄ±';
 
   @override
-  String get lyricsSearchPreviewLoadFailed => 'Şarkı sözleri yüklenemedi.';
+  String get lyricsSearchPreviewLoadFailed => 'ÅžarkÄ± sÃ¶zleri yÃ¼klenemedi.';
 
   @override
-  String get lyricsSearchApplyAction => 'Şarkı sözlerini uygula';
+  String get lyricsSearchApplyAction => 'ÅžarkÄ± sÃ¶zlerini uygula';
 
   @override
-  String get lyricsSettingsSearchTitle => 'Başka şarkı sözü ara';
+  String get lyricsSettingsSearchTitle => 'BaÅŸka ÅŸarkÄ± sÃ¶zÃ¼ ara';
 
   @override
-  String get lyricsSettingsSearchSubtitle => 'İnternette farklı sürümler bulun';
+  String get lyricsSettingsSearchSubtitle => 'Ä°nternette farklÄ± sÃ¼rÃ¼mler bulun';
 
   @override
-  String get lyricsSettingsSyncTitle => 'Zamanlamayı ayarla';
+  String get lyricsSettingsSyncTitle => 'ZamanlamayÄ± ayarla';
 
   @override
   String get lyricsSettingsSyncSubtitle =>
-      'Erken veya geç görünen şarkı sözlerini düzeltin';
+      'Erken veya geÃ§ gÃ¶rÃ¼nen ÅŸarkÄ± sÃ¶zlerini dÃ¼zeltin';
 
   @override
-  String get lyricsSettingsSaveTitle => 'Çevrimdışı kaydet';
+  String get lyricsSettingsSaveTitle => 'Ã‡evrimdÄ±ÅŸÄ± kaydet';
 
   @override
   String get lyricsSettingsSaveSubtitle =>
-      'Bu şarkı sözlerini cihazınıza kaydedin';
+      'Bu ÅŸarkÄ± sÃ¶zlerini cihazÄ±nÄ±za kaydedin';
 
   @override
-  String get lyricsSettingsDeleteTitle => 'Kayıtlı şarkı sözlerini sil';
+  String get lyricsSettingsDeleteTitle => 'KayÄ±tlÄ± ÅŸarkÄ± sÃ¶zlerini sil';
 
   @override
   String get lyricsSettingsDeleteSubtitle =>
-      'Çevrimdışı şarkı sözü verilerini kaldırın';
+      'Ã‡evrimdÄ±ÅŸÄ± ÅŸarkÄ± sÃ¶zÃ¼ verilerini kaldÄ±rÄ±n';
 
   @override
-  String get lyricsSyncTapToReset => 'Sıfırlamak için dokunun';
+  String get lyricsSyncTapToReset => 'SÄ±fÄ±rlamak iÃ§in dokunun';
 
   @override
-  String get upNextTitle => 'Sıradakiler';
+  String get upNextTitle => 'SÄ±radakiler';
 
   @override
   String upNextItemsInQueue(int count) {
-    return 'Sırada $count öğe';
+    return 'SÄ±rada $count Ã¶ÄŸe';
   }
 
   @override
   String get tooltipCopyToClipboard => 'Panoya kopyala';
 
   @override
-  String get snackbarCopiedToClipboard => 'Panoya kopyalandı';
+  String get snackbarCopiedToClipboard => 'Panoya kopyalandÄ±';
 
   @override
-  String get tooltipSongInfo => 'Şarkı bilgileri';
+  String get tooltipSongInfo => 'ÅžarkÄ± bilgileri';
 
   @override
-  String get snackbarCannotDeletePlayingSong => 'Çalınan şarkı silinemez';
+  String get snackbarCannotDeletePlayingSong => 'Ã‡alÄ±nan ÅŸarkÄ± silinemez';
 
   @override
-  String get playerLoopOff => 'Kapalı';
+  String get playerLoopOff => 'KapalÄ±';
 
   @override
   String get playerLoopOne => 'Birini tekrarla';
 
   @override
-  String get playerLoopAll => 'Tümünü tekrarla';
+  String get playerLoopAll => 'TÃ¼mÃ¼nÃ¼ tekrarla';
 
   @override
-  String get snackbarOpeningAlbumPage => 'Orijinal albüm sayfası açılıyor.';
+  String get snackbarOpeningAlbumPage => 'Orijinal albÃ¼m sayfasÄ± aÃ§Ä±lÄ±yor.';
 
   @override
   String updateAvailableBody(String ver, String build) {
-    return 'Yeni bir Bloomee sürümü mevcut.\n\nSürüm: $ver+$build';
+    return 'Yeni bir Viberrr sÃ¼rÃ¼mÃ¼ mevcut.\n\nSÃ¼rÃ¼m: $ver+$build';
   }
 
   @override
   String pluginSnackbarInstalled(String id) {
-    return '“$id” eklentisi yüklendi';
+    return 'â€œ$idâ€ eklentisi yÃ¼klendi';
   }
 
   @override
   String pluginSnackbarDeleted(String id) {
-    return '“$id” eklentisi silindi';
+    return 'â€œ$idâ€ eklentisi silindi';
   }
 
   @override
-  String get pluginBootstrapTitle => 'Bloomee hazırlanıyor';
+  String get pluginBootstrapTitle => 'Viberrr hazÄ±rlanÄ±yor';
 
   @override
   String pluginBootstrapProgress(int percent) {
-    return 'Yeni eklenti altyapısı hazırlanıyor… %$percent';
+    return 'Yeni eklenti altyapÄ±sÄ± hazÄ±rlanÄ±yorâ€¦ %$percent';
   }
 
   @override
-  String get pluginBootstrapHint => 'Bu işlem yalnızca bir kez yapılır.';
+  String get pluginBootstrapHint => 'Bu iÅŸlem yalnÄ±zca bir kez yapÄ±lÄ±r.';
 
   @override
-  String get backupSave => 'Yedeği JSON olarak kaydet';
+  String get backupSave => 'YedeÄŸi JSON olarak kaydet';
 
   @override
-  String get backupShare => 'JSON yedeğini paylaş';
+  String get backupShare => 'JSON yedeÄŸini paylaÅŸ';
 
   @override
   String get backupPortableDetails =>
-      'Çalma listeleri, favoriler, kayıtlı koleksiyonlar, geçmişler ve taşınabilir tercihleri içerir. Ses dosyaları, hesaplar ve cihaz klasörleri dahil değildir.';
+      'Ã‡alma listeleri, favoriler, kayÄ±tlÄ± koleksiyonlar, geÃ§miÅŸler ve taÅŸÄ±nabilir tercihleri iÃ§erir. Ses dosyalarÄ±, hesaplar ve cihaz klasÃ¶rleri dahil deÄŸildir.';
 
   @override
-  String get backupHistories => 'Dinleme ve arama geçmişleri';
+  String get backupHistories => 'Dinleme ve arama geÃ§miÅŸleri';
 
   @override
-  String get backupPreferences => 'Taşınabilir tercihler';
+  String get backupPreferences => 'TaÅŸÄ±nabilir tercihler';
 
   @override
-  String get backupNewCopy => 'Yeni çalma listeleri olarak içe aktar';
+  String get backupNewCopy => 'Yeni Ã§alma listeleri olarak iÃ§e aktar';
 
   @override
-  String get backupMerge => 'Mevcut verilerle birleştir';
+  String get backupMerge => 'Mevcut verilerle birleÅŸtir';
 
   @override
-  String get backupReplace => 'Seçilen bölümleri değiştir';
+  String get backupReplace => 'SeÃ§ilen bÃ¶lÃ¼mleri deÄŸiÅŸtir';
 
   @override
   String get backupMergeDetails =>
-      'Mevcut parçalar, parça bilgileri ve tercihler korunur. Eksik parçalar dosyadaki sırayla sona eklenir. Favoriler birleştirilir.';
+      'Mevcut parÃ§alar, parÃ§a bilgileri ve tercihler korunur. Eksik parÃ§alar dosyadaki sÄ±rayla sona eklenir. Favoriler birleÅŸtirilir.';
 
   @override
   String get backupReplaceWarning =>
-      'Seçilen bölümler değiştirilir. Kitaplık seçilirse mevcut çalma listeleri ve favoriler de değiştirilir. Seçilmeyen bölümler ve cihazdaki dosyalar korunur. Önce uygulamaya özel bir kurtarma kopyası oluşturulur.';
+      'SeÃ§ilen bÃ¶lÃ¼mler deÄŸiÅŸtirilir. KitaplÄ±k seÃ§ilirse mevcut Ã§alma listeleri ve favoriler de deÄŸiÅŸtirilir. SeÃ§ilmeyen bÃ¶lÃ¼mler ve cihazdaki dosyalar korunur. Ã–nce uygulamaya Ã¶zel bir kurtarma kopyasÄ± oluÅŸturulur.';
 
   @override
   String get backupAutoDetails =>
-      'Uygulamaya özel yedi kurtarma kopyası tutulur. Uygulama açıldığında denetlenir; en fazla 24 saatte bir kopya oluşturulur. Uygulama kaldırıldığında bu kopyalar silinir.';
+      'Uygulamaya Ã¶zel yedi kurtarma kopyasÄ± tutulur. Uygulama aÃ§Ä±ldÄ±ÄŸÄ±nda denetlenir; en fazla 24 saatte bir kopya oluÅŸturulur. Uygulama kaldÄ±rÄ±ldÄ±ÄŸÄ±nda bu kopyalar silinir.';
 
   @override
   String get backupLocationDetails =>
-      '“Yedeği kaydet” seçeneğiyle bir konum belirleyin. Uygulamaya özel kurtarma kopyaları uygulamanın içinde tutulur.';
+      'â€œYedeÄŸi kaydetâ€ seÃ§eneÄŸiyle bir konum belirleyin. Uygulamaya Ã¶zel kurtarma kopyalarÄ± uygulamanÄ±n iÃ§inde tutulur.';
 
   @override
   String get backupResetDetails =>
-      'Uygulama bir sonraki açılışta tüm veritabanı verilerini sıfırlar. İndirilen ses dosyaları ve yüklü eklenti dosyaları cihazda kalır. Önce uygulamaya özel bir kurtarma kopyası oluşturulur.';
+      'Uygulama bir sonraki aÃ§Ä±lÄ±ÅŸta tÃ¼m veritabanÄ± verilerini sÄ±fÄ±rlar. Ä°ndirilen ses dosyalarÄ± ve yÃ¼klÃ¼ eklenti dosyalarÄ± cihazda kalÄ±r. Ã–nce uygulamaya Ã¶zel bir kurtarma kopyasÄ± oluÅŸturulur.';
 
   @override
   String get backupResetPending =>
-      'Sıfırlama planlandı. Tamamlamak için Bloomee\'yi kapatıp yeniden açın.';
+      'SÄ±fÄ±rlama planlandÄ±. Tamamlamak iÃ§in Viberrr\'yi kapatÄ±p yeniden aÃ§Ä±n.';
 
   @override
   String backupPreviewCounts(int playlists, int tracks) {
-    return 'Çalma listeleri: $playlists · Parçalar: $tracks';
+    return 'Ã‡alma listeleri: $playlists Â· ParÃ§alar: $tracks';
   }
 
   @override
   String backupImportResult(
       int playlists, int tracks, int history, int settings) {
-    return 'İçe aktarma tamamlandı. Oluşturulan çalma listeleri: $playlists; eklenen parça kayıtları: $tracks; eklenen geçmiş kayıtları: $history; uygulanan tercihler: $settings.';
+    return 'Ä°Ã§e aktarma tamamlandÄ±. OluÅŸturulan Ã§alma listeleri: $playlists; eklenen parÃ§a kayÄ±tlarÄ±: $tracks; eklenen geÃ§miÅŸ kayÄ±tlarÄ±: $history; uygulanan tercihler: $settings.';
   }
 
   @override
   String get backupRefreshFailed =>
-      'Veriler içe aktarıldı. Tüm tercihleri yenilemek için Bloomee\'yi kapatıp yeniden açın.';
+      'Veriler iÃ§e aktarÄ±ldÄ±. TÃ¼m tercihleri yenilemek iÃ§in Viberrr\'yi kapatÄ±p yeniden aÃ§Ä±n.';
 
   @override
-  String get backupRecoveryCopies => 'Kurtarma kopyaları';
+  String get backupRecoveryCopies => 'Kurtarma kopyalarÄ±';
 
   @override
-  String get backupNoRecoveryCopies => 'Henüz kurtarma kopyası yok.';
+  String get backupNoRecoveryCopies => 'HenÃ¼z kurtarma kopyasÄ± yok.';
 
   @override
   String get backupRecoveryAutomatic => 'Otomatik yedek';
 
   @override
-  String get backupRecoveryBeforeImport => 'İçe aktarma öncesi';
+  String get backupRecoveryBeforeImport => 'Ä°Ã§e aktarma Ã¶ncesi';
 
   @override
-  String get backupRecoveryBeforeReset => 'Sıfırlama öncesi';
+  String get backupRecoveryBeforeReset => 'SÄ±fÄ±rlama Ã¶ncesi';
 
   @override
-  String get backupCancelReset => 'Sıfırlamayı iptal et';
+  String get backupCancelReset => 'SÄ±fÄ±rlamayÄ± iptal et';
 
   @override
-  String get libraryRecoveryTitle => 'Eksik kitaplığı kurtar';
+  String get libraryRecoveryTitle => 'Eksik kitaplÄ±ÄŸÄ± kurtar';
 
   @override
   String get libraryRecoverySubtitle =>
-      'Önceki sürümlerden kalan çalma listelerini ve indirme kayıtlarını ara.';
+      'Ã–nceki sÃ¼rÃ¼mlerden kalan Ã§alma listelerini ve indirme kayÄ±tlarÄ±nÄ± ara.';
 
   @override
   String get libraryRecoveryChooseSource =>
-      'Taranacak eski veritabanını seçin. Geçerli kitaplığınız ve orijinal dosyalarınız korunur.';
+      'Taranacak eski veritabanÄ±nÄ± seÃ§in. GeÃ§erli kitaplÄ±ÄŸÄ±nÄ±z ve orijinal dosyalarÄ±nÄ±z korunur.';
 
   @override
   String get libraryRecoveryNoSources =>
-      'Korunmuş veritabanı bulunamadı. Yalnızca ses dosyalarıyla parçaların eskiden hangi çalma listelerinde olduğu kurtarılamaz.';
+      'KorunmuÅŸ veritabanÄ± bulunamadÄ±. YalnÄ±zca ses dosyalarÄ±yla parÃ§alarÄ±n eskiden hangi Ã§alma listelerinde olduÄŸu kurtarÄ±lamaz.';
 
   @override
   String libraryRecoverySummary(
       int tracks, int playlists, int downloads, int unavailable) {
-    return '$tracks parça, $playlists çalma listesi ve $downloads indirme kaydı bulundu. Şu anda $unavailable dosya kullanılamıyor; kayıtları korunacak.';
+    return '$tracks parÃ§a, $playlists Ã§alma listesi ve $downloads indirme kaydÄ± bulundu. Åžu anda $unavailable dosya kullanÄ±lamÄ±yor; kayÄ±tlarÄ± korunacak.';
   }
 
   @override
   String libraryRecoveryWarnings(int broken) {
-    return 'Bu kopyadan kurtarılamayan bozuk çalma listesi başvuruları: $broken.';
+    return 'Bu kopyadan kurtarÄ±lamayan bozuk Ã§alma listesi baÅŸvurularÄ±: $broken.';
   }
 
   @override
   String get libraryRecoveryMergeDetails =>
-      'Kurtarma işlemi eksik parçaları, çalma listesi öğelerini ve indirme kayıtlarını ekler. Mevcut çalma listeleri, dosya eşlemeleri ve ayarlar korunur. Önce bir kurtarma kopyası oluşturulur. Başka bir eski kopyada kitaplığınızın daha fazla içeriği varsa işlemi o kopyayla tekrarlayın.';
+      'Kurtarma iÅŸlemi eksik parÃ§alarÄ±, Ã§alma listesi Ã¶ÄŸelerini ve indirme kayÄ±tlarÄ±nÄ± ekler. Mevcut Ã§alma listeleri, dosya eÅŸlemeleri ve ayarlar korunur. Ã–nce bir kurtarma kopyasÄ± oluÅŸturulur. BaÅŸka bir eski kopyada kitaplÄ±ÄŸÄ±nÄ±zÄ±n daha fazla iÃ§eriÄŸi varsa iÅŸlemi o kopyayla tekrarlayÄ±n.';
 
   @override
-  String get libraryRecoveryMerge => 'Kurtarılan kitaplığı birleştir';
+  String get libraryRecoveryMerge => 'KurtarÄ±lan kitaplÄ±ÄŸÄ± birleÅŸtir';
 
   @override
   String libraryRecoveryComplete(int entries, int downloads) {
-    return 'Kurtarma tamamlandı. Eklenen çalma listesi öğeleri: $entries; indirme kayıtları: $downloads.';
+    return 'Kurtarma tamamlandÄ±. Eklenen Ã§alma listesi Ã¶ÄŸeleri: $entries; indirme kayÄ±tlarÄ±: $downloads.';
   }
 
   @override
-  String get backupStartupFailed => 'Bloomee başlatılamadı';
+  String get backupStartupFailed => 'Viberrr baÅŸlatÄ±lamadÄ±';
 
   @override
   String get backupStartupFailedDetails =>
-      'Veritabanınız otomatik onarılmadan veya değiştirilmeden başlatma durduruldu. Uygulamayı kapatıp yeniden deneyin. Bu hatayı bildirirken uygulama verilerini koruyun.';
+      'VeritabanÄ±nÄ±z otomatik onarÄ±lmadan veya deÄŸiÅŸtirilmeden baÅŸlatma durduruldu. UygulamayÄ± kapatÄ±p yeniden deneyin. Bu hatayÄ± bildirirken uygulama verilerini koruyun.';
 
   @override
-  String get lyricsTitle => 'Şarkı sözleri';
+  String get lyricsTitle => 'ÅžarkÄ± sÃ¶zleri';
 
   @override
-  String get lyricsEnterFullscreen => 'Şarkı sözlerini tam ekranda göster';
+  String get lyricsEnterFullscreen => 'ÅžarkÄ± sÃ¶zlerini tam ekranda gÃ¶ster';
 
   @override
-  String get lyricsExitFullscreen => 'Tam ekrandan çık';
+  String get lyricsExitFullscreen => 'Tam ekrandan Ã§Ä±k';
 
   @override
-  String get lyricsFollowPlayback => 'Oynatmayı takip et';
+  String get lyricsFollowPlayback => 'OynatmayÄ± takip et';
 
   @override
-  String get lyricsTimingEarlier => 'Daha erken göster';
+  String get lyricsTimingEarlier => 'Daha erken gÃ¶ster';
 
   @override
-  String get lyricsTimingLater => 'Daha geç göster';
+  String get lyricsTimingLater => 'Daha geÃ§ gÃ¶ster';
 
   @override
-  String get lyricsTimingSave => 'Zamanlamayı kaydet';
+  String get lyricsTimingSave => 'ZamanlamayÄ± kaydet';
 
   @override
-  String get lyricsSaved => 'Şarkı sözleri kaydedildi.';
+  String get lyricsSaved => 'ÅžarkÄ± sÃ¶zleri kaydedildi.';
 
   @override
   String get lyricsSaveFailed =>
-      'Şarkı sözleri kaydedilemedi. Yeniden deneyin.';
+      'ÅžarkÄ± sÃ¶zleri kaydedilemedi. Yeniden deneyin.';
 
   @override
   String get lyricsDeleteFailed =>
-      'Kayıtlı şarkı sözleri silinemedi. Yeniden deneyin.';
+      'KayÄ±tlÄ± ÅŸarkÄ± sÃ¶zleri silinemedi. Yeniden deneyin.';
 
   @override
-  String get artistTopSongs => 'Popüler şarkılar';
+  String get artistTopSongs => 'PopÃ¼ler ÅŸarkÄ±lar';
 
   @override
-  String get artistLoadFailed => 'Sanatçı yüklenemedi';
+  String get artistLoadFailed => 'SanatÃ§Ä± yÃ¼klenemedi';
 
   @override
-  String get artistNoTopSongs => 'Popüler şarkı bulunamadı';
+  String get artistNoTopSongs => 'PopÃ¼ler ÅŸarkÄ± bulunamadÄ±';
 
   @override
-  String get artistNoAlbums => 'Kullanılabilir albüm yok';
+  String get artistNoAlbums => 'KullanÄ±labilir albÃ¼m yok';
 
   @override
-  String get snackbarOpeningArtistPage => 'Orijinal sanatçı sayfası açılıyor.';
+  String get snackbarOpeningArtistPage => 'Orijinal sanatÃ§Ä± sayfasÄ± aÃ§Ä±lÄ±yor.';
 
   @override
   String get snackbarOpeningPlaylistPage =>
-      'Orijinal çalma listesi sayfası açılıyor.';
+      'Orijinal Ã§alma listesi sayfasÄ± aÃ§Ä±lÄ±yor.';
 
   @override
   String get playlistSaveOrderFailed =>
-      'Çalma listesi sırası kaydedilemedi. Lütfen yeniden deneyin.';
+      'Ã‡alma listesi sÄ±rasÄ± kaydedilemedi. LÃ¼tfen yeniden deneyin.';
 
   @override
   String get playlistReorderTracksHint =>
-      'Parçaları sıralamak için tutamacı basılı tutup sürükleyin';
+      'ParÃ§alarÄ± sÄ±ralamak iÃ§in tutamacÄ± basÄ±lÄ± tutup sÃ¼rÃ¼kleyin';
 
   @override
-  String get playlistTrackCountLabel => 'Parça sayısı';
+  String get playlistTrackCountLabel => 'ParÃ§a sayÄ±sÄ±';
 
   @override
-  String get playlistDescription => 'Açıklama';
+  String get playlistDescription => 'AÃ§Ä±klama';
 
   @override
-  String get playlistOriginalUrl => 'Orijinal bağlantı';
+  String get playlistOriginalUrl => 'Orijinal baÄŸlantÄ±';
 
   @override
-  String get searchSearching => 'Aranıyor…';
+  String get searchSearching => 'AranÄ±yorâ€¦';
 
   @override
-  String get searchSuggestions => 'Öneriler';
+  String get searchSuggestions => 'Ã–neriler';
 
   @override
-  String get searchTopResults => 'En iyi sonuçlar';
+  String get searchTopResults => 'En iyi sonuÃ§lar';
 
   @override
-  String get changelogEmpty => 'Değişiklik bilgisi bulunamadı.';
+  String get changelogEmpty => 'DeÄŸiÅŸiklik bilgisi bulunamadÄ±.';
 
   @override
   String get changelogTitle => 'Yenilikler';
@@ -1864,103 +1864,103 @@ class AppLocalizationsTr extends AppLocalizations {
   String get changelogLatest => 'En son';
 
   @override
-  String get changelogNext => 'Sonraki sürüm';
+  String get changelogNext => 'Sonraki sÃ¼rÃ¼m';
 
   @override
   String changelogVersion(String version) {
-    return 'Sürüm $version';
+    return 'SÃ¼rÃ¼m $version';
   }
 
   @override
-  String get pluginBootstrapIncomplete => 'Kurulum tamamlanmadı';
+  String get pluginBootstrapIncomplete => 'Kurulum tamamlanmadÄ±';
 
   @override
   String get pluginBootstrapRetryBody =>
-      'Bazı eklentiler şu anda yüklenemedi. Kurulumu tamamlamak için yeniden deneyin.';
+      'BazÄ± eklentiler ÅŸu anda yÃ¼klenemedi. Kurulumu tamamlamak iÃ§in yeniden deneyin.';
 
   @override
-  String get pluginBootstrapInternetTitle => 'İnternet bağlantısı gerekli';
+  String get pluginBootstrapInternetTitle => 'Ä°nternet baÄŸlantÄ±sÄ± gerekli';
 
   @override
   String get pluginBootstrapInternetBody =>
-      'Bloomee, ülkenizi algılamak ve eklenti altyapısını hazırlamak için ilk kurulumda internet bağlantısına ihtiyaç duyar.';
+      'Viberrr, Ã¼lkenizi algÄ±lamak ve eklenti altyapÄ±sÄ±nÄ± hazÄ±rlamak iÃ§in ilk kurulumda internet baÄŸlantÄ±sÄ±na ihtiyaÃ§ duyar.';
 
   @override
-  String get buttonExit => 'Çıkış';
+  String get buttonExit => 'Ã‡Ä±kÄ±ÅŸ';
 
   @override
-  String get eqSource => 'Ekolayzır kaynağı';
+  String get eqSource => 'EkolayzÄ±r kaynaÄŸÄ±';
 
   @override
-  String get eqBuiltin => 'Uygulama ekolayzırı';
+  String get eqBuiltin => 'Uygulama ekolayzÄ±rÄ±';
 
   @override
-  String get eqBuiltinSubtitle => '10 bantlı ekolayzır';
+  String get eqBuiltinSubtitle => '10 bantlÄ± ekolayzÄ±r';
 
   @override
-  String get eqDevice => 'Cihaz ekolayzırı';
+  String get eqDevice => 'Cihaz ekolayzÄ±rÄ±';
 
   @override
   String get eqDeviceSubtitle => 'Sistem / Dolby Atmos';
 
   @override
   String get eqDeviceHint =>
-      'Uygulama ekolayzırı devre dışı. Cihaz ekolayzırını cihazınızın ses ayarlarından yapılandırın.';
+      'Uygulama ekolayzÄ±rÄ± devre dÄ±ÅŸÄ±. Cihaz ekolayzÄ±rÄ±nÄ± cihazÄ±nÄ±zÄ±n ses ayarlarÄ±ndan yapÄ±landÄ±rÄ±n.';
 
   @override
-  String get eqPresets => 'Ön ayarlar';
+  String get eqPresets => 'Ã–n ayarlar';
 
   @override
-  String get eqCustomCurve => 'Özel eğri';
+  String get eqCustomCurve => 'Ã–zel eÄŸri';
 
   @override
-  String get shortcutMuted => 'Ses kapalı';
+  String get shortcutMuted => 'Ses kapalÄ±';
 
   @override
-  String get shortcutUnmuted => 'Ses açık';
+  String get shortcutUnmuted => 'Ses aÃ§Ä±k';
 
   @override
-  String get shortcutShuffleOn => 'Karışık çalma açık';
+  String get shortcutShuffleOn => 'KarÄ±ÅŸÄ±k Ã§alma aÃ§Ä±k';
 
   @override
-  String get shortcutShuffleOff => 'Karışık çalma kapalı';
+  String get shortcutShuffleOff => 'KarÄ±ÅŸÄ±k Ã§alma kapalÄ±';
 
   @override
-  String get shortcutRepeatOff => 'Tekrarlama kapalı';
+  String get shortcutRepeatOff => 'Tekrarlama kapalÄ±';
 
   @override
   String get shortcutLiked => 'Favorilere eklendi';
 
   @override
-  String get shortcutUnliked => 'Favorilerden kaldırıldı';
+  String get shortcutUnliked => 'Favorilerden kaldÄ±rÄ±ldÄ±';
 
   @override
   String downloadFolderSelectFailed(String error) {
-    return 'İndirme klasörü seçilemedi: $error';
+    return 'Ä°ndirme klasÃ¶rÃ¼ seÃ§ilemedi: $error';
   }
 
   @override
-  String get aboutVersionUnavailable => 'Sürüm bilgisi alınamadı';
+  String get aboutVersionUnavailable => 'SÃ¼rÃ¼m bilgisi alÄ±namadÄ±';
 
   @override
   String get backupNewCopyDetails =>
-      'Ayrı çalma listeleri oluşturur ve favorileri birleştirir. Mevcut çalma listeleri korunur. Seçilen geçmişler ve tercihler de içe aktarılır.';
+      'AyrÄ± Ã§alma listeleri oluÅŸturur ve favorileri birleÅŸtirir. Mevcut Ã§alma listeleri korunur. SeÃ§ilen geÃ§miÅŸler ve tercihler de iÃ§e aktarÄ±lÄ±r.';
 
   @override
-  String get changelogCurrent => 'Geçerli';
+  String get changelogCurrent => 'GeÃ§erli';
 
   @override
   String get backupLibrary =>
-      'Kitaplık (çalma listeleri, favoriler ve kayıtlı koleksiyonlar)';
+      'KitaplÄ±k (Ã§alma listeleri, favoriler ve kayÄ±tlÄ± koleksiyonlar)';
 
   @override
-  String get eqPresetFlat => 'Düz';
+  String get eqPresetFlat => 'DÃ¼z';
 
   @override
   String get eqPresetAcoustic => 'Akustik';
 
   @override
-  String get eqPresetBassBoost => 'Bas güçlendirme';
+  String get eqPresetBassBoost => 'Bas gÃ¼Ã§lendirme';
 
   @override
   String get eqPresetBassReducer => 'Bas azaltma';
@@ -1990,7 +1990,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get eqPresetLatin => 'Latin';
 
   @override
-  String get eqPresetLive => 'Canlı';
+  String get eqPresetLive => 'CanlÄ±';
 
   @override
   String get eqPresetLounge => 'Lounge';
@@ -2011,31 +2011,31 @@ class AppLocalizationsTr extends AppLocalizations {
   String get eqPresetRock => 'Rock';
 
   @override
-  String get eqPresetSmallSpeakers => 'Küçük hoparlörler';
+  String get eqPresetSmallSpeakers => 'KÃ¼Ã§Ã¼k hoparlÃ¶rler';
 
   @override
-  String get eqPresetSpokenWord => 'Konuşma';
+  String get eqPresetSpokenWord => 'KonuÅŸma';
 
   @override
-  String get eqPresetTrebleBoost => 'Tiz güçlendirme';
+  String get eqPresetTrebleBoost => 'Tiz gÃ¼Ã§lendirme';
 
   @override
   String get eqPresetTrebleReducer => 'Tiz azaltma';
 
   @override
-  String get eqPresetVocalBooster => 'Vokal güçlendirme';
+  String get eqPresetVocalBooster => 'Vokal gÃ¼Ã§lendirme';
 
   @override
-  String get eqPresetCustom => 'Özel';
+  String get eqPresetCustom => 'Ã–zel';
 
   @override
   String get lastfmStatusSection => 'Scrobble durumu';
 
   @override
-  String get lastfmStatusSynced => 'Her şey güncel';
+  String get lastfmStatusSynced => 'Her ÅŸey gÃ¼ncel';
 
   @override
-  String get lastfmStatusSending => 'Gönderiliyor…';
+  String get lastfmStatusSending => 'GÃ¶nderiliyorâ€¦';
 
   @override
   String lastfmStatusQueued(int count) {
@@ -2049,39 +2049,39 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get lastfmStatusRetrying => 'Çevrimdışı · birazdan tekrar denenecek';
+  String get lastfmStatusRetrying => 'Ã‡evrimdÄ±ÅŸÄ± Â· birazdan tekrar denenecek';
 
   @override
-  String get lastfmStatusAuthPaused => 'Duraklatıldı · tekrar giriş yapın';
+  String get lastfmStatusAuthPaused => 'DuraklatÄ±ldÄ± Â· tekrar giriÅŸ yapÄ±n';
 
   @override
-  String get lastfmStatusOff => 'Scrobble kapalı';
+  String get lastfmStatusOff => 'Scrobble kapalÄ±';
 
   @override
   String get lastfmStatQueued => 'Kuyrukta';
 
   @override
-  String get lastfmStatLastSent => 'Son gönderim';
+  String get lastfmStatLastSent => 'Son gÃ¶nderim';
 
   @override
-  String get lastfmNever => 'Hiç';
+  String get lastfmNever => 'HiÃ§';
 
   @override
-  String get lastfmJustNow => 'Az önce';
+  String get lastfmJustNow => 'Az Ã¶nce';
 
   @override
   String lastfmMinutesAgo(int n) {
-    return '$n dk önce';
+    return '$n dk Ã¶nce';
   }
 
   @override
   String lastfmHoursAgo(int n) {
-    return '$n sa önce';
+    return '$n sa Ã¶nce';
   }
 
   @override
   String lastfmDaysAgo(int n) {
-    return '$n g önce';
+    return '$n g Ã¶nce';
   }
 
   @override
@@ -2089,91 +2089,91 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get lastfmErrorNetwork =>
-      'Last.fm\'e ulaşılamadı. Scrobble\'larınız güvende ve otomatik olarak gönderilecek.';
+      'Last.fm\'e ulaÅŸÄ±lamadÄ±. Scrobble\'larÄ±nÄ±z gÃ¼vende ve otomatik olarak gÃ¶nderilecek.';
 
   @override
   String get lastfmErrorAuth =>
-      'Last.fm oturumunuz artık geçerli değil. Anahtarları kaldırıp yeniden kimlik doğrulayın.';
+      'Last.fm oturumunuz artÄ±k geÃ§erli deÄŸil. AnahtarlarÄ± kaldÄ±rÄ±p yeniden kimlik doÄŸrulayÄ±n.';
 
   @override
   String lastfmErrorRejected(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Last.fm $count scrobble\'ı reddetti ve silindi.',
-      one: 'Last.fm 1 scrobble\'ı reddetti ve silindi.',
+      other: 'Last.fm $count scrobble\'Ä± reddetti ve silindi.',
+      one: 'Last.fm 1 scrobble\'Ä± reddetti ve silindi.',
     );
     return '$_temp0';
   }
 
   @override
-  String get lastfmSyncNow => 'Şimdi senkronize et';
+  String get lastfmSyncNow => 'Åžimdi senkronize et';
 
   @override
-  String get lastfmClearQueue => 'Kuyruğu temizle';
+  String get lastfmClearQueue => 'KuyruÄŸu temizle';
 
   @override
-  String get lastfmQueueCleared => 'Scrobble kuyruğu temizlendi';
+  String get lastfmQueueCleared => 'Scrobble kuyruÄŸu temizlendi';
 
   @override
   String get settingsDiscord => 'Discord';
 
   @override
-  String get settingsDiscordSubtitle => 'Rich Presence: ne dinlediğini göster.';
+  String get settingsDiscordSubtitle => 'Rich Presence: ne dinlediÄŸini gÃ¶ster.';
 
   @override
   String get discordTitle => 'Discord';
 
   @override
-  String get discordEnable => 'Discord\'da göster';
+  String get discordEnable => 'Discord\'da gÃ¶ster';
 
   @override
   String get discordEnableSubtitle =>
-      'Çalan şarkıyı Discord profilinde paylaş.';
+      'Ã‡alan ÅŸarkÄ±yÄ± Discord profilinde paylaÅŸ.';
 
   @override
-  String get discordStatusIdle => 'Paylaşmaya hazır';
+  String get discordStatusIdle => 'PaylaÅŸmaya hazÄ±r';
 
   @override
-  String get discordStatusConnecting => 'Discord\'a bağlanıyor…';
+  String get discordStatusConnecting => 'Discord\'a baÄŸlanÄ±yorâ€¦';
 
   @override
   String discordStatusConnected(String name) {
-    return '$name olarak bağlı';
+    return '$name olarak baÄŸlÄ±';
   }
 
   @override
-  String get discordStatusConnectedNoUser => 'Discord\'a bağlı';
+  String get discordStatusConnectedNoUser => 'Discord\'a baÄŸlÄ±';
 
   @override
-  String get discordStatusNotFound => 'Discord çalışmıyor';
+  String get discordStatusNotFound => 'Discord Ã§alÄ±ÅŸmÄ±yor';
 
   @override
-  String get discordStatusError => 'Discord bağlantıyı reddetti';
+  String get discordStatusError => 'Discord baÄŸlantÄ±yÄ± reddetti';
 
   @override
-  String get discordReconnect => 'Yeniden bağlan';
+  String get discordReconnect => 'Yeniden baÄŸlan';
 
   @override
-  String get discordSectionPreview => 'Önizleme';
+  String get discordSectionPreview => 'Ã–nizleme';
 
   @override
-  String get discordSectionCard => 'Görünüm';
+  String get discordSectionCard => 'GÃ¶rÃ¼nÃ¼m';
 
   @override
   String get discordSectionPrivacy => 'Gizlilik';
 
   @override
-  String get discordPreviewEmpty => 'Kartını görmek için bir şarkı çal.';
+  String get discordPreviewEmpty => 'KartÄ±nÄ± gÃ¶rmek iÃ§in bir ÅŸarkÄ± Ã§al.';
 
   @override
-  String get discordKindListening => 'Bloomee dinliyor';
+  String get discordKindListening => 'Viberrr dinliyor';
 
   @override
-  String get discordWhenPaused => 'Duraklatınca';
+  String get discordWhenPaused => 'DuraklatÄ±nca';
 
   @override
-  String get discordPausedKeep => 'Göstermeye devam et';
+  String get discordPausedKeep => 'GÃ¶stermeye devam et';
 
   @override
   String get discordPausedHideLater => '5 dakika sonra gizle';
@@ -2182,35 +2182,35 @@ class AppLocalizationsTr extends AppLocalizations {
   String get discordPausedHide => 'Hemen gizle';
 
   @override
-  String get discordShowArtwork => 'Albüm kapağı';
+  String get discordShowArtwork => 'AlbÃ¼m kapaÄŸÄ±';
 
   @override
   String get discordShowArtworkSubtitle => 'Oynat veya duraklat rozetli kapak.';
 
   @override
-  String get discordShowProgress => 'Zaman çubuğu';
+  String get discordShowProgress => 'Zaman Ã§ubuÄŸu';
 
   @override
   String get discordShowProgressSubtitle =>
-      'İleri sarmaları izleyen canlı ilerleme çubuğu.';
+      'Ä°leri sarmalarÄ± izleyen canlÄ± ilerleme Ã§ubuÄŸu.';
 
   @override
-  String get discordShowLinks => 'Tıklanabilir bağlantılar';
+  String get discordShowLinks => 'TÄ±klanabilir baÄŸlantÄ±lar';
 
   @override
   String get discordShowLinksSubtitle =>
-      'Şarkı, sanatçı ve albüm kendi sayfalarını açar.';
+      'ÅžarkÄ±, sanatÃ§Ä± ve albÃ¼m kendi sayfalarÄ±nÄ± aÃ§ar.';
 
   @override
-  String get discordShareLocal => 'Yerel dosyaları paylaş';
+  String get discordShareLocal => 'Yerel dosyalarÄ± paylaÅŸ';
 
   @override
   String get discordShareLocalSubtitle =>
-      'Yerel kitaplığındaki şarkıları da yayınla.';
+      'Yerel kitaplÄ±ÄŸÄ±ndaki ÅŸarkÄ±larÄ± da yayÄ±nla.';
 
   @override
   String get discordFooter =>
-      'Bu bilgisayarda Discord masaüstü uygulaması açık olmalı. Değişiklikler hemen uygulanır; Discord yaklaşık 4 saniyede bir güncelleme kabul eder.';
+      'Bu bilgisayarda Discord masaÃ¼stÃ¼ uygulamasÄ± aÃ§Ä±k olmalÄ±. DeÄŸiÅŸiklikler hemen uygulanÄ±r; Discord yaklaÅŸÄ±k 4 saniyede bir gÃ¼ncelleme kabul eder.';
 
   @override
   String discordStatusRetry(int seconds) {
@@ -2218,57 +2218,57 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get discordStatusIdleDetail => 'Müzik çalınca otomatik bağlanır.';
+  String get discordStatusIdleDetail => 'MÃ¼zik Ã§alÄ±nca otomatik baÄŸlanÄ±r.';
 
   @override
   String get discordPausedKeepSubtitle =>
-      'Zaman çubuğu olmadan duraklatma rozeti gösterir.';
+      'Zaman Ã§ubuÄŸu olmadan duraklatma rozeti gÃ¶sterir.';
 
   @override
   String get discordPausedHideLaterSubtitle =>
-      'Kısa duraklamalarda kart kalır, uzunlarda kalkar.';
+      'KÄ±sa duraklamalarda kart kalÄ±r, uzunlarda kalkar.';
 
   @override
-  String get discordPausedHideSubtitle => 'Duraklattığın anda kalkar.';
+  String get discordPausedHideSubtitle => 'DuraklattÄ±ÄŸÄ±n anda kalkar.';
 
   @override
   String get discordPreviewCaption =>
-      'Arkadaşların seni Discord\'da böyle görür.';
+      'ArkadaÅŸlarÄ±n seni Discord\'da bÃ¶yle gÃ¶rÃ¼r.';
 
   @override
   String get discordStatusText => 'Durum metni';
 
   @override
   String get discordStatusTextSubtitle =>
-      'Arkadaşlarının adının yanında göreceği şey.';
+      'ArkadaÅŸlarÄ±nÄ±n adÄ±nÄ±n yanÄ±nda gÃ¶receÄŸi ÅŸey.';
 
   @override
-  String get discordStatusTextApp => 'Uygulama adı';
+  String get discordStatusTextApp => 'Uygulama adÄ±';
 
   @override
-  String get discordStatusTextArtist => 'Sanatçı';
+  String get discordStatusTextArtist => 'SanatÃ§Ä±';
 
   @override
-  String get discordStatusTextSong => 'Şarkı adı';
+  String get discordStatusTextSong => 'ÅžarkÄ± adÄ±';
 
   @override
-  String get libraryReorderHint => 'Sıralamak için sürükleyin';
+  String get libraryReorderHint => 'SÄ±ralamak iÃ§in sÃ¼rÃ¼kleyin';
 
   @override
   String get libraryReorderHintPinned =>
-      'Sıralamak için sürükleyin. Sabitlenenler üstte kalır.';
+      'SÄ±ralamak iÃ§in sÃ¼rÃ¼kleyin. Sabitlenenler Ã¼stte kalÄ±r.';
 
   @override
-  String get tooltipRemoveFromQueue => 'Kuyruktan kaldır';
+  String get tooltipRemoveFromQueue => 'Kuyruktan kaldÄ±r';
 
   @override
-  String get windowMinimize => 'Simge durumuna küçült';
+  String get windowMinimize => 'Simge durumuna kÃ¼Ã§Ã¼lt';
 
   @override
-  String get windowMaximize => 'Ekranı kapla';
+  String get windowMaximize => 'EkranÄ± kapla';
 
   @override
-  String get windowRestore => 'Önceki boyut';
+  String get windowRestore => 'Ã–nceki boyut';
 
   @override
   String get windowClose => 'Kapat';
@@ -2278,63 +2278,63 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get settingsWindowSubtitle =>
-      'Kapat düğmesi, tepsi simgesi ve arka planda çalma';
+      'Kapat dÃ¼ÄŸmesi, tepsi simgesi ve arka planda Ã§alma';
 
   @override
-  String get windowCloseSection => 'Pencereyi kapattığınızda';
+  String get windowCloseSection => 'Pencereyi kapattÄ±ÄŸÄ±nÄ±zda';
 
   @override
-  String get windowCloseTray => 'Sistem tepsisinde çalmaya devam et';
+  String get windowCloseTray => 'Sistem tepsisinde Ã§almaya devam et';
 
   @override
-  String get windowCloseTrayMac => 'Menü çubuğunda çalmaya devam et';
+  String get windowCloseTrayMac => 'MenÃ¼ Ã§ubuÄŸunda Ã§almaya devam et';
 
   @override
   String get windowCloseTraySubtitle =>
-      'Pencereyi gizler, müzik çalmaya devam eder. En az kaynağı kullanır.';
+      'Pencereyi gizler, mÃ¼zik Ã§almaya devam eder. En az kaynaÄŸÄ± kullanÄ±r.';
 
   @override
-  String get windowCloseMinimize => 'Pencereyi simge durumuna küçült';
+  String get windowCloseMinimize => 'Pencereyi simge durumuna kÃ¼Ã§Ã¼lt';
 
   @override
   String get windowCloseMinimizeSubtitle =>
-      'Pencere görev çubuğuna küçültülür, çalmaya devam eder.';
+      'Pencere gÃ¶rev Ã§ubuÄŸuna kÃ¼Ã§Ã¼ltÃ¼lÃ¼r, Ã§almaya devam eder.';
 
   @override
   String get windowCloseMinimizeSubtitleMac =>
-      'Pencere Dock\'a küçültülür, çalmaya devam eder.';
+      'Pencere Dock\'a kÃ¼Ã§Ã¼ltÃ¼lÃ¼r, Ã§almaya devam eder.';
 
   @override
-  String get windowCloseQuit => 'Bloomee\'den çık';
+  String get windowCloseQuit => 'Viberrr\'den Ã§Ä±k';
 
   @override
   String get windowCloseQuitSubtitle =>
-      'Çalmayı durdurur ve uygulamayı tamamen kapatır.';
+      'Ã‡almayÄ± durdurur ve uygulamayÄ± tamamen kapatÄ±r.';
 
   @override
   String get windowTrayUnavailable =>
-      'Sistem tepsisi yok, bu yüzden kapatınca pencere küçültülür.';
+      'Sistem tepsisi yok, bu yÃ¼zden kapatÄ±nca pencere kÃ¼Ã§Ã¼ltÃ¼lÃ¼r.';
 
   @override
-  String get windowTrayMenuSection => 'Tepsi menüsü';
+  String get windowTrayMenuSection => 'Tepsi menÃ¼sÃ¼';
 
   @override
   String get windowTrayFootnote =>
-      'Bloomee\'ye dönmek için tepsi simgesine tıklayın, çalma kontrolleri için sağ tıklayın.';
+      'Viberrr\'ye dÃ¶nmek iÃ§in tepsi simgesine tÄ±klayÄ±n, Ã§alma kontrolleri iÃ§in saÄŸ tÄ±klayÄ±n.';
 
   @override
   String get windowTrayFootnoteMac =>
-      'Çalma kontrolleri veya Bloomee\'ye dönmek için menü çubuğu simgesine tıklayın.';
+      'Ã‡alma kontrolleri veya Viberrr\'ye dÃ¶nmek iÃ§in menÃ¼ Ã§ubuÄŸu simgesine tÄ±klayÄ±n.';
 
   @override
   String get windowTrayFootnoteLinux =>
-      'Çalma kontrolleri için tepsi simgesinin menüsünü açın. GNOME\'da AppIndicator uzantısı gerekir.';
+      'Ã‡alma kontrolleri iÃ§in tepsi simgesinin menÃ¼sÃ¼nÃ¼ aÃ§Ä±n. GNOME\'da AppIndicator uzantÄ±sÄ± gerekir.';
 
   @override
-  String get trayNothingPlaying => 'Çalan bir şey yok';
+  String get trayNothingPlaying => 'Ã‡alan bir ÅŸey yok';
 
   @override
-  String get trayPlay => 'Çal';
+  String get trayPlay => 'Ã‡al';
 
   @override
   String get trayPause => 'Duraklat';
@@ -2343,16 +2343,16 @@ class AppLocalizationsTr extends AppLocalizations {
   String get trayNext => 'Sonraki';
 
   @override
-  String get trayPrevious => 'Önceki';
+  String get trayPrevious => 'Ã–nceki';
 
   @override
-  String get trayShowWindow => 'Bloomee\'yi göster';
+  String get trayShowWindow => 'Viberrr\'yi gÃ¶ster';
 
   @override
-  String get trayHideWindow => 'Bloomee\'yi gizle';
+  String get trayHideWindow => 'Viberrr\'yi gizle';
 
   @override
-  String get trayQuit => 'Bloomee\'den çık';
+  String get trayQuit => 'Viberrr\'den Ã§Ä±k';
 
   @override
   String get feedKindAnnouncement => 'Haberler';
@@ -2364,24 +2364,24 @@ class AppLocalizationsTr extends AppLocalizations {
   String get feedKindForm => 'Kaydol';
 
   @override
-  String get feedKindNotice => 'Önemli';
+  String get feedKindNotice => 'Ã–nemli';
 
   @override
-  String get feedKindUpdate => 'Güncelleme';
+  String get feedKindUpdate => 'GÃ¼ncelleme';
 
   @override
   String feedUpdateTitle(String version) {
-    return 'Bloomee $version kullanılabilir';
+    return 'Viberrr $version kullanÄ±labilir';
   }
 
   @override
-  String get feedUpdateBody => 'Yenilikleri gör ve indir.';
+  String get feedUpdateBody => 'Yenilikleri gÃ¶r ve indir.';
 
   @override
-  String get feedUpdateAction => 'Güncellemeyi gör';
+  String get feedUpdateAction => 'GÃ¼ncellemeyi gÃ¶r';
 
   @override
-  String get feedOpen => 'Aç';
+  String get feedOpen => 'AÃ§';
 
   @override
   String get feedDismiss => 'Kapat';
@@ -2393,29 +2393,29 @@ class AppLocalizationsTr extends AppLocalizations {
   String get feedDraft => 'Taslak';
 
   @override
-  String get feedPreview => 'Taslakları önizle';
+  String get feedPreview => 'TaslaklarÄ± Ã¶nizle';
 
   @override
-  String get feedEmpty => 'Her şeyi gördün';
+  String get feedEmpty => 'Her ÅŸeyi gÃ¶rdÃ¼n';
 
   @override
   String get feedEmptySubtitle =>
-      'Haberler, yeni uygulamalar ve güncellemeler burada görünecek.';
+      'Haberler, yeni uygulamalar ve gÃ¼ncellemeler burada gÃ¶rÃ¼necek.';
 
   @override
-  String get settingsNotifications => 'Güncellemeler ve haberler';
+  String get settingsNotifications => 'GÃ¼ncellemeler ve haberler';
 
   @override
   String get settingsNotificationsSubtitle =>
-      'Güncelleme uyarıları, haberler ve duyurular';
+      'GÃ¼ncelleme uyarÄ±larÄ±, haberler ve duyurular';
 
   @override
   String get feedSection => 'Haberler ve duyurular';
 
   @override
-  String get feedOnHome => 'Ana sayfada göster';
+  String get feedOnHome => 'Ana sayfada gÃ¶ster';
 
   @override
   String get feedOnHomeSubtitle =>
-      'Haberler ve yeni uygulamalar için küçük bir kart. Önemli bildirimler her zaman görünür.';
+      'Haberler ve yeni uygulamalar iÃ§in kÃ¼Ã§Ã¼k bir kart. Ã–nemli bildirimler her zaman gÃ¶rÃ¼nÃ¼r.';
 }

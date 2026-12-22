@@ -1,4 +1,4 @@
-// ignore: unused_import
+﻿// ignore: unused_import
 import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
@@ -9,7 +9,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get onboardingTitle => 'Welcome to Bloomee';
+  String get onboardingTitle => 'Welcome to Viberrr';
 
   @override
   String get onboardingSubtitle => 'Let\'s set up your language and region.';
@@ -52,7 +52,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get playerLyricsNoPlugin =>
-      'No lyrics provider configured. Go to Settings → Plugins to install one.';
+      'No lyrics provider configured. Go to Settings â†’ Plugins to install one.';
 
   @override
   String get localMusicTitle => 'Local';
@@ -615,7 +615,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get localSettingNeverScanned => 'Never';
 
   @override
-  String get localSettingScanInProgress => 'Scanning in progress…';
+  String get localSettingScanInProgress => 'Scanning in progressâ€¦';
 
   @override
   String get localSettingScanNowSubtitle =>
@@ -689,7 +689,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String playerSettingEqualizerActivePreset(String preset) {
-    return 'Enabled — $preset preset';
+    return 'Enabled â€” $preset preset';
   }
 
   @override
@@ -793,7 +793,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Save lyrics automatically when a song plays.';
 
   @override
-  String get storageResetApp => 'Reset Bloomee App';
+  String get storageResetApp => 'Reset Viberrr App';
 
   @override
   String get storageResetConfirmTitle => 'Confirm Reset';
@@ -815,7 +815,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get storageRestoring =>
-      'Restoring selected data…\nPlease wait until the operation completes.';
+      'Restoring selected dataâ€¦\nPlease wait until the operation completes.';
 
   @override
   String get storageRestoreFailedTitle => 'Restore Failed';
@@ -828,7 +828,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get updateCheckSubtitle =>
-      'See if a newer version of Bloomee is available.';
+      'See if a newer version of Viberrr is available.';
 
   @override
   String get updateAutoNotify => 'Auto Update Notify';
@@ -841,7 +841,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get updateCheckTitle => 'Check for Updates';
 
   @override
-  String get updateUpToDate => 'Bloomee is up to date';
+  String get updateUpToDate => 'Viberrr is up to date';
 
   @override
   String get updateViewPreRelease => 'View Latest Pre-Release';
@@ -853,7 +853,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get updateNewVersionAvailable =>
-      'A new version of Bloomee is available';
+      'A new version of Viberrr is available';
 
   @override
   String updateVersion(String ver, String build) {
@@ -864,13 +864,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get updateDownloadNow => 'Download Now';
 
   @override
-  String get updateChecking => 'Checking for updates…';
+  String get updateChecking => 'Checking for updatesâ€¦';
 
   @override
   String get timerTitle => 'Sleep Timer';
 
   @override
-  String get timerInterludeMessage => 'Playback will stop in…';
+  String get timerInterludeMessage => 'Playback will stop inâ€¦';
 
   @override
   String get timerHours => 'Hours';
@@ -1144,13 +1144,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutTipQuote =>
-      'Enjoying Bloomee? You can support its development.';
+      'Enjoying Viberrr? You can support its development.';
 
   @override
   String get aboutTipButton => 'Support the project';
 
   @override
-  String get aboutTipDesc => 'Your contribution helps improve Bloomee.';
+  String get aboutTipDesc => 'Your contribution helps improve Viberrr.';
 
   @override
   String get aboutGitHub => 'GitHub';
@@ -1220,13 +1220,13 @@ class AppLocalizationsEn extends AppLocalizations {
       'Metadata refresh is unavailable for this source';
 
   @override
-  String get songInfoSearchTitle => 'Search for this song in Bloomee';
+  String get songInfoSearchTitle => 'Search for this song in Viberrr';
 
   @override
-  String get songInfoSearchArtist => 'Search for this artist in Bloomee';
+  String get songInfoSearchArtist => 'Search for this artist in Viberrr';
 
   @override
-  String get songInfoSearchAlbum => 'Search for this album in Bloomee';
+  String get songInfoSearchAlbum => 'Search for this album in Viberrr';
 
   @override
   String get eqTitle => 'Equalizer';
@@ -1317,7 +1317,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'No content-importer plugins loaded.\nInstall an importer plugin to import playlists from external services.';
 
   @override
-  String get importBloomeeFiles => 'Import Bloomee Files';
+  String get importViberrrFiles => 'Import Viberrr Files';
 
   @override
   String get importM3UFiles => 'Import M3U Playlist';
@@ -1336,7 +1336,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get importNoteMessage =>
-      'You can only import files created by Bloomee.\nIf your file is from another source, it will not work. Continue anyway?';
+      'You can only import files created by Viberrr.\nIf your file is from another source, it will not work. Continue anyway?';
 
   @override
   String get importTitle => 'Import';
@@ -1667,7 +1667,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String updateAvailableBody(String ver, String build) {
-    return 'A new version of Bloomee is available.\n\nVersion: $ver+$build';
+    return 'A new version of Viberrr is available.\n\nVersion: $ver+$build';
   }
 
   @override
@@ -1681,7 +1681,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get pluginBootstrapTitle => 'Setting up Bloomee';
+  String get pluginBootstrapTitle => 'Setting up Viberrr';
 
   @override
   String pluginBootstrapProgress(int percent) {
@@ -1738,7 +1738,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get backupResetPending =>
-      'Reset scheduled. Close and reopen Bloomee to complete it.';
+      'Reset scheduled. Close and reopen Viberrr to complete it.';
 
   @override
   String backupPreviewCounts(int playlists, int tracks) {
@@ -1753,7 +1753,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get backupRefreshFailed =>
-      'Data was imported. Close and reopen Bloomee to refresh all preferences.';
+      'Data was imported. Close and reopen Viberrr to refresh all preferences.';
 
   @override
   String get backupRecoveryCopies => 'Recovery copies';
@@ -1812,7 +1812,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get backupStartupFailed => 'Bloomee could not start';
+  String get backupStartupFailed => 'Viberrr could not start';
 
   @override
   String get backupStartupFailedDetails =>
@@ -1883,7 +1883,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get playlistOriginalUrl => 'Original URL';
 
   @override
-  String get searchSearching => 'Searching…';
+  String get searchSearching => 'Searchingâ€¦';
 
   @override
   String get searchSuggestions => 'Suggestions';
@@ -1920,7 +1920,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pluginBootstrapInternetBody =>
-      'Bloomee needs an internet connection once to detect your country and set up the plugin engine.';
+      'Viberrr needs an internet connection once to detect your country and set up the plugin engine.';
 
   @override
   String get buttonExit => 'Exit';
@@ -2072,7 +2072,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get lastfmStatusSynced => 'All caught up';
 
   @override
-  String get lastfmStatusSending => 'Sending…';
+  String get lastfmStatusSending => 'Sendingâ€¦';
 
   @override
   String lastfmStatusQueued(int count) {
@@ -2086,10 +2086,10 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get lastfmStatusRetrying => 'Offline · will retry shortly';
+  String get lastfmStatusRetrying => 'Offline Â· will retry shortly';
 
   @override
-  String get lastfmStatusAuthPaused => 'Paused · sign in again';
+  String get lastfmStatusAuthPaused => 'Paused Â· sign in again';
 
   @override
   String get lastfmStatusOff => 'Scrobbling is turned off';
@@ -2173,7 +2173,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get discordStatusIdle => 'Ready to share';
 
   @override
-  String get discordStatusConnecting => 'Connecting to Discord…';
+  String get discordStatusConnecting => 'Connecting to Discordâ€¦';
 
   @override
   String discordStatusConnected(String name) {
@@ -2205,7 +2205,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get discordPreviewEmpty => 'Play a song to preview your card.';
 
   @override
-  String get discordKindListening => 'Listening to Bloomee';
+  String get discordKindListening => 'Listening to Viberrr';
 
   @override
   String get discordWhenPaused => 'When paused';
@@ -2343,7 +2343,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Keeps playing with the window minimized to the Dock.';
 
   @override
-  String get windowCloseQuit => 'Quit Bloomee';
+  String get windowCloseQuit => 'Quit Viberrr';
 
   @override
   String get windowCloseQuitSubtitle =>
@@ -2358,11 +2358,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get windowTrayFootnote =>
-      'Click the tray icon to bring Bloomee back, or right-click it for playback controls.';
+      'Click the tray icon to bring Viberrr back, or right-click it for playback controls.';
 
   @override
   String get windowTrayFootnoteMac =>
-      'Click the menu bar icon for playback controls or to bring Bloomee back.';
+      'Click the menu bar icon for playback controls or to bring Viberrr back.';
 
   @override
   String get windowTrayFootnoteLinux =>
@@ -2384,13 +2384,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get trayPrevious => 'Previous';
 
   @override
-  String get trayShowWindow => 'Show Bloomee';
+  String get trayShowWindow => 'Show Viberrr';
 
   @override
-  String get trayHideWindow => 'Hide Bloomee';
+  String get trayHideWindow => 'Hide Viberrr';
 
   @override
-  String get trayQuit => 'Quit Bloomee';
+  String get trayQuit => 'Quit Viberrr';
 
   @override
   String get feedKindAnnouncement => 'News';
@@ -2409,7 +2409,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String feedUpdateTitle(String version) {
-    return 'Bloomee $version is available';
+    return 'Viberrr $version is available';
   }
 
   @override

@@ -1,4 +1,4 @@
-// ignore: unused_import
+﻿// ignore: unused_import
 import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
@@ -9,2309 +9,2309 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get onboardingTitle => '欢迎使用 Bloomee';
+  String get onboardingTitle => 'æ¬¢è¿Žä½¿ç”¨ Viberrr';
 
   @override
-  String get onboardingSubtitle => '让我们开始设置您的语言和地区。';
+  String get onboardingSubtitle => 'è®©æˆ‘ä»¬å¼€å§‹è®¾ç½®æ‚¨çš„è¯­è¨€å’Œåœ°åŒºã€‚';
 
   @override
-  String get continueButton => '继续';
+  String get continueButton => 'ç»§ç»­';
 
   @override
-  String get navHome => '首页';
+  String get navHome => 'é¦–é¡µ';
 
   @override
-  String get navLibrary => '音乐库';
+  String get navLibrary => 'éŸ³ä¹åº“';
 
   @override
-  String get navSearch => '搜索';
+  String get navSearch => 'æœç´¢';
 
   @override
-  String get navLocal => '本地';
+  String get navLocal => 'æœ¬åœ°';
 
   @override
-  String get navOffline => '离线';
+  String get navOffline => 'ç¦»çº¿';
 
   @override
-  String get playerEnjoyingFrom => '播放自';
+  String get playerEnjoyingFrom => 'æ’­æ”¾è‡ª';
 
   @override
-  String get playerPlayWithMix => '智能混音播放';
+  String get playerPlayWithMix => 'æ™ºèƒ½æ··éŸ³æ’­æ”¾';
 
   @override
-  String get playerPlayNext => '下一首播放';
+  String get playerPlayNext => 'ä¸‹ä¸€é¦–æ’­æ”¾';
 
   @override
-  String get playerAddToQueue => '添加到队列';
+  String get playerAddToQueue => 'æ·»åŠ åˆ°é˜Ÿåˆ—';
 
   @override
-  String get playerAddToFavorites => '添加到我喜欢的音乐';
+  String get playerAddToFavorites => 'æ·»åŠ åˆ°æˆ‘å–œæ¬¢çš„éŸ³ä¹';
 
   @override
-  String get playerNoLyricsFound => '未找到歌词';
+  String get playerNoLyricsFound => 'æœªæ‰¾åˆ°æ­Œè¯';
 
   @override
-  String get playerLyricsNoPlugin => '未配置歌词来源。请前往 设置 → 插件 安装一个。';
+  String get playerLyricsNoPlugin => 'æœªé…ç½®æ­Œè¯æ¥æºã€‚è¯·å‰å¾€ è®¾ç½® â†’ æ’ä»¶ å®‰è£…ä¸€ä¸ªã€‚';
 
   @override
-  String get localMusicTitle => '本地音乐';
+  String get localMusicTitle => 'æœ¬åœ°éŸ³ä¹';
 
   @override
-  String get localMusicGrantPermission => '授予权限';
+  String get localMusicGrantPermission => 'æŽˆäºˆæƒé™';
 
   @override
-  String get localMusicStorageAccessRequired => '需要存储访问权限';
+  String get localMusicStorageAccessRequired => 'éœ€è¦å­˜å‚¨è®¿é—®æƒé™';
 
   @override
-  String get localMusicStorageAccessDesc => '请授予权限以扫描并播放您设备上存储的音频文件。';
+  String get localMusicStorageAccessDesc => 'è¯·æŽˆäºˆæƒé™ä»¥æ‰«æå¹¶æ’­æ”¾æ‚¨è®¾å¤‡ä¸Šå­˜å‚¨çš„éŸ³é¢‘æ–‡ä»¶ã€‚';
 
   @override
-  String get localMusicAddFolder => '添加音乐文件夹';
+  String get localMusicAddFolder => 'æ·»åŠ éŸ³ä¹æ–‡ä»¶å¤¹';
 
   @override
-  String get localMusicScanNow => '立即扫描';
+  String get localMusicScanNow => 'ç«‹å³æ‰«æ';
 
   @override
   String localMusicScanFailed(String message) {
-    return '扫描失败: $message';
+    return 'æ‰«æå¤±è´¥: $message';
   }
 
   @override
-  String get localMusicScanning => '正在扫描设备中的音频文件...';
+  String get localMusicScanning => 'æ­£åœ¨æ‰«æè®¾å¤‡ä¸­çš„éŸ³é¢‘æ–‡ä»¶...';
 
   @override
-  String get localMusicShuffle => '随机播放';
+  String get localMusicShuffle => 'éšæœºæ’­æ”¾';
 
   @override
-  String get localMusicPlayAll => '播放全部';
+  String get localMusicPlayAll => 'æ’­æ”¾å…¨éƒ¨';
 
   @override
-  String get localMusicSearchHint => '搜索本地音乐...';
+  String get localMusicSearchHint => 'æœç´¢æœ¬åœ°éŸ³ä¹...';
 
   @override
-  String get localMusicRescanDevice => '重新扫描设备';
+  String get localMusicRescanDevice => 'é‡æ–°æ‰«æè®¾å¤‡';
 
   @override
-  String get buttonCancel => '取消';
+  String get buttonCancel => 'å–æ¶ˆ';
 
   @override
-  String get buttonDelete => '删除';
+  String get buttonDelete => 'åˆ é™¤';
 
   @override
-  String get buttonOk => '确定';
+  String get buttonOk => 'ç¡®å®š';
 
   @override
-  String get buttonUpdate => '更新';
+  String get buttonUpdate => 'æ›´æ–°';
 
   @override
-  String get buttonDownload => '下载';
+  String get buttonDownload => 'ä¸‹è½½';
 
   @override
-  String get buttonLater => '稍后';
+  String get buttonLater => 'ç¨åŽ';
 
   @override
-  String get buttonInfo => '详情';
+  String get buttonInfo => 'è¯¦æƒ…';
 
   @override
-  String get buttonMore => '更多';
+  String get buttonMore => 'æ›´å¤š';
 
   @override
-  String get dialogDeleteTrack => '删除音轨';
+  String get dialogDeleteTrack => 'åˆ é™¤éŸ³è½¨';
 
   @override
   String dialogDeleteTrackMessage(String title) {
-    return '确定要从设备中删除 \"$title\" 吗？此操作不可撤销。';
+    return 'ç¡®å®šè¦ä»Žè®¾å¤‡ä¸­åˆ é™¤ \"$title\" å—ï¼Ÿæ­¤æ“ä½œä¸å¯æ’¤é”€ã€‚';
   }
 
   @override
-  String get dialogDeleteTrackLinkedPlaylists => '该音轨也将从以下位置移除：';
+  String get dialogDeleteTrackLinkedPlaylists => 'è¯¥éŸ³è½¨ä¹Ÿå°†ä»Žä»¥ä¸‹ä½ç½®ç§»é™¤ï¼š';
 
   @override
-  String get dialogDontAskAgain => '不再询问';
+  String get dialogDontAskAgain => 'ä¸å†è¯¢é—®';
 
   @override
-  String get dialogUpdateAvailable => '发现新版本';
+  String get dialogUpdateAvailable => 'å‘çŽ°æ–°ç‰ˆæœ¬';
 
   @override
-  String get dialogUpdateNow => '立即更新';
+  String get dialogUpdateNow => 'ç«‹å³æ›´æ–°';
 
   @override
-  String get dialogDownloadPlaylist => '下载歌单';
+  String get dialogDownloadPlaylist => 'ä¸‹è½½æ­Œå•';
 
   @override
   String dialogDownloadPlaylistMessage(int count, String title) {
-    return '要下载 \"$title\" 中的 $count 首歌曲吗？它们将被添加到下载队列。';
+    return 'è¦ä¸‹è½½ \"$title\" ä¸­çš„ $count é¦–æ­Œæ›²å—ï¼Ÿå®ƒä»¬å°†è¢«æ·»åŠ åˆ°ä¸‹è½½é˜Ÿåˆ—ã€‚';
   }
 
   @override
-  String get dialogDownloadAll => '全部下载';
+  String get dialogDownloadAll => 'å…¨éƒ¨ä¸‹è½½';
 
   @override
-  String get playlistEdit => '编辑歌单';
+  String get playlistEdit => 'ç¼–è¾‘æ­Œå•';
 
   @override
-  String get playlistShareFile => '分享文件';
+  String get playlistShareFile => 'åˆ†äº«æ–‡ä»¶';
 
   @override
-  String get playlistExportFile => '导出文件';
+  String get playlistExportFile => 'å¯¼å‡ºæ–‡ä»¶';
 
   @override
-  String get playlistPlay => '播放';
+  String get playlistPlay => 'æ’­æ”¾';
 
   @override
-  String get playlistAddToQueue => '将歌单添加到队列';
+  String get playlistAddToQueue => 'å°†æ­Œå•æ·»åŠ åˆ°é˜Ÿåˆ—';
 
   @override
-  String get playlistShare => '分享歌单';
+  String get playlistShare => 'åˆ†äº«æ­Œå•';
 
   @override
-  String get playlistDelete => '删除歌单';
+  String get playlistDelete => 'åˆ é™¤æ­Œå•';
 
   @override
-  String get playlistEmptyState => '暂无歌曲';
+  String get playlistEmptyState => 'æš‚æ— æ­Œæ›²';
 
   @override
-  String get playlistAvailableOffline => '离线可用';
+  String get playlistAvailableOffline => 'ç¦»çº¿å¯ç”¨';
 
   @override
-  String get playlistShuffle => '随机播放';
+  String get playlistShuffle => 'éšæœºæ’­æ”¾';
 
   @override
-  String get playlistNoMatchSearch => '没有匹配搜索的歌单';
+  String get playlistNoMatchSearch => 'æ²¡æœ‰åŒ¹é…æœç´¢çš„æ­Œå•';
 
   @override
-  String get playlistCreateNew => '创建新歌单 😍';
+  String get playlistCreateNew => 'åˆ›å»ºæ–°æ­Œå• ðŸ˜';
 
   @override
-  String get playlistCreateFirstOne => '暂无歌单。创建一个来开始吧！';
+  String get playlistCreateFirstOne => 'æš‚æ— æ­Œå•ã€‚åˆ›å»ºä¸€ä¸ªæ¥å¼€å§‹å§ï¼';
 
   @override
-  String get addToPlaylistNoSongSelected => '未选择歌曲';
+  String get addToPlaylistNoSongSelected => 'æœªé€‰æ‹©æ­Œæ›²';
 
   @override
-  String get createPlaylistDialogBarrierLabel => '创建歌单对话框';
+  String get createPlaylistDialogBarrierLabel => 'åˆ›å»ºæ­Œå•å¯¹è¯æ¡†';
 
   @override
-  String get createPlaylistDialogNameHint => '夏日氛围';
+  String get createPlaylistDialogNameHint => 'å¤æ—¥æ°›å›´';
 
   @override
-  String get createPlaylistDialogCreate => '创建';
+  String get createPlaylistDialogCreate => 'åˆ›å»º';
 
   @override
   String playlistSongCount(int count) {
-    return '$count 首歌曲';
+    return '$count é¦–æ­Œæ›²';
   }
 
   @override
   String playlistRemovedTrack(String title, String playlist) {
-    return '已从 $playlist 中移除 $title';
+    return 'å·²ä»Ž $playlist ä¸­ç§»é™¤ $title';
   }
 
   @override
-  String get playlistFailedToLoad => '加载歌单失败';
+  String get playlistFailedToLoad => 'åŠ è½½æ­Œå•å¤±è´¥';
 
   @override
-  String get settingsTitle => '设置';
+  String get settingsTitle => 'è®¾ç½®';
 
   @override
-  String get settingsPlugins => '插件管理';
+  String get settingsPlugins => 'æ’ä»¶ç®¡ç†';
 
   @override
-  String get settingsPluginsSubtitle => '安装、加载和管理插件。';
+  String get settingsPluginsSubtitle => 'å®‰è£…ã€åŠ è½½å’Œç®¡ç†æ’ä»¶ã€‚';
 
   @override
-  String get settingsDownloads => '下载设置';
+  String get settingsDownloads => 'ä¸‹è½½è®¾ç½®';
 
   @override
-  String get settingsDownloadsSubtitle => '下载路径、音质等...';
+  String get settingsDownloadsSubtitle => 'ä¸‹è½½è·¯å¾„ã€éŸ³è´¨ç­‰...';
 
   @override
-  String get settingsLocalTracks => '本地音轨';
+  String get settingsLocalTracks => 'æœ¬åœ°éŸ³è½¨';
 
   @override
-  String get settingsLocalTracksSubtitle => '扫描、管理文件夹和自动扫描设置。';
+  String get settingsLocalTracksSubtitle => 'æ‰«æã€ç®¡ç†æ–‡ä»¶å¤¹å’Œè‡ªåŠ¨æ‰«æè®¾ç½®ã€‚';
 
   @override
-  String get settingsPlayer => '播放器设置';
+  String get settingsPlayer => 'æ’­æ”¾å™¨è®¾ç½®';
 
   @override
-  String get settingsPlayerSubtitle => '串流音质、自动播放等。';
+  String get settingsPlayerSubtitle => 'ä¸²æµéŸ³è´¨ã€è‡ªåŠ¨æ’­æ”¾ç­‰ã€‚';
 
   @override
-  String get settingsPluginDefaults => '插件默认项';
+  String get settingsPluginDefaults => 'æ’ä»¶é»˜è®¤é¡¹';
 
   @override
-  String get settingsPluginDefaultsSubtitle => '发现源、解析器优先级。';
+  String get settingsPluginDefaultsSubtitle => 'å‘çŽ°æºã€è§£æžå™¨ä¼˜å…ˆçº§ã€‚';
 
   @override
-  String get settingsUIElements => '界面与服务';
+  String get settingsUIElements => 'ç•Œé¢ä¸ŽæœåŠ¡';
 
   @override
-  String get settingsUIElementsSubtitle => '自动轮播、界面微调等。';
+  String get settingsUIElementsSubtitle => 'è‡ªåŠ¨è½®æ’­ã€ç•Œé¢å¾®è°ƒç­‰ã€‚';
 
   @override
-  String get settingsLastFM => 'Last.FM 设置';
+  String get settingsLastFM => 'Last.FM è®¾ç½®';
 
   @override
-  String get settingsLastFMSubtitle => 'API 密钥、Secret 和播放记录(Scrobble)设置。';
+  String get settingsLastFMSubtitle => 'API å¯†é’¥ã€Secret å’Œæ’­æ”¾è®°å½•(Scrobble)è®¾ç½®ã€‚';
 
   @override
-  String get settingsStorage => '存储与备份';
+  String get settingsStorage => 'å­˜å‚¨ä¸Žå¤‡ä»½';
 
   @override
-  String get settingsStorageSubtitle => '备份、缓存、历史记录、恢复等...';
+  String get settingsStorageSubtitle => 'å¤‡ä»½ã€ç¼“å­˜ã€åŽ†å²è®°å½•ã€æ¢å¤ç­‰...';
 
   @override
-  String get settingsLanguageCountry => '语言与地区';
+  String get settingsLanguageCountry => 'è¯­è¨€ä¸Žåœ°åŒº';
 
   @override
-  String get settingsLanguageCountrySubtitle => '选择您的语言和国家。';
+  String get settingsLanguageCountrySubtitle => 'é€‰æ‹©æ‚¨çš„è¯­è¨€å’Œå›½å®¶ã€‚';
 
   @override
-  String get settingsAbout => '关于';
+  String get settingsAbout => 'å…³äºŽ';
 
   @override
-  String get settingsAboutSubtitle => '关于应用、版本、开发者等。';
+  String get settingsAboutSubtitle => 'å…³äºŽåº”ç”¨ã€ç‰ˆæœ¬ã€å¼€å‘è€…ç­‰ã€‚';
 
   @override
-  String get settingsScanning => '正在扫描';
+  String get settingsScanning => 'æ­£åœ¨æ‰«æ';
 
   @override
-  String get settingsMusicFolders => '音乐文件夹';
+  String get settingsMusicFolders => 'éŸ³ä¹æ–‡ä»¶å¤¹';
 
   @override
-  String get settingsQuality => '音质';
+  String get settingsQuality => 'éŸ³è´¨';
 
   @override
-  String get settingsHistory => '历史记录';
+  String get settingsHistory => 'åŽ†å²è®°å½•';
 
   @override
-  String get settingsBackupRestore => '备份与恢复';
+  String get settingsBackupRestore => 'å¤‡ä»½ä¸Žæ¢å¤';
 
   @override
-  String get settingsAutomatic => '自动';
+  String get settingsAutomatic => 'è‡ªåŠ¨';
 
   @override
-  String get settingsDangerZone => '危险区域';
+  String get settingsDangerZone => 'å±é™©åŒºåŸŸ';
 
   @override
-  String get settingsScrobbling => '播放记录';
+  String get settingsScrobbling => 'æ’­æ”¾è®°å½•';
 
   @override
-  String get settingsAuthentication => '认证';
+  String get settingsAuthentication => 'è®¤è¯';
 
   @override
-  String get settingsHomeScreen => '主页设置';
+  String get settingsHomeScreen => 'ä¸»é¡µè®¾ç½®';
 
   @override
-  String get settingsChartVisibility => '排行榜可见性';
+  String get settingsChartVisibility => 'æŽ’è¡Œæ¦œå¯è§æ€§';
 
   @override
-  String get dialogAddingToDownloadQueue => '正在添加到下载队列';
+  String get dialogAddingToDownloadQueue => 'æ­£åœ¨æ·»åŠ åˆ°ä¸‹è½½é˜Ÿåˆ—';
 
   @override
-  String get emptyNoInternet => '无网络连接！';
+  String get emptyNoInternet => 'æ— ç½‘ç»œè¿žæŽ¥ï¼';
 
   @override
-  String get emptyNoContentPlugin => '未加载内容插件。请在插件管理器中加载一个内容解析器。';
+  String get emptyNoContentPlugin => 'æœªåŠ è½½å†…å®¹æ’ä»¶ã€‚è¯·åœ¨æ’ä»¶ç®¡ç†å™¨ä¸­åŠ è½½ä¸€ä¸ªå†…å®¹è§£æžå™¨ã€‚';
 
   @override
-  String get emptyRefreshingSource => '正在刷新发现源... 之前的来源已不可用。';
+  String get emptyRefreshingSource => 'æ­£åœ¨åˆ·æ–°å‘çŽ°æº... ä¹‹å‰çš„æ¥æºå·²ä¸å¯ç”¨ã€‚';
 
   @override
-  String get emptyNoTracks => '暂无音轨';
+  String get emptyNoTracks => 'æš‚æ— éŸ³è½¨';
 
   @override
-  String get emptyNoResults => '未找到匹配项';
+  String get emptyNoResults => 'æœªæ‰¾åˆ°åŒ¹é…é¡¹';
 
   @override
   String snackbarDeletedTrack(String title) {
-    return '已删除 \"$title\"';
+    return 'å·²åˆ é™¤ \"$title\"';
   }
 
   @override
   String snackbarDeleteFailed(String title) {
-    return '删除 \"$title\" 失败';
+    return 'åˆ é™¤ \"$title\" å¤±è´¥';
   }
 
   @override
-  String get snackbarAddedToNextQueue => '已添加到下一首播放';
+  String get snackbarAddedToNextQueue => 'å·²æ·»åŠ åˆ°ä¸‹ä¸€é¦–æ’­æ”¾';
 
   @override
-  String get snackbarAddedToQueue => '已添加到队列';
+  String get snackbarAddedToQueue => 'å·²æ·»åŠ åˆ°é˜Ÿåˆ—';
 
   @override
   String snackbarAddedToLiked(String title) {
-    return '已将 $title 添加到喜欢的音乐！';
+    return 'å·²å°† $title æ·»åŠ åˆ°å–œæ¬¢çš„éŸ³ä¹ï¼';
   }
 
   @override
   String snackbarNowPlaying(String name) {
-    return '正在播放 $name';
+    return 'æ­£åœ¨æ’­æ”¾ $name';
   }
 
   @override
   String snackbarPlaylistAddedToQueue(String name) {
-    return '已将 $name 添加到队列';
+    return 'å·²å°† $name æ·»åŠ åˆ°é˜Ÿåˆ—';
   }
 
   @override
-  String get snackbarPlaylistUpdated => '歌单已更新！';
+  String get snackbarPlaylistUpdated => 'æ­Œå•å·²æ›´æ–°ï¼';
 
   @override
-  String get snackbarLinkCopied => '链接已复制';
+  String get snackbarLinkCopied => 'é“¾æŽ¥å·²å¤åˆ¶';
 
   @override
-  String get snackbarCouldNotOpenLink => '无法打开链接';
+  String get snackbarCouldNotOpenLink => 'æ— æ³•æ‰“å¼€é“¾æŽ¥';
 
   @override
   String snackbarSongsAddedToQueue(int count) {
-    return '已将 $count 首歌曲添加到下载队列';
+    return 'å·²å°† $count é¦–æ­Œæ›²æ·»åŠ åˆ°ä¸‹è½½é˜Ÿåˆ—';
   }
 
   @override
-  String get searchHintExplore => '想听点什么？';
+  String get searchHintExplore => 'æƒ³å¬ç‚¹ä»€ä¹ˆï¼Ÿ';
 
   @override
-  String get searchHintLibrary => '搜索库...';
+  String get searchHintLibrary => 'æœç´¢åº“...';
 
   @override
-  String get searchHintPlaylists => '搜索歌单...';
+  String get searchHintPlaylists => 'æœç´¢æ­Œå•...';
 
   @override
-  String get searchStartTyping => '开始输入以搜索...';
+  String get searchStartTyping => 'å¼€å§‹è¾“å…¥ä»¥æœç´¢...';
 
   @override
-  String get searchNoSuggestions => '未找到建议！';
+  String get searchNoSuggestions => 'æœªæ‰¾åˆ°å»ºè®®ï¼';
 
   @override
-  String get searchNoResults => '未找到结果！\n请尝试其他关键词或来源。';
+  String get searchNoResults => 'æœªæ‰¾åˆ°ç»“æžœï¼\nè¯·å°è¯•å…¶ä»–å…³é”®è¯æˆ–æ¥æºã€‚';
 
   @override
-  String get searchFailed => '搜索失败！';
+  String get searchFailed => 'æœç´¢å¤±è´¥ï¼';
 
   @override
-  String get searchDiscover => '发现美妙音乐...';
+  String get searchDiscover => 'å‘çŽ°ç¾Žå¦™éŸ³ä¹...';
 
   @override
-  String get searchSources => '来源';
+  String get searchSources => 'æ¥æº';
 
   @override
-  String get searchNoPlugins => '未安装插件';
+  String get searchNoPlugins => 'æœªå®‰è£…æ’ä»¶';
 
   @override
-  String get searchTracks => '音轨';
+  String get searchTracks => 'éŸ³è½¨';
 
   @override
-  String get searchAlbums => '专辑';
+  String get searchAlbums => 'ä¸“è¾‘';
 
   @override
-  String get searchArtists => '艺人';
+  String get searchArtists => 'è‰ºäºº';
 
   @override
-  String get searchPlaylists => '歌单';
+  String get searchPlaylists => 'æ­Œå•';
 
   @override
-  String get exploreDiscover => '发现';
+  String get exploreDiscover => 'å‘çŽ°';
 
   @override
-  String get exploreRecently => '最近播放';
+  String get exploreRecently => 'æœ€è¿‘æ’­æ”¾';
 
   @override
-  String get exploreLastFmPicks => 'Last.Fm 精选';
+  String get exploreLastFmPicks => 'Last.Fm ç²¾é€‰';
 
   @override
-  String get exploreFailedToLoad => '加载主页版块失败。';
+  String get exploreFailedToLoad => 'åŠ è½½ä¸»é¡µç‰ˆå—å¤±è´¥ã€‚';
 
   @override
-  String get libraryTitle => '音乐库';
+  String get libraryTitle => 'éŸ³ä¹åº“';
 
   @override
-  String get libraryEmptyState => '您的音乐库有些冷清。添加一些音乐让它亮起来吧！';
+  String get libraryEmptyState => 'æ‚¨çš„éŸ³ä¹åº“æœ‰äº›å†·æ¸…ã€‚æ·»åŠ ä¸€äº›éŸ³ä¹è®©å®ƒäº®èµ·æ¥å§ï¼';
 
   @override
   String libraryIn(String playlistName) {
-    return '位于 $playlistName';
+    return 'ä½äºŽ $playlistName';
   }
 
   @override
-  String get menuAddToPlaylist => '添加到歌单';
+  String get menuAddToPlaylist => 'æ·»åŠ åˆ°æ­Œå•';
 
   @override
-  String get menuSmartReplace => '智能替换';
+  String get menuSmartReplace => 'æ™ºèƒ½æ›¿æ¢';
 
   @override
-  String get menuShare => '分享';
+  String get menuShare => 'åˆ†äº«';
 
   @override
-  String get menuAvailableOffline => '离线可用';
+  String get menuAvailableOffline => 'ç¦»çº¿å¯ç”¨';
 
   @override
-  String get menuDownload => '下载';
+  String get menuDownload => 'ä¸‹è½½';
 
   @override
-  String get menuOpenOriginalLink => '打开原始链接';
+  String get menuOpenOriginalLink => 'æ‰“å¼€åŽŸå§‹é“¾æŽ¥';
 
   @override
-  String get menuDeleteTrack => '删除';
+  String get menuDeleteTrack => 'åˆ é™¤';
 
   @override
-  String get tooltipRemoveFromLibrary => '从音乐库移除';
+  String get tooltipRemoveFromLibrary => 'ä»ŽéŸ³ä¹åº“ç§»é™¤';
 
   @override
-  String get tooltipSaveToLibrary => '保存到音乐库';
+  String get tooltipSaveToLibrary => 'ä¿å­˜åˆ°éŸ³ä¹åº“';
 
   @override
-  String get tooltipOpenOriginalLink => '打开原始链接';
+  String get tooltipOpenOriginalLink => 'æ‰“å¼€åŽŸå§‹é“¾æŽ¥';
 
   @override
-  String get tooltipAvailableOffline => '离线可用';
+  String get tooltipAvailableOffline => 'ç¦»çº¿å¯ç”¨';
 
   @override
-  String get tooltipMoreOptions => '更多选项';
+  String get tooltipMoreOptions => 'æ›´å¤šé€‰é¡¹';
 
   @override
-  String get appuiTitle => '界面与服务';
+  String get appuiTitle => 'ç•Œé¢ä¸ŽæœåŠ¡';
 
   @override
-  String get appuiAutoSlideCharts => '自动轮播榜单';
+  String get appuiAutoSlideCharts => 'è‡ªåŠ¨è½®æ’­æ¦œå•';
 
   @override
-  String get appuiAutoSlideChartsSubtitle => '在首页自动滑动展示榜单。';
+  String get appuiAutoSlideChartsSubtitle => 'åœ¨é¦–é¡µè‡ªåŠ¨æ»‘åŠ¨å±•ç¤ºæ¦œå•ã€‚';
 
   @override
-  String get appuiLastFmPicksSubtitle => '显示来自 Last.FM 的建议。需要登录并重启。';
+  String get appuiLastFmPicksSubtitle => 'æ˜¾ç¤ºæ¥è‡ª Last.FM çš„å»ºè®®ã€‚éœ€è¦ç™»å½•å¹¶é‡å¯ã€‚';
 
   @override
-  String get appuiNoChartsAvailable => '暂无可用榜单。请加载榜单提供程序插件。';
+  String get appuiNoChartsAvailable => 'æš‚æ— å¯ç”¨æ¦œå•ã€‚è¯·åŠ è½½æ¦œå•æä¾›ç¨‹åºæ’ä»¶ã€‚';
 
   @override
-  String get appuiLoginToLastFm => '请先登录 Last.FM。';
+  String get appuiLoginToLastFm => 'è¯·å…ˆç™»å½• Last.FMã€‚';
 
   @override
-  String get appuiShowInCarousel => '在主页轮播图中显示。';
+  String get appuiShowInCarousel => 'åœ¨ä¸»é¡µè½®æ’­å›¾ä¸­æ˜¾ç¤ºã€‚';
 
   @override
-  String get countrySettingTitle => '国家与语言';
+  String get countrySettingTitle => 'å›½å®¶ä¸Žè¯­è¨€';
 
   @override
-  String get countrySettingAutoDetect => '自动检测国家';
+  String get countrySettingAutoDetect => 'è‡ªåŠ¨æ£€æµ‹å›½å®¶';
 
   @override
-  String get countrySettingAutoDetectSubtitle => '打开应用时自动检测您所在的国家。';
+  String get countrySettingAutoDetectSubtitle => 'æ‰“å¼€åº”ç”¨æ—¶è‡ªåŠ¨æ£€æµ‹æ‚¨æ‰€åœ¨çš„å›½å®¶ã€‚';
 
   @override
-  String get countrySettingCountryLabel => '国家';
+  String get countrySettingCountryLabel => 'å›½å®¶';
 
   @override
-  String get countrySettingLanguageLabel => '语言';
+  String get countrySettingLanguageLabel => 'è¯­è¨€';
 
   @override
-  String get countrySettingSystemDefault => '系统默认';
+  String get countrySettingSystemDefault => 'ç³»ç»Ÿé»˜è®¤';
 
   @override
-  String get downloadSettingTitle => '下载';
+  String get downloadSettingTitle => 'ä¸‹è½½';
 
   @override
-  String get downloadSettingQuality => '下载音质';
+  String get downloadSettingQuality => 'ä¸‹è½½éŸ³è´¨';
 
   @override
-  String get downloadSettingQualitySubtitle => '下载音轨时的通用音质偏好。';
+  String get downloadSettingQualitySubtitle => 'ä¸‹è½½éŸ³è½¨æ—¶çš„é€šç”¨éŸ³è´¨åå¥½ã€‚';
 
   @override
-  String get downloadSettingFolder => '下载文件夹';
+  String get downloadSettingFolder => 'ä¸‹è½½æ–‡ä»¶å¤¹';
 
   @override
-  String get downloadSettingResetFolder => '重置下载文件夹';
+  String get downloadSettingResetFolder => 'é‡ç½®ä¸‹è½½æ–‡ä»¶å¤¹';
 
   @override
-  String get downloadSettingResetFolderSubtitle => '恢复默认下载路径。';
+  String get downloadSettingResetFolderSubtitle => 'æ¢å¤é»˜è®¤ä¸‹è½½è·¯å¾„ã€‚';
 
   @override
   String get lastfmTitle => 'Last.FM';
 
   @override
-  String get lastfmScrobbleTracks => '记录播放记录(Scrobble)';
+  String get lastfmScrobbleTracks => 'è®°å½•æ’­æ”¾è®°å½•(Scrobble)';
 
   @override
-  String get lastfmScrobbleTracksSubtitle => '将播放过的音轨发送到您的 Last.FM 档案。';
+  String get lastfmScrobbleTracksSubtitle => 'å°†æ’­æ”¾è¿‡çš„éŸ³è½¨å‘é€åˆ°æ‚¨çš„ Last.FM æ¡£æ¡ˆã€‚';
 
   @override
-  String get lastfmAuthFirst => '请先认证 Last.FM API。';
+  String get lastfmAuthFirst => 'è¯·å…ˆè®¤è¯ Last.FM APIã€‚';
 
   @override
-  String get lastfmAuthenticatedAs => '已认证为';
+  String get lastfmAuthenticatedAs => 'å·²è®¤è¯ä¸º';
 
   @override
-  String get lastfmAuthFailed => '认证失败：';
+  String get lastfmAuthFailed => 'è®¤è¯å¤±è´¥ï¼š';
 
   @override
-  String get lastfmNotAuthenticated => '未认证';
+  String get lastfmNotAuthenticated => 'æœªè®¤è¯';
 
   @override
   String get lastfmSteps =>
-      '认证步骤：\n1. 在 last.fm 创建或登录账号\n2. 在 last.fm/api/account/create 生成 API 密钥\n3. 在下方输入您的 API Key 和 Secret\n4. 点击“开始认证”并在浏览器中批准\n5. 点击“获取并保存会话密钥”以完成';
+      'è®¤è¯æ­¥éª¤ï¼š\n1. åœ¨ last.fm åˆ›å»ºæˆ–ç™»å½•è´¦å·\n2. åœ¨ last.fm/api/account/create ç”Ÿæˆ API å¯†é’¥\n3. åœ¨ä¸‹æ–¹è¾“å…¥æ‚¨çš„ API Key å’Œ Secret\n4. ç‚¹å‡»â€œå¼€å§‹è®¤è¯â€å¹¶åœ¨æµè§ˆå™¨ä¸­æ‰¹å‡†\n5. ç‚¹å‡»â€œèŽ·å–å¹¶ä¿å­˜ä¼šè¯å¯†é’¥â€ä»¥å®Œæˆ';
 
   @override
-  String get lastfmApiKey => 'API 密钥';
+  String get lastfmApiKey => 'API å¯†é’¥';
 
   @override
   String get lastfmApiSecret => 'API Secret';
 
   @override
-  String get lastfmStartAuth => '1. 开始认证';
+  String get lastfmStartAuth => '1. å¼€å§‹è®¤è¯';
 
   @override
-  String get lastfmGetSession => '2. 获取并保存会话密钥';
+  String get lastfmGetSession => '2. èŽ·å–å¹¶ä¿å­˜ä¼šè¯å¯†é’¥';
 
   @override
-  String get lastfmRemoveKeys => '移除密钥';
+  String get lastfmRemoveKeys => 'ç§»é™¤å¯†é’¥';
 
   @override
-  String get lastfmStartAuthFirst => '请先开始认证，然后在浏览器中批准。';
+  String get lastfmStartAuthFirst => 'è¯·å…ˆå¼€å§‹è®¤è¯ï¼Œç„¶åŽåœ¨æµè§ˆå™¨ä¸­æ‰¹å‡†ã€‚';
 
   @override
-  String get localSettingTitle => '本地音轨';
+  String get localSettingTitle => 'æœ¬åœ°éŸ³è½¨';
 
   @override
-  String get localSettingAutoScan => '启动时自动扫描';
+  String get localSettingAutoScan => 'å¯åŠ¨æ—¶è‡ªåŠ¨æ‰«æ';
 
   @override
-  String get localSettingAutoScanSubtitle => '应用启动时自动扫描新的本地音轨。';
+  String get localSettingAutoScanSubtitle => 'åº”ç”¨å¯åŠ¨æ—¶è‡ªåŠ¨æ‰«ææ–°çš„æœ¬åœ°éŸ³è½¨ã€‚';
 
   @override
-  String get localSettingLastScan => '上次扫描';
+  String get localSettingLastScan => 'ä¸Šæ¬¡æ‰«æ';
 
   @override
-  String get localSettingNeverScanned => '从未扫描';
+  String get localSettingNeverScanned => 'ä»Žæœªæ‰«æ';
 
   @override
-  String get localSettingScanInProgress => '扫描中...';
+  String get localSettingScanInProgress => 'æ‰«æä¸­...';
 
   @override
-  String get localSettingScanNowSubtitle => '手动触发全量音乐库扫描。';
+  String get localSettingScanNowSubtitle => 'æ‰‹åŠ¨è§¦å‘å…¨é‡éŸ³ä¹åº“æ‰«æã€‚';
 
   @override
-  String get localSettingNoFolders => '尚未添加文件夹。添加文件夹以开始扫描。';
+  String get localSettingNoFolders => 'å°šæœªæ·»åŠ æ–‡ä»¶å¤¹ã€‚æ·»åŠ æ–‡ä»¶å¤¹ä»¥å¼€å§‹æ‰«æã€‚';
 
   @override
-  String get localSettingAddFolder => '添加文件夹';
+  String get localSettingAddFolder => 'æ·»åŠ æ–‡ä»¶å¤¹';
 
   @override
-  String get playerSettingTitle => '播放器设置';
+  String get playerSettingTitle => 'æ’­æ”¾å™¨è®¾ç½®';
 
   @override
-  String get playerSettingStreamingHeader => '串流';
+  String get playerSettingStreamingHeader => 'ä¸²æµ';
 
   @override
-  String get playerSettingStreamQuality => '串流音质';
+  String get playerSettingStreamQuality => 'ä¸²æµéŸ³è´¨';
 
   @override
-  String get playerSettingStreamQualitySubtitle => '在线播放时的全局音频比特率。';
+  String get playerSettingStreamQualitySubtitle => 'åœ¨çº¿æ’­æ”¾æ—¶çš„å…¨å±€éŸ³é¢‘æ¯”ç‰¹çŽ‡ã€‚';
 
   @override
-  String get playerSettingQualityLow => '低';
+  String get playerSettingQualityLow => 'ä½Ž';
 
   @override
-  String get playerSettingQualityMedium => '中';
+  String get playerSettingQualityMedium => 'ä¸­';
 
   @override
-  String get playerSettingQualityHigh => '高';
+  String get playerSettingQualityHigh => 'é«˜';
 
   @override
-  String get playerSettingPlaybackHeader => '播放';
+  String get playerSettingPlaybackHeader => 'æ’­æ”¾';
 
   @override
-  String get playerSettingAutoPlay => '自动播放';
+  String get playerSettingAutoPlay => 'è‡ªåŠ¨æ’­æ”¾';
 
   @override
-  String get playerSettingAutoPlaySubtitle => '队列结束时自动添加相似歌曲。';
+  String get playerSettingAutoPlaySubtitle => 'é˜Ÿåˆ—ç»“æŸæ—¶è‡ªåŠ¨æ·»åŠ ç›¸ä¼¼æ­Œæ›²ã€‚';
 
   @override
-  String get playerSettingAutoFallback => '自动回退播放';
+  String get playerSettingAutoFallback => 'è‡ªåŠ¨å›žé€€æ’­æ”¾';
 
   @override
-  String get playerSettingAutoFallbackSubtitle => '如果插件缺失或无法播放，尝试使用兼容的解析器。';
+  String get playerSettingAutoFallbackSubtitle => 'å¦‚æžœæ’ä»¶ç¼ºå¤±æˆ–æ— æ³•æ’­æ”¾ï¼Œå°è¯•ä½¿ç”¨å…¼å®¹çš„è§£æžå™¨ã€‚';
 
   @override
-  String get playerSettingCrossfade => '淡入淡出';
+  String get playerSettingCrossfade => 'æ·¡å…¥æ·¡å‡º';
 
   @override
-  String get playerSettingCrossfadeOff => '关闭';
+  String get playerSettingCrossfadeOff => 'å…³é—­';
 
   @override
-  String get playerSettingCrossfadeInstant => '歌曲即时切换';
+  String get playerSettingCrossfadeInstant => 'æ­Œæ›²å³æ—¶åˆ‡æ¢';
 
   @override
   String playerSettingCrossfadeBlend(int seconds) {
-    return '曲间 $seconds 秒混音';
+    return 'æ›²é—´ $seconds ç§’æ··éŸ³';
   }
 
   @override
-  String get playerSettingEqualizer => '均衡器';
+  String get playerSettingEqualizer => 'å‡è¡¡å™¨';
 
   @override
-  String get playerSettingEqualizerActive => '已开启';
+  String get playerSettingEqualizerActive => 'å·²å¼€å¯';
 
   @override
   String playerSettingEqualizerActivePreset(String preset) {
-    return '已开启 — $preset 预设';
+    return 'å·²å¼€å¯ â€” $preset é¢„è®¾';
   }
 
   @override
-  String get playerSettingEqualizerSubtitle => '通过 FFmpeg 实现的 10 段参数均衡器。';
+  String get playerSettingEqualizerSubtitle => 'é€šè¿‡ FFmpeg å®žçŽ°çš„ 10 æ®µå‚æ•°å‡è¡¡å™¨ã€‚';
 
   @override
-  String get pluginDefaultsTitle => '插件默认项';
+  String get pluginDefaultsTitle => 'æ’ä»¶é»˜è®¤é¡¹';
 
   @override
-  String get pluginDefaultsDiscoverHeader => '发现源';
+  String get pluginDefaultsDiscoverHeader => 'å‘çŽ°æº';
 
   @override
-  String get pluginDefaultsNoResolver => '未加载内容解析器。加载插件以选择发现源。';
+  String get pluginDefaultsNoResolver => 'æœªåŠ è½½å†…å®¹è§£æžå™¨ã€‚åŠ è½½æ’ä»¶ä»¥é€‰æ‹©å‘çŽ°æºã€‚';
 
   @override
-  String get pluginDefaultsAutomaticSubtitle => '使用第一个可用的内容解析器。';
+  String get pluginDefaultsAutomaticSubtitle => 'ä½¿ç”¨ç¬¬ä¸€ä¸ªå¯ç”¨çš„å†…å®¹è§£æžå™¨ã€‚';
 
   @override
-  String get pluginDefaultsPriorityHeader => '解析器优先级';
+  String get pluginDefaultsPriorityHeader => 'è§£æžå™¨ä¼˜å…ˆçº§';
 
   @override
-  String get pluginDefaultsNoPriority => '未加载内容解析器。加载插件后，优先级排序将显示在这里。';
+  String get pluginDefaultsNoPriority => 'æœªåŠ è½½å†…å®¹è§£æžå™¨ã€‚åŠ è½½æ’ä»¶åŽï¼Œä¼˜å…ˆçº§æŽ’åºå°†æ˜¾ç¤ºåœ¨è¿™é‡Œã€‚';
 
   @override
   String get pluginDefaultsPriorityDesc =>
-      '拖动以重新排序。解析榜单项或导入音轨时，将首先尝试优先级较高的解析器。';
+      'æ‹–åŠ¨ä»¥é‡æ–°æŽ’åºã€‚è§£æžæ¦œå•é¡¹æˆ–å¯¼å…¥éŸ³è½¨æ—¶ï¼Œå°†é¦–å…ˆå°è¯•ä¼˜å…ˆçº§è¾ƒé«˜çš„è§£æžå™¨ã€‚';
 
   @override
-  String get pluginDefaultsLyricsHeader => '歌词优先级';
+  String get pluginDefaultsLyricsHeader => 'æ­Œè¯ä¼˜å…ˆçº§';
 
   @override
-  String get pluginDefaultsLyricsNone => '未加载歌词提供程序。';
+  String get pluginDefaultsLyricsNone => 'æœªåŠ è½½æ­Œè¯æä¾›ç¨‹åºã€‚';
 
   @override
-  String get pluginDefaultsLyricsDesc => '拖动以重新排序歌词提供程序。将首先尝试第一个提供程序。';
+  String get pluginDefaultsLyricsDesc => 'æ‹–åŠ¨ä»¥é‡æ–°æŽ’åºæ­Œè¯æä¾›ç¨‹åºã€‚å°†é¦–å…ˆå°è¯•ç¬¬ä¸€ä¸ªæä¾›ç¨‹åºã€‚';
 
   @override
-  String get pluginDefaultsSuggestionsHeader => '搜索建议';
+  String get pluginDefaultsSuggestionsHeader => 'æœç´¢å»ºè®®';
 
   @override
-  String get pluginDefaultsSuggestionsNone => '未加载建议提供程序。';
+  String get pluginDefaultsSuggestionsNone => 'æœªåŠ è½½å»ºè®®æä¾›ç¨‹åºã€‚';
 
   @override
-  String get pluginDefaultsSuggestionsHistoryOnlyTitle => '无';
+  String get pluginDefaultsSuggestionsHistoryOnlyTitle => 'æ— ';
 
   @override
-  String get pluginDefaultsSuggestionsHistoryOnlySubtitle => '仅使用搜索历史。';
+  String get pluginDefaultsSuggestionsHistoryOnlySubtitle => 'ä»…ä½¿ç”¨æœç´¢åŽ†å²ã€‚';
 
   @override
-  String get storageSettingTitle => '存储';
+  String get storageSettingTitle => 'å­˜å‚¨';
 
   @override
-  String get storageClearHistoryEvery => '定期清除历史记录';
+  String get storageClearHistoryEvery => 'å®šæœŸæ¸…é™¤åŽ†å²è®°å½•';
 
   @override
-  String get storageClearHistorySubtitle => '在选定的时间段后清除播放历史。';
+  String get storageClearHistorySubtitle => 'åœ¨é€‰å®šçš„æ—¶é—´æ®µåŽæ¸…é™¤æ’­æ”¾åŽ†å²ã€‚';
 
   @override
   String storageDays(int count) {
-    return '$count 天';
+    return '$count å¤©';
   }
 
   @override
   String storageBackupCreatedAt(String path) {
-    return '备份已创建于 $path';
+    return 'å¤‡ä»½å·²åˆ›å»ºäºŽ $path';
   }
 
   @override
   String storageBackupShareFailed(String error) {
-    return '分享备份失败: $error';
+    return 'åˆ†äº«å¤‡ä»½å¤±è´¥: $error';
   }
 
   @override
-  String get storageRestoreBackup => '恢复备份';
+  String get storageRestoreBackup => 'æ¢å¤å¤‡ä»½';
 
   @override
-  String get storageRestoreBackupSubtitle => '从备份文件恢复您的设置和数据。';
+  String get storageRestoreBackupSubtitle => 'ä»Žå¤‡ä»½æ–‡ä»¶æ¢å¤æ‚¨çš„è®¾ç½®å’Œæ•°æ®ã€‚';
 
   @override
-  String get storageAutoBackup => '自动备份';
+  String get storageAutoBackup => 'è‡ªåŠ¨å¤‡ä»½';
 
   @override
-  String get storageAutoLyrics => '自动保存歌词';
+  String get storageAutoLyrics => 'è‡ªåŠ¨ä¿å­˜æ­Œè¯';
 
   @override
-  String get storageAutoLyricsSubtitle => '播放歌曲时自动保存歌词。';
+  String get storageAutoLyricsSubtitle => 'æ’­æ”¾æ­Œæ›²æ—¶è‡ªåŠ¨ä¿å­˜æ­Œè¯ã€‚';
 
   @override
-  String get storageResetApp => '重置 Bloomee 应用';
+  String get storageResetApp => 'é‡ç½® Viberrr åº”ç”¨';
 
   @override
-  String get storageResetConfirmTitle => '确认重置';
+  String get storageResetConfirmTitle => 'ç¡®è®¤é‡ç½®';
 
   @override
-  String get storageResetButton => '重置';
+  String get storageResetButton => 'é‡ç½®';
 
   @override
-  String get storageRestoreOptionsTitle => '恢复选项';
+  String get storageRestoreOptionsTitle => 'æ¢å¤é€‰é¡¹';
 
   @override
-  String get storageRestoreContinue => '继续';
+  String get storageRestoreContinue => 'ç»§ç»­';
 
   @override
-  String get storageRestoreConfirmTitle => '确认恢复';
+  String get storageRestoreConfirmTitle => 'ç¡®è®¤æ¢å¤';
 
   @override
-  String get storageRestoreYes => '是的，恢复';
+  String get storageRestoreYes => 'æ˜¯çš„ï¼Œæ¢å¤';
 
   @override
-  String get storageRestoring => '正在恢复选定的数据...\n请等待操作完成。';
+  String get storageRestoring => 'æ­£åœ¨æ¢å¤é€‰å®šçš„æ•°æ®...\nè¯·ç­‰å¾…æ“ä½œå®Œæˆã€‚';
 
   @override
-  String get storageRestoreFailedTitle => '恢复失败';
+  String get storageRestoreFailedTitle => 'æ¢å¤å¤±è´¥';
 
   @override
-  String get updateSettingTitle => '更新';
+  String get updateSettingTitle => 'æ›´æ–°';
 
   @override
-  String get updateCheckForUpdates => '检查更新';
+  String get updateCheckForUpdates => 'æ£€æŸ¥æ›´æ–°';
 
   @override
-  String get updateCheckSubtitle => '查看是否有新版本的 Bloomee 可用。';
+  String get updateCheckSubtitle => 'æŸ¥çœ‹æ˜¯å¦æœ‰æ–°ç‰ˆæœ¬çš„ Viberrr å¯ç”¨ã€‚';
 
   @override
-  String get updateAutoNotify => '自动更新通知';
+  String get updateAutoNotify => 'è‡ªåŠ¨æ›´æ–°é€šçŸ¥';
 
   @override
-  String get updateAutoNotifySubtitle => '应用启动时如有新版本将收到通知。';
+  String get updateAutoNotifySubtitle => 'åº”ç”¨å¯åŠ¨æ—¶å¦‚æœ‰æ–°ç‰ˆæœ¬å°†æ”¶åˆ°é€šçŸ¥ã€‚';
 
   @override
-  String get updateCheckTitle => '检查更新';
+  String get updateCheckTitle => 'æ£€æŸ¥æ›´æ–°';
 
   @override
-  String get updateUpToDate => 'Bloomee🌸 已经是最新版本！';
+  String get updateUpToDate => 'ViberrrðŸŒ¸ å·²ç»æ˜¯æœ€æ–°ç‰ˆæœ¬ï¼';
 
   @override
-  String get updateViewPreRelease => '查看最新预发布版';
+  String get updateViewPreRelease => 'æŸ¥çœ‹æœ€æ–°é¢„å‘å¸ƒç‰ˆ';
 
   @override
   String updateCurrentVersion(String curr, String build) {
-    return '当前版本: $curr + $build';
+    return 'å½“å‰ç‰ˆæœ¬: $curr + $build';
   }
 
   @override
-  String get updateNewVersionAvailable => 'Bloomee🌸 新版本现已可用！';
+  String get updateNewVersionAvailable => 'ViberrrðŸŒ¸ æ–°ç‰ˆæœ¬çŽ°å·²å¯ç”¨ï¼';
 
   @override
   String updateVersion(String ver, String build) {
-    return '版本: $ver+$build';
+    return 'ç‰ˆæœ¬: $ver+$build';
   }
 
   @override
-  String get updateDownloadNow => '立即下载';
+  String get updateDownloadNow => 'ç«‹å³ä¸‹è½½';
 
   @override
-  String get updateChecking => '正在检查是否有新版本！';
+  String get updateChecking => 'æ­£åœ¨æ£€æŸ¥æ˜¯å¦æœ‰æ–°ç‰ˆæœ¬ï¼';
 
   @override
-  String get timerTitle => '睡眠定时器';
+  String get timerTitle => 'ç¡çœ å®šæ—¶å™¨';
 
   @override
-  String get timerInterludeMessage => '音乐将在以下时间后停止...';
+  String get timerInterludeMessage => 'éŸ³ä¹å°†åœ¨ä»¥ä¸‹æ—¶é—´åŽåœæ­¢...';
 
   @override
-  String get timerHours => '小时';
+  String get timerHours => 'å°æ—¶';
 
   @override
-  String get timerMinutes => '分钟';
+  String get timerMinutes => 'åˆ†é’Ÿ';
 
   @override
-  String get timerSeconds => '秒';
+  String get timerSeconds => 'ç§’';
 
   @override
-  String get timerStop => '停止定时器';
+  String get timerStop => 'åœæ­¢å®šæ—¶å™¨';
 
   @override
-  String get timerFinishedMessage => '音乐已停止播放。祝你好梦 🥰。';
+  String get timerFinishedMessage => 'éŸ³ä¹å·²åœæ­¢æ’­æ”¾ã€‚ç¥ä½ å¥½æ¢¦ ðŸ¥°ã€‚';
 
   @override
-  String get timerGotIt => '知道了！';
+  String get timerGotIt => 'çŸ¥é“äº†ï¼';
 
   @override
-  String get timerSetTimeError => '请设置时间';
+  String get timerSetTimeError => 'è¯·è®¾ç½®æ—¶é—´';
 
   @override
-  String get timerStart => '启动定时器';
+  String get timerStart => 'å¯åŠ¨å®šæ—¶å™¨';
 
   @override
-  String get notificationsTitle => '通知';
+  String get notificationsTitle => 'é€šçŸ¥';
 
   @override
-  String get recentsTitle => '历史记录';
+  String get recentsTitle => 'åŽ†å²è®°å½•';
 
   @override
   String playlistByCreator(String creator) {
-    return '创建者：$creator';
+    return 'åˆ›å»ºè€…ï¼š$creator';
   }
 
   @override
-  String get playlistYou => '您';
+  String get playlistYou => 'æ‚¨';
 
   @override
-  String get pluginManagerTitle => '插件';
+  String get pluginManagerTitle => 'æ’ä»¶';
 
   @override
-  String get pluginManagerEmpty => '未安装插件。\n点击 + 添加 .bex 文件。';
+  String get pluginManagerEmpty => 'æœªå®‰è£…æ’ä»¶ã€‚\nç‚¹å‡» + æ·»åŠ  .bex æ–‡ä»¶ã€‚';
 
   @override
-  String get pluginManagerFilterAll => '全部';
+  String get pluginManagerFilterAll => 'å…¨éƒ¨';
 
   @override
-  String get pluginManagerFilterContent => '内容解析器';
+  String get pluginManagerFilterContent => 'å†…å®¹è§£æžå™¨';
 
   @override
-  String get pluginManagerFilterCharts => '榜单程序';
+  String get pluginManagerFilterCharts => 'æ¦œå•ç¨‹åº';
 
   @override
-  String get pluginManagerFilterLyrics => '歌词程序';
+  String get pluginManagerFilterLyrics => 'æ­Œè¯ç¨‹åº';
 
   @override
-  String get pluginManagerFilterSuggestions => '建议程序';
+  String get pluginManagerFilterSuggestions => 'å»ºè®®ç¨‹åº';
 
   @override
-  String get pluginManagerFilterImporters => '导入程序';
+  String get pluginManagerFilterImporters => 'å¯¼å…¥ç¨‹åº';
 
   @override
-  String get pluginManagerTooltipRefresh => '刷新';
+  String get pluginManagerTooltipRefresh => 'åˆ·æ–°';
 
   @override
-  String get pluginManagerTooltipInstall => '安装插件';
+  String get pluginManagerTooltipInstall => 'å®‰è£…æ’ä»¶';
 
   @override
-  String get pluginManagerNoMatch => '没有匹配此过滤器的插件';
+  String get pluginManagerNoMatch => 'æ²¡æœ‰åŒ¹é…æ­¤è¿‡æ»¤å™¨çš„æ’ä»¶';
 
   @override
   String pluginManagerPickFailed(String error) {
-    return '选择文件失败: $error';
+    return 'é€‰æ‹©æ–‡ä»¶å¤±è´¥: $error';
   }
 
   @override
-  String get pluginManagerInstalling => '正在安装插件...';
+  String get pluginManagerInstalling => 'æ­£åœ¨å®‰è£…æ’ä»¶...';
 
   @override
-  String get pluginManagerTypeContentResolver => '内容解析器';
+  String get pluginManagerTypeContentResolver => 'å†…å®¹è§£æžå™¨';
 
   @override
-  String get pluginManagerTypeChartProvider => '榜单提供程序';
+  String get pluginManagerTypeChartProvider => 'æ¦œå•æä¾›ç¨‹åº';
 
   @override
-  String get pluginManagerTypeLyricsProvider => '歌词提供程序';
+  String get pluginManagerTypeLyricsProvider => 'æ­Œè¯æä¾›ç¨‹åº';
 
   @override
-  String get pluginManagerTypeSuggestionProvider => '搜索建议';
+  String get pluginManagerTypeSuggestionProvider => 'æœç´¢å»ºè®®';
 
   @override
-  String get pluginManagerTypeContentImporter => '内容导入程序';
+  String get pluginManagerTypeContentImporter => 'å†…å®¹å¯¼å…¥ç¨‹åº';
 
   @override
-  String get pluginManagerDeleteTitle => '删除插件？';
+  String get pluginManagerDeleteTitle => 'åˆ é™¤æ’ä»¶ï¼Ÿ';
 
   @override
   String pluginManagerDeleteMessage(String name) {
-    return '确定要删除 \"$name\" 吗？这将永久移除其文件。';
+    return 'ç¡®å®šè¦åˆ é™¤ \"$name\" å—ï¼Ÿè¿™å°†æ°¸ä¹…ç§»é™¤å…¶æ–‡ä»¶ã€‚';
   }
 
   @override
-  String get pluginManagerDeleteAction => '删除';
+  String get pluginManagerDeleteAction => 'åˆ é™¤';
 
   @override
-  String get pluginManagerCancel => '取消';
+  String get pluginManagerCancel => 'å–æ¶ˆ';
 
   @override
-  String get pluginManagerEnablePlugin => '启用插件';
+  String get pluginManagerEnablePlugin => 'å¯ç”¨æ’ä»¶';
 
   @override
-  String get pluginManagerUnloadPlugin => '卸载插件';
+  String get pluginManagerUnloadPlugin => 'å¸è½½æ’ä»¶';
 
   @override
-  String get pluginManagerDeleting => '正在删除...';
+  String get pluginManagerDeleting => 'æ­£åœ¨åˆ é™¤...';
 
   @override
-  String get pluginManagerApiKeysTitle => 'API 密钥';
+  String get pluginManagerApiKeysTitle => 'API å¯†é’¥';
 
   @override
-  String get pluginManagerApiKeysSaved => 'API 密钥已保存';
+  String get pluginManagerApiKeysSaved => 'API å¯†é’¥å·²ä¿å­˜';
 
   @override
-  String get pluginManagerSave => '保存';
+  String get pluginManagerSave => 'ä¿å­˜';
 
   @override
-  String get pluginManagerDetailVersion => '版本';
+  String get pluginManagerDetailVersion => 'ç‰ˆæœ¬';
 
   @override
-  String get pluginManagerDetailType => '类型';
+  String get pluginManagerDetailType => 'ç±»åž‹';
 
   @override
-  String get pluginManagerDetailPublisher => '发布者';
+  String get pluginManagerDetailPublisher => 'å‘å¸ƒè€…';
 
   @override
-  String get pluginManagerDetailLastUpdated => '最后更新';
+  String get pluginManagerDetailLastUpdated => 'æœ€åŽæ›´æ–°';
 
   @override
-  String get pluginManagerDetailCreated => '创建时间';
+  String get pluginManagerDetailCreated => 'åˆ›å»ºæ—¶é—´';
 
   @override
-  String get pluginManagerDetailHomepage => '主页';
+  String get pluginManagerDetailHomepage => 'ä¸»é¡µ';
 
   @override
-  String get pluginManagerDeleteStorageTitle => '删除插件数据？';
+  String get pluginManagerDeleteStorageTitle => 'åˆ é™¤æ’ä»¶æ•°æ®ï¼Ÿ';
 
   @override
   String pluginManagerDeleteStorageMessage(String name) {
-    return '是否同时移除 \"$name\" 保存的 API 密钥和设置？';
+    return 'æ˜¯å¦åŒæ—¶ç§»é™¤ \"$name\" ä¿å­˜çš„ API å¯†é’¥å’Œè®¾ç½®ï¼Ÿ';
   }
 
   @override
-  String get pluginManagerDeleteStorageKeep => '保留数据';
+  String get pluginManagerDeleteStorageKeep => 'ä¿ç•™æ•°æ®';
 
   @override
-  String get pluginManagerDeleteStorageRemove => '移除数据';
+  String get pluginManagerDeleteStorageRemove => 'ç§»é™¤æ•°æ®';
 
   @override
-  String get segmentsSheetTitle => '片段';
+  String get segmentsSheetTitle => 'ç‰‡æ®µ';
 
   @override
-  String get segmentsSheetEmpty => '暂无可用片段';
+  String get segmentsSheetEmpty => 'æš‚æ— å¯ç”¨ç‰‡æ®µ';
 
   @override
-  String get segmentsSheetUntitled => '无标题片段';
+  String get segmentsSheetUntitled => 'æ— æ ‡é¢˜ç‰‡æ®µ';
 
   @override
-  String get smartReplaceTitle => '智能替换';
+  String get smartReplaceTitle => 'æ™ºèƒ½æ›¿æ¢';
 
   @override
   String smartReplaceSubtitle(String title) {
-    return '为 \"$title\" 选择一个可播放的替代源，并更新已保存的歌单引用。';
+    return 'ä¸º \"$title\" é€‰æ‹©ä¸€ä¸ªå¯æ’­æ”¾çš„æ›¿ä»£æºï¼Œå¹¶æ›´æ–°å·²ä¿å­˜çš„æ­Œå•å¼•ç”¨ã€‚';
   }
 
   @override
-  String get smartReplaceClose => '关闭';
+  String get smartReplaceClose => 'å…³é—­';
 
   @override
-  String get smartReplaceNoMatch => '未找到替代源';
+  String get smartReplaceNoMatch => 'æœªæ‰¾åˆ°æ›¿ä»£æº';
 
   @override
-  String get smartReplaceNoMatchSubtitle => '加载的解析器插件均未返回足够匹配的结果。';
+  String get smartReplaceNoMatchSubtitle => 'åŠ è½½çš„è§£æžå™¨æ’ä»¶å‡æœªè¿”å›žè¶³å¤ŸåŒ¹é…çš„ç»“æžœã€‚';
 
   @override
-  String get smartReplaceBestMatch => '最佳匹配';
+  String get smartReplaceBestMatch => 'æœ€ä½³åŒ¹é…';
 
   @override
-  String get smartReplaceSearchFailed => '搜索失败';
+  String get smartReplaceSearchFailed => 'æœç´¢å¤±è´¥';
 
   @override
   String smartReplaceApplyFailed(String error) {
-    return '智能替换失败: $error';
+    return 'æ™ºèƒ½æ›¿æ¢å¤±è´¥: $error';
   }
 
   @override
   String smartReplaceApplied(String queue) {
-    return '已应用替代源$queue。';
+    return 'å·²åº”ç”¨æ›¿ä»£æº$queueã€‚';
   }
 
   @override
-  String get smartReplaceQueueUpdated => '并更新了队列';
+  String get smartReplaceQueueUpdated => 'å¹¶æ›´æ–°äº†é˜Ÿåˆ—';
 
   @override
-  String get playerUnknownQueue => '未知';
+  String get playerUnknownQueue => 'æœªçŸ¥';
 
   @override
   String playerLiked(String title) {
-    return '已喜欢 $title！！';
+    return 'å·²å–œæ¬¢ $titleï¼ï¼';
   }
 
   @override
   String playerUnliked(String title) {
-    return '已取消喜欢 $title！！';
+    return 'å·²å–æ¶ˆå–œæ¬¢ $titleï¼ï¼';
   }
 
   @override
-  String get offlineNoDownloads => '暂无下载';
+  String get offlineNoDownloads => 'æš‚æ— ä¸‹è½½';
 
   @override
-  String get offlineTitle => '离线';
+  String get offlineTitle => 'ç¦»çº¿';
 
   @override
-  String get offlineSearchHint => '搜索您的歌曲...';
+  String get offlineSearchHint => 'æœç´¢æ‚¨çš„æ­Œæ›²...';
 
   @override
-  String get offlineRefreshTooltip => '刷新下载项';
+  String get offlineRefreshTooltip => 'åˆ·æ–°ä¸‹è½½é¡¹';
 
   @override
-  String get offlineCloseSearch => '关闭搜索';
+  String get offlineCloseSearch => 'å…³é—­æœç´¢';
 
   @override
-  String get offlineSearchTooltip => '搜索';
+  String get offlineSearchTooltip => 'æœç´¢';
 
   @override
-  String get offlineOpenFailed => '无法打开此离线音轨。请尝试刷新下载项。';
+  String get offlineOpenFailed => 'æ— æ³•æ‰“å¼€æ­¤ç¦»çº¿éŸ³è½¨ã€‚è¯·å°è¯•åˆ·æ–°ä¸‹è½½é¡¹ã€‚';
 
   @override
-  String get offlinePlayFailed => '无法播放此离线歌曲。请重试。';
+  String get offlinePlayFailed => 'æ— æ³•æ’­æ”¾æ­¤ç¦»çº¿æ­Œæ›²ã€‚è¯·é‡è¯•ã€‚';
 
   @override
   String albumViewTrackCount(int count) {
-    return '$count 首歌曲';
+    return '$count é¦–æ­Œæ›²';
   }
 
   @override
-  String get albumViewLoadFailed => '加载专辑失败';
+  String get albumViewLoadFailed => 'åŠ è½½ä¸“è¾‘å¤±è´¥';
 
   @override
-  String get aboutCraftingSubtitle => '用代码编织交响乐。';
+  String get aboutCraftingSubtitle => 'ç”¨ä»£ç ç¼–ç»‡äº¤å“ä¹ã€‚';
 
   @override
-  String get aboutFollowGitHub => '在 GitHub 上关注他';
+  String get aboutFollowGitHub => 'åœ¨ GitHub ä¸Šå…³æ³¨ä»–';
 
   @override
-  String get aboutSendInquiry => '发送商务咨询';
+  String get aboutSendInquiry => 'å‘é€å•†åŠ¡å’¨è¯¢';
 
   @override
-  String get aboutCreativeHighlights => '更新与创作亮点';
+  String get aboutCreativeHighlights => 'æ›´æ–°ä¸Žåˆ›ä½œäº®ç‚¹';
 
   @override
-  String get aboutTipQuote => '喜欢 Bloomee 吗？小小的打赏能让它持续绽放。🌸';
+  String get aboutTipQuote => 'å–œæ¬¢ Viberrr å—ï¼Ÿå°å°çš„æ‰“èµèƒ½è®©å®ƒæŒç»­ç»½æ”¾ã€‚ðŸŒ¸';
 
   @override
-  String get aboutTipButton => '我要赞赏';
+  String get aboutTipButton => 'æˆ‘è¦èµžèµ';
 
   @override
-  String get aboutTipDesc => '我希望 Bloomee 越来越好。';
+  String get aboutTipDesc => 'æˆ‘å¸Œæœ› Viberrr è¶Šæ¥è¶Šå¥½ã€‚';
 
   @override
   String get aboutGitHub => 'GitHub';
 
   @override
-  String get songInfoSectionDetails => '歌曲详情';
+  String get songInfoSectionDetails => 'æ­Œæ›²è¯¦æƒ…';
 
   @override
-  String get songInfoSectionTechnical => '技术信息';
+  String get songInfoSectionTechnical => 'æŠ€æœ¯ä¿¡æ¯';
 
   @override
-  String get songInfoSectionActions => '操作';
+  String get songInfoSectionActions => 'æ“ä½œ';
 
   @override
-  String get songInfoLabelTitle => '标题';
+  String get songInfoLabelTitle => 'æ ‡é¢˜';
 
   @override
-  String get songInfoLabelArtist => '艺人';
+  String get songInfoLabelArtist => 'è‰ºäºº';
 
   @override
-  String get songInfoLabelAlbum => '专辑';
+  String get songInfoLabelAlbum => 'ä¸“è¾‘';
 
   @override
-  String get songInfoLabelDuration => '时长';
+  String get songInfoLabelDuration => 'æ—¶é•¿';
 
   @override
-  String get songInfoLabelSource => '来源';
+  String get songInfoLabelSource => 'æ¥æº';
 
   @override
-  String get songInfoLabelMediaId => '媒体 ID';
+  String get songInfoLabelMediaId => 'åª’ä½“ ID';
 
   @override
-  String get songInfoLabelPluginId => '插件 ID';
+  String get songInfoLabelPluginId => 'æ’ä»¶ ID';
 
   @override
-  String get songInfoCopyId => '复制 ID';
+  String get songInfoCopyId => 'å¤åˆ¶ ID';
 
   @override
-  String get songInfoCopyLink => '复制链接';
+  String get songInfoCopyLink => 'å¤åˆ¶é“¾æŽ¥';
 
   @override
-  String get songInfoOpenBrowser => '在浏览器中打开';
+  String get songInfoOpenBrowser => 'åœ¨æµè§ˆå™¨ä¸­æ‰“å¼€';
 
   @override
-  String get songInfoIdCopied => '媒体 ID 已复制';
+  String get songInfoIdCopied => 'åª’ä½“ ID å·²å¤åˆ¶';
 
   @override
-  String get songInfoLinkCopied => '链接已复制';
+  String get songInfoLinkCopied => 'é“¾æŽ¥å·²å¤åˆ¶';
 
   @override
-  String get songInfoNoLink => '无可用链接';
+  String get songInfoNoLink => 'æ— å¯ç”¨é“¾æŽ¥';
 
   @override
-  String get songInfoOpenFailed => '无法打开链接';
+  String get songInfoOpenFailed => 'æ— æ³•æ‰“å¼€é“¾æŽ¥';
 
   @override
-  String get songInfoUpdateMetadata => '获取最新元数据';
+  String get songInfoUpdateMetadata => 'èŽ·å–æœ€æ–°å…ƒæ•°æ®';
 
   @override
-  String get songInfoMetadataUpdated => '元数据已更新';
+  String get songInfoMetadataUpdated => 'å…ƒæ•°æ®å·²æ›´æ–°';
 
   @override
-  String get songInfoMetadataUpdateFailed => '无法更新元数据';
+  String get songInfoMetadataUpdateFailed => 'æ— æ³•æ›´æ–°å…ƒæ•°æ®';
 
   @override
-  String get songInfoMetadataUnavailable => '此来源不支持刷新元数据';
+  String get songInfoMetadataUnavailable => 'æ­¤æ¥æºä¸æ”¯æŒåˆ·æ–°å…ƒæ•°æ®';
 
   @override
-  String get songInfoSearchTitle => '在 Bloomee 中搜索此歌曲';
+  String get songInfoSearchTitle => 'åœ¨ Viberrr ä¸­æœç´¢æ­¤æ­Œæ›²';
 
   @override
-  String get songInfoSearchArtist => '在 Bloomee 中搜索此艺人';
+  String get songInfoSearchArtist => 'åœ¨ Viberrr ä¸­æœç´¢æ­¤è‰ºäºº';
 
   @override
-  String get songInfoSearchAlbum => '在 Bloomee 中搜索此专辑';
+  String get songInfoSearchAlbum => 'åœ¨ Viberrr ä¸­æœç´¢æ­¤ä¸“è¾‘';
 
   @override
-  String get eqTitle => '均衡器';
+  String get eqTitle => 'å‡è¡¡å™¨';
 
   @override
-  String get chartNoItems => '此榜单中没有项目';
+  String get chartNoItems => 'æ­¤æ¦œå•ä¸­æ²¡æœ‰é¡¹ç›®';
 
   @override
-  String get chartLoadFailed => '加载榜单失败';
+  String get chartLoadFailed => 'åŠ è½½æ¦œå•å¤±è´¥';
 
   @override
-  String get chartPlay => '播放';
+  String get chartPlay => 'æ’­æ”¾';
 
   @override
-  String get chartResolving => '正在解析';
+  String get chartResolving => 'æ­£åœ¨è§£æž';
 
   @override
-  String get chartReady => '就绪';
+  String get chartReady => 'å°±ç»ª';
 
   @override
-  String get chartAddToPlaylist => '添加到歌单';
+  String get chartAddToPlaylist => 'æ·»åŠ åˆ°æ­Œå•';
 
   @override
-  String get chartNoResolver => '未加载内容解析器。请安装插件以播放。';
+  String get chartNoResolver => 'æœªåŠ è½½å†…å®¹è§£æžå™¨ã€‚è¯·å®‰è£…æ’ä»¶ä»¥æ’­æ”¾ã€‚';
 
   @override
-  String get chartResolveFailed => '无法解析。正在转为搜索...';
+  String get chartResolveFailed => 'æ— æ³•è§£æžã€‚æ­£åœ¨è½¬ä¸ºæœç´¢...';
 
   @override
-  String get chartNoResolverAdd => '未加载内容解析器。';
+  String get chartNoResolverAdd => 'æœªåŠ è½½å†…å®¹è§£æžå™¨ã€‚';
 
   @override
-  String get chartNoMatch => '未找到匹配项。请尝试手动搜索。';
+  String get chartNoMatch => 'æœªæ‰¾åˆ°åŒ¹é…é¡¹ã€‚è¯·å°è¯•æ‰‹åŠ¨æœç´¢ã€‚';
 
   @override
-  String get chartStatPeak => '最高';
+  String get chartStatPeak => 'æœ€é«˜';
 
   @override
-  String get chartStatWeeks => '周数';
+  String get chartStatWeeks => 'å‘¨æ•°';
 
   @override
-  String get chartStatChange => '变化';
+  String get chartStatChange => 'å˜åŒ–';
 
   @override
   String menuSharePreparing(String title) {
-    return '正在准备分享 \"$title\"。';
+    return 'æ­£åœ¨å‡†å¤‡åˆ†äº« \"$title\"ã€‚';
   }
 
   @override
-  String get menuOpenLinkFailed => '无法打开链接';
+  String get menuOpenLinkFailed => 'æ— æ³•æ‰“å¼€é“¾æŽ¥';
 
   @override
-  String get localMusicFolders => '音乐文件夹';
+  String get localMusicFolders => 'éŸ³ä¹æ–‡ä»¶å¤¹';
 
   @override
-  String get localMusicRemoveFolder => '移除文件夹';
+  String get localMusicRemoveFolder => 'ç§»é™¤æ–‡ä»¶å¤¹';
 
   @override
-  String get localMusicCloseSearch => '关闭搜索';
+  String get localMusicCloseSearch => 'å…³é—­æœç´¢';
 
   @override
-  String get localMusicOpenSearch => '搜索';
+  String get localMusicOpenSearch => 'æœç´¢';
 
   @override
-  String get localMusicNoMusicFound => '未找到本地音乐';
+  String get localMusicNoMusicFound => 'æœªæ‰¾åˆ°æœ¬åœ°éŸ³ä¹';
 
   @override
-  String get localMusicNoSearchResults => '未找到匹配搜索的音轨。';
+  String get localMusicNoSearchResults => 'æœªæ‰¾åˆ°åŒ¹é…æœç´¢çš„éŸ³è½¨ã€‚';
 
   @override
   String localMusicTrackCount(int count) {
-    return '$count 首歌曲';
+    return '$count é¦–æ­Œæ›²';
   }
 
   @override
-  String get importSongsTitle => '导入歌曲';
+  String get importSongsTitle => 'å¯¼å…¥æ­Œæ›²';
 
   @override
-  String get importNoPluginsLoaded => '未加载内容导入插件。\n请安装导入插件以从外部服务导入歌单。';
+  String get importNoPluginsLoaded => 'æœªåŠ è½½å†…å®¹å¯¼å…¥æ’ä»¶ã€‚\nè¯·å®‰è£…å¯¼å…¥æ’ä»¶ä»¥ä»Žå¤–éƒ¨æœåŠ¡å¯¼å…¥æ­Œå•ã€‚';
 
   @override
-  String get importBloomeeFiles => '导入 Bloomee 文件';
+  String get importViberrrFiles => 'å¯¼å…¥ Viberrr æ–‡ä»¶';
 
   @override
-  String get importM3UFiles => '导入 M3U 歌单';
+  String get importM3UFiles => 'å¯¼å…¥ M3U æ­Œå•';
 
   @override
-  String get importM3UNameDialogTitle => '歌单名称';
+  String get importM3UNameDialogTitle => 'æ­Œå•åç§°';
 
   @override
-  String get importM3UNameHint => '为此歌单输入名称';
+  String get importM3UNameHint => 'ä¸ºæ­¤æ­Œå•è¾“å…¥åç§°';
 
   @override
-  String get importM3UNoTracks => 'M3U 文件中未找到有效音轨。';
+  String get importM3UNoTracks => 'M3U æ–‡ä»¶ä¸­æœªæ‰¾åˆ°æœ‰æ•ˆéŸ³è½¨ã€‚';
 
   @override
-  String get importNoteTitle => '注';
+  String get importNoteTitle => 'æ³¨';
 
   @override
   String get importNoteMessage =>
-      '您只能导入由 Bloomee 创建的文件。\n如果文件来自其他来源，将无法工作。是否仍要继续？';
+      'æ‚¨åªèƒ½å¯¼å…¥ç”± Viberrr åˆ›å»ºçš„æ–‡ä»¶ã€‚\nå¦‚æžœæ–‡ä»¶æ¥è‡ªå…¶ä»–æ¥æºï¼Œå°†æ— æ³•å·¥ä½œã€‚æ˜¯å¦ä»è¦ç»§ç»­ï¼Ÿ';
 
   @override
-  String get importTitle => '导入';
+  String get importTitle => 'å¯¼å…¥';
 
   @override
-  String get importCheckingUrl => '正在检查 URL...';
+  String get importCheckingUrl => 'æ­£åœ¨æ£€æŸ¥ URL...';
 
   @override
-  String get importFetchingTracks => '正在获取音轨...';
+  String get importFetchingTracks => 'æ­£åœ¨èŽ·å–éŸ³è½¨...';
 
   @override
-  String get importSavingToLibrary => '正在保存到音乐库...';
+  String get importSavingToLibrary => 'æ­£åœ¨ä¿å­˜åˆ°éŸ³ä¹åº“...';
 
   @override
-  String get importPasteUrlHint => '粘贴歌单或专辑 URL 以导入';
+  String get importPasteUrlHint => 'ç²˜è´´æ­Œå•æˆ–ä¸“è¾‘ URL ä»¥å¯¼å…¥';
 
   @override
-  String get importAction => '导入';
+  String get importAction => 'å¯¼å…¥';
 
   @override
   String importTrackCount(int count) {
-    return '$count 首歌曲';
+    return '$count é¦–æ­Œæ›²';
   }
 
   @override
   String importResolvingProgress(int done, int total) {
-    return '正在解析音轨：$done / $total';
+    return 'æ­£åœ¨è§£æžéŸ³è½¨ï¼š$done / $total';
   }
 
   @override
   String importSaveTracks(int count) {
-    return '保存 $count 首音轨';
+    return 'ä¿å­˜ $count é¦–éŸ³è½¨';
   }
 
   @override
   String importTracksSaved(int count) {
-    return '已保存 $count 首音轨！';
+    return 'å·²ä¿å­˜ $count é¦–éŸ³è½¨ï¼';
   }
 
   @override
-  String get importDone => '完成';
+  String get importDone => 'å®Œæˆ';
 
   @override
-  String get importMore => '导入更多';
+  String get importMore => 'å¯¼å…¥æ›´å¤š';
 
   @override
-  String get importUnknownError => '未知错误';
+  String get importUnknownError => 'æœªçŸ¥é”™è¯¯';
 
   @override
-  String get importTryAgain => '重试';
+  String get importTryAgain => 'é‡è¯•';
 
   @override
-  String get importSkipTrack => '跳过此音轨';
+  String get importSkipTrack => 'è·³è¿‡æ­¤éŸ³è½¨';
 
   @override
-  String get importMatchOptions => '匹配选项';
+  String get importMatchOptions => 'åŒ¹é…é€‰é¡¹';
 
   @override
-  String get importSkipped => '已跳过';
+  String get importSkipped => 'å·²è·³è¿‡';
 
   @override
-  String get importReorderTip => '长按歌单以开始重新排序';
+  String get importReorderTip => 'é•¿æŒ‰æ­Œå•ä»¥å¼€å§‹é‡æ–°æŽ’åº';
 
   @override
-  String get importErrorCannotHandleUrl => '此插件无法处理提供的 URL。';
+  String get importErrorCannotHandleUrl => 'æ­¤æ’ä»¶æ— æ³•å¤„ç†æä¾›çš„ URLã€‚';
 
   @override
-  String get importErrorUnexpectedResponse => '插件返回意外响应。';
+  String get importErrorUnexpectedResponse => 'æ’ä»¶è¿”å›žæ„å¤–å“åº”ã€‚';
 
   @override
   String importErrorFailedToCheck(String error) {
-    return '检查 URL 失败: $error';
+    return 'æ£€æŸ¥ URL å¤±è´¥: $error';
   }
 
   @override
   String importErrorFailedToFetchInfo(String error) {
-    return '获取集合信息失败: $error';
+    return 'èŽ·å–é›†åˆä¿¡æ¯å¤±è´¥: $error';
   }
 
   @override
   String importErrorFailedToFetchTracks(String error) {
-    return '获取音轨失败: $error';
+    return 'èŽ·å–éŸ³è½¨å¤±è´¥: $error';
   }
 
   @override
   String importErrorFailedToSave(String error) {
-    return '保存歌单失败: $error';
+    return 'ä¿å­˜æ­Œå•å¤±è´¥: $error';
   }
 
   @override
-  String get playlistPinToTop => '置顶';
+  String get playlistPinToTop => 'ç½®é¡¶';
 
   @override
-  String get playlistUnpin => '取消置顶';
+  String get playlistUnpin => 'å–æ¶ˆç½®é¡¶';
 
   @override
-  String get snackbarInvalidFileFormat => '无效的文件格式';
+  String get snackbarInvalidFileFormat => 'æ— æ•ˆçš„æ–‡ä»¶æ ¼å¼';
 
   @override
-  String get snackbarProcessingFile => '正在处理文件...';
+  String get snackbarProcessingFile => 'æ­£åœ¨å¤„ç†æ–‡ä»¶...';
 
   @override
-  String get pluginManagerTabInstalled => '已安装';
+  String get pluginManagerTabInstalled => 'å·²å®‰è£…';
 
   @override
-  String get pluginManagerTabStore => '插件商店';
+  String get pluginManagerTabStore => 'æ’ä»¶å•†åº—';
 
   @override
-  String get pluginManagerSelectPackage => '选择插件包 (.bex)';
+  String get pluginManagerSelectPackage => 'é€‰æ‹©æ’ä»¶åŒ… (.bex)';
 
   @override
-  String get pluginManagerOutdatedManifest => '此插件使用旧版清单。某些功能可能会失效。请考虑更新。';
+  String get pluginManagerOutdatedManifest => 'æ­¤æ’ä»¶ä½¿ç”¨æ—§ç‰ˆæ¸…å•ã€‚æŸäº›åŠŸèƒ½å¯èƒ½ä¼šå¤±æ•ˆã€‚è¯·è€ƒè™‘æ›´æ–°ã€‚';
 
   @override
-  String get pluginManagerStatusActive => '已启用';
+  String get pluginManagerStatusActive => 'å·²å¯ç”¨';
 
   @override
-  String get pluginManagerStatusInactive => '未启用';
+  String get pluginManagerStatusInactive => 'æœªå¯ç”¨';
 
   @override
-  String get pluginRepositoryAddTitle => '添加仓库';
+  String get pluginRepositoryAddTitle => 'æ·»åŠ ä»“åº“';
 
   @override
-  String get pluginRepositoryAddSubtitle => '输入有效的插件仓库 JSON 文件 URL。';
+  String get pluginRepositoryAddSubtitle => 'è¾“å…¥æœ‰æ•ˆçš„æ’ä»¶ä»“åº“ JSON æ–‡ä»¶ URLã€‚';
 
   @override
-  String get pluginRepositoryAddAction => '添加仓库';
+  String get pluginRepositoryAddAction => 'æ·»åŠ ä»“åº“';
 
   @override
-  String get pluginRepositoryTitle => '插件仓库';
+  String get pluginRepositoryTitle => 'æ’ä»¶ä»“åº“';
 
   @override
-  String get pluginRepositorySubtitle => '添加 JSON 源以浏览远程插件。';
+  String get pluginRepositorySubtitle => 'æ·»åŠ  JSON æºä»¥æµè§ˆè¿œç¨‹æ’ä»¶ã€‚';
 
   @override
-  String get pluginRepositoryEmpty => '尚未添加任何仓库。';
+  String get pluginRepositoryEmpty => 'å°šæœªæ·»åŠ ä»»ä½•ä»“åº“ã€‚';
 
   @override
-  String get pluginRepositoryUnknownUpdate => '未知更新';
+  String get pluginRepositoryUnknownUpdate => 'æœªçŸ¥æ›´æ–°';
 
   @override
-  String get pluginRepositoryNoDescription => '未提供描述。';
+  String get pluginRepositoryNoDescription => 'æœªæä¾›æè¿°ã€‚';
 
   @override
-  String get pluginRepositoryUrlCopied => '仓库 URL 已复制到剪贴板';
+  String get pluginRepositoryUrlCopied => 'ä»“åº“ URL å·²å¤åˆ¶åˆ°å‰ªè´´æ¿';
 
   @override
   String pluginRepositoryPluginsCount(int count) {
-    return '$count 个插件';
+    return '$count ä¸ªæ’ä»¶';
   }
 
   @override
   String pluginRepositoryUpdatedOn(String date) {
-    return '更新于 $date';
+    return 'æ›´æ–°äºŽ $date';
   }
 
   @override
   String pluginRepositoryAvailableCount(int count) {
-    return '$count 个可用插件';
+    return '$count ä¸ªå¯ç”¨æ’ä»¶';
   }
 
   @override
-  String get pluginRepositoryOutdatedManifest => '清单版本过旧。功能可能失效。';
+  String get pluginRepositoryOutdatedManifest => 'æ¸…å•ç‰ˆæœ¬è¿‡æ—§ã€‚åŠŸèƒ½å¯èƒ½å¤±æ•ˆã€‚';
 
   @override
-  String get pluginRepositoryUnknownPublisher => '未知发布者';
+  String get pluginRepositoryUnknownPublisher => 'æœªçŸ¥å‘å¸ƒè€…';
 
   @override
-  String get pluginRepositoryActionRetry => '重试';
+  String get pluginRepositoryActionRetry => 'é‡è¯•';
 
   @override
-  String get pluginRepositoryActionOutdated => '旧版本';
+  String get pluginRepositoryActionOutdated => 'æ—§ç‰ˆæœ¬';
 
   @override
-  String get pluginRepositoryActionInstalled => '已安装';
+  String get pluginRepositoryActionInstalled => 'å·²å®‰è£…';
 
   @override
-  String get pluginRepositoryActionInstall => '安装';
+  String get pluginRepositoryActionInstall => 'å®‰è£…';
 
   @override
-  String get pluginRepositoryActionUnavailable => '不可用';
+  String get pluginRepositoryActionUnavailable => 'ä¸å¯ç”¨';
 
   @override
-  String get pluginRepositoryInstallFailed => '安装失败。';
+  String get pluginRepositoryInstallFailed => 'å®‰è£…å¤±è´¥ã€‚';
 
   @override
   String pluginRepositoryDownloadFailed(String name) {
-    return '下载 $name 失败。';
+    return 'ä¸‹è½½ $name å¤±è´¥ã€‚';
   }
 
   @override
-  String get pluginRepositoryErrorLoad => '加载仓库失败。';
+  String get pluginRepositoryErrorLoad => 'åŠ è½½ä»“åº“å¤±è´¥ã€‚';
 
   @override
-  String get pluginRepositoryErrorInvalid => '无效的仓库 URL 或仓库文件。';
+  String get pluginRepositoryErrorInvalid => 'æ— æ•ˆçš„ä»“åº“ URL æˆ–ä»“åº“æ–‡ä»¶ã€‚';
 
   @override
-  String get pluginRepositoryErrorRemove => '移除仓库失败。';
+  String get pluginRepositoryErrorRemove => 'ç§»é™¤ä»“åº“å¤±è´¥ã€‚';
 
   @override
   String smartReplaceAppliedPlaylistsSummary(int count, String queue) {
-    return '已在 $count 个歌单中替换$queue。';
+    return 'å·²åœ¨ $count ä¸ªæ­Œå•ä¸­æ›¿æ¢$queueã€‚';
   }
 
   @override
-  String get lyricsSearchFieldLabel => '搜索歌词...';
+  String get lyricsSearchFieldLabel => 'æœç´¢æ­Œè¯...';
 
   @override
-  String get lyricsSearchEmptyPrompt => '输入歌曲或艺人名以查找歌词。';
+  String get lyricsSearchEmptyPrompt => 'è¾“å…¥æ­Œæ›²æˆ–è‰ºäººåä»¥æŸ¥æ‰¾æ­Œè¯ã€‚';
 
   @override
   String lyricsSearchNoResults(String query) {
-    return '未找到 \"$query\" 的歌词';
+    return 'æœªæ‰¾åˆ° \"$query\" çš„æ­Œè¯';
   }
 
   @override
-  String get lyricsSearchApplied => '歌词应用成功';
+  String get lyricsSearchApplied => 'æ­Œè¯åº”ç”¨æˆåŠŸ';
 
   @override
-  String get lyricsSearchFetchFailed => '获取歌词失败';
+  String get lyricsSearchFetchFailed => 'èŽ·å–æ­Œè¯å¤±è´¥';
 
   @override
-  String get lyricsSearchPreview => '预览';
+  String get lyricsSearchPreview => 'é¢„è§ˆ';
 
   @override
-  String get lyricsSearchPreviewTooltip => '预览歌词';
+  String get lyricsSearchPreviewTooltip => 'é¢„è§ˆæ­Œè¯';
 
   @override
-  String get lyricsSearchSynced => '同步';
+  String get lyricsSearchSynced => 'åŒæ­¥';
 
   @override
-  String get lyricsSearchPreviewLoadFailed => '加载歌词失败。';
+  String get lyricsSearchPreviewLoadFailed => 'åŠ è½½æ­Œè¯å¤±è´¥ã€‚';
 
   @override
-  String get lyricsSearchApplyAction => '应用歌词';
+  String get lyricsSearchApplyAction => 'åº”ç”¨æ­Œè¯';
 
   @override
-  String get lyricsSettingsSearchTitle => '搜索自定义歌词';
+  String get lyricsSettingsSearchTitle => 'æœç´¢è‡ªå®šä¹‰æ­Œè¯';
 
   @override
-  String get lyricsSettingsSearchSubtitle => '在线查找其他版本';
+  String get lyricsSettingsSearchSubtitle => 'åœ¨çº¿æŸ¥æ‰¾å…¶ä»–ç‰ˆæœ¬';
 
   @override
-  String get lyricsSettingsSyncTitle => '调整同步 (延迟/偏移)';
+  String get lyricsSettingsSyncTitle => 'è°ƒæ•´åŒæ­¥ (å»¶è¿Ÿ/åç§»)';
 
   @override
-  String get lyricsSettingsSyncSubtitle => '修复过快或过慢的歌词';
+  String get lyricsSettingsSyncSubtitle => 'ä¿®å¤è¿‡å¿«æˆ–è¿‡æ…¢çš„æ­Œè¯';
 
   @override
-  String get lyricsSettingsSaveTitle => '离线保存';
+  String get lyricsSettingsSaveTitle => 'ç¦»çº¿ä¿å­˜';
 
   @override
-  String get lyricsSettingsSaveSubtitle => '将歌词存储在您的设备上';
+  String get lyricsSettingsSaveSubtitle => 'å°†æ­Œè¯å­˜å‚¨åœ¨æ‚¨çš„è®¾å¤‡ä¸Š';
 
   @override
-  String get lyricsSettingsDeleteTitle => '删除已保存歌词';
+  String get lyricsSettingsDeleteTitle => 'åˆ é™¤å·²ä¿å­˜æ­Œè¯';
 
   @override
-  String get lyricsSettingsDeleteSubtitle => '移除离线歌词数据';
+  String get lyricsSettingsDeleteSubtitle => 'ç§»é™¤ç¦»çº¿æ­Œè¯æ•°æ®';
 
   @override
-  String get lyricsSyncTapToReset => '点击以重置';
+  String get lyricsSyncTapToReset => 'ç‚¹å‡»ä»¥é‡ç½®';
 
   @override
-  String get upNextTitle => '接下来播放';
+  String get upNextTitle => 'æŽ¥ä¸‹æ¥æ’­æ”¾';
 
   @override
   String upNextItemsInQueue(int count) {
-    return '队列中有 $count 个项目';
+    return 'é˜Ÿåˆ—ä¸­æœ‰ $count ä¸ªé¡¹ç›®';
   }
 
   @override
-  String get tooltipCopyToClipboard => '复制到剪贴板';
+  String get tooltipCopyToClipboard => 'å¤åˆ¶åˆ°å‰ªè´´æ¿';
 
   @override
-  String get snackbarCopiedToClipboard => '已复制到剪贴板';
+  String get snackbarCopiedToClipboard => 'å·²å¤åˆ¶åˆ°å‰ªè´´æ¿';
 
   @override
-  String get tooltipSongInfo => '歌曲信息';
+  String get tooltipSongInfo => 'æ­Œæ›²ä¿¡æ¯';
 
   @override
-  String get snackbarCannotDeletePlayingSong => '无法删除当前播放的歌曲';
+  String get snackbarCannotDeletePlayingSong => 'æ— æ³•åˆ é™¤å½“å‰æ’­æ”¾çš„æ­Œæ›²';
 
   @override
-  String get playerLoopOff => '关闭循环';
+  String get playerLoopOff => 'å…³é—­å¾ªçŽ¯';
 
   @override
-  String get playerLoopOne => '单曲循环';
+  String get playerLoopOne => 'å•æ›²å¾ªçŽ¯';
 
   @override
-  String get playerLoopAll => '全部循环';
+  String get playerLoopAll => 'å…¨éƒ¨å¾ªçŽ¯';
 
   @override
-  String get snackbarOpeningAlbumPage => '正在打开原始专辑页面。';
+  String get snackbarOpeningAlbumPage => 'æ­£åœ¨æ‰“å¼€åŽŸå§‹ä¸“è¾‘é¡µé¢ã€‚';
 
   @override
   String updateAvailableBody(String ver, String build) {
-    return 'Bloomee🌸 新版本现已可用！\n\n版本：$ver+$build';
+    return 'ViberrrðŸŒ¸ æ–°ç‰ˆæœ¬çŽ°å·²å¯ç”¨ï¼\n\nç‰ˆæœ¬ï¼š$ver+$build';
   }
 
   @override
   String pluginSnackbarInstalled(String id) {
-    return '插件 \"$id\" 安装成功';
+    return 'æ’ä»¶ \"$id\" å®‰è£…æˆåŠŸ';
   }
 
   @override
   String pluginSnackbarDeleted(String id) {
-    return '插件 \"$id\" 已删除';
+    return 'æ’ä»¶ \"$id\" å·²åˆ é™¤';
   }
 
   @override
-  String get pluginBootstrapTitle => '正在设置 Bloomee';
+  String get pluginBootstrapTitle => 'æ­£åœ¨è®¾ç½® Viberrr';
 
   @override
   String pluginBootstrapProgress(int percent) {
-    return '正在设置新插件引擎... $percent%';
+    return 'æ­£åœ¨è®¾ç½®æ–°æ’ä»¶å¼•æ“Ž... $percent%';
   }
 
   @override
-  String get pluginBootstrapHint => '此操作仅执行一次。';
+  String get pluginBootstrapHint => 'æ­¤æ“ä½œä»…æ‰§è¡Œä¸€æ¬¡ã€‚';
 
   @override
-  String get backupSave => '将备份保存为 JSON';
+  String get backupSave => 'å°†å¤‡ä»½ä¿å­˜ä¸º JSON';
 
   @override
-  String get backupShare => '分享 JSON 备份';
+  String get backupShare => 'åˆ†äº« JSON å¤‡ä»½';
 
   @override
   String get backupPortableDetails =>
-      '包含播放列表、收藏的歌曲、已保存的合集、历史记录和可迁移的偏好设置。不包含音频文件、账号和设备文件夹。';
+      'åŒ…å«æ’­æ”¾åˆ—è¡¨ã€æ”¶è—çš„æ­Œæ›²ã€å·²ä¿å­˜çš„åˆé›†ã€åŽ†å²è®°å½•å’Œå¯è¿ç§»çš„åå¥½è®¾ç½®ã€‚ä¸åŒ…å«éŸ³é¢‘æ–‡ä»¶ã€è´¦å·å’Œè®¾å¤‡æ–‡ä»¶å¤¹ã€‚';
 
   @override
-  String get backupHistories => '播放和搜索历史记录';
+  String get backupHistories => 'æ’­æ”¾å’Œæœç´¢åŽ†å²è®°å½•';
 
   @override
-  String get backupPreferences => '可迁移的偏好设置';
+  String get backupPreferences => 'å¯è¿ç§»çš„åå¥½è®¾ç½®';
 
   @override
-  String get backupNewCopy => '导入为新播放列表';
+  String get backupNewCopy => 'å¯¼å…¥ä¸ºæ–°æ’­æ”¾åˆ—è¡¨';
 
   @override
-  String get backupMerge => '与现有数据合并';
+  String get backupMerge => 'ä¸ŽçŽ°æœ‰æ•°æ®åˆå¹¶';
 
   @override
-  String get backupReplace => '替换所选部分';
+  String get backupReplace => 'æ›¿æ¢æ‰€é€‰éƒ¨åˆ†';
 
   @override
   String get backupMergeDetails =>
-      '保留现有歌曲、元数据和偏好设置。缺少的歌曲将按文件中的顺序追加到末尾，收藏的歌曲将合并。';
+      'ä¿ç•™çŽ°æœ‰æ­Œæ›²ã€å…ƒæ•°æ®å’Œåå¥½è®¾ç½®ã€‚ç¼ºå°‘çš„æ­Œæ›²å°†æŒ‰æ–‡ä»¶ä¸­çš„é¡ºåºè¿½åŠ åˆ°æœ«å°¾ï¼Œæ”¶è—çš„æ­Œæ›²å°†åˆå¹¶ã€‚';
 
   @override
   String get backupReplaceWarning =>
-      '这将替换所选部分。选中音乐库时，也会替换现有播放列表和收藏的歌曲。未选中的部分及设备文件会保留。操作前会创建一份私有恢复副本。';
+      'è¿™å°†æ›¿æ¢æ‰€é€‰éƒ¨åˆ†ã€‚é€‰ä¸­éŸ³ä¹åº“æ—¶ï¼Œä¹Ÿä¼šæ›¿æ¢çŽ°æœ‰æ’­æ”¾åˆ—è¡¨å’Œæ”¶è—çš„æ­Œæ›²ã€‚æœªé€‰ä¸­çš„éƒ¨åˆ†åŠè®¾å¤‡æ–‡ä»¶ä¼šä¿ç•™ã€‚æ“ä½œå‰ä¼šåˆ›å»ºä¸€ä»½ç§æœ‰æ¢å¤å‰¯æœ¬ã€‚';
 
   @override
   String get backupAutoDetails =>
-      '保留七份私有恢复副本。打开应用时检查，每 24 小时最多创建一次。卸载应用时会删除这些副本。';
+      'ä¿ç•™ä¸ƒä»½ç§æœ‰æ¢å¤å‰¯æœ¬ã€‚æ‰“å¼€åº”ç”¨æ—¶æ£€æŸ¥ï¼Œæ¯ 24 å°æ—¶æœ€å¤šåˆ›å»ºä¸€æ¬¡ã€‚å¸è½½åº”ç”¨æ—¶ä¼šåˆ é™¤è¿™äº›å‰¯æœ¬ã€‚';
 
   @override
-  String get backupLocationDetails => '通过“保存备份”选择保存位置。私有恢复副本保存在应用内部。';
+  String get backupLocationDetails => 'é€šè¿‡â€œä¿å­˜å¤‡ä»½â€é€‰æ‹©ä¿å­˜ä½ç½®ã€‚ç§æœ‰æ¢å¤å‰¯æœ¬ä¿å­˜åœ¨åº”ç”¨å†…éƒ¨ã€‚';
 
   @override
   String get backupResetDetails =>
-      '下次启动应用时重置数据库中的所有数据。已下载的音频文件和已安装的插件文件仍会保留在设备上。操作前会创建一份私有恢复副本。';
+      'ä¸‹æ¬¡å¯åŠ¨åº”ç”¨æ—¶é‡ç½®æ•°æ®åº“ä¸­çš„æ‰€æœ‰æ•°æ®ã€‚å·²ä¸‹è½½çš„éŸ³é¢‘æ–‡ä»¶å’Œå·²å®‰è£…çš„æ’ä»¶æ–‡ä»¶ä»ä¼šä¿ç•™åœ¨è®¾å¤‡ä¸Šã€‚æ“ä½œå‰ä¼šåˆ›å»ºä¸€ä»½ç§æœ‰æ¢å¤å‰¯æœ¬ã€‚';
 
   @override
-  String get backupResetPending => '已安排重置。请关闭并重新打开 Bloomee 以完成重置。';
+  String get backupResetPending => 'å·²å®‰æŽ’é‡ç½®ã€‚è¯·å…³é—­å¹¶é‡æ–°æ‰“å¼€ Viberrr ä»¥å®Œæˆé‡ç½®ã€‚';
 
   @override
   String backupPreviewCounts(int playlists, int tracks) {
-    return '播放列表：$playlists 个 · 歌曲：$tracks 首';
+    return 'æ’­æ”¾åˆ—è¡¨ï¼š$playlists ä¸ª Â· æ­Œæ›²ï¼š$tracks é¦–';
   }
 
   @override
   String backupImportResult(
       int playlists, int tracks, int history, int settings) {
-    return '导入完成。已创建 $playlists 个播放列表，添加 $tracks 条歌曲记录和 $history 条历史记录，并应用 $settings 项偏好设置。';
+    return 'å¯¼å…¥å®Œæˆã€‚å·²åˆ›å»º $playlists ä¸ªæ’­æ”¾åˆ—è¡¨ï¼Œæ·»åŠ  $tracks æ¡æ­Œæ›²è®°å½•å’Œ $history æ¡åŽ†å²è®°å½•ï¼Œå¹¶åº”ç”¨ $settings é¡¹åå¥½è®¾ç½®ã€‚';
   }
 
   @override
-  String get backupRefreshFailed => '数据已导入。请关闭并重新打开 Bloomee 以刷新所有偏好设置。';
+  String get backupRefreshFailed => 'æ•°æ®å·²å¯¼å…¥ã€‚è¯·å…³é—­å¹¶é‡æ–°æ‰“å¼€ Viberrr ä»¥åˆ·æ–°æ‰€æœ‰åå¥½è®¾ç½®ã€‚';
 
   @override
-  String get backupRecoveryCopies => '恢复副本';
+  String get backupRecoveryCopies => 'æ¢å¤å‰¯æœ¬';
 
   @override
-  String get backupNoRecoveryCopies => '暂无恢复副本。';
+  String get backupNoRecoveryCopies => 'æš‚æ— æ¢å¤å‰¯æœ¬ã€‚';
 
   @override
-  String get backupRecoveryAutomatic => '自动备份';
+  String get backupRecoveryAutomatic => 'è‡ªåŠ¨å¤‡ä»½';
 
   @override
-  String get backupRecoveryBeforeImport => '导入前';
+  String get backupRecoveryBeforeImport => 'å¯¼å…¥å‰';
 
   @override
-  String get backupRecoveryBeforeReset => '重置前';
+  String get backupRecoveryBeforeReset => 'é‡ç½®å‰';
 
   @override
-  String get backupCancelReset => '取消重置';
+  String get backupCancelReset => 'å–æ¶ˆé‡ç½®';
 
   @override
-  String get libraryRecoveryTitle => '恢复丢失的音乐库';
+  String get libraryRecoveryTitle => 'æ¢å¤ä¸¢å¤±çš„éŸ³ä¹åº“';
 
   @override
-  String get libraryRecoverySubtitle => '查找从旧版本保留下来的播放列表和下载记录。';
+  String get libraryRecoverySubtitle => 'æŸ¥æ‰¾ä»Žæ—§ç‰ˆæœ¬ä¿ç•™ä¸‹æ¥çš„æ’­æ”¾åˆ—è¡¨å’Œä¸‹è½½è®°å½•ã€‚';
 
   @override
-  String get libraryRecoveryChooseSource => '选择要扫描的保留数据库。当前音乐库和原始文件会保留。';
+  String get libraryRecoveryChooseSource => 'é€‰æ‹©è¦æ‰«æçš„ä¿ç•™æ•°æ®åº“ã€‚å½“å‰éŸ³ä¹åº“å’ŒåŽŸå§‹æ–‡ä»¶ä¼šä¿ç•™ã€‚';
 
   @override
-  String get libraryRecoveryNoSources => '未找到保留的数据库。仅凭音频文件无法恢复歌曲原先所属的播放列表。';
+  String get libraryRecoveryNoSources => 'æœªæ‰¾åˆ°ä¿ç•™çš„æ•°æ®åº“ã€‚ä»…å‡­éŸ³é¢‘æ–‡ä»¶æ— æ³•æ¢å¤æ­Œæ›²åŽŸå…ˆæ‰€å±žçš„æ’­æ”¾åˆ—è¡¨ã€‚';
 
   @override
   String libraryRecoverySummary(
       int tracks, int playlists, int downloads, int unavailable) {
-    return '找到 $tracks 首歌曲、$playlists 个播放列表和 $downloads 条下载记录。目前有 $unavailable 个文件不可用，其记录会保留。';
+    return 'æ‰¾åˆ° $tracks é¦–æ­Œæ›²ã€$playlists ä¸ªæ’­æ”¾åˆ—è¡¨å’Œ $downloads æ¡ä¸‹è½½è®°å½•ã€‚ç›®å‰æœ‰ $unavailable ä¸ªæ–‡ä»¶ä¸å¯ç”¨ï¼Œå…¶è®°å½•ä¼šä¿ç•™ã€‚';
   }
 
   @override
   String libraryRecoveryWarnings(int broken) {
-    return '此副本中有 $broken 条损坏的播放列表引用无法重建。';
+    return 'æ­¤å‰¯æœ¬ä¸­æœ‰ $broken æ¡æŸåçš„æ’­æ”¾åˆ—è¡¨å¼•ç”¨æ— æ³•é‡å»ºã€‚';
   }
 
   @override
   String get libraryRecoveryMergeDetails =>
-      '恢复操作会添加缺少的歌曲、播放列表条目和下载记录。现有播放列表、文件关联和设置会保留。操作前会创建一份恢复副本。如果其他保留副本中包含更多音乐库数据，可再次使用该副本执行恢复。';
+      'æ¢å¤æ“ä½œä¼šæ·»åŠ ç¼ºå°‘çš„æ­Œæ›²ã€æ’­æ”¾åˆ—è¡¨æ¡ç›®å’Œä¸‹è½½è®°å½•ã€‚çŽ°æœ‰æ’­æ”¾åˆ—è¡¨ã€æ–‡ä»¶å…³è”å’Œè®¾ç½®ä¼šä¿ç•™ã€‚æ“ä½œå‰ä¼šåˆ›å»ºä¸€ä»½æ¢å¤å‰¯æœ¬ã€‚å¦‚æžœå…¶ä»–ä¿ç•™å‰¯æœ¬ä¸­åŒ…å«æ›´å¤šéŸ³ä¹åº“æ•°æ®ï¼Œå¯å†æ¬¡ä½¿ç”¨è¯¥å‰¯æœ¬æ‰§è¡Œæ¢å¤ã€‚';
 
   @override
-  String get libraryRecoveryMerge => '合并恢复的音乐库';
+  String get libraryRecoveryMerge => 'åˆå¹¶æ¢å¤çš„éŸ³ä¹åº“';
 
   @override
   String libraryRecoveryComplete(int entries, int downloads) {
-    return '恢复完成。已添加 $entries 个播放列表条目和 $downloads 条下载记录。';
+    return 'æ¢å¤å®Œæˆã€‚å·²æ·»åŠ  $entries ä¸ªæ’­æ”¾åˆ—è¡¨æ¡ç›®å’Œ $downloads æ¡ä¸‹è½½è®°å½•ã€‚';
   }
 
   @override
-  String get backupStartupFailed => 'Bloomee 无法启动';
+  String get backupStartupFailed => 'Viberrr æ— æ³•å¯åŠ¨';
 
   @override
   String get backupStartupFailedDetails =>
-      '启动已停止，未自动修复或替换数据库。请关闭应用后重试。报告此错误时，请保留应用数据。';
+      'å¯åŠ¨å·²åœæ­¢ï¼Œæœªè‡ªåŠ¨ä¿®å¤æˆ–æ›¿æ¢æ•°æ®åº“ã€‚è¯·å…³é—­åº”ç”¨åŽé‡è¯•ã€‚æŠ¥å‘Šæ­¤é”™è¯¯æ—¶ï¼Œè¯·ä¿ç•™åº”ç”¨æ•°æ®ã€‚';
 
   @override
-  String get lyricsTitle => '歌词';
+  String get lyricsTitle => 'æ­Œè¯';
 
   @override
-  String get lyricsEnterFullscreen => '全屏歌词';
+  String get lyricsEnterFullscreen => 'å…¨å±æ­Œè¯';
 
   @override
-  String get lyricsExitFullscreen => '退出全屏';
+  String get lyricsExitFullscreen => 'é€€å‡ºå…¨å±';
 
   @override
-  String get lyricsFollowPlayback => '跟随播放滚动';
+  String get lyricsFollowPlayback => 'è·Ÿéšæ’­æ”¾æ»šåŠ¨';
 
   @override
-  String get lyricsTimingEarlier => '提前显示';
+  String get lyricsTimingEarlier => 'æå‰æ˜¾ç¤º';
 
   @override
-  String get lyricsTimingLater => '延后显示';
+  String get lyricsTimingLater => 'å»¶åŽæ˜¾ç¤º';
 
   @override
-  String get lyricsTimingSave => '保存时间调整';
+  String get lyricsTimingSave => 'ä¿å­˜æ—¶é—´è°ƒæ•´';
 
   @override
-  String get lyricsSaved => '歌词已保存。';
+  String get lyricsSaved => 'æ­Œè¯å·²ä¿å­˜ã€‚';
 
   @override
-  String get lyricsSaveFailed => '无法保存歌词，请重试。';
+  String get lyricsSaveFailed => 'æ— æ³•ä¿å­˜æ­Œè¯ï¼Œè¯·é‡è¯•ã€‚';
 
   @override
-  String get lyricsDeleteFailed => '无法删除已保存的歌词，请重试。';
+  String get lyricsDeleteFailed => 'æ— æ³•åˆ é™¤å·²ä¿å­˜çš„æ­Œè¯ï¼Œè¯·é‡è¯•ã€‚';
 
   @override
-  String get artistTopSongs => '热门歌曲';
+  String get artistTopSongs => 'çƒ­é—¨æ­Œæ›²';
 
   @override
-  String get artistLoadFailed => '无法加载艺人';
+  String get artistLoadFailed => 'æ— æ³•åŠ è½½è‰ºäºº';
 
   @override
-  String get artistNoTopSongs => '暂无热门歌曲';
+  String get artistNoTopSongs => 'æš‚æ— çƒ­é—¨æ­Œæ›²';
 
   @override
-  String get artistNoAlbums => '暂无专辑';
+  String get artistNoAlbums => 'æš‚æ— ä¸“è¾‘';
 
   @override
-  String get snackbarOpeningArtistPage => '正在打开艺人原始页面。';
+  String get snackbarOpeningArtistPage => 'æ­£åœ¨æ‰“å¼€è‰ºäººåŽŸå§‹é¡µé¢ã€‚';
 
   @override
-  String get snackbarOpeningPlaylistPage => '正在打开播放列表原始页面。';
+  String get snackbarOpeningPlaylistPage => 'æ­£åœ¨æ‰“å¼€æ’­æ”¾åˆ—è¡¨åŽŸå§‹é¡µé¢ã€‚';
 
   @override
-  String get playlistSaveOrderFailed => '无法保存播放列表顺序，请重试。';
+  String get playlistSaveOrderFailed => 'æ— æ³•ä¿å­˜æ’­æ”¾åˆ—è¡¨é¡ºåºï¼Œè¯·é‡è¯•ã€‚';
 
   @override
-  String get playlistReorderTracksHint => '长按拖动手柄以调整歌曲顺序';
+  String get playlistReorderTracksHint => 'é•¿æŒ‰æ‹–åŠ¨æ‰‹æŸ„ä»¥è°ƒæ•´æ­Œæ›²é¡ºåº';
 
   @override
-  String get playlistTrackCountLabel => '歌曲数量';
+  String get playlistTrackCountLabel => 'æ­Œæ›²æ•°é‡';
 
   @override
-  String get playlistDescription => '描述';
+  String get playlistDescription => 'æè¿°';
 
   @override
-  String get playlistOriginalUrl => '原始链接';
+  String get playlistOriginalUrl => 'åŽŸå§‹é“¾æŽ¥';
 
   @override
-  String get searchSearching => '正在搜索…';
+  String get searchSearching => 'æ­£åœ¨æœç´¢â€¦';
 
   @override
-  String get searchSuggestions => '搜索建议';
+  String get searchSuggestions => 'æœç´¢å»ºè®®';
 
   @override
-  String get searchTopResults => '最佳结果';
+  String get searchTopResults => 'æœ€ä½³ç»“æžœ';
 
   @override
-  String get changelogEmpty => '暂无更新日志。';
+  String get changelogEmpty => 'æš‚æ— æ›´æ–°æ—¥å¿—ã€‚';
 
   @override
-  String get changelogTitle => '更新内容';
+  String get changelogTitle => 'æ›´æ–°å†…å®¹';
 
   @override
-  String get changelogLatest => '最新';
+  String get changelogLatest => 'æœ€æ–°';
 
   @override
-  String get changelogNext => '下一版本';
+  String get changelogNext => 'ä¸‹ä¸€ç‰ˆæœ¬';
 
   @override
   String changelogVersion(String version) {
-    return '版本 $version';
+    return 'ç‰ˆæœ¬ $version';
   }
 
   @override
-  String get pluginBootstrapIncomplete => '设置未完成';
+  String get pluginBootstrapIncomplete => 'è®¾ç½®æœªå®Œæˆ';
 
   @override
-  String get pluginBootstrapRetryBody => '部分插件暂时无法安装，请重试以完成设置。';
+  String get pluginBootstrapRetryBody => 'éƒ¨åˆ†æ’ä»¶æš‚æ—¶æ— æ³•å®‰è£…ï¼Œè¯·é‡è¯•ä»¥å®Œæˆè®¾ç½®ã€‚';
 
   @override
-  String get pluginBootstrapInternetTitle => '需要网络连接';
+  String get pluginBootstrapInternetTitle => 'éœ€è¦ç½‘ç»œè¿žæŽ¥';
 
   @override
   String get pluginBootstrapInternetBody =>
-      'Bloomee 首次设置时需要联网以检测所在国家或地区并配置插件引擎。';
+      'Viberrr é¦–æ¬¡è®¾ç½®æ—¶éœ€è¦è”ç½‘ä»¥æ£€æµ‹æ‰€åœ¨å›½å®¶æˆ–åœ°åŒºå¹¶é…ç½®æ’ä»¶å¼•æ“Žã€‚';
 
   @override
-  String get buttonExit => '退出';
+  String get buttonExit => 'é€€å‡º';
 
   @override
-  String get eqSource => '均衡器来源';
+  String get eqSource => 'å‡è¡¡å™¨æ¥æº';
 
   @override
-  String get eqBuiltin => '应用内均衡器';
+  String get eqBuiltin => 'åº”ç”¨å†…å‡è¡¡å™¨';
 
   @override
-  String get eqBuiltinSubtitle => '10 段均衡器';
+  String get eqBuiltinSubtitle => '10 æ®µå‡è¡¡å™¨';
 
   @override
-  String get eqDevice => '设备均衡器';
+  String get eqDevice => 'è®¾å¤‡å‡è¡¡å™¨';
 
   @override
-  String get eqDeviceSubtitle => '系统 / Dolby Atmos';
+  String get eqDeviceSubtitle => 'ç³»ç»Ÿ / Dolby Atmos';
 
   @override
-  String get eqDeviceHint => '应用内均衡器已停用，请在设备的声音设置中配置设备均衡器。';
+  String get eqDeviceHint => 'åº”ç”¨å†…å‡è¡¡å™¨å·²åœç”¨ï¼Œè¯·åœ¨è®¾å¤‡çš„å£°éŸ³è®¾ç½®ä¸­é…ç½®è®¾å¤‡å‡è¡¡å™¨ã€‚';
 
   @override
-  String get eqPresets => '预设';
+  String get eqPresets => 'é¢„è®¾';
 
   @override
-  String get eqCustomCurve => '自定义曲线';
+  String get eqCustomCurve => 'è‡ªå®šä¹‰æ›²çº¿';
 
   @override
-  String get shortcutMuted => '已静音';
+  String get shortcutMuted => 'å·²é™éŸ³';
 
   @override
-  String get shortcutUnmuted => '已取消静音';
+  String get shortcutUnmuted => 'å·²å–æ¶ˆé™éŸ³';
 
   @override
-  String get shortcutShuffleOn => '随机播放已开启';
+  String get shortcutShuffleOn => 'éšæœºæ’­æ”¾å·²å¼€å¯';
 
   @override
-  String get shortcutShuffleOff => '随机播放已关闭';
+  String get shortcutShuffleOff => 'éšæœºæ’­æ”¾å·²å…³é—­';
 
   @override
-  String get shortcutRepeatOff => '循环播放已关闭';
+  String get shortcutRepeatOff => 'å¾ªçŽ¯æ’­æ”¾å·²å…³é—­';
 
   @override
-  String get shortcutLiked => '已添加到收藏';
+  String get shortcutLiked => 'å·²æ·»åŠ åˆ°æ”¶è—';
 
   @override
-  String get shortcutUnliked => '已从收藏移除';
+  String get shortcutUnliked => 'å·²ä»Žæ”¶è—ç§»é™¤';
 
   @override
   String downloadFolderSelectFailed(String error) {
-    return '无法选择下载文件夹：$error';
+    return 'æ— æ³•é€‰æ‹©ä¸‹è½½æ–‡ä»¶å¤¹ï¼š$error';
   }
 
   @override
-  String get aboutVersionUnavailable => '无法获取版本信息';
+  String get aboutVersionUnavailable => 'æ— æ³•èŽ·å–ç‰ˆæœ¬ä¿¡æ¯';
 
   @override
   String get backupNewCopyDetails =>
-      '创建独立的播放列表并合并收藏的歌曲。现有播放列表会保留。所选历史记录和偏好设置也会导入。';
+      'åˆ›å»ºç‹¬ç«‹çš„æ’­æ”¾åˆ—è¡¨å¹¶åˆå¹¶æ”¶è—çš„æ­Œæ›²ã€‚çŽ°æœ‰æ’­æ”¾åˆ—è¡¨ä¼šä¿ç•™ã€‚æ‰€é€‰åŽ†å²è®°å½•å’Œåå¥½è®¾ç½®ä¹Ÿä¼šå¯¼å…¥ã€‚';
 
   @override
-  String get changelogCurrent => '当前';
+  String get changelogCurrent => 'å½“å‰';
 
   @override
-  String get backupLibrary => '音乐库（播放列表、收藏的歌曲和已保存的合集）';
+  String get backupLibrary => 'éŸ³ä¹åº“ï¼ˆæ’­æ”¾åˆ—è¡¨ã€æ”¶è—çš„æ­Œæ›²å’Œå·²ä¿å­˜çš„åˆé›†ï¼‰';
 
   @override
-  String get eqPresetFlat => '平直';
+  String get eqPresetFlat => 'å¹³ç›´';
 
   @override
-  String get eqPresetAcoustic => '原声';
+  String get eqPresetAcoustic => 'åŽŸå£°';
 
   @override
-  String get eqPresetBassBoost => '增强低音';
+  String get eqPresetBassBoost => 'å¢žå¼ºä½ŽéŸ³';
 
   @override
-  String get eqPresetBassReducer => '降低低音';
+  String get eqPresetBassReducer => 'é™ä½Žä½ŽéŸ³';
 
   @override
-  String get eqPresetClassical => '古典';
+  String get eqPresetClassical => 'å¤å…¸';
 
   @override
-  String get eqPresetDance => '舞曲';
+  String get eqPresetDance => 'èˆžæ›²';
 
   @override
-  String get eqPresetDeep => '深沉';
+  String get eqPresetDeep => 'æ·±æ²‰';
 
   @override
-  String get eqPresetEDM => '电子舞曲';
+  String get eqPresetEDM => 'ç”µå­èˆžæ›²';
 
   @override
-  String get eqPresetElectronic => '电子';
+  String get eqPresetElectronic => 'ç”µå­';
 
   @override
-  String get eqPresetHipHop => '嘻哈';
+  String get eqPresetHipHop => 'å˜»å“ˆ';
 
   @override
-  String get eqPresetJazz => '爵士';
+  String get eqPresetJazz => 'çˆµå£«';
 
   @override
-  String get eqPresetLatin => '拉丁';
+  String get eqPresetLatin => 'æ‹‰ä¸';
 
   @override
-  String get eqPresetLive => '现场';
+  String get eqPresetLive => 'çŽ°åœº';
 
   @override
-  String get eqPresetLounge => '沙发音乐';
+  String get eqPresetLounge => 'æ²™å‘éŸ³ä¹';
 
   @override
-  String get eqPresetMetal => '金属';
+  String get eqPresetMetal => 'é‡‘å±ž';
 
   @override
-  String get eqPresetPiano => '钢琴';
+  String get eqPresetPiano => 'é’¢ç´';
 
   @override
-  String get eqPresetPop => '流行';
+  String get eqPresetPop => 'æµè¡Œ';
 
   @override
-  String get eqPresetRB => '节奏布鲁斯';
+  String get eqPresetRB => 'èŠ‚å¥å¸ƒé²æ–¯';
 
   @override
-  String get eqPresetRock => '摇滚';
+  String get eqPresetRock => 'æ‘‡æ»š';
 
   @override
-  String get eqPresetSmallSpeakers => '小型扬声器';
+  String get eqPresetSmallSpeakers => 'å°åž‹æ‰¬å£°å™¨';
 
   @override
-  String get eqPresetSpokenWord => '人声朗读';
+  String get eqPresetSpokenWord => 'äººå£°æœ—è¯»';
 
   @override
-  String get eqPresetTrebleBoost => '增强高音';
+  String get eqPresetTrebleBoost => 'å¢žå¼ºé«˜éŸ³';
 
   @override
-  String get eqPresetTrebleReducer => '降低高音';
+  String get eqPresetTrebleReducer => 'é™ä½Žé«˜éŸ³';
 
   @override
-  String get eqPresetVocalBooster => '增强人声';
+  String get eqPresetVocalBooster => 'å¢žå¼ºäººå£°';
 
   @override
-  String get eqPresetCustom => '自定义';
+  String get eqPresetCustom => 'è‡ªå®šä¹‰';
 
   @override
-  String get lastfmStatusSection => 'Scrobble 状态';
+  String get lastfmStatusSection => 'Scrobble çŠ¶æ€';
 
   @override
-  String get lastfmStatusSynced => '已全部同步';
+  String get lastfmStatusSynced => 'å·²å…¨éƒ¨åŒæ­¥';
 
   @override
-  String get lastfmStatusSending => '正在发送…';
+  String get lastfmStatusSending => 'æ­£åœ¨å‘é€â€¦';
 
   @override
   String lastfmStatusQueued(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count 条 Scrobble 等待发送',
+      other: '$count æ¡ Scrobble ç­‰å¾…å‘é€',
     );
     return '$_temp0';
   }
 
   @override
-  String get lastfmStatusRetrying => '离线 · 稍后重试';
+  String get lastfmStatusRetrying => 'ç¦»çº¿ Â· ç¨åŽé‡è¯•';
 
   @override
-  String get lastfmStatusAuthPaused => '已暂停 · 请重新登录';
+  String get lastfmStatusAuthPaused => 'å·²æš‚åœ Â· è¯·é‡æ–°ç™»å½•';
 
   @override
-  String get lastfmStatusOff => 'Scrobble 已关闭';
+  String get lastfmStatusOff => 'Scrobble å·²å…³é—­';
 
   @override
-  String get lastfmStatQueued => '排队中';
+  String get lastfmStatQueued => 'æŽ’é˜Ÿä¸­';
 
   @override
-  String get lastfmStatLastSent => '上次发送';
+  String get lastfmStatLastSent => 'ä¸Šæ¬¡å‘é€';
 
   @override
-  String get lastfmNever => '从未';
+  String get lastfmNever => 'ä»Žæœª';
 
   @override
-  String get lastfmJustNow => '刚刚';
+  String get lastfmJustNow => 'åˆšåˆš';
 
   @override
   String lastfmMinutesAgo(int n) {
-    return '$n 分钟前';
+    return '$n åˆ†é’Ÿå‰';
   }
 
   @override
   String lastfmHoursAgo(int n) {
-    return '$n 小时前';
+    return '$n å°æ—¶å‰';
   }
 
   @override
   String lastfmDaysAgo(int n) {
-    return '$n 天前';
+    return '$n å¤©å‰';
   }
 
   @override
-  String get lastfmLastTrack => '最近一次 Scrobble';
+  String get lastfmLastTrack => 'æœ€è¿‘ä¸€æ¬¡ Scrobble';
 
   @override
-  String get lastfmErrorNetwork => '无法连接到 Last.fm。你的 Scrobble 已安全保存，将自动发送。';
+  String get lastfmErrorNetwork => 'æ— æ³•è¿žæŽ¥åˆ° Last.fmã€‚ä½ çš„ Scrobble å·²å®‰å…¨ä¿å­˜ï¼Œå°†è‡ªåŠ¨å‘é€ã€‚';
 
   @override
-  String get lastfmErrorAuth => '你的 Last.fm 会话已失效。请移除密钥并重新认证。';
+  String get lastfmErrorAuth => 'ä½ çš„ Last.fm ä¼šè¯å·²å¤±æ•ˆã€‚è¯·ç§»é™¤å¯†é’¥å¹¶é‡æ–°è®¤è¯ã€‚';
 
   @override
   String lastfmErrorRejected(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Last.fm 拒绝了 $count 条 Scrobble，已被丢弃。',
+      other: 'Last.fm æ‹’ç»äº† $count æ¡ Scrobbleï¼Œå·²è¢«ä¸¢å¼ƒã€‚',
     );
     return '$_temp0';
   }
 
   @override
-  String get lastfmSyncNow => '立即同步';
+  String get lastfmSyncNow => 'ç«‹å³åŒæ­¥';
 
   @override
-  String get lastfmClearQueue => '清空队列';
+  String get lastfmClearQueue => 'æ¸…ç©ºé˜Ÿåˆ—';
 
   @override
-  String get lastfmQueueCleared => '已清空 Scrobble 队列';
+  String get lastfmQueueCleared => 'å·²æ¸…ç©º Scrobble é˜Ÿåˆ—';
 
   @override
   String get settingsDiscord => 'Discord';
 
   @override
-  String get settingsDiscordSubtitle => 'Rich Presence：显示你正在听的音乐。';
+  String get settingsDiscordSubtitle => 'Rich Presenceï¼šæ˜¾ç¤ºä½ æ­£åœ¨å¬çš„éŸ³ä¹ã€‚';
 
   @override
   String get discordTitle => 'Discord';
 
   @override
-  String get discordEnable => '在 Discord 上显示';
+  String get discordEnable => 'åœ¨ Discord ä¸Šæ˜¾ç¤º';
 
   @override
-  String get discordEnableSubtitle => '在你的 Discord 个人资料中分享正在播放的歌曲。';
+  String get discordEnableSubtitle => 'åœ¨ä½ çš„ Discord ä¸ªäººèµ„æ–™ä¸­åˆ†äº«æ­£åœ¨æ’­æ”¾çš„æ­Œæ›²ã€‚';
 
   @override
-  String get discordStatusIdle => '随时可分享';
+  String get discordStatusIdle => 'éšæ—¶å¯åˆ†äº«';
 
   @override
-  String get discordStatusConnecting => '正在连接 Discord…';
+  String get discordStatusConnecting => 'æ­£åœ¨è¿žæŽ¥ Discordâ€¦';
 
   @override
   String discordStatusConnected(String name) {
-    return '已连接：$name';
+    return 'å·²è¿žæŽ¥ï¼š$name';
   }
 
   @override
-  String get discordStatusConnectedNoUser => '已连接到 Discord';
+  String get discordStatusConnectedNoUser => 'å·²è¿žæŽ¥åˆ° Discord';
 
   @override
-  String get discordStatusNotFound => 'Discord 未运行';
+  String get discordStatusNotFound => 'Discord æœªè¿è¡Œ';
 
   @override
-  String get discordStatusError => 'Discord 拒绝了连接';
+  String get discordStatusError => 'Discord æ‹’ç»äº†è¿žæŽ¥';
 
   @override
-  String get discordReconnect => '重新连接';
+  String get discordReconnect => 'é‡æ–°è¿žæŽ¥';
 
   @override
-  String get discordSectionPreview => '预览';
+  String get discordSectionPreview => 'é¢„è§ˆ';
 
   @override
-  String get discordSectionCard => '外观';
+  String get discordSectionCard => 'å¤–è§‚';
 
   @override
-  String get discordSectionPrivacy => '隐私';
+  String get discordSectionPrivacy => 'éšç§';
 
   @override
-  String get discordPreviewEmpty => '播放一首歌即可预览你的卡片。';
+  String get discordPreviewEmpty => 'æ’­æ”¾ä¸€é¦–æ­Œå³å¯é¢„è§ˆä½ çš„å¡ç‰‡ã€‚';
 
   @override
-  String get discordKindListening => '正在收听 Bloomee';
+  String get discordKindListening => 'æ­£åœ¨æ”¶å¬ Viberrr';
 
   @override
-  String get discordWhenPaused => '暂停时';
+  String get discordWhenPaused => 'æš‚åœæ—¶';
 
   @override
-  String get discordPausedKeep => '继续显示';
+  String get discordPausedKeep => 'ç»§ç»­æ˜¾ç¤º';
 
   @override
-  String get discordPausedHideLater => '5 分钟后隐藏';
+  String get discordPausedHideLater => '5 åˆ†é’ŸåŽéšè—';
 
   @override
-  String get discordPausedHide => '立即隐藏';
+  String get discordPausedHide => 'ç«‹å³éšè—';
 
   @override
-  String get discordShowArtwork => '专辑封面';
+  String get discordShowArtwork => 'ä¸“è¾‘å°é¢';
 
   @override
-  String get discordShowArtworkSubtitle => '带播放或暂停标记的封面。';
+  String get discordShowArtworkSubtitle => 'å¸¦æ’­æ”¾æˆ–æš‚åœæ ‡è®°çš„å°é¢ã€‚';
 
   @override
-  String get discordShowProgress => '时间条';
+  String get discordShowProgress => 'æ—¶é—´æ¡';
 
   @override
-  String get discordShowProgressSubtitle => '跟随拖动进度的实时进度条。';
+  String get discordShowProgressSubtitle => 'è·Ÿéšæ‹–åŠ¨è¿›åº¦çš„å®žæ—¶è¿›åº¦æ¡ã€‚';
 
   @override
-  String get discordShowLinks => '可点击链接';
+  String get discordShowLinks => 'å¯ç‚¹å‡»é“¾æŽ¥';
 
   @override
-  String get discordShowLinksSubtitle => '歌曲、艺人和专辑可打开对应页面。';
+  String get discordShowLinksSubtitle => 'æ­Œæ›²ã€è‰ºäººå’Œä¸“è¾‘å¯æ‰“å¼€å¯¹åº”é¡µé¢ã€‚';
 
   @override
-  String get discordShareLocal => '分享本地文件';
+  String get discordShareLocal => 'åˆ†äº«æœ¬åœ°æ–‡ä»¶';
 
   @override
-  String get discordShareLocalSubtitle => '同时显示本地曲库中的歌曲。';
+  String get discordShareLocalSubtitle => 'åŒæ—¶æ˜¾ç¤ºæœ¬åœ°æ›²åº“ä¸­çš„æ­Œæ›²ã€‚';
 
   @override
   String get discordFooter =>
-      '需要在这台电脑上运行 Discord 桌面版。更改立即生效；Discord 大约每 4 秒接受一次更新。';
+      'éœ€è¦åœ¨è¿™å°ç”µè„‘ä¸Šè¿è¡Œ Discord æ¡Œé¢ç‰ˆã€‚æ›´æ”¹ç«‹å³ç”Ÿæ•ˆï¼›Discord å¤§çº¦æ¯ 4 ç§’æŽ¥å—ä¸€æ¬¡æ›´æ–°ã€‚';
 
   @override
   String discordStatusRetry(int seconds) {
-    return '$seconds 秒后重试';
+    return '$seconds ç§’åŽé‡è¯•';
   }
 
   @override
-  String get discordStatusIdleDetail => '播放音乐时自动连接。';
+  String get discordStatusIdleDetail => 'æ’­æ”¾éŸ³ä¹æ—¶è‡ªåŠ¨è¿žæŽ¥ã€‚';
 
   @override
-  String get discordPausedKeepSubtitle => '显示暂停标记，不显示时间条。';
+  String get discordPausedKeepSubtitle => 'æ˜¾ç¤ºæš‚åœæ ‡è®°ï¼Œä¸æ˜¾ç¤ºæ—¶é—´æ¡ã€‚';
 
   @override
-  String get discordPausedHideLaterSubtitle => '短暂暂停保留卡片，长时间暂停则清除。';
+  String get discordPausedHideLaterSubtitle => 'çŸ­æš‚æš‚åœä¿ç•™å¡ç‰‡ï¼Œé•¿æ—¶é—´æš‚åœåˆ™æ¸…é™¤ã€‚';
 
   @override
-  String get discordPausedHideSubtitle => '一暂停就清除。';
+  String get discordPausedHideSubtitle => 'ä¸€æš‚åœå°±æ¸…é™¤ã€‚';
 
   @override
-  String get discordPreviewCaption => '好友在 Discord 上看到的样子。';
+  String get discordPreviewCaption => 'å¥½å‹åœ¨ Discord ä¸Šçœ‹åˆ°çš„æ ·å­ã€‚';
 
   @override
-  String get discordStatusText => '状态文字';
+  String get discordStatusText => 'çŠ¶æ€æ–‡å­—';
 
   @override
-  String get discordStatusTextSubtitle => '好友在你名字旁看到的内容。';
+  String get discordStatusTextSubtitle => 'å¥½å‹åœ¨ä½ åå­—æ—çœ‹åˆ°çš„å†…å®¹ã€‚';
 
   @override
-  String get discordStatusTextApp => '应用名称';
+  String get discordStatusTextApp => 'åº”ç”¨åç§°';
 
   @override
-  String get discordStatusTextArtist => '艺人';
+  String get discordStatusTextArtist => 'è‰ºäºº';
 
   @override
-  String get discordStatusTextSong => '歌曲名';
+  String get discordStatusTextSong => 'æ­Œæ›²å';
 
   @override
-  String get libraryReorderHint => '拖动以重新排序';
+  String get libraryReorderHint => 'æ‹–åŠ¨ä»¥é‡æ–°æŽ’åº';
 
   @override
-  String get libraryReorderHintPinned => '拖动以重新排序。已置顶的项目保持在最上方。';
+  String get libraryReorderHintPinned => 'æ‹–åŠ¨ä»¥é‡æ–°æŽ’åºã€‚å·²ç½®é¡¶çš„é¡¹ç›®ä¿æŒåœ¨æœ€ä¸Šæ–¹ã€‚';
 
   @override
-  String get tooltipRemoveFromQueue => '从队列中移除';
+  String get tooltipRemoveFromQueue => 'ä»Žé˜Ÿåˆ—ä¸­ç§»é™¤';
 
   @override
-  String get windowMinimize => '最小化';
+  String get windowMinimize => 'æœ€å°åŒ–';
 
   @override
-  String get windowMaximize => '最大化';
+  String get windowMaximize => 'æœ€å¤§åŒ–';
 
   @override
-  String get windowRestore => '向下还原';
+  String get windowRestore => 'å‘ä¸‹è¿˜åŽŸ';
 
   @override
-  String get windowClose => '关闭';
+  String get windowClose => 'å…³é—­';
 
   @override
-  String get settingsWindow => '窗口与托盘';
+  String get settingsWindow => 'çª—å£ä¸Žæ‰˜ç›˜';
 
   @override
-  String get settingsWindowSubtitle => '关闭按钮、托盘图标和后台播放';
+  String get settingsWindowSubtitle => 'å…³é—­æŒ‰é’®ã€æ‰˜ç›˜å›¾æ ‡å’ŒåŽå°æ’­æ”¾';
 
   @override
-  String get windowCloseSection => '关闭窗口时';
+  String get windowCloseSection => 'å…³é—­çª—å£æ—¶';
 
   @override
-  String get windowCloseTray => '在系统托盘中继续播放';
+  String get windowCloseTray => 'åœ¨ç³»ç»Ÿæ‰˜ç›˜ä¸­ç»§ç»­æ’­æ”¾';
 
   @override
-  String get windowCloseTrayMac => '在菜单栏中继续播放';
+  String get windowCloseTrayMac => 'åœ¨èœå•æ ä¸­ç»§ç»­æ’­æ”¾';
 
   @override
-  String get windowCloseTraySubtitle => '隐藏窗口，音乐继续播放。占用资源最少。';
+  String get windowCloseTraySubtitle => 'éšè—çª—å£ï¼ŒéŸ³ä¹ç»§ç»­æ’­æ”¾ã€‚å ç”¨èµ„æºæœ€å°‘ã€‚';
 
   @override
-  String get windowCloseMinimize => '最小化窗口';
+  String get windowCloseMinimize => 'æœ€å°åŒ–çª—å£';
 
   @override
-  String get windowCloseMinimizeSubtitle => '窗口最小化到任务栏，继续播放。';
+  String get windowCloseMinimizeSubtitle => 'çª—å£æœ€å°åŒ–åˆ°ä»»åŠ¡æ ï¼Œç»§ç»­æ’­æ”¾ã€‚';
 
   @override
-  String get windowCloseMinimizeSubtitleMac => '窗口最小化到程序坞，继续播放。';
+  String get windowCloseMinimizeSubtitleMac => 'çª—å£æœ€å°åŒ–åˆ°ç¨‹åºåžï¼Œç»§ç»­æ’­æ”¾ã€‚';
 
   @override
-  String get windowCloseQuit => '退出 Bloomee';
+  String get windowCloseQuit => 'é€€å‡º Viberrr';
 
   @override
-  String get windowCloseQuitSubtitle => '停止播放并完全关闭应用。';
+  String get windowCloseQuitSubtitle => 'åœæ­¢æ’­æ”¾å¹¶å®Œå…¨å…³é—­åº”ç”¨ã€‚';
 
   @override
-  String get windowTrayUnavailable => '没有可用的系统托盘，关闭时将改为最小化窗口。';
+  String get windowTrayUnavailable => 'æ²¡æœ‰å¯ç”¨çš„ç³»ç»Ÿæ‰˜ç›˜ï¼Œå…³é—­æ—¶å°†æ”¹ä¸ºæœ€å°åŒ–çª—å£ã€‚';
 
   @override
-  String get windowTrayMenuSection => '托盘菜单';
+  String get windowTrayMenuSection => 'æ‰˜ç›˜èœå•';
 
   @override
-  String get windowTrayFootnote => '单击托盘图标返回 Bloomee，右键单击可控制播放。';
+  String get windowTrayFootnote => 'å•å‡»æ‰˜ç›˜å›¾æ ‡è¿”å›ž Viberrrï¼Œå³é”®å•å‡»å¯æŽ§åˆ¶æ’­æ”¾ã€‚';
 
   @override
-  String get windowTrayFootnoteMac => '单击菜单栏图标可控制播放或返回 Bloomee。';
+  String get windowTrayFootnoteMac => 'å•å‡»èœå•æ å›¾æ ‡å¯æŽ§åˆ¶æ’­æ”¾æˆ–è¿”å›ž Viberrrã€‚';
 
   @override
   String get windowTrayFootnoteLinux =>
-      '打开托盘图标菜单可控制播放。在 GNOME 中，托盘图标需要 AppIndicator 扩展。';
+      'æ‰“å¼€æ‰˜ç›˜å›¾æ ‡èœå•å¯æŽ§åˆ¶æ’­æ”¾ã€‚åœ¨ GNOME ä¸­ï¼Œæ‰˜ç›˜å›¾æ ‡éœ€è¦ AppIndicator æ‰©å±•ã€‚';
 
   @override
-  String get trayNothingPlaying => '未在播放';
+  String get trayNothingPlaying => 'æœªåœ¨æ’­æ”¾';
 
   @override
-  String get trayPlay => '播放';
+  String get trayPlay => 'æ’­æ”¾';
 
   @override
-  String get trayPause => '暂停';
+  String get trayPause => 'æš‚åœ';
 
   @override
-  String get trayNext => '下一首';
+  String get trayNext => 'ä¸‹ä¸€é¦–';
 
   @override
-  String get trayPrevious => '上一首';
+  String get trayPrevious => 'ä¸Šä¸€é¦–';
 
   @override
-  String get trayShowWindow => '显示 Bloomee';
+  String get trayShowWindow => 'æ˜¾ç¤º Viberrr';
 
   @override
-  String get trayHideWindow => '隐藏 Bloomee';
+  String get trayHideWindow => 'éšè— Viberrr';
 
   @override
-  String get trayQuit => '退出 Bloomee';
+  String get trayQuit => 'é€€å‡º Viberrr';
 
   @override
-  String get feedKindAnnouncement => '动态';
+  String get feedKindAnnouncement => 'åŠ¨æ€';
 
   @override
-  String get feedKindApp => '新应用';
+  String get feedKindApp => 'æ–°åº”ç”¨';
 
   @override
-  String get feedKindForm => '报名';
+  String get feedKindForm => 'æŠ¥å';
 
   @override
-  String get feedKindNotice => '重要';
+  String get feedKindNotice => 'é‡è¦';
 
   @override
-  String get feedKindUpdate => '更新';
+  String get feedKindUpdate => 'æ›´æ–°';
 
   @override
   String feedUpdateTitle(String version) {
-    return 'Bloomee $version 已发布';
+    return 'Viberrr $version å·²å‘å¸ƒ';
   }
 
   @override
-  String get feedUpdateBody => '查看新功能并下载。';
+  String get feedUpdateBody => 'æŸ¥çœ‹æ–°åŠŸèƒ½å¹¶ä¸‹è½½ã€‚';
 
   @override
-  String get feedUpdateAction => '查看更新';
+  String get feedUpdateAction => 'æŸ¥çœ‹æ›´æ–°';
 
   @override
-  String get feedOpen => '打开';
+  String get feedOpen => 'æ‰“å¼€';
 
   @override
-  String get feedDismiss => '忽略';
+  String get feedDismiss => 'å¿½ç•¥';
 
   @override
-  String get feedNew => '新';
+  String get feedNew => 'æ–°';
 
   @override
-  String get feedDraft => '草稿';
+  String get feedDraft => 'è‰ç¨¿';
 
   @override
-  String get feedPreview => '预览草稿';
+  String get feedPreview => 'é¢„è§ˆè‰ç¨¿';
 
   @override
-  String get feedEmpty => '已全部查看';
+  String get feedEmpty => 'å·²å…¨éƒ¨æŸ¥çœ‹';
 
   @override
-  String get feedEmptySubtitle => '动态、新应用和更新会显示在这里。';
+  String get feedEmptySubtitle => 'åŠ¨æ€ã€æ–°åº”ç”¨å’Œæ›´æ–°ä¼šæ˜¾ç¤ºåœ¨è¿™é‡Œã€‚';
 
   @override
-  String get settingsNotifications => '更新与动态';
+  String get settingsNotifications => 'æ›´æ–°ä¸ŽåŠ¨æ€';
 
   @override
-  String get settingsNotificationsSubtitle => '更新提醒、动态和公告';
+  String get settingsNotificationsSubtitle => 'æ›´æ–°æé†’ã€åŠ¨æ€å’Œå…¬å‘Š';
 
   @override
-  String get feedSection => '动态与公告';
+  String get feedSection => 'åŠ¨æ€ä¸Žå…¬å‘Š';
 
   @override
-  String get feedOnHome => '在首页显示';
+  String get feedOnHome => 'åœ¨é¦–é¡µæ˜¾ç¤º';
 
   @override
-  String get feedOnHomeSubtitle => '用小卡片显示动态和新应用。重要通知始终显示。';
+  String get feedOnHomeSubtitle => 'ç”¨å°å¡ç‰‡æ˜¾ç¤ºåŠ¨æ€å’Œæ–°åº”ç”¨ã€‚é‡è¦é€šçŸ¥å§‹ç»ˆæ˜¾ç¤ºã€‚';
 }

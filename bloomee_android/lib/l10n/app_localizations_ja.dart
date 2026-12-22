@@ -1,4 +1,4 @@
-// ignore: unused_import
+﻿// ignore: unused_import
 import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
@@ -9,2321 +9,2321 @@ class AppLocalizationsJa extends AppLocalizations {
   AppLocalizationsJa([String locale = 'ja']) : super(locale);
 
   @override
-  String get onboardingTitle => 'Bloomeeへようこそ';
+  String get onboardingTitle => 'Viberrrã¸ã‚ˆã†ã“ã';
 
   @override
-  String get onboardingSubtitle => '言語と地域の設定を行いましょう。';
+  String get onboardingSubtitle => 'è¨€èªžã¨åœ°åŸŸã®è¨­å®šã‚’è¡Œã„ã¾ã—ã‚‡ã†ã€‚';
 
   @override
-  String get continueButton => '次へ';
+  String get continueButton => 'æ¬¡ã¸';
 
   @override
-  String get navHome => 'ホーム';
+  String get navHome => 'ãƒ›ãƒ¼ãƒ ';
 
   @override
-  String get navLibrary => 'ライブラリ';
+  String get navLibrary => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒª';
 
   @override
-  String get navSearch => '検索';
+  String get navSearch => 'æ¤œç´¢';
 
   @override
-  String get navLocal => 'ローカル';
+  String get navLocal => 'ãƒ­ãƒ¼ã‚«ãƒ«';
 
   @override
-  String get navOffline => 'オフライン';
+  String get navOffline => 'ã‚ªãƒ•ãƒ©ã‚¤ãƒ³';
 
   @override
-  String get playerEnjoyingFrom => '再生中:';
+  String get playerEnjoyingFrom => 'å†ç”Ÿä¸­:';
 
   @override
-  String get playerPlayWithMix => 'オートミックス再生';
+  String get playerPlayWithMix => 'ã‚ªãƒ¼ãƒˆãƒŸãƒƒã‚¯ã‚¹å†ç”Ÿ';
 
   @override
-  String get playerPlayNext => '次に再生';
+  String get playerPlayNext => 'æ¬¡ã«å†ç”Ÿ';
 
   @override
-  String get playerAddToQueue => 'キューに追加';
+  String get playerAddToQueue => 'ã‚­ãƒ¥ãƒ¼ã«è¿½åŠ ';
 
   @override
-  String get playerAddToFavorites => 'お気に入りに追加';
+  String get playerAddToFavorites => 'ãŠæ°—ã«å…¥ã‚Šã«è¿½åŠ ';
 
   @override
-  String get playerNoLyricsFound => '歌詞が見つかりませんでした';
+  String get playerNoLyricsFound => 'æ­Œè©žãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸ';
 
   @override
   String get playerLyricsNoPlugin =>
-      '歌詞プロバイダーが設定されていません。設定 → プラグイン からインストールしてください。';
+      'æ­Œè©žãƒ—ãƒ­ãƒã‚¤ãƒ€ãƒ¼ãŒè¨­å®šã•ã‚Œã¦ã„ã¾ã›ã‚“ã€‚è¨­å®š â†’ ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ ã‹ã‚‰ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get localMusicTitle => 'ローカル';
+  String get localMusicTitle => 'ãƒ­ãƒ¼ã‚«ãƒ«';
 
   @override
-  String get localMusicGrantPermission => '権限を許可';
+  String get localMusicGrantPermission => 'æ¨©é™ã‚’è¨±å¯';
 
   @override
-  String get localMusicStorageAccessRequired => 'ストレージへのアクセス権限が必要です';
+  String get localMusicStorageAccessRequired => 'ã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸ã¸ã®ã‚¢ã‚¯ã‚»ã‚¹æ¨©é™ãŒå¿…è¦ã§ã™';
 
   @override
   String get localMusicStorageAccessDesc =>
-      'デバイス内のオーディオファイルをスキャンして再生するために、アクセス権限を許可してください。';
+      'ãƒ‡ãƒã‚¤ã‚¹å†…ã®ã‚ªãƒ¼ãƒ‡ã‚£ã‚ªãƒ•ã‚¡ã‚¤ãƒ«ã‚’ã‚¹ã‚­ãƒ£ãƒ³ã—ã¦å†ç”Ÿã™ã‚‹ãŸã‚ã«ã€ã‚¢ã‚¯ã‚»ã‚¹æ¨©é™ã‚’è¨±å¯ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get localMusicAddFolder => '音楽フォルダーを追加';
+  String get localMusicAddFolder => 'éŸ³æ¥½ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼ã‚’è¿½åŠ ';
 
   @override
-  String get localMusicScanNow => '今すぐスキャン';
+  String get localMusicScanNow => 'ä»Šã™ãã‚¹ã‚­ãƒ£ãƒ³';
 
   @override
   String localMusicScanFailed(String message) {
-    return 'スキャン失敗: $message';
+    return 'ã‚¹ã‚­ãƒ£ãƒ³å¤±æ•—: $message';
   }
 
   @override
-  String get localMusicScanning => 'オーディオファイルをスキャン中...';
+  String get localMusicScanning => 'ã‚ªãƒ¼ãƒ‡ã‚£ã‚ªãƒ•ã‚¡ã‚¤ãƒ«ã‚’ã‚¹ã‚­ãƒ£ãƒ³ä¸­...';
 
   @override
-  String get localMusicShuffle => 'シャッフル再生';
+  String get localMusicShuffle => 'ã‚·ãƒ£ãƒƒãƒ•ãƒ«å†ç”Ÿ';
 
   @override
-  String get localMusicPlayAll => 'すべて再生';
+  String get localMusicPlayAll => 'ã™ã¹ã¦å†ç”Ÿ';
 
   @override
-  String get localMusicSearchHint => 'ローカル音楽を検索...';
+  String get localMusicSearchHint => 'ãƒ­ãƒ¼ã‚«ãƒ«éŸ³æ¥½ã‚’æ¤œç´¢...';
 
   @override
-  String get localMusicRescanDevice => 'デバイスを再スキャン';
+  String get localMusicRescanDevice => 'ãƒ‡ãƒã‚¤ã‚¹ã‚’å†ã‚¹ã‚­ãƒ£ãƒ³';
 
   @override
-  String get buttonCancel => 'キャンセル';
+  String get buttonCancel => 'ã‚­ãƒ£ãƒ³ã‚»ãƒ«';
 
   @override
-  String get buttonDelete => '削除';
+  String get buttonDelete => 'å‰Šé™¤';
 
   @override
   String get buttonOk => 'OK';
 
   @override
-  String get buttonUpdate => 'アップデート';
+  String get buttonUpdate => 'ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆ';
 
   @override
-  String get buttonDownload => 'ダウンロード';
+  String get buttonDownload => 'ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰';
 
   @override
-  String get buttonLater => '後で';
+  String get buttonLater => 'å¾Œã§';
 
   @override
-  String get buttonInfo => '情報';
+  String get buttonInfo => 'æƒ…å ±';
 
   @override
-  String get buttonMore => '詳細';
+  String get buttonMore => 'è©³ç´°';
 
   @override
-  String get dialogDeleteTrack => '曲を削除';
+  String get dialogDeleteTrack => 'æ›²ã‚’å‰Šé™¤';
 
   @override
   String dialogDeleteTrackMessage(String title) {
-    return 'デバイスから \"$title\" を削除してもよろしいですか？この操作は取り消せません。';
+    return 'ãƒ‡ãƒã‚¤ã‚¹ã‹ã‚‰ \"$title\" ã‚’å‰Šé™¤ã—ã¦ã‚‚ã‚ˆã‚ã—ã„ã§ã™ã‹ï¼Ÿã“ã®æ“ä½œã¯å–ã‚Šæ¶ˆã›ã¾ã›ã‚“ã€‚';
   }
 
   @override
-  String get dialogDeleteTrackLinkedPlaylists => 'この曲は以下の項目からも削除されます:';
+  String get dialogDeleteTrackLinkedPlaylists => 'ã“ã®æ›²ã¯ä»¥ä¸‹ã®é …ç›®ã‹ã‚‰ã‚‚å‰Šé™¤ã•ã‚Œã¾ã™:';
 
   @override
-  String get dialogDontAskAgain => '今後表示しない';
+  String get dialogDontAskAgain => 'ä»Šå¾Œè¡¨ç¤ºã—ãªã„';
 
   @override
-  String get dialogUpdateAvailable => 'アップデートがあります';
+  String get dialogUpdateAvailable => 'ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆãŒã‚ã‚Šã¾ã™';
 
   @override
-  String get dialogUpdateNow => '今すぐアップデート';
+  String get dialogUpdateNow => 'ä»Šã™ãã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆ';
 
   @override
-  String get dialogDownloadPlaylist => 'プレイリストをダウンロード';
+  String get dialogDownloadPlaylist => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚’ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰';
 
   @override
   String dialogDownloadPlaylistMessage(int count, String title) {
-    return '\"$title\" から $count 曲をダウンロードしますか？ダウンロードキューに追加されます。';
+    return '\"$title\" ã‹ã‚‰ $count æ›²ã‚’ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã—ã¾ã™ã‹ï¼Ÿãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã‚­ãƒ¥ãƒ¼ã«è¿½åŠ ã•ã‚Œã¾ã™ã€‚';
   }
 
   @override
-  String get dialogDownloadAll => 'すべてダウンロード';
+  String get dialogDownloadAll => 'ã™ã¹ã¦ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰';
 
   @override
-  String get playlistEdit => 'プレイリストを編集';
+  String get playlistEdit => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚’ç·¨é›†';
 
   @override
-  String get playlistShareFile => 'ファイルを共有';
+  String get playlistShareFile => 'ãƒ•ã‚¡ã‚¤ãƒ«ã‚’å…±æœ‰';
 
   @override
-  String get playlistExportFile => 'ファイルを書き出し';
+  String get playlistExportFile => 'ãƒ•ã‚¡ã‚¤ãƒ«ã‚’æ›¸ãå‡ºã—';
 
   @override
-  String get playlistPlay => '再生';
+  String get playlistPlay => 'å†ç”Ÿ';
 
   @override
-  String get playlistAddToQueue => 'プレイリストをキューに追加';
+  String get playlistAddToQueue => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚’ã‚­ãƒ¥ãƒ¼ã«è¿½åŠ ';
 
   @override
-  String get playlistShare => 'プレイリストを共有';
+  String get playlistShare => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚’å…±æœ‰';
 
   @override
-  String get playlistDelete => 'プレイリストを削除';
+  String get playlistDelete => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚’å‰Šé™¤';
 
   @override
-  String get playlistEmptyState => '曲がまだありません';
+  String get playlistEmptyState => 'æ›²ãŒã¾ã ã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get playlistAvailableOffline => 'オフライン再生可能';
+  String get playlistAvailableOffline => 'ã‚ªãƒ•ãƒ©ã‚¤ãƒ³å†ç”Ÿå¯èƒ½';
 
   @override
-  String get playlistShuffle => 'シャッフル';
+  String get playlistShuffle => 'ã‚·ãƒ£ãƒƒãƒ•ãƒ«';
 
   @override
-  String get playlistNoMatchSearch => '一致するプレイリストがありません';
+  String get playlistNoMatchSearch => 'ä¸€è‡´ã™ã‚‹ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆãŒã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get playlistCreateNew => '新しいプレイリストを作成 😍';
+  String get playlistCreateNew => 'æ–°ã—ã„ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚’ä½œæˆ ðŸ˜';
 
   @override
-  String get playlistCreateFirstOne => 'プレイリストがありません。お気に入りを作ってみましょう！';
+  String get playlistCreateFirstOne => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆãŒã‚ã‚Šã¾ã›ã‚“ã€‚ãŠæ°—ã«å…¥ã‚Šã‚’ä½œã£ã¦ã¿ã¾ã—ã‚‡ã†ï¼';
 
   @override
-  String get addToPlaylistNoSongSelected => '曲が選択されていません';
+  String get addToPlaylistNoSongSelected => 'æ›²ãŒé¸æŠžã•ã‚Œã¦ã„ã¾ã›ã‚“';
 
   @override
-  String get createPlaylistDialogBarrierLabel => 'プレイリスト作成ダイアログ';
+  String get createPlaylistDialogBarrierLabel => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆä½œæˆãƒ€ã‚¤ã‚¢ãƒ­ã‚°';
 
   @override
-  String get createPlaylistDialogNameHint => 'サマー・バイブス';
+  String get createPlaylistDialogNameHint => 'ã‚µãƒžãƒ¼ãƒ»ãƒã‚¤ãƒ–ã‚¹';
 
   @override
-  String get createPlaylistDialogCreate => '作成';
+  String get createPlaylistDialogCreate => 'ä½œæˆ';
 
   @override
   String playlistSongCount(int count) {
-    return '$count 曲';
+    return '$count æ›²';
   }
 
   @override
   String playlistRemovedTrack(String title, String playlist) {
-    return '$playlist から $title を削除しました';
+    return '$playlist ã‹ã‚‰ $title ã‚’å‰Šé™¤ã—ã¾ã—ãŸ';
   }
 
   @override
-  String get playlistFailedToLoad => 'プレイリストの読み込みに失敗しました';
+  String get playlistFailedToLoad => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã®èª­ã¿è¾¼ã¿ã«å¤±æ•—ã—ã¾ã—ãŸ';
 
   @override
-  String get settingsTitle => '設定';
+  String get settingsTitle => 'è¨­å®š';
 
   @override
-  String get settingsPlugins => 'プラグイン';
+  String get settingsPlugins => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³';
 
   @override
-  String get settingsPluginsSubtitle => 'プラグインのインストールと管理';
+  String get settingsPluginsSubtitle => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã®ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã¨ç®¡ç†';
 
   @override
-  String get settingsDownloads => 'ダウンロード';
+  String get settingsDownloads => 'ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰';
 
   @override
-  String get settingsDownloadsSubtitle => '保存先、音質などの設定';
+  String get settingsDownloadsSubtitle => 'ä¿å­˜å…ˆã€éŸ³è³ªãªã©ã®è¨­å®š';
 
   @override
-  String get settingsLocalTracks => 'ローカル曲';
+  String get settingsLocalTracks => 'ãƒ­ãƒ¼ã‚«ãƒ«æ›²';
 
   @override
-  String get settingsLocalTracksSubtitle => 'フォルダーのスキャンと管理';
+  String get settingsLocalTracksSubtitle => 'ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼ã®ã‚¹ã‚­ãƒ£ãƒ³ã¨ç®¡ç†';
 
   @override
-  String get settingsPlayer => 'プレイヤー設定';
+  String get settingsPlayer => 'ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼è¨­å®š';
 
   @override
-  String get settingsPlayerSubtitle => '再生品質、自動再生など';
+  String get settingsPlayerSubtitle => 'å†ç”Ÿå“è³ªã€è‡ªå‹•å†ç”Ÿãªã©';
 
   @override
-  String get settingsPluginDefaults => 'プラグインのデフォルト';
+  String get settingsPluginDefaults => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã®ãƒ‡ãƒ•ã‚©ãƒ«ãƒˆ';
 
   @override
-  String get settingsPluginDefaultsSubtitle => '検索ソース、優先順位の設定';
+  String get settingsPluginDefaultsSubtitle => 'æ¤œç´¢ã‚½ãƒ¼ã‚¹ã€å„ªå…ˆé †ä½ã®è¨­å®š';
 
   @override
-  String get settingsUIElements => 'UIとサービス';
+  String get settingsUIElements => 'UIã¨ã‚µãƒ¼ãƒ“ã‚¹';
 
   @override
-  String get settingsUIElementsSubtitle => 'デザインやUIの微調整';
+  String get settingsUIElementsSubtitle => 'ãƒ‡ã‚¶ã‚¤ãƒ³ã‚„UIã®å¾®èª¿æ•´';
 
   @override
-  String get settingsLastFM => 'Last.FM 設定';
+  String get settingsLastFM => 'Last.FM è¨­å®š';
 
   @override
-  String get settingsLastFMSubtitle => 'APIキーとスクロブルの設定';
+  String get settingsLastFMSubtitle => 'APIã‚­ãƒ¼ã¨ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«ã®è¨­å®š';
 
   @override
-  String get settingsStorage => 'ストレージ';
+  String get settingsStorage => 'ã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸';
 
   @override
-  String get settingsStorageSubtitle => 'バックアップ、キャッシュ、履歴の管理';
+  String get settingsStorageSubtitle => 'ãƒãƒƒã‚¯ã‚¢ãƒƒãƒ—ã€ã‚­ãƒ£ãƒƒã‚·ãƒ¥ã€å±¥æ­´ã®ç®¡ç†';
 
   @override
-  String get settingsLanguageCountry => '言語と地域';
+  String get settingsLanguageCountry => 'è¨€èªžã¨åœ°åŸŸ';
 
   @override
-  String get settingsLanguageCountrySubtitle => '言語と国の選択';
+  String get settingsLanguageCountrySubtitle => 'è¨€èªžã¨å›½ã®é¸æŠž';
 
   @override
-  String get settingsAbout => 'アプリについて';
+  String get settingsAbout => 'ã‚¢ãƒ—ãƒªã«ã¤ã„ã¦';
 
   @override
-  String get settingsAboutSubtitle => 'バージョン、開発者情報など';
+  String get settingsAboutSubtitle => 'ãƒãƒ¼ã‚¸ãƒ§ãƒ³ã€é–‹ç™ºè€…æƒ…å ±ãªã©';
 
   @override
-  String get settingsScanning => 'スキャン';
+  String get settingsScanning => 'ã‚¹ã‚­ãƒ£ãƒ³';
 
   @override
-  String get settingsMusicFolders => '音楽フォルダー';
+  String get settingsMusicFolders => 'éŸ³æ¥½ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼';
 
   @override
-  String get settingsQuality => '音質';
+  String get settingsQuality => 'éŸ³è³ª';
 
   @override
-  String get settingsHistory => '履歴';
+  String get settingsHistory => 'å±¥æ­´';
 
   @override
-  String get settingsBackupRestore => 'バックアップと復元';
+  String get settingsBackupRestore => 'ãƒãƒƒã‚¯ã‚¢ãƒƒãƒ—ã¨å¾©å…ƒ';
 
   @override
-  String get settingsAutomatic => '自動';
+  String get settingsAutomatic => 'è‡ªå‹•';
 
   @override
-  String get settingsDangerZone => '危険地帯';
+  String get settingsDangerZone => 'å±é™ºåœ°å¸¯';
 
   @override
-  String get settingsScrobbling => 'スクロブル';
+  String get settingsScrobbling => 'ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«';
 
   @override
-  String get settingsAuthentication => '認証';
+  String get settingsAuthentication => 'èªè¨¼';
 
   @override
-  String get settingsHomeScreen => 'ホーム画面';
+  String get settingsHomeScreen => 'ãƒ›ãƒ¼ãƒ ç”»é¢';
 
   @override
-  String get settingsChartVisibility => 'チャートの表示';
+  String get settingsChartVisibility => 'ãƒãƒ£ãƒ¼ãƒˆã®è¡¨ç¤º';
 
   @override
-  String get dialogAddingToDownloadQueue => 'ダウンロードキューに追加中';
+  String get dialogAddingToDownloadQueue => 'ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã‚­ãƒ¥ãƒ¼ã«è¿½åŠ ä¸­';
 
   @override
-  String get emptyNoInternet => 'インターネット接続がありません';
+  String get emptyNoInternet => 'ã‚¤ãƒ³ã‚¿ãƒ¼ãƒãƒƒãƒˆæŽ¥ç¶šãŒã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get emptyNoContentPlugin => 'コンテンツプラグインが読み込まれていません。設定から追加してください。';
+  String get emptyNoContentPlugin => 'ã‚³ãƒ³ãƒ†ãƒ³ãƒ„ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒèª­ã¿è¾¼ã¾ã‚Œã¦ã„ã¾ã›ã‚“ã€‚è¨­å®šã‹ã‚‰è¿½åŠ ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get emptyRefreshingSource => 'ソースを更新中... 以前のソースは利用できなくなりました。';
+  String get emptyRefreshingSource => 'ã‚½ãƒ¼ã‚¹ã‚’æ›´æ–°ä¸­... ä»¥å‰ã®ã‚½ãƒ¼ã‚¹ã¯åˆ©ç”¨ã§ããªããªã‚Šã¾ã—ãŸã€‚';
 
   @override
-  String get emptyNoTracks => 'トラックがありません';
+  String get emptyNoTracks => 'ãƒˆãƒ©ãƒƒã‚¯ãŒã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get emptyNoResults => '結果が見つかりませんでした';
+  String get emptyNoResults => 'çµæžœãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸ';
 
   @override
   String snackbarDeletedTrack(String title) {
-    return '\"$title\" を削除しました';
+    return '\"$title\" ã‚’å‰Šé™¤ã—ã¾ã—ãŸ';
   }
 
   @override
   String snackbarDeleteFailed(String title) {
-    return '\"$title\" の削除に失敗しました';
+    return '\"$title\" ã®å‰Šé™¤ã«å¤±æ•—ã—ã¾ã—ãŸ';
   }
 
   @override
-  String get snackbarAddedToNextQueue => '次に再生する曲として追加しました';
+  String get snackbarAddedToNextQueue => 'æ¬¡ã«å†ç”Ÿã™ã‚‹æ›²ã¨ã—ã¦è¿½åŠ ã—ã¾ã—ãŸ';
 
   @override
-  String get snackbarAddedToQueue => '再生待ちリストに追加しました';
+  String get snackbarAddedToQueue => 'å†ç”Ÿå¾…ã¡ãƒªã‚¹ãƒˆã«è¿½åŠ ã—ã¾ã—ãŸ';
 
   @override
   String snackbarAddedToLiked(String title) {
-    return '$title をお気に入りに追加しました！';
+    return '$title ã‚’ãŠæ°—ã«å…¥ã‚Šã«è¿½åŠ ã—ã¾ã—ãŸï¼';
   }
 
   @override
   String snackbarNowPlaying(String name) {
-    return '$name を再生中';
+    return '$name ã‚’å†ç”Ÿä¸­';
   }
 
   @override
   String snackbarPlaylistAddedToQueue(String name) {
-    return '$name をキューに追加しました';
+    return '$name ã‚’ã‚­ãƒ¥ãƒ¼ã«è¿½åŠ ã—ã¾ã—ãŸ';
   }
 
   @override
-  String get snackbarPlaylistUpdated => 'プレイリストを更新しました！';
+  String get snackbarPlaylistUpdated => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚’æ›´æ–°ã—ã¾ã—ãŸï¼';
 
   @override
-  String get snackbarLinkCopied => 'リンクをコピーしました';
+  String get snackbarLinkCopied => 'ãƒªãƒ³ã‚¯ã‚’ã‚³ãƒ”ãƒ¼ã—ã¾ã—ãŸ';
 
   @override
-  String get snackbarCouldNotOpenLink => 'リンクを開けませんでした';
+  String get snackbarCouldNotOpenLink => 'ãƒªãƒ³ã‚¯ã‚’é–‹ã‘ã¾ã›ã‚“ã§ã—ãŸ';
 
   @override
   String snackbarSongsAddedToQueue(int count) {
-    return '$count 曲をダウンロードキューに追加しました';
+    return '$count æ›²ã‚’ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã‚­ãƒ¥ãƒ¼ã«è¿½åŠ ã—ã¾ã—ãŸ';
   }
 
   @override
-  String get searchHintExplore => '何を聴きたいですか？';
+  String get searchHintExplore => 'ä½•ã‚’è´ããŸã„ã§ã™ã‹ï¼Ÿ';
 
   @override
-  String get searchHintLibrary => 'ライブラリを検索...';
+  String get searchHintLibrary => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã‚’æ¤œç´¢...';
 
   @override
-  String get searchHintPlaylists => 'プレイリストを検索...';
+  String get searchHintPlaylists => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚’æ¤œç´¢...';
 
   @override
-  String get searchStartTyping => '検索キーワードを入力してください...';
+  String get searchStartTyping => 'æ¤œç´¢ã‚­ãƒ¼ãƒ¯ãƒ¼ãƒ‰ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„...';
 
   @override
-  String get searchNoSuggestions => '候補が見つかりませんでした';
+  String get searchNoSuggestions => 'å€™è£œãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸ';
 
   @override
-  String get searchNoResults => '結果が見つかりませんでした。\nキーワードやソースを変えてみてください。';
+  String get searchNoResults => 'çµæžœãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸã€‚\nã‚­ãƒ¼ãƒ¯ãƒ¼ãƒ‰ã‚„ã‚½ãƒ¼ã‚¹ã‚’å¤‰ãˆã¦ã¿ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get searchFailed => '検索に失敗しました';
+  String get searchFailed => 'æ¤œç´¢ã«å¤±æ•—ã—ã¾ã—ãŸ';
 
   @override
-  String get searchDiscover => '素晴らしい音楽を見つけましょう...';
+  String get searchDiscover => 'ç´ æ™´ã‚‰ã—ã„éŸ³æ¥½ã‚’è¦‹ã¤ã‘ã¾ã—ã‚‡ã†...';
 
   @override
-  String get searchSources => 'ソース';
+  String get searchSources => 'ã‚½ãƒ¼ã‚¹';
 
   @override
-  String get searchNoPlugins => 'プラグインがインストールされていません';
+  String get searchNoPlugins => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã•ã‚Œã¦ã„ã¾ã›ã‚“';
 
   @override
-  String get searchTracks => '曲';
+  String get searchTracks => 'æ›²';
 
   @override
-  String get searchAlbums => 'アルバム';
+  String get searchAlbums => 'ã‚¢ãƒ«ãƒãƒ ';
 
   @override
-  String get searchArtists => 'アーティスト';
+  String get searchArtists => 'ã‚¢ãƒ¼ãƒ†ã‚£ã‚¹ãƒˆ';
 
   @override
-  String get searchPlaylists => 'プレイリスト';
+  String get searchPlaylists => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆ';
 
   @override
-  String get exploreDiscover => '見つける';
+  String get exploreDiscover => 'è¦‹ã¤ã‘ã‚‹';
 
   @override
-  String get exploreRecently => '最近の再生';
+  String get exploreRecently => 'æœ€è¿‘ã®å†ç”Ÿ';
 
   @override
-  String get exploreLastFmPicks => 'Last.Fm のおすすめ';
+  String get exploreLastFmPicks => 'Last.Fm ã®ãŠã™ã™ã‚';
 
   @override
-  String get exploreFailedToLoad => 'ホームセクションの読み込みに失敗しました。';
+  String get exploreFailedToLoad => 'ãƒ›ãƒ¼ãƒ ã‚»ã‚¯ã‚·ãƒ§ãƒ³ã®èª­ã¿è¾¼ã¿ã«å¤±æ•—ã—ã¾ã—ãŸã€‚';
 
   @override
-  String get libraryTitle => 'ライブラリ';
+  String get libraryTitle => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒª';
 
   @override
-  String get libraryEmptyState => 'ライブラリが空です。お気に入りの曲を追加しましょう！';
+  String get libraryEmptyState => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒªãŒç©ºã§ã™ã€‚ãŠæ°—ã«å…¥ã‚Šã®æ›²ã‚’è¿½åŠ ã—ã¾ã—ã‚‡ã†ï¼';
 
   @override
   String libraryIn(String playlistName) {
-    return '$playlistName 内';
+    return '$playlistName å†…';
   }
 
   @override
-  String get menuAddToPlaylist => 'プレイリストに追加';
+  String get menuAddToPlaylist => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã«è¿½åŠ ';
 
   @override
-  String get menuSmartReplace => 'スマート置換';
+  String get menuSmartReplace => 'ã‚¹ãƒžãƒ¼ãƒˆç½®æ›';
 
   @override
-  String get menuShare => '共有';
+  String get menuShare => 'å…±æœ‰';
 
   @override
-  String get menuAvailableOffline => 'オフライン再生可能';
+  String get menuAvailableOffline => 'ã‚ªãƒ•ãƒ©ã‚¤ãƒ³å†ç”Ÿå¯èƒ½';
 
   @override
-  String get menuDownload => 'ダウンロード';
+  String get menuDownload => 'ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰';
 
   @override
-  String get menuOpenOriginalLink => '元のリンクを開く';
+  String get menuOpenOriginalLink => 'å…ƒã®ãƒªãƒ³ã‚¯ã‚’é–‹ã';
 
   @override
-  String get menuDeleteTrack => '削除';
+  String get menuDeleteTrack => 'å‰Šé™¤';
 
   @override
-  String get tooltipRemoveFromLibrary => 'ライブラリから削除';
+  String get tooltipRemoveFromLibrary => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã‹ã‚‰å‰Šé™¤';
 
   @override
-  String get tooltipSaveToLibrary => 'ライブラリに保存';
+  String get tooltipSaveToLibrary => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã«ä¿å­˜';
 
   @override
-  String get tooltipOpenOriginalLink => '元のリンクを開く';
+  String get tooltipOpenOriginalLink => 'å…ƒã®ãƒªãƒ³ã‚¯ã‚’é–‹ã';
 
   @override
-  String get tooltipAvailableOffline => 'オフライン再生可能';
+  String get tooltipAvailableOffline => 'ã‚ªãƒ•ãƒ©ã‚¤ãƒ³å†ç”Ÿå¯èƒ½';
 
   @override
-  String get tooltipMoreOptions => 'その他のオプション';
+  String get tooltipMoreOptions => 'ãã®ä»–ã®ã‚ªãƒ—ã‚·ãƒ§ãƒ³';
 
   @override
-  String get appuiTitle => 'UIとサービス';
+  String get appuiTitle => 'UIã¨ã‚µãƒ¼ãƒ“ã‚¹';
 
   @override
-  String get appuiAutoSlideCharts => 'チャートの自動スライド';
+  String get appuiAutoSlideCharts => 'ãƒãƒ£ãƒ¼ãƒˆã®è‡ªå‹•ã‚¹ãƒ©ã‚¤ãƒ‰';
 
   @override
-  String get appuiAutoSlideChartsSubtitle => 'ホーム画面のチャートを自動で切り替えます。';
+  String get appuiAutoSlideChartsSubtitle => 'ãƒ›ãƒ¼ãƒ ç”»é¢ã®ãƒãƒ£ãƒ¼ãƒˆã‚’è‡ªå‹•ã§åˆ‡ã‚Šæ›¿ãˆã¾ã™ã€‚';
 
   @override
-  String get appuiLastFmPicksSubtitle => 'Last.FM のおすすめを表示（ログインと再起動が必要）。';
+  String get appuiLastFmPicksSubtitle => 'Last.FM ã®ãŠã™ã™ã‚ã‚’è¡¨ç¤ºï¼ˆãƒ­ã‚°ã‚¤ãƒ³ã¨å†èµ·å‹•ãŒå¿…è¦ï¼‰ã€‚';
 
   @override
-  String get appuiNoChartsAvailable => 'チャートがありません。チャートプロバイダープラグインを追加してください。';
+  String get appuiNoChartsAvailable => 'ãƒãƒ£ãƒ¼ãƒˆãŒã‚ã‚Šã¾ã›ã‚“ã€‚ãƒãƒ£ãƒ¼ãƒˆãƒ—ãƒ­ãƒã‚¤ãƒ€ãƒ¼ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‚’è¿½åŠ ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get appuiLoginToLastFm => '先に Last.FM にログインしてください。';
+  String get appuiLoginToLastFm => 'å…ˆã« Last.FM ã«ãƒ­ã‚°ã‚¤ãƒ³ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get appuiShowInCarousel => 'ホームカルーセルに表示する';
+  String get appuiShowInCarousel => 'ãƒ›ãƒ¼ãƒ ã‚«ãƒ«ãƒ¼ã‚»ãƒ«ã«è¡¨ç¤ºã™ã‚‹';
 
   @override
-  String get countrySettingTitle => '国と言語';
+  String get countrySettingTitle => 'å›½ã¨è¨€èªž';
 
   @override
-  String get countrySettingAutoDetect => '国を自動検出';
+  String get countrySettingAutoDetect => 'å›½ã‚’è‡ªå‹•æ¤œå‡º';
 
   @override
-  String get countrySettingAutoDetectSubtitle => 'アプリ起動時に国を自動的に判別します。';
+  String get countrySettingAutoDetectSubtitle => 'ã‚¢ãƒ—ãƒªèµ·å‹•æ™‚ã«å›½ã‚’è‡ªå‹•çš„ã«åˆ¤åˆ¥ã—ã¾ã™ã€‚';
 
   @override
-  String get countrySettingCountryLabel => '国';
+  String get countrySettingCountryLabel => 'å›½';
 
   @override
-  String get countrySettingLanguageLabel => '言語';
+  String get countrySettingLanguageLabel => 'è¨€èªž';
 
   @override
-  String get countrySettingSystemDefault => 'システムデフォルト';
+  String get countrySettingSystemDefault => 'ã‚·ã‚¹ãƒ†ãƒ ãƒ‡ãƒ•ã‚©ãƒ«ãƒˆ';
 
   @override
-  String get downloadSettingTitle => 'ダウンロード';
+  String get downloadSettingTitle => 'ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰';
 
   @override
-  String get downloadSettingQuality => 'ダウンロード音質';
+  String get downloadSettingQuality => 'ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰éŸ³è³ª';
 
   @override
-  String get downloadSettingQualitySubtitle => '曲をダウンロードする際の優先音質設定。';
+  String get downloadSettingQualitySubtitle => 'æ›²ã‚’ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã™ã‚‹éš›ã®å„ªå…ˆéŸ³è³ªè¨­å®šã€‚';
 
   @override
-  String get downloadSettingFolder => 'ダウンロードフォルダー';
+  String get downloadSettingFolder => 'ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼';
 
   @override
-  String get downloadSettingResetFolder => 'フォルダーをリセット';
+  String get downloadSettingResetFolder => 'ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼ã‚’ãƒªã‚»ãƒƒãƒˆ';
 
   @override
-  String get downloadSettingResetFolderSubtitle => 'デフォルトの保存先に戻します。';
+  String get downloadSettingResetFolderSubtitle => 'ãƒ‡ãƒ•ã‚©ãƒ«ãƒˆã®ä¿å­˜å…ˆã«æˆ»ã—ã¾ã™ã€‚';
 
   @override
   String get lastfmTitle => 'Last.FM';
 
   @override
-  String get lastfmScrobbleTracks => '曲をスクロブル';
+  String get lastfmScrobbleTracks => 'æ›²ã‚’ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«';
 
   @override
-  String get lastfmScrobbleTracksSubtitle => '再生した曲を Last.FM プロフィールに送信します。';
+  String get lastfmScrobbleTracksSubtitle => 'å†ç”Ÿã—ãŸæ›²ã‚’ Last.FM ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã«é€ä¿¡ã—ã¾ã™ã€‚';
 
   @override
-  String get lastfmAuthFirst => '先に Last.FM API の認証を行ってください。';
+  String get lastfmAuthFirst => 'å…ˆã« Last.FM API ã®èªè¨¼ã‚’è¡Œã£ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get lastfmAuthenticatedAs => '認証済み:';
+  String get lastfmAuthenticatedAs => 'èªè¨¼æ¸ˆã¿:';
 
   @override
-  String get lastfmAuthFailed => '認証に失敗しました:';
+  String get lastfmAuthFailed => 'èªè¨¼ã«å¤±æ•—ã—ã¾ã—ãŸ:';
 
   @override
-  String get lastfmNotAuthenticated => '未認証';
+  String get lastfmNotAuthenticated => 'æœªèªè¨¼';
 
   @override
   String get lastfmSteps =>
-      '認証手順:\n1. last.fm でアカウントを作成/ログイン\n2. last.fm/api/account/create で APIキーを作成\n3. 下記に APIキーとシークレットを入力\n4.「認証開始」を押し、ブラウザで承認\n5.「セッションキーを取得して保存」を押して完了';
+      'èªè¨¼æ‰‹é †:\n1. last.fm ã§ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã‚’ä½œæˆ/ãƒ­ã‚°ã‚¤ãƒ³\n2. last.fm/api/account/create ã§ APIã‚­ãƒ¼ã‚’ä½œæˆ\n3. ä¸‹è¨˜ã« APIã‚­ãƒ¼ã¨ã‚·ãƒ¼ã‚¯ãƒ¬ãƒƒãƒˆã‚’å…¥åŠ›\n4.ã€Œèªè¨¼é–‹å§‹ã€ã‚’æŠ¼ã—ã€ãƒ–ãƒ©ã‚¦ã‚¶ã§æ‰¿èª\n5.ã€Œã‚»ãƒƒã‚·ãƒ§ãƒ³ã‚­ãƒ¼ã‚’å–å¾—ã—ã¦ä¿å­˜ã€ã‚’æŠ¼ã—ã¦å®Œäº†';
 
   @override
-  String get lastfmApiKey => 'APIキー';
+  String get lastfmApiKey => 'APIã‚­ãƒ¼';
 
   @override
-  String get lastfmApiSecret => 'APIシークレット';
+  String get lastfmApiSecret => 'APIã‚·ãƒ¼ã‚¯ãƒ¬ãƒƒãƒˆ';
 
   @override
-  String get lastfmStartAuth => '1. 認証開始';
+  String get lastfmStartAuth => '1. èªè¨¼é–‹å§‹';
 
   @override
-  String get lastfmGetSession => '2. セッションキーを取得して保存';
+  String get lastfmGetSession => '2. ã‚»ãƒƒã‚·ãƒ§ãƒ³ã‚­ãƒ¼ã‚’å–å¾—ã—ã¦ä¿å­˜';
 
   @override
-  String get lastfmRemoveKeys => 'キーを削除';
+  String get lastfmRemoveKeys => 'ã‚­ãƒ¼ã‚’å‰Šé™¤';
 
   @override
-  String get lastfmStartAuthFirst => '先に認証を開始し、ブラウザで承認してください。';
+  String get lastfmStartAuthFirst => 'å…ˆã«èªè¨¼ã‚’é–‹å§‹ã—ã€ãƒ–ãƒ©ã‚¦ã‚¶ã§æ‰¿èªã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get localSettingTitle => 'ローカル曲';
+  String get localSettingTitle => 'ãƒ­ãƒ¼ã‚«ãƒ«æ›²';
 
   @override
-  String get localSettingAutoScan => '起動時に自動スキャン';
+  String get localSettingAutoScan => 'èµ·å‹•æ™‚ã«è‡ªå‹•ã‚¹ã‚­ãƒ£ãƒ³';
 
   @override
-  String get localSettingAutoScanSubtitle => 'アプリ起動時に新しいファイルを自動でスキャンします。';
+  String get localSettingAutoScanSubtitle => 'ã‚¢ãƒ—ãƒªèµ·å‹•æ™‚ã«æ–°ã—ã„ãƒ•ã‚¡ã‚¤ãƒ«ã‚’è‡ªå‹•ã§ã‚¹ã‚­ãƒ£ãƒ³ã—ã¾ã™ã€‚';
 
   @override
-  String get localSettingLastScan => '最終スキャン';
+  String get localSettingLastScan => 'æœ€çµ‚ã‚¹ã‚­ãƒ£ãƒ³';
 
   @override
-  String get localSettingNeverScanned => '未実施';
+  String get localSettingNeverScanned => 'æœªå®Ÿæ–½';
 
   @override
-  String get localSettingScanInProgress => 'スキャン中…';
+  String get localSettingScanInProgress => 'ã‚¹ã‚­ãƒ£ãƒ³ä¸­â€¦';
 
   @override
-  String get localSettingScanNowSubtitle => '手動でライブラリ全体をスキャンします。';
+  String get localSettingScanNowSubtitle => 'æ‰‹å‹•ã§ãƒ©ã‚¤ãƒ–ãƒ©ãƒªå…¨ä½“ã‚’ã‚¹ã‚­ãƒ£ãƒ³ã—ã¾ã™ã€‚';
 
   @override
-  String get localSettingNoFolders => 'フォルダーが追加されていません。スキャンを開始するには追加してください。';
+  String get localSettingNoFolders => 'ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼ãŒè¿½åŠ ã•ã‚Œã¦ã„ã¾ã›ã‚“ã€‚ã‚¹ã‚­ãƒ£ãƒ³ã‚’é–‹å§‹ã™ã‚‹ã«ã¯è¿½åŠ ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get localSettingAddFolder => 'フォルダーを追加';
+  String get localSettingAddFolder => 'ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼ã‚’è¿½åŠ ';
 
   @override
-  String get playerSettingTitle => 'プレイヤー設定';
+  String get playerSettingTitle => 'ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼è¨­å®š';
 
   @override
-  String get playerSettingStreamingHeader => 'ストリーミング';
+  String get playerSettingStreamingHeader => 'ã‚¹ãƒˆãƒªãƒ¼ãƒŸãƒ³ã‚°';
 
   @override
-  String get playerSettingStreamQuality => 'ストリーミング音質';
+  String get playerSettingStreamQuality => 'ã‚¹ãƒˆãƒªãƒ¼ãƒŸãƒ³ã‚°éŸ³è³ª';
 
   @override
-  String get playerSettingStreamQualitySubtitle => 'オンライン再生時のビットレート設定。';
+  String get playerSettingStreamQualitySubtitle => 'ã‚ªãƒ³ãƒ©ã‚¤ãƒ³å†ç”Ÿæ™‚ã®ãƒ“ãƒƒãƒˆãƒ¬ãƒ¼ãƒˆè¨­å®šã€‚';
 
   @override
-  String get playerSettingQualityLow => '低';
+  String get playerSettingQualityLow => 'ä½Ž';
 
   @override
-  String get playerSettingQualityMedium => '中';
+  String get playerSettingQualityMedium => 'ä¸­';
 
   @override
-  String get playerSettingQualityHigh => '高';
+  String get playerSettingQualityHigh => 'é«˜';
 
   @override
-  String get playerSettingPlaybackHeader => '再生';
+  String get playerSettingPlaybackHeader => 'å†ç”Ÿ';
 
   @override
-  String get playerSettingAutoPlay => '自動再生';
+  String get playerSettingAutoPlay => 'è‡ªå‹•å†ç”Ÿ';
 
   @override
-  String get playerSettingAutoPlaySubtitle => 'キュー終了後に似た曲を自動で追加します。';
+  String get playerSettingAutoPlaySubtitle => 'ã‚­ãƒ¥ãƒ¼çµ‚äº†å¾Œã«ä¼¼ãŸæ›²ã‚’è‡ªå‹•ã§è¿½åŠ ã—ã¾ã™ã€‚';
 
   @override
-  String get playerSettingAutoFallback => '自動フォールバック再生';
+  String get playerSettingAutoFallback => 'è‡ªå‹•ãƒ•ã‚©ãƒ¼ãƒ«ãƒãƒƒã‚¯å†ç”Ÿ';
 
   @override
-  String get playerSettingAutoFallbackSubtitle => 'エラー時に代替の解決策を試みます。';
+  String get playerSettingAutoFallbackSubtitle => 'ã‚¨ãƒ©ãƒ¼æ™‚ã«ä»£æ›¿ã®è§£æ±ºç­–ã‚’è©¦ã¿ã¾ã™ã€‚';
 
   @override
-  String get playerSettingCrossfade => 'クロスフェード';
+  String get playerSettingCrossfade => 'ã‚¯ãƒ­ã‚¹ãƒ•ã‚§ãƒ¼ãƒ‰';
 
   @override
-  String get playerSettingCrossfadeOff => 'オフ';
+  String get playerSettingCrossfadeOff => 'ã‚ªãƒ•';
 
   @override
-  String get playerSettingCrossfadeInstant => '瞬時に切り替え';
+  String get playerSettingCrossfadeInstant => 'çž¬æ™‚ã«åˆ‡ã‚Šæ›¿ãˆ';
 
   @override
   String playerSettingCrossfadeBlend(int seconds) {
-    return '$seconds秒間で曲を重ねる';
+    return '$secondsç§’é–“ã§æ›²ã‚’é‡ã­ã‚‹';
   }
 
   @override
-  String get playerSettingEqualizer => 'イコライザー';
+  String get playerSettingEqualizer => 'ã‚¤ã‚³ãƒ©ã‚¤ã‚¶ãƒ¼';
 
   @override
-  String get playerSettingEqualizerActive => '有効';
+  String get playerSettingEqualizerActive => 'æœ‰åŠ¹';
 
   @override
   String playerSettingEqualizerActivePreset(String preset) {
-    return '有効 — $preset プリセット';
+    return 'æœ‰åŠ¹ â€” $preset ãƒ—ãƒªã‚»ãƒƒãƒˆ';
   }
 
   @override
-  String get playerSettingEqualizerSubtitle => 'FFmpeg を使用した10バンド EQ。';
+  String get playerSettingEqualizerSubtitle => 'FFmpeg ã‚’ä½¿ç”¨ã—ãŸ10ãƒãƒ³ãƒ‰ EQã€‚';
 
   @override
-  String get pluginDefaultsTitle => 'プラグインのデフォルト';
+  String get pluginDefaultsTitle => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã®ãƒ‡ãƒ•ã‚©ãƒ«ãƒˆ';
 
   @override
-  String get pluginDefaultsDiscoverHeader => '発見ソース';
+  String get pluginDefaultsDiscoverHeader => 'ç™ºè¦‹ã‚½ãƒ¼ã‚¹';
 
   @override
-  String get pluginDefaultsNoResolver => 'プラグインがありません。ソースを選択するにはインストールしてください。';
+  String get pluginDefaultsNoResolver => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒã‚ã‚Šã¾ã›ã‚“ã€‚ã‚½ãƒ¼ã‚¹ã‚’é¸æŠžã™ã‚‹ã«ã¯ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get pluginDefaultsAutomaticSubtitle => '最初に利用可能なソースを使用する';
+  String get pluginDefaultsAutomaticSubtitle => 'æœ€åˆã«åˆ©ç”¨å¯èƒ½ãªã‚½ãƒ¼ã‚¹ã‚’ä½¿ç”¨ã™ã‚‹';
 
   @override
-  String get pluginDefaultsPriorityHeader => 'ソースの優先順位';
+  String get pluginDefaultsPriorityHeader => 'ã‚½ãƒ¼ã‚¹ã®å„ªå…ˆé †ä½';
 
   @override
-  String get pluginDefaultsNoPriority => 'プラグインが読み込まれると、ここに順序が表示されます。';
+  String get pluginDefaultsNoPriority => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒèª­ã¿è¾¼ã¾ã‚Œã‚‹ã¨ã€ã“ã“ã«é †åºãŒè¡¨ç¤ºã•ã‚Œã¾ã™ã€‚';
 
   @override
   String get pluginDefaultsPriorityDesc =>
-      'ドラッグして順序を変更します。上にあるものが優先的に再生に使用されます。';
+      'ãƒ‰ãƒ©ãƒƒã‚°ã—ã¦é †åºã‚’å¤‰æ›´ã—ã¾ã™ã€‚ä¸Šã«ã‚ã‚‹ã‚‚ã®ãŒå„ªå…ˆçš„ã«å†ç”Ÿã«ä½¿ç”¨ã•ã‚Œã¾ã™ã€‚';
 
   @override
-  String get pluginDefaultsLyricsHeader => '歌詞の優先順位';
+  String get pluginDefaultsLyricsHeader => 'æ­Œè©žã®å„ªå…ˆé †ä½';
 
   @override
-  String get pluginDefaultsLyricsNone => '歌詞プロバイダーがありません。';
+  String get pluginDefaultsLyricsNone => 'æ­Œè©žãƒ—ãƒ­ãƒã‚¤ãƒ€ãƒ¼ãŒã‚ã‚Šã¾ã›ã‚“ã€‚';
 
   @override
-  String get pluginDefaultsLyricsDesc => '歌詞を取得するサービスの順序をドラッグして設定します。';
+  String get pluginDefaultsLyricsDesc => 'æ­Œè©žã‚’å–å¾—ã™ã‚‹ã‚µãƒ¼ãƒ“ã‚¹ã®é †åºã‚’ãƒ‰ãƒ©ãƒƒã‚°ã—ã¦è¨­å®šã—ã¾ã™ã€‚';
 
   @override
-  String get pluginDefaultsSuggestionsHeader => '検索候補';
+  String get pluginDefaultsSuggestionsHeader => 'æ¤œç´¢å€™è£œ';
 
   @override
-  String get pluginDefaultsSuggestionsNone => '候補プロバイダーがありません。';
+  String get pluginDefaultsSuggestionsNone => 'å€™è£œãƒ—ãƒ­ãƒã‚¤ãƒ€ãƒ¼ãŒã‚ã‚Šã¾ã›ã‚“ã€‚';
 
   @override
-  String get pluginDefaultsSuggestionsHistoryOnlyTitle => 'なし';
+  String get pluginDefaultsSuggestionsHistoryOnlyTitle => 'ãªã—';
 
   @override
-  String get pluginDefaultsSuggestionsHistoryOnlySubtitle => '検索履歴のみを使用する';
+  String get pluginDefaultsSuggestionsHistoryOnlySubtitle => 'æ¤œç´¢å±¥æ­´ã®ã¿ã‚’ä½¿ç”¨ã™ã‚‹';
 
   @override
-  String get storageSettingTitle => 'ストレージ';
+  String get storageSettingTitle => 'ã‚¹ãƒˆãƒ¬ãƒ¼ã‚¸';
 
   @override
-  String get storageClearHistoryEvery => '履歴の自動消去';
+  String get storageClearHistoryEvery => 'å±¥æ­´ã®è‡ªå‹•æ¶ˆåŽ»';
 
   @override
-  String get storageClearHistorySubtitle => '一定期間を過ぎた再生履歴を自動的に削除します。';
+  String get storageClearHistorySubtitle => 'ä¸€å®šæœŸé–“ã‚’éŽãŽãŸå†ç”Ÿå±¥æ­´ã‚’è‡ªå‹•çš„ã«å‰Šé™¤ã—ã¾ã™ã€‚';
 
   @override
   String storageDays(int count) {
-    return '$count 日';
+    return '$count æ—¥';
   }
 
   @override
   String storageBackupCreatedAt(String path) {
-    return 'バックアップ作成先: $path';
+    return 'ãƒãƒƒã‚¯ã‚¢ãƒƒãƒ—ä½œæˆå…ˆ: $path';
   }
 
   @override
   String storageBackupShareFailed(String error) {
-    return '共有に失敗しました: $error';
+    return 'å…±æœ‰ã«å¤±æ•—ã—ã¾ã—ãŸ: $error';
   }
 
   @override
-  String get storageRestoreBackup => 'バックアップから復元';
+  String get storageRestoreBackup => 'ãƒãƒƒã‚¯ã‚¢ãƒƒãƒ—ã‹ã‚‰å¾©å…ƒ';
 
   @override
-  String get storageRestoreBackupSubtitle => '保存したファイルからデータと設定を復元します。';
+  String get storageRestoreBackupSubtitle => 'ä¿å­˜ã—ãŸãƒ•ã‚¡ã‚¤ãƒ«ã‹ã‚‰ãƒ‡ãƒ¼ã‚¿ã¨è¨­å®šã‚’å¾©å…ƒã—ã¾ã™ã€‚';
 
   @override
-  String get storageAutoBackup => '自動バックアップ';
+  String get storageAutoBackup => 'è‡ªå‹•ãƒãƒƒã‚¯ã‚¢ãƒƒãƒ—';
 
   @override
-  String get storageAutoLyrics => '歌詞を自動保存';
+  String get storageAutoLyrics => 'æ­Œè©žã‚’è‡ªå‹•ä¿å­˜';
 
   @override
-  String get storageAutoLyricsSubtitle => '再生時に歌詞を自動的にデバイスへ保存します。';
+  String get storageAutoLyricsSubtitle => 'å†ç”Ÿæ™‚ã«æ­Œè©žã‚’è‡ªå‹•çš„ã«ãƒ‡ãƒã‚¤ã‚¹ã¸ä¿å­˜ã—ã¾ã™ã€‚';
 
   @override
-  String get storageResetApp => 'アプリをリセット';
+  String get storageResetApp => 'ã‚¢ãƒ—ãƒªã‚’ãƒªã‚»ãƒƒãƒˆ';
 
   @override
-  String get storageResetConfirmTitle => 'リセットの確認';
+  String get storageResetConfirmTitle => 'ãƒªã‚»ãƒƒãƒˆã®ç¢ºèª';
 
   @override
-  String get storageResetButton => 'リセット';
+  String get storageResetButton => 'ãƒªã‚»ãƒƒãƒˆ';
 
   @override
-  String get storageRestoreOptionsTitle => '復元オプション';
+  String get storageRestoreOptionsTitle => 'å¾©å…ƒã‚ªãƒ—ã‚·ãƒ§ãƒ³';
 
   @override
-  String get storageRestoreContinue => '続行';
+  String get storageRestoreContinue => 'ç¶šè¡Œ';
 
   @override
-  String get storageRestoreConfirmTitle => '復元の確認';
+  String get storageRestoreConfirmTitle => 'å¾©å…ƒã®ç¢ºèª';
 
   @override
-  String get storageRestoreYes => 'はい、復元します';
+  String get storageRestoreYes => 'ã¯ã„ã€å¾©å…ƒã—ã¾ã™';
 
   @override
-  String get storageRestoring => 'データを復元中…\n完了までしばらくお待ちください。';
+  String get storageRestoring => 'ãƒ‡ãƒ¼ã‚¿ã‚’å¾©å…ƒä¸­â€¦\nå®Œäº†ã¾ã§ã—ã°ã‚‰ããŠå¾…ã¡ãã ã•ã„ã€‚';
 
   @override
-  String get storageRestoreFailedTitle => '復元失敗';
+  String get storageRestoreFailedTitle => 'å¾©å…ƒå¤±æ•—';
 
   @override
-  String get updateSettingTitle => 'アップデート';
+  String get updateSettingTitle => 'ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆ';
 
   @override
-  String get updateCheckForUpdates => 'アップデートを確認';
+  String get updateCheckForUpdates => 'ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆã‚’ç¢ºèª';
 
   @override
-  String get updateCheckSubtitle => 'Bloomee の新しいバージョンがあるか確認します。';
+  String get updateCheckSubtitle => 'Viberrr ã®æ–°ã—ã„ãƒãƒ¼ã‚¸ãƒ§ãƒ³ãŒã‚ã‚‹ã‹ç¢ºèªã—ã¾ã™ã€‚';
 
   @override
-  String get updateAutoNotify => 'アップデートの自動通知';
+  String get updateAutoNotify => 'ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆã®è‡ªå‹•é€šçŸ¥';
 
   @override
-  String get updateAutoNotifySubtitle => '新しいバージョンがある場合に通知します。';
+  String get updateAutoNotifySubtitle => 'æ–°ã—ã„ãƒãƒ¼ã‚¸ãƒ§ãƒ³ãŒã‚ã‚‹å ´åˆã«é€šçŸ¥ã—ã¾ã™ã€‚';
 
   @override
-  String get updateCheckTitle => '更新の確認';
+  String get updateCheckTitle => 'æ›´æ–°ã®ç¢ºèª';
 
   @override
-  String get updateUpToDate => 'Bloomee🌸 は最新の状態です！';
+  String get updateUpToDate => 'ViberrrðŸŒ¸ ã¯æœ€æ–°ã®çŠ¶æ…‹ã§ã™ï¼';
 
   @override
-  String get updateViewPreRelease => '最新のプレリリースを表示';
+  String get updateViewPreRelease => 'æœ€æ–°ã®ãƒ—ãƒ¬ãƒªãƒªãƒ¼ã‚¹ã‚’è¡¨ç¤º';
 
   @override
   String updateCurrentVersion(String curr, String build) {
-    return '現在のバージョン: $curr + $build';
+    return 'ç¾åœ¨ã®ãƒãƒ¼ã‚¸ãƒ§ãƒ³: $curr + $build';
   }
 
   @override
-  String get updateNewVersionAvailable => 'Bloomee🌸 の新しいバージョンが利用可能です！';
+  String get updateNewVersionAvailable => 'ViberrrðŸŒ¸ ã®æ–°ã—ã„ãƒãƒ¼ã‚¸ãƒ§ãƒ³ãŒåˆ©ç”¨å¯èƒ½ã§ã™ï¼';
 
   @override
   String updateVersion(String ver, String build) {
-    return 'バージョン: $ver+$build';
+    return 'ãƒãƒ¼ã‚¸ãƒ§ãƒ³: $ver+$build';
   }
 
   @override
-  String get updateDownloadNow => '今すぐダウンロード';
+  String get updateDownloadNow => 'ä»Šã™ããƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰';
 
   @override
-  String get updateChecking => '最新バージョンの有無を確認中...';
+  String get updateChecking => 'æœ€æ–°ãƒãƒ¼ã‚¸ãƒ§ãƒ³ã®æœ‰ç„¡ã‚’ç¢ºèªä¸­...';
 
   @override
-  String get timerTitle => 'おやすみタイマー';
+  String get timerTitle => 'ãŠã‚„ã™ã¿ã‚¿ã‚¤ãƒžãƒ¼';
 
   @override
-  String get timerInterludeMessage => 'まもなく音楽を停止します…';
+  String get timerInterludeMessage => 'ã¾ã‚‚ãªãéŸ³æ¥½ã‚’åœæ­¢ã—ã¾ã™â€¦';
 
   @override
-  String get timerHours => '時間';
+  String get timerHours => 'æ™‚é–“';
 
   @override
-  String get timerMinutes => '分';
+  String get timerMinutes => 'åˆ†';
 
   @override
-  String get timerSeconds => '秒';
+  String get timerSeconds => 'ç§’';
 
   @override
-  String get timerStop => 'タイマーを停止';
+  String get timerStop => 'ã‚¿ã‚¤ãƒžãƒ¼ã‚’åœæ­¢';
 
   @override
-  String get timerFinishedMessage => '音楽を停止しました。おやすみなさい 🥰。';
+  String get timerFinishedMessage => 'éŸ³æ¥½ã‚’åœæ­¢ã—ã¾ã—ãŸã€‚ãŠã‚„ã™ã¿ãªã•ã„ ðŸ¥°ã€‚';
 
   @override
-  String get timerGotIt => '了解';
+  String get timerGotIt => 'äº†è§£';
 
   @override
-  String get timerSetTimeError => '時間を設定してください';
+  String get timerSetTimeError => 'æ™‚é–“ã‚’è¨­å®šã—ã¦ãã ã•ã„';
 
   @override
-  String get timerStart => 'タイマーを開始';
+  String get timerStart => 'ã‚¿ã‚¤ãƒžãƒ¼ã‚’é–‹å§‹';
 
   @override
-  String get notificationsTitle => '通知';
+  String get notificationsTitle => 'é€šçŸ¥';
 
   @override
-  String get recentsTitle => '最近の履歴';
+  String get recentsTitle => 'æœ€è¿‘ã®å±¥æ­´';
 
   @override
   String playlistByCreator(String creator) {
-    return '作成者: $creator';
+    return 'ä½œæˆè€…: $creator';
   }
 
   @override
-  String get playlistYou => 'あなた';
+  String get playlistYou => 'ã‚ãªãŸ';
 
   @override
-  String get pluginManagerTitle => 'プラグイン';
+  String get pluginManagerTitle => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³';
 
   @override
-  String get pluginManagerEmpty => 'プラグインがありません。\n＋ を押して .bex ファイルを追加してください。';
+  String get pluginManagerEmpty => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒã‚ã‚Šã¾ã›ã‚“ã€‚\nï¼‹ ã‚’æŠ¼ã—ã¦ .bex ãƒ•ã‚¡ã‚¤ãƒ«ã‚’è¿½åŠ ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get pluginManagerFilterAll => 'すべて';
+  String get pluginManagerFilterAll => 'ã™ã¹ã¦';
 
   @override
-  String get pluginManagerFilterContent => 'コンテンツ解決';
+  String get pluginManagerFilterContent => 'ã‚³ãƒ³ãƒ†ãƒ³ãƒ„è§£æ±º';
 
   @override
-  String get pluginManagerFilterCharts => 'チャート提供';
+  String get pluginManagerFilterCharts => 'ãƒãƒ£ãƒ¼ãƒˆæä¾›';
 
   @override
-  String get pluginManagerFilterLyrics => '歌詞提供';
+  String get pluginManagerFilterLyrics => 'æ­Œè©žæä¾›';
 
   @override
-  String get pluginManagerFilterSuggestions => '検索候補提供';
+  String get pluginManagerFilterSuggestions => 'æ¤œç´¢å€™è£œæä¾›';
 
   @override
-  String get pluginManagerFilterImporters => 'インポーター';
+  String get pluginManagerFilterImporters => 'ã‚¤ãƒ³ãƒãƒ¼ã‚¿ãƒ¼';
 
   @override
-  String get pluginManagerTooltipRefresh => '更新';
+  String get pluginManagerTooltipRefresh => 'æ›´æ–°';
 
   @override
-  String get pluginManagerTooltipInstall => 'プラグインをインストール';
+  String get pluginManagerTooltipInstall => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‚’ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«';
 
   @override
-  String get pluginManagerNoMatch => '条件に合うプラグインが見つかりません';
+  String get pluginManagerNoMatch => 'æ¡ä»¶ã«åˆã†ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“';
 
   @override
   String pluginManagerPickFailed(String error) {
-    return 'ファイルの選択に失敗しました: $error';
+    return 'ãƒ•ã‚¡ã‚¤ãƒ«ã®é¸æŠžã«å¤±æ•—ã—ã¾ã—ãŸ: $error';
   }
 
   @override
-  String get pluginManagerInstalling => 'プラグインをインストール中...';
+  String get pluginManagerInstalling => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‚’ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ä¸­...';
 
   @override
-  String get pluginManagerTypeContentResolver => 'コンテンツ解決';
+  String get pluginManagerTypeContentResolver => 'ã‚³ãƒ³ãƒ†ãƒ³ãƒ„è§£æ±º';
 
   @override
-  String get pluginManagerTypeChartProvider => 'チャート提供';
+  String get pluginManagerTypeChartProvider => 'ãƒãƒ£ãƒ¼ãƒˆæä¾›';
 
   @override
-  String get pluginManagerTypeLyricsProvider => '歌詞提供';
+  String get pluginManagerTypeLyricsProvider => 'æ­Œè©žæä¾›';
 
   @override
-  String get pluginManagerTypeSuggestionProvider => '検索候補提供';
+  String get pluginManagerTypeSuggestionProvider => 'æ¤œç´¢å€™è£œæä¾›';
 
   @override
-  String get pluginManagerTypeContentImporter => 'インポーター';
+  String get pluginManagerTypeContentImporter => 'ã‚¤ãƒ³ãƒãƒ¼ã‚¿ãƒ¼';
 
   @override
-  String get pluginManagerDeleteTitle => 'プラグインを削除しますか？';
+  String get pluginManagerDeleteTitle => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‚’å‰Šé™¤ã—ã¾ã™ã‹ï¼Ÿ';
 
   @override
   String pluginManagerDeleteMessage(String name) {
-    return '\"$name\" を削除してもよろしいですか？';
+    return '\"$name\" ã‚’å‰Šé™¤ã—ã¦ã‚‚ã‚ˆã‚ã—ã„ã§ã™ã‹ï¼Ÿ';
   }
 
   @override
-  String get pluginManagerDeleteAction => '削除';
+  String get pluginManagerDeleteAction => 'å‰Šé™¤';
 
   @override
-  String get pluginManagerCancel => 'キャンセル';
+  String get pluginManagerCancel => 'ã‚­ãƒ£ãƒ³ã‚»ãƒ«';
 
   @override
-  String get pluginManagerEnablePlugin => 'プラグインを有効化';
+  String get pluginManagerEnablePlugin => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‚’æœ‰åŠ¹åŒ–';
 
   @override
-  String get pluginManagerUnloadPlugin => 'プラグインを解除';
+  String get pluginManagerUnloadPlugin => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‚’è§£é™¤';
 
   @override
-  String get pluginManagerDeleting => '削除中...';
+  String get pluginManagerDeleting => 'å‰Šé™¤ä¸­...';
 
   @override
-  String get pluginManagerApiKeysTitle => 'APIキー';
+  String get pluginManagerApiKeysTitle => 'APIã‚­ãƒ¼';
 
   @override
-  String get pluginManagerApiKeysSaved => 'APIキーを保存しました';
+  String get pluginManagerApiKeysSaved => 'APIã‚­ãƒ¼ã‚’ä¿å­˜ã—ã¾ã—ãŸ';
 
   @override
-  String get pluginManagerSave => '保存';
+  String get pluginManagerSave => 'ä¿å­˜';
 
   @override
-  String get pluginManagerDetailVersion => 'バージョン';
+  String get pluginManagerDetailVersion => 'ãƒãƒ¼ã‚¸ãƒ§ãƒ³';
 
   @override
-  String get pluginManagerDetailType => 'タイプ';
+  String get pluginManagerDetailType => 'ã‚¿ã‚¤ãƒ—';
 
   @override
-  String get pluginManagerDetailPublisher => 'パブリッシャー';
+  String get pluginManagerDetailPublisher => 'ãƒ‘ãƒ–ãƒªãƒƒã‚·ãƒ£ãƒ¼';
 
   @override
-  String get pluginManagerDetailLastUpdated => '最終更新日';
+  String get pluginManagerDetailLastUpdated => 'æœ€çµ‚æ›´æ–°æ—¥';
 
   @override
-  String get pluginManagerDetailCreated => '作成日';
+  String get pluginManagerDetailCreated => 'ä½œæˆæ—¥';
 
   @override
-  String get pluginManagerDetailHomepage => 'ホームページ';
+  String get pluginManagerDetailHomepage => 'ãƒ›ãƒ¼ãƒ ãƒšãƒ¼ã‚¸';
 
   @override
-  String get pluginManagerDeleteStorageTitle => 'データを削除しますか？';
+  String get pluginManagerDeleteStorageTitle => 'ãƒ‡ãƒ¼ã‚¿ã‚’å‰Šé™¤ã—ã¾ã™ã‹ï¼Ÿ';
 
   @override
   String pluginManagerDeleteStorageMessage(String name) {
-    return '\"$name\" に保存された APIキーや設定も削除しますか？';
+    return '\"$name\" ã«ä¿å­˜ã•ã‚ŒãŸ APIã‚­ãƒ¼ã‚„è¨­å®šã‚‚å‰Šé™¤ã—ã¾ã™ã‹ï¼Ÿ';
   }
 
   @override
-  String get pluginManagerDeleteStorageKeep => 'データを残す';
+  String get pluginManagerDeleteStorageKeep => 'ãƒ‡ãƒ¼ã‚¿ã‚’æ®‹ã™';
 
   @override
-  String get pluginManagerDeleteStorageRemove => 'データを削除';
+  String get pluginManagerDeleteStorageRemove => 'ãƒ‡ãƒ¼ã‚¿ã‚’å‰Šé™¤';
 
   @override
-  String get segmentsSheetTitle => 'セグメント';
+  String get segmentsSheetTitle => 'ã‚»ã‚°ãƒ¡ãƒ³ãƒˆ';
 
   @override
-  String get segmentsSheetEmpty => '利用可能なセグメントがありません';
+  String get segmentsSheetEmpty => 'åˆ©ç”¨å¯èƒ½ãªã‚»ã‚°ãƒ¡ãƒ³ãƒˆãŒã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get segmentsSheetUntitled => '無題のセグメント';
+  String get segmentsSheetUntitled => 'ç„¡é¡Œã®ã‚»ã‚°ãƒ¡ãƒ³ãƒˆ';
 
   @override
-  String get smartReplaceTitle => 'スマート置換';
+  String get smartReplaceTitle => 'ã‚¹ãƒžãƒ¼ãƒˆç½®æ›';
 
   @override
   String smartReplaceSubtitle(String title) {
-    return '\"$title\" を再生可能な別の曲に置き換え、プレイリストの情報を更新します。';
+    return '\"$title\" ã‚’å†ç”Ÿå¯èƒ½ãªåˆ¥ã®æ›²ã«ç½®ãæ›ãˆã€ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã®æƒ…å ±ã‚’æ›´æ–°ã—ã¾ã™ã€‚';
   }
 
   @override
-  String get smartReplaceClose => '閉じる';
+  String get smartReplaceClose => 'é–‰ã˜ã‚‹';
 
   @override
-  String get smartReplaceNoMatch => '代替曲が見つかりませんでした';
+  String get smartReplaceNoMatch => 'ä»£æ›¿æ›²ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸ';
 
   @override
-  String get smartReplaceNoMatchSubtitle => '読み込まれたプラグインの中に、一致する曲が見つかりません。';
+  String get smartReplaceNoMatchSubtitle => 'èª­ã¿è¾¼ã¾ã‚ŒãŸãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã®ä¸­ã«ã€ä¸€è‡´ã™ã‚‹æ›²ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã€‚';
 
   @override
-  String get smartReplaceBestMatch => '最も一致する曲';
+  String get smartReplaceBestMatch => 'æœ€ã‚‚ä¸€è‡´ã™ã‚‹æ›²';
 
   @override
-  String get smartReplaceSearchFailed => '検索に失敗しました';
+  String get smartReplaceSearchFailed => 'æ¤œç´¢ã«å¤±æ•—ã—ã¾ã—ãŸ';
 
   @override
   String smartReplaceApplyFailed(String error) {
-    return '置換に失敗しました: $error';
+    return 'ç½®æ›ã«å¤±æ•—ã—ã¾ã—ãŸ: $error';
   }
 
   @override
   String smartReplaceApplied(String queue) {
-    return '代替曲を適用しました$queue。';
+    return 'ä»£æ›¿æ›²ã‚’é©ç”¨ã—ã¾ã—ãŸ$queueã€‚';
   }
 
   @override
-  String get smartReplaceQueueUpdated => '（キューを含む）';
+  String get smartReplaceQueueUpdated => 'ï¼ˆã‚­ãƒ¥ãƒ¼ã‚’å«ã‚€ï¼‰';
 
   @override
-  String get playerUnknownQueue => '不明';
+  String get playerUnknownQueue => 'ä¸æ˜Ž';
 
   @override
   String playerLiked(String title) {
-    return '$title をお気に入りに追加しました！';
+    return '$title ã‚’ãŠæ°—ã«å…¥ã‚Šã«è¿½åŠ ã—ã¾ã—ãŸï¼';
   }
 
   @override
   String playerUnliked(String title) {
-    return '$title をお気に入りから解除しました！';
+    return '$title ã‚’ãŠæ°—ã«å…¥ã‚Šã‹ã‚‰è§£é™¤ã—ã¾ã—ãŸï¼';
   }
 
   @override
-  String get offlineNoDownloads => 'ダウンロード済みの曲はありません';
+  String get offlineNoDownloads => 'ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰æ¸ˆã¿ã®æ›²ã¯ã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get offlineTitle => 'オフライン';
+  String get offlineTitle => 'ã‚ªãƒ•ãƒ©ã‚¤ãƒ³';
 
   @override
-  String get offlineSearchHint => '曲を検索...';
+  String get offlineSearchHint => 'æ›²ã‚’æ¤œç´¢...';
 
   @override
-  String get offlineRefreshTooltip => 'リストを更新';
+  String get offlineRefreshTooltip => 'ãƒªã‚¹ãƒˆã‚’æ›´æ–°';
 
   @override
-  String get offlineCloseSearch => '検索を閉じる';
+  String get offlineCloseSearch => 'æ¤œç´¢ã‚’é–‰ã˜ã‚‹';
 
   @override
-  String get offlineSearchTooltip => '検索';
+  String get offlineSearchTooltip => 'æ¤œç´¢';
 
   @override
-  String get offlineOpenFailed => 'オフライン曲を開けませんでした。更新を試してください。';
+  String get offlineOpenFailed => 'ã‚ªãƒ•ãƒ©ã‚¤ãƒ³æ›²ã‚’é–‹ã‘ã¾ã›ã‚“ã§ã—ãŸã€‚æ›´æ–°ã‚’è©¦ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get offlinePlayFailed => '再生に失敗しました。もう一度お試しください。';
+  String get offlinePlayFailed => 'å†ç”Ÿã«å¤±æ•—ã—ã¾ã—ãŸã€‚ã‚‚ã†ä¸€åº¦ãŠè©¦ã—ãã ã•ã„ã€‚';
 
   @override
   String albumViewTrackCount(int count) {
-    return '$count 曲';
+    return '$count æ›²';
   }
 
   @override
-  String get albumViewLoadFailed => 'アルバムの読み込みに失敗しました';
+  String get albumViewLoadFailed => 'ã‚¢ãƒ«ãƒãƒ ã®èª­ã¿è¾¼ã¿ã«å¤±æ•—ã—ã¾ã—ãŸ';
 
   @override
-  String get aboutCraftingSubtitle => 'コードで音楽を奏でる。';
+  String get aboutCraftingSubtitle => 'ã‚³ãƒ¼ãƒ‰ã§éŸ³æ¥½ã‚’å¥ã§ã‚‹ã€‚';
 
   @override
-  String get aboutFollowGitHub => 'GitHub でフォロー';
+  String get aboutFollowGitHub => 'GitHub ã§ãƒ•ã‚©ãƒ­ãƒ¼';
 
   @override
-  String get aboutSendInquiry => 'ビジネスに関するお問い合わせ';
+  String get aboutSendInquiry => 'ãƒ“ã‚¸ãƒã‚¹ã«é–¢ã™ã‚‹ãŠå•ã„åˆã‚ã›';
 
   @override
-  String get aboutCreativeHighlights => 'アップデートとクリエイティブな活動';
+  String get aboutCreativeHighlights => 'ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆã¨ã‚¯ãƒªã‚¨ã‚¤ãƒ†ã‚£ãƒ–ãªæ´»å‹•';
 
   @override
-  String get aboutTipQuote => 'Bloomee を気に入っていただけましたか？応援が活動の励みになります。 🌸';
+  String get aboutTipQuote => 'Viberrr ã‚’æ°—ã«å…¥ã£ã¦ã„ãŸã ã‘ã¾ã—ãŸã‹ï¼Ÿå¿œæ´ãŒæ´»å‹•ã®åŠ±ã¿ã«ãªã‚Šã¾ã™ã€‚ ðŸŒ¸';
 
   @override
-  String get aboutTipButton => '応援する';
+  String get aboutTipButton => 'å¿œæ´ã™ã‚‹';
 
   @override
-  String get aboutTipDesc => 'アプリのさらなる改善をサポートします。';
+  String get aboutTipDesc => 'ã‚¢ãƒ—ãƒªã®ã•ã‚‰ãªã‚‹æ”¹å–„ã‚’ã‚µãƒãƒ¼ãƒˆã—ã¾ã™ã€‚';
 
   @override
   String get aboutGitHub => 'GitHub';
 
   @override
-  String get songInfoSectionDetails => '曲の詳細';
+  String get songInfoSectionDetails => 'æ›²ã®è©³ç´°';
 
   @override
-  String get songInfoSectionTechnical => '技術情報';
+  String get songInfoSectionTechnical => 'æŠ€è¡“æƒ…å ±';
 
   @override
-  String get songInfoSectionActions => 'アクション';
+  String get songInfoSectionActions => 'ã‚¢ã‚¯ã‚·ãƒ§ãƒ³';
 
   @override
-  String get songInfoLabelTitle => '曲名';
+  String get songInfoLabelTitle => 'æ›²å';
 
   @override
-  String get songInfoLabelArtist => 'アーティスト';
+  String get songInfoLabelArtist => 'ã‚¢ãƒ¼ãƒ†ã‚£ã‚¹ãƒˆ';
 
   @override
-  String get songInfoLabelAlbum => 'アルバム';
+  String get songInfoLabelAlbum => 'ã‚¢ãƒ«ãƒãƒ ';
 
   @override
-  String get songInfoLabelDuration => '再生時間';
+  String get songInfoLabelDuration => 'å†ç”Ÿæ™‚é–“';
 
   @override
-  String get songInfoLabelSource => 'ソース';
+  String get songInfoLabelSource => 'ã‚½ãƒ¼ã‚¹';
 
   @override
-  String get songInfoLabelMediaId => 'メディアID';
+  String get songInfoLabelMediaId => 'ãƒ¡ãƒ‡ã‚£ã‚¢ID';
 
   @override
-  String get songInfoLabelPluginId => 'プラグインID';
+  String get songInfoLabelPluginId => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ID';
 
   @override
-  String get songInfoCopyId => 'IDをコピー';
+  String get songInfoCopyId => 'IDã‚’ã‚³ãƒ”ãƒ¼';
 
   @override
-  String get songInfoCopyLink => 'リンクをコピー';
+  String get songInfoCopyLink => 'ãƒªãƒ³ã‚¯ã‚’ã‚³ãƒ”ãƒ¼';
 
   @override
-  String get songInfoOpenBrowser => 'ブラウザで開く';
+  String get songInfoOpenBrowser => 'ãƒ–ãƒ©ã‚¦ã‚¶ã§é–‹ã';
 
   @override
-  String get songInfoIdCopied => 'メディアIDをコピーしました';
+  String get songInfoIdCopied => 'ãƒ¡ãƒ‡ã‚£ã‚¢IDã‚’ã‚³ãƒ”ãƒ¼ã—ã¾ã—ãŸ';
 
   @override
-  String get songInfoLinkCopied => 'リンクをコピーしました';
+  String get songInfoLinkCopied => 'ãƒªãƒ³ã‚¯ã‚’ã‚³ãƒ”ãƒ¼ã—ã¾ã—ãŸ';
 
   @override
-  String get songInfoNoLink => '利用可能なリンクがありません';
+  String get songInfoNoLink => 'åˆ©ç”¨å¯èƒ½ãªãƒªãƒ³ã‚¯ãŒã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get songInfoOpenFailed => 'リンクを開けませんでした';
+  String get songInfoOpenFailed => 'ãƒªãƒ³ã‚¯ã‚’é–‹ã‘ã¾ã›ã‚“ã§ã—ãŸ';
 
   @override
-  String get songInfoUpdateMetadata => '最新の情報を取得';
+  String get songInfoUpdateMetadata => 'æœ€æ–°ã®æƒ…å ±ã‚’å–å¾—';
 
   @override
-  String get songInfoMetadataUpdated => '情報を更新しました';
+  String get songInfoMetadataUpdated => 'æƒ…å ±ã‚’æ›´æ–°ã—ã¾ã—ãŸ';
 
   @override
-  String get songInfoMetadataUpdateFailed => '情報の更新に失敗しました';
+  String get songInfoMetadataUpdateFailed => 'æƒ…å ±ã®æ›´æ–°ã«å¤±æ•—ã—ã¾ã—ãŸ';
 
   @override
-  String get songInfoMetadataUnavailable => 'このソースは情報の更新に対応していません';
+  String get songInfoMetadataUnavailable => 'ã“ã®ã‚½ãƒ¼ã‚¹ã¯æƒ…å ±ã®æ›´æ–°ã«å¯¾å¿œã—ã¦ã„ã¾ã›ã‚“';
 
   @override
-  String get songInfoSearchTitle => 'Bloomee でこの曲を検索';
+  String get songInfoSearchTitle => 'Viberrr ã§ã“ã®æ›²ã‚’æ¤œç´¢';
 
   @override
-  String get songInfoSearchArtist => 'Bloomee でこのアーティストを検索';
+  String get songInfoSearchArtist => 'Viberrr ã§ã“ã®ã‚¢ãƒ¼ãƒ†ã‚£ã‚¹ãƒˆã‚’æ¤œç´¢';
 
   @override
-  String get songInfoSearchAlbum => 'Bloomee でこのアルバムを検索';
+  String get songInfoSearchAlbum => 'Viberrr ã§ã“ã®ã‚¢ãƒ«ãƒãƒ ã‚’æ¤œç´¢';
 
   @override
-  String get eqTitle => 'イコライザー';
+  String get eqTitle => 'ã‚¤ã‚³ãƒ©ã‚¤ã‚¶ãƒ¼';
 
   @override
-  String get chartNoItems => 'チャートに項目がありません';
+  String get chartNoItems => 'ãƒãƒ£ãƒ¼ãƒˆã«é …ç›®ãŒã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get chartLoadFailed => 'チャートの読み込みに失敗しました';
+  String get chartLoadFailed => 'ãƒãƒ£ãƒ¼ãƒˆã®èª­ã¿è¾¼ã¿ã«å¤±æ•—ã—ã¾ã—ãŸ';
 
   @override
-  String get chartPlay => '再生';
+  String get chartPlay => 'å†ç”Ÿ';
 
   @override
-  String get chartResolving => '曲を特定中';
+  String get chartResolving => 'æ›²ã‚’ç‰¹å®šä¸­';
 
   @override
-  String get chartReady => '準備完了';
+  String get chartReady => 'æº–å‚™å®Œäº†';
 
   @override
-  String get chartAddToPlaylist => 'プレイリストに追加';
+  String get chartAddToPlaylist => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã«è¿½åŠ ';
 
   @override
-  String get chartNoResolver => '再生用のプラグインがありません。インストールしてください。';
+  String get chartNoResolver => 'å†ç”Ÿç”¨ã®ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒã‚ã‚Šã¾ã›ã‚“ã€‚ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get chartResolveFailed => '曲が見つかりませんでした。代わりに検索します...';
+  String get chartResolveFailed => 'æ›²ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸã€‚ä»£ã‚ã‚Šã«æ¤œç´¢ã—ã¾ã™...';
 
   @override
-  String get chartNoResolverAdd => 'プラグインが読み込まれていません。';
+  String get chartNoResolverAdd => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒèª­ã¿è¾¼ã¾ã‚Œã¦ã„ã¾ã›ã‚“ã€‚';
 
   @override
-  String get chartNoMatch => '一致する曲が見つかりませんでした。手動で検索してください。';
+  String get chartNoMatch => 'ä¸€è‡´ã™ã‚‹æ›²ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸã€‚æ‰‹å‹•ã§æ¤œç´¢ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get chartStatPeak => '最高順位';
+  String get chartStatPeak => 'æœ€é«˜é †ä½';
 
   @override
-  String get chartStatWeeks => 'チャートイン期間';
+  String get chartStatWeeks => 'ãƒãƒ£ãƒ¼ãƒˆã‚¤ãƒ³æœŸé–“';
 
   @override
-  String get chartStatChange => '順位変動';
+  String get chartStatChange => 'é †ä½å¤‰å‹•';
 
   @override
   String menuSharePreparing(String title) {
-    return '$title の共有を準備中...';
+    return '$title ã®å…±æœ‰ã‚’æº–å‚™ä¸­...';
   }
 
   @override
-  String get menuOpenLinkFailed => 'リンクを開けませんでした';
+  String get menuOpenLinkFailed => 'ãƒªãƒ³ã‚¯ã‚’é–‹ã‘ã¾ã›ã‚“ã§ã—ãŸ';
 
   @override
-  String get localMusicFolders => '音楽フォルダー';
+  String get localMusicFolders => 'éŸ³æ¥½ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼';
 
   @override
-  String get localMusicRemoveFolder => 'フォルダーを削除';
+  String get localMusicRemoveFolder => 'ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼ã‚’å‰Šé™¤';
 
   @override
-  String get localMusicCloseSearch => '検索を閉じる';
+  String get localMusicCloseSearch => 'æ¤œç´¢ã‚’é–‰ã˜ã‚‹';
 
   @override
-  String get localMusicOpenSearch => '検索';
+  String get localMusicOpenSearch => 'æ¤œç´¢';
 
   @override
-  String get localMusicNoMusicFound => 'ローカル音楽が見つかりません';
+  String get localMusicNoMusicFound => 'ãƒ­ãƒ¼ã‚«ãƒ«éŸ³æ¥½ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“';
 
   @override
-  String get localMusicNoSearchResults => '一致するトラックが見つかりませんでした。';
+  String get localMusicNoSearchResults => 'ä¸€è‡´ã™ã‚‹ãƒˆãƒ©ãƒƒã‚¯ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸã€‚';
 
   @override
   String localMusicTrackCount(int count) {
-    return '$count 曲';
+    return '$count æ›²';
   }
 
   @override
-  String get importSongsTitle => '曲をインポート';
+  String get importSongsTitle => 'æ›²ã‚’ã‚¤ãƒ³ãƒãƒ¼ãƒˆ';
 
   @override
   String get importNoPluginsLoaded =>
-      'インポータープラグインがありません。外部サービスから取り込むにはインストールしてください。';
+      'ã‚¤ãƒ³ãƒãƒ¼ã‚¿ãƒ¼ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒã‚ã‚Šã¾ã›ã‚“ã€‚å¤–éƒ¨ã‚µãƒ¼ãƒ“ã‚¹ã‹ã‚‰å–ã‚Šè¾¼ã‚€ã«ã¯ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get importBloomeeFiles => 'Bloomee ファイルをインポート';
+  String get importViberrrFiles => 'Viberrr ãƒ•ã‚¡ã‚¤ãƒ«ã‚’ã‚¤ãƒ³ãƒãƒ¼ãƒˆ';
 
   @override
-  String get importM3UFiles => 'M3U プレイリストをインポート';
+  String get importM3UFiles => 'M3U ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚’ã‚¤ãƒ³ãƒãƒ¼ãƒˆ';
 
   @override
-  String get importM3UNameDialogTitle => 'プレイリスト名';
+  String get importM3UNameDialogTitle => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆå';
 
   @override
-  String get importM3UNameHint => '名前を入力してください';
+  String get importM3UNameHint => 'åå‰ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„';
 
   @override
-  String get importM3UNoTracks => 'M3U ファイルに有効なトラックがありませんでした。';
+  String get importM3UNoTracks => 'M3U ãƒ•ã‚¡ã‚¤ãƒ«ã«æœ‰åŠ¹ãªãƒˆãƒ©ãƒƒã‚¯ãŒã‚ã‚Šã¾ã›ã‚“ã§ã—ãŸã€‚';
 
   @override
-  String get importNoteTitle => '注記';
+  String get importNoteTitle => 'æ³¨è¨˜';
 
   @override
-  String get importNoteMessage => 'Bloomee で作成されたファイルのみが対象です。続行しますか？';
+  String get importNoteMessage => 'Viberrr ã§ä½œæˆã•ã‚ŒãŸãƒ•ã‚¡ã‚¤ãƒ«ã®ã¿ãŒå¯¾è±¡ã§ã™ã€‚ç¶šè¡Œã—ã¾ã™ã‹ï¼Ÿ';
 
   @override
-  String get importTitle => 'インポート';
+  String get importTitle => 'ã‚¤ãƒ³ãƒãƒ¼ãƒˆ';
 
   @override
-  String get importCheckingUrl => 'URLを確認中...';
+  String get importCheckingUrl => 'URLã‚’ç¢ºèªä¸­...';
 
   @override
-  String get importFetchingTracks => '曲を取得中...';
+  String get importFetchingTracks => 'æ›²ã‚’å–å¾—ä¸­...';
 
   @override
-  String get importSavingToLibrary => 'ライブラリに保存中...';
+  String get importSavingToLibrary => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã«ä¿å­˜ä¸­...';
 
   @override
-  String get importPasteUrlHint => 'インポートするプレイリストやアルバムのURLを貼り付け';
+  String get importPasteUrlHint => 'ã‚¤ãƒ³ãƒãƒ¼ãƒˆã™ã‚‹ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚„ã‚¢ãƒ«ãƒãƒ ã®URLã‚’è²¼ã‚Šä»˜ã‘';
 
   @override
-  String get importAction => 'インポート';
+  String get importAction => 'ã‚¤ãƒ³ãƒãƒ¼ãƒˆ';
 
   @override
   String importTrackCount(int count) {
-    return '$count 曲';
+    return '$count æ›²';
   }
 
   @override
   String importResolvingProgress(int done, int total) {
-    return '処理中: $done / $total';
+    return 'å‡¦ç†ä¸­: $done / $total';
   }
 
   @override
   String importSaveTracks(int count) {
-    return '$count 曲を保存';
+    return '$count æ›²ã‚’ä¿å­˜';
   }
 
   @override
   String importTracksSaved(int count) {
-    return '$count 曲を保存しました！';
+    return '$count æ›²ã‚’ä¿å­˜ã—ã¾ã—ãŸï¼';
   }
 
   @override
-  String get importDone => '完了';
+  String get importDone => 'å®Œäº†';
 
   @override
-  String get importMore => 'さらに対象を追加';
+  String get importMore => 'ã•ã‚‰ã«å¯¾è±¡ã‚’è¿½åŠ ';
 
   @override
-  String get importUnknownError => '不明なエラー';
+  String get importUnknownError => 'ä¸æ˜Žãªã‚¨ãƒ©ãƒ¼';
 
   @override
-  String get importTryAgain => '再試行';
+  String get importTryAgain => 'å†è©¦è¡Œ';
 
   @override
-  String get importSkipTrack => 'この曲をスキップ';
+  String get importSkipTrack => 'ã“ã®æ›²ã‚’ã‚¹ã‚­ãƒƒãƒ—';
 
   @override
-  String get importMatchOptions => '一致設定';
+  String get importMatchOptions => 'ä¸€è‡´è¨­å®š';
 
   @override
-  String get importSkipped => 'スキップ済み';
+  String get importSkipped => 'ã‚¹ã‚­ãƒƒãƒ—æ¸ˆã¿';
 
   @override
-  String get importReorderTip => '長押ししてプレイリストの順序を入れ替え';
+  String get importReorderTip => 'é•·æŠ¼ã—ã—ã¦ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã®é †åºã‚’å…¥ã‚Œæ›¿ãˆ';
 
   @override
-  String get importErrorCannotHandleUrl => 'このプラグインはこのURLを処理できません。';
+  String get importErrorCannotHandleUrl => 'ã“ã®ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã¯ã“ã®URLã‚’å‡¦ç†ã§ãã¾ã›ã‚“ã€‚';
 
   @override
-  String get importErrorUnexpectedResponse => 'プラグインから予期しない応答がありました。';
+  String get importErrorUnexpectedResponse => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‹ã‚‰äºˆæœŸã—ãªã„å¿œç­”ãŒã‚ã‚Šã¾ã—ãŸã€‚';
 
   @override
   String importErrorFailedToCheck(String error) {
-    return 'URL確認失敗: $error';
+    return 'URLç¢ºèªå¤±æ•—: $error';
   }
 
   @override
   String importErrorFailedToFetchInfo(String error) {
-    return '情報の取得に失敗しました: $error';
+    return 'æƒ…å ±ã®å–å¾—ã«å¤±æ•—ã—ã¾ã—ãŸ: $error';
   }
 
   @override
   String importErrorFailedToFetchTracks(String error) {
-    return '曲の取得に失敗しました: $error';
+    return 'æ›²ã®å–å¾—ã«å¤±æ•—ã—ã¾ã—ãŸ: $error';
   }
 
   @override
   String importErrorFailedToSave(String error) {
-    return 'プレイリストの保存に失敗しました: $error';
+    return 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã®ä¿å­˜ã«å¤±æ•—ã—ã¾ã—ãŸ: $error';
   }
 
   @override
-  String get playlistPinToTop => 'トップに固定';
+  String get playlistPinToTop => 'ãƒˆãƒƒãƒ—ã«å›ºå®š';
 
   @override
-  String get playlistUnpin => '固定を解除';
+  String get playlistUnpin => 'å›ºå®šã‚’è§£é™¤';
 
   @override
-  String get snackbarInvalidFileFormat => 'ファイル形式が正しくありません';
+  String get snackbarInvalidFileFormat => 'ãƒ•ã‚¡ã‚¤ãƒ«å½¢å¼ãŒæ­£ã—ãã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get snackbarProcessingFile => 'ファイルを処理中...';
+  String get snackbarProcessingFile => 'ãƒ•ã‚¡ã‚¤ãƒ«ã‚’å‡¦ç†ä¸­...';
 
   @override
-  String get pluginManagerTabInstalled => 'インストール済み';
+  String get pluginManagerTabInstalled => 'ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«æ¸ˆã¿';
 
   @override
-  String get pluginManagerTabStore => 'プラグインストア';
+  String get pluginManagerTabStore => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‚¹ãƒˆã‚¢';
 
   @override
-  String get pluginManagerSelectPackage => 'プラグイン（.bex）を選択';
+  String get pluginManagerSelectPackage => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ï¼ˆ.bexï¼‰ã‚’é¸æŠž';
 
   @override
   String get pluginManagerOutdatedManifest =>
-      'このプラグインは古いマニフェストを使用しています。正常に動作しない可能性があります。';
+      'ã“ã®ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã¯å¤ã„ãƒžãƒ‹ãƒ•ã‚§ã‚¹ãƒˆã‚’ä½¿ç”¨ã—ã¦ã„ã¾ã™ã€‚æ­£å¸¸ã«å‹•ä½œã—ãªã„å¯èƒ½æ€§ãŒã‚ã‚Šã¾ã™ã€‚';
 
   @override
-  String get pluginManagerStatusActive => '有効';
+  String get pluginManagerStatusActive => 'æœ‰åŠ¹';
 
   @override
-  String get pluginManagerStatusInactive => '無効';
+  String get pluginManagerStatusInactive => 'ç„¡åŠ¹';
 
   @override
-  String get pluginRepositoryAddTitle => 'リポジトリを追加';
+  String get pluginRepositoryAddTitle => 'ãƒªãƒã‚¸ãƒˆãƒªã‚’è¿½åŠ ';
 
   @override
-  String get pluginRepositoryAddSubtitle => 'プラグインリポジトリ JSON の URL を入力してください。';
+  String get pluginRepositoryAddSubtitle => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãƒªãƒã‚¸ãƒˆãƒª JSON ã® URL ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get pluginRepositoryAddAction => 'リポジトリを追加';
+  String get pluginRepositoryAddAction => 'ãƒªãƒã‚¸ãƒˆãƒªã‚’è¿½åŠ ';
 
   @override
-  String get pluginRepositoryTitle => 'プラグインリポジトリ';
+  String get pluginRepositoryTitle => 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãƒªãƒã‚¸ãƒˆãƒª';
 
   @override
-  String get pluginRepositorySubtitle => '外部ソースを追加してプラグインを検索します。';
+  String get pluginRepositorySubtitle => 'å¤–éƒ¨ã‚½ãƒ¼ã‚¹ã‚’è¿½åŠ ã—ã¦ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‚’æ¤œç´¢ã—ã¾ã™ã€‚';
 
   @override
-  String get pluginRepositoryEmpty => 'リポジトリがありません。';
+  String get pluginRepositoryEmpty => 'ãƒªãƒã‚¸ãƒˆãƒªãŒã‚ã‚Šã¾ã›ã‚“ã€‚';
 
   @override
-  String get pluginRepositoryUnknownUpdate => '不明な更新';
+  String get pluginRepositoryUnknownUpdate => 'ä¸æ˜Žãªæ›´æ–°';
 
   @override
-  String get pluginRepositoryNoDescription => '説明なし。';
+  String get pluginRepositoryNoDescription => 'èª¬æ˜Žãªã—ã€‚';
 
   @override
-  String get pluginRepositoryUrlCopied => 'クリップボードにコピー済み';
+  String get pluginRepositoryUrlCopied => 'ã‚¯ãƒªãƒƒãƒ—ãƒœãƒ¼ãƒ‰ã«ã‚³ãƒ”ãƒ¼æ¸ˆã¿';
 
   @override
   String pluginRepositoryPluginsCount(int count) {
-    return '$count 個のプラグイン';
+    return '$count å€‹ã®ãƒ—ãƒ©ã‚°ã‚¤ãƒ³';
   }
 
   @override
   String pluginRepositoryUpdatedOn(String date) {
-    return '$date 更新';
+    return '$date æ›´æ–°';
   }
 
   @override
   String pluginRepositoryAvailableCount(int count) {
-    return '$count 個のプラグインが利用可能';
+    return '$count å€‹ã®ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒåˆ©ç”¨å¯èƒ½';
   }
 
   @override
-  String get pluginRepositoryOutdatedManifest => 'マニフェストが古いため動作しない場合があります。';
+  String get pluginRepositoryOutdatedManifest => 'ãƒžãƒ‹ãƒ•ã‚§ã‚¹ãƒˆãŒå¤ã„ãŸã‚å‹•ä½œã—ãªã„å ´åˆãŒã‚ã‚Šã¾ã™ã€‚';
 
   @override
-  String get pluginRepositoryUnknownPublisher => '不明なパブリッシャー';
+  String get pluginRepositoryUnknownPublisher => 'ä¸æ˜Žãªãƒ‘ãƒ–ãƒªãƒƒã‚·ãƒ£ãƒ¼';
 
   @override
-  String get pluginRepositoryActionRetry => '再試行';
+  String get pluginRepositoryActionRetry => 'å†è©¦è¡Œ';
 
   @override
-  String get pluginRepositoryActionOutdated => '更新あり';
+  String get pluginRepositoryActionOutdated => 'æ›´æ–°ã‚ã‚Š';
 
   @override
-  String get pluginRepositoryActionInstalled => 'インストール済み';
+  String get pluginRepositoryActionInstalled => 'ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«æ¸ˆã¿';
 
   @override
-  String get pluginRepositoryActionInstall => 'インストール';
+  String get pluginRepositoryActionInstall => 'ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«';
 
   @override
-  String get pluginRepositoryActionUnavailable => '利用不可';
+  String get pluginRepositoryActionUnavailable => 'åˆ©ç”¨ä¸å¯';
 
   @override
-  String get pluginRepositoryInstallFailed => 'インストールに失敗しました。';
+  String get pluginRepositoryInstallFailed => 'ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã«å¤±æ•—ã—ã¾ã—ãŸã€‚';
 
   @override
   String pluginRepositoryDownloadFailed(String name) {
-    return '$name のダウンロードに失敗しました。';
+    return '$name ã®ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã«å¤±æ•—ã—ã¾ã—ãŸã€‚';
   }
 
   @override
-  String get pluginRepositoryErrorLoad => 'リポジトリを読み込めませんでした。';
+  String get pluginRepositoryErrorLoad => 'ãƒªãƒã‚¸ãƒˆãƒªã‚’èª­ã¿è¾¼ã‚ã¾ã›ã‚“ã§ã—ãŸã€‚';
 
   @override
-  String get pluginRepositoryErrorInvalid => '無効なリポジトリ形式です。';
+  String get pluginRepositoryErrorInvalid => 'ç„¡åŠ¹ãªãƒªãƒã‚¸ãƒˆãƒªå½¢å¼ã§ã™ã€‚';
 
   @override
-  String get pluginRepositoryErrorRemove => '削除に失敗しました。';
+  String get pluginRepositoryErrorRemove => 'å‰Šé™¤ã«å¤±æ•—ã—ã¾ã—ãŸã€‚';
 
   @override
   String smartReplaceAppliedPlaylistsSummary(int count, String queue) {
-    return '$count 個のプレイリストで置換が完了しました$queue。';
+    return '$count å€‹ã®ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã§ç½®æ›ãŒå®Œäº†ã—ã¾ã—ãŸ$queueã€‚';
   }
 
   @override
-  String get lyricsSearchFieldLabel => '歌詞を検索...';
+  String get lyricsSearchFieldLabel => 'æ­Œè©žã‚’æ¤œç´¢...';
 
   @override
-  String get lyricsSearchEmptyPrompt => '曲名やアーティスト名で歌詞を検索してください。';
+  String get lyricsSearchEmptyPrompt => 'æ›²åã‚„ã‚¢ãƒ¼ãƒ†ã‚£ã‚¹ãƒˆåã§æ­Œè©žã‚’æ¤œç´¢ã—ã¦ãã ã•ã„ã€‚';
 
   @override
   String lyricsSearchNoResults(String query) {
-    return '\"$query\" の歌詞は見つかりませんでした';
+    return '\"$query\" ã®æ­Œè©žã¯è¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸ';
   }
 
   @override
-  String get lyricsSearchApplied => '歌詞を適用しました';
+  String get lyricsSearchApplied => 'æ­Œè©žã‚’é©ç”¨ã—ã¾ã—ãŸ';
 
   @override
-  String get lyricsSearchFetchFailed => '歌詞の取得に失敗しました';
+  String get lyricsSearchFetchFailed => 'æ­Œè©žã®å–å¾—ã«å¤±æ•—ã—ã¾ã—ãŸ';
 
   @override
-  String get lyricsSearchPreview => 'プレビュー';
+  String get lyricsSearchPreview => 'ãƒ—ãƒ¬ãƒ“ãƒ¥ãƒ¼';
 
   @override
-  String get lyricsSearchPreviewTooltip => '歌詞のプレビュー';
+  String get lyricsSearchPreviewTooltip => 'æ­Œè©žã®ãƒ—ãƒ¬ãƒ“ãƒ¥ãƒ¼';
 
   @override
-  String get lyricsSearchSynced => '同期済み';
+  String get lyricsSearchSynced => 'åŒæœŸæ¸ˆã¿';
 
   @override
-  String get lyricsSearchPreviewLoadFailed => '歌詞を読み込めませんでした。';
+  String get lyricsSearchPreviewLoadFailed => 'æ­Œè©žã‚’èª­ã¿è¾¼ã‚ã¾ã›ã‚“ã§ã—ãŸã€‚';
 
   @override
-  String get lyricsSearchApplyAction => '歌詞を適用';
+  String get lyricsSearchApplyAction => 'æ­Œè©žã‚’é©ç”¨';
 
   @override
-  String get lyricsSettingsSearchTitle => '別の歌詞を検索';
+  String get lyricsSettingsSearchTitle => 'åˆ¥ã®æ­Œè©žã‚’æ¤œç´¢';
 
   @override
-  String get lyricsSettingsSearchSubtitle => 'オンラインで他のバージョンを探す';
+  String get lyricsSettingsSearchSubtitle => 'ã‚ªãƒ³ãƒ©ã‚¤ãƒ³ã§ä»–ã®ãƒãƒ¼ã‚¸ãƒ§ãƒ³ã‚’æŽ¢ã™';
 
   @override
-  String get lyricsSettingsSyncTitle => '同期の調整（遅延/オフセット）';
+  String get lyricsSettingsSyncTitle => 'åŒæœŸã®èª¿æ•´ï¼ˆé…å»¶/ã‚ªãƒ•ã‚»ãƒƒãƒˆï¼‰';
 
   @override
-  String get lyricsSettingsSyncSubtitle => '歌詞のズレを修正します';
+  String get lyricsSettingsSyncSubtitle => 'æ­Œè©žã®ã‚ºãƒ¬ã‚’ä¿®æ­£ã—ã¾ã™';
 
   @override
-  String get lyricsSettingsSaveTitle => 'オフライン保存';
+  String get lyricsSettingsSaveTitle => 'ã‚ªãƒ•ãƒ©ã‚¤ãƒ³ä¿å­˜';
 
   @override
-  String get lyricsSettingsSaveSubtitle => 'この歌詞をデバイスに保存します';
+  String get lyricsSettingsSaveSubtitle => 'ã“ã®æ­Œè©žã‚’ãƒ‡ãƒã‚¤ã‚¹ã«ä¿å­˜ã—ã¾ã™';
 
   @override
-  String get lyricsSettingsDeleteTitle => '保存した歌詞を削除';
+  String get lyricsSettingsDeleteTitle => 'ä¿å­˜ã—ãŸæ­Œè©žã‚’å‰Šé™¤';
 
   @override
-  String get lyricsSettingsDeleteSubtitle => 'オフラインの歌詞データを消去します';
+  String get lyricsSettingsDeleteSubtitle => 'ã‚ªãƒ•ãƒ©ã‚¤ãƒ³ã®æ­Œè©žãƒ‡ãƒ¼ã‚¿ã‚’æ¶ˆåŽ»ã—ã¾ã™';
 
   @override
-  String get lyricsSyncTapToReset => 'タップしてリセット';
+  String get lyricsSyncTapToReset => 'ã‚¿ãƒƒãƒ—ã—ã¦ãƒªã‚»ãƒƒãƒˆ';
 
   @override
-  String get upNextTitle => '次に再生';
+  String get upNextTitle => 'æ¬¡ã«å†ç”Ÿ';
 
   @override
   String upNextItemsInQueue(int count) {
-    return '$count 曲が待機中';
+    return '$count æ›²ãŒå¾…æ©Ÿä¸­';
   }
 
   @override
-  String get tooltipCopyToClipboard => 'コピーする';
+  String get tooltipCopyToClipboard => 'ã‚³ãƒ”ãƒ¼ã™ã‚‹';
 
   @override
-  String get snackbarCopiedToClipboard => 'コピーしました';
+  String get snackbarCopiedToClipboard => 'ã‚³ãƒ”ãƒ¼ã—ã¾ã—ãŸ';
 
   @override
-  String get tooltipSongInfo => '曲の詳細';
+  String get tooltipSongInfo => 'æ›²ã®è©³ç´°';
 
   @override
-  String get snackbarCannotDeletePlayingSong => '再生中の曲は削除できません';
+  String get snackbarCannotDeletePlayingSong => 'å†ç”Ÿä¸­ã®æ›²ã¯å‰Šé™¤ã§ãã¾ã›ã‚“';
 
   @override
-  String get playerLoopOff => 'リピートなし';
+  String get playerLoopOff => 'ãƒªãƒ”ãƒ¼ãƒˆãªã—';
 
   @override
-  String get playerLoopOne => '1曲リピート';
+  String get playerLoopOne => '1æ›²ãƒªãƒ”ãƒ¼ãƒˆ';
 
   @override
-  String get playerLoopAll => '全曲リピート';
+  String get playerLoopAll => 'å…¨æ›²ãƒªãƒ”ãƒ¼ãƒˆ';
 
   @override
-  String get snackbarOpeningAlbumPage => '元のアルバムページを開きます。';
+  String get snackbarOpeningAlbumPage => 'å…ƒã®ã‚¢ãƒ«ãƒãƒ ãƒšãƒ¼ã‚¸ã‚’é–‹ãã¾ã™ã€‚';
 
   @override
   String updateAvailableBody(String ver, String build) {
-    return 'Bloomee🌸 の新しいバージョンが利用可能です！\n\nバージョン: $ver+$build';
+    return 'ViberrrðŸŒ¸ ã®æ–°ã—ã„ãƒãƒ¼ã‚¸ãƒ§ãƒ³ãŒåˆ©ç”¨å¯èƒ½ã§ã™ï¼\n\nãƒãƒ¼ã‚¸ãƒ§ãƒ³: $ver+$build';
   }
 
   @override
   String pluginSnackbarInstalled(String id) {
-    return 'プラグイン \"$id\" をインストールしました';
+    return 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ \"$id\" ã‚’ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã—ã¾ã—ãŸ';
   }
 
   @override
   String pluginSnackbarDeleted(String id) {
-    return 'プラグイン \"$id\" を削除しました';
+    return 'ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ \"$id\" ã‚’å‰Šé™¤ã—ã¾ã—ãŸ';
   }
 
   @override
-  String get pluginBootstrapTitle => 'Bloomee をセットアップ中';
+  String get pluginBootstrapTitle => 'Viberrr ã‚’ã‚»ãƒƒãƒˆã‚¢ãƒƒãƒ—ä¸­';
 
   @override
   String pluginBootstrapProgress(int percent) {
-    return '新しいプラグインエンジンを準備中... $percent%';
+    return 'æ–°ã—ã„ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‚¨ãƒ³ã‚¸ãƒ³ã‚’æº–å‚™ä¸­... $percent%';
   }
 
   @override
-  String get pluginBootstrapHint => 'この処理は最初の1回のみです。';
+  String get pluginBootstrapHint => 'ã“ã®å‡¦ç†ã¯æœ€åˆã®1å›žã®ã¿ã§ã™ã€‚';
 
   @override
-  String get backupSave => 'バックアップをJSONで保存';
+  String get backupSave => 'ãƒãƒƒã‚¯ã‚¢ãƒƒãƒ—ã‚’JSONã§ä¿å­˜';
 
   @override
-  String get backupShare => 'JSONバックアップを共有';
+  String get backupShare => 'JSONãƒãƒƒã‚¯ã‚¢ãƒƒãƒ—ã‚’å…±æœ‰';
 
   @override
   String get backupPortableDetails =>
-      'プレイリスト、お気に入り、保存済みコレクション、履歴、移行可能な設定が含まれます。音声ファイル、アカウント、端末のフォルダーは含まれません。';
+      'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã€ãŠæ°—ã«å…¥ã‚Šã€ä¿å­˜æ¸ˆã¿ã‚³ãƒ¬ã‚¯ã‚·ãƒ§ãƒ³ã€å±¥æ­´ã€ç§»è¡Œå¯èƒ½ãªè¨­å®šãŒå«ã¾ã‚Œã¾ã™ã€‚éŸ³å£°ãƒ•ã‚¡ã‚¤ãƒ«ã€ã‚¢ã‚«ã‚¦ãƒ³ãƒˆã€ç«¯æœ«ã®ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼ã¯å«ã¾ã‚Œã¾ã›ã‚“ã€‚';
 
   @override
-  String get backupHistories => '再生履歴と検索履歴';
+  String get backupHistories => 'å†ç”Ÿå±¥æ­´ã¨æ¤œç´¢å±¥æ­´';
 
   @override
-  String get backupPreferences => '移行可能な設定';
+  String get backupPreferences => 'ç§»è¡Œå¯èƒ½ãªè¨­å®š';
 
   @override
-  String get backupNewCopy => '新しいプレイリストとして読み込む';
+  String get backupNewCopy => 'æ–°ã—ã„ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã¨ã—ã¦èª­ã¿è¾¼ã‚€';
 
   @override
-  String get backupMerge => '既存のデータに統合';
+  String get backupMerge => 'æ—¢å­˜ã®ãƒ‡ãƒ¼ã‚¿ã«çµ±åˆ';
 
   @override
-  String get backupReplace => '選択した項目を置き換える';
+  String get backupReplace => 'é¸æŠžã—ãŸé …ç›®ã‚’ç½®ãæ›ãˆã‚‹';
 
   @override
   String get backupMergeDetails =>
-      '既存の曲、メタデータ、設定は保持されます。不足している曲はファイル内の順序で末尾に追加されます。お気に入りは統合されます。';
+      'æ—¢å­˜ã®æ›²ã€ãƒ¡ã‚¿ãƒ‡ãƒ¼ã‚¿ã€è¨­å®šã¯ä¿æŒã•ã‚Œã¾ã™ã€‚ä¸è¶³ã—ã¦ã„ã‚‹æ›²ã¯ãƒ•ã‚¡ã‚¤ãƒ«å†…ã®é †åºã§æœ«å°¾ã«è¿½åŠ ã•ã‚Œã¾ã™ã€‚ãŠæ°—ã«å…¥ã‚Šã¯çµ±åˆã•ã‚Œã¾ã™ã€‚';
 
   @override
   String get backupReplaceWarning =>
-      '選択した項目が置き換えられます。ライブラリを選択した場合は、既存のプレイリストやお気に入りも対象です。未選択の項目と端末上のファイルは保持されます。最初に非公開の復元用コピーが作成されます。';
+      'é¸æŠžã—ãŸé …ç›®ãŒç½®ãæ›ãˆã‚‰ã‚Œã¾ã™ã€‚ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã‚’é¸æŠžã—ãŸå ´åˆã¯ã€æ—¢å­˜ã®ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚„ãŠæ°—ã«å…¥ã‚Šã‚‚å¯¾è±¡ã§ã™ã€‚æœªé¸æŠžã®é …ç›®ã¨ç«¯æœ«ä¸Šã®ãƒ•ã‚¡ã‚¤ãƒ«ã¯ä¿æŒã•ã‚Œã¾ã™ã€‚æœ€åˆã«éžå…¬é–‹ã®å¾©å…ƒç”¨ã‚³ãƒ”ãƒ¼ãŒä½œæˆã•ã‚Œã¾ã™ã€‚';
 
   @override
   String get backupAutoDetails =>
-      '非公開の復元用コピーを7個保持します。アプリ起動時に確認され、作成は24時間に1回までです。これらのコピーはアンインストール時に削除されます。';
+      'éžå…¬é–‹ã®å¾©å…ƒç”¨ã‚³ãƒ”ãƒ¼ã‚’7å€‹ä¿æŒã—ã¾ã™ã€‚ã‚¢ãƒ—ãƒªèµ·å‹•æ™‚ã«ç¢ºèªã•ã‚Œã€ä½œæˆã¯24æ™‚é–“ã«1å›žã¾ã§ã§ã™ã€‚ã“ã‚Œã‚‰ã®ã‚³ãƒ”ãƒ¼ã¯ã‚¢ãƒ³ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«æ™‚ã«å‰Šé™¤ã•ã‚Œã¾ã™ã€‚';
 
   @override
   String get backupLocationDetails =>
-      '「バックアップを保存」で保存先を選択してください。非公開の復元用コピーはアプリ内に保持されます。';
+      'ã€Œãƒãƒƒã‚¯ã‚¢ãƒƒãƒ—ã‚’ä¿å­˜ã€ã§ä¿å­˜å…ˆã‚’é¸æŠžã—ã¦ãã ã•ã„ã€‚éžå…¬é–‹ã®å¾©å…ƒç”¨ã‚³ãƒ”ãƒ¼ã¯ã‚¢ãƒ—ãƒªå†…ã«ä¿æŒã•ã‚Œã¾ã™ã€‚';
 
   @override
   String get backupResetDetails =>
-      '次回のアプリ起動時にデータベース内の全データをリセットします。ダウンロード済みの音声ファイルとインストール済みのプラグインファイルは端末に残ります。最初に非公開の復元用コピーが作成されます。';
+      'æ¬¡å›žã®ã‚¢ãƒ—ãƒªèµ·å‹•æ™‚ã«ãƒ‡ãƒ¼ã‚¿ãƒ™ãƒ¼ã‚¹å†…ã®å…¨ãƒ‡ãƒ¼ã‚¿ã‚’ãƒªã‚»ãƒƒãƒˆã—ã¾ã™ã€‚ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰æ¸ˆã¿ã®éŸ³å£°ãƒ•ã‚¡ã‚¤ãƒ«ã¨ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«æ¸ˆã¿ã®ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãƒ•ã‚¡ã‚¤ãƒ«ã¯ç«¯æœ«ã«æ®‹ã‚Šã¾ã™ã€‚æœ€åˆã«éžå…¬é–‹ã®å¾©å…ƒç”¨ã‚³ãƒ”ãƒ¼ãŒä½œæˆã•ã‚Œã¾ã™ã€‚';
 
   @override
-  String get backupResetPending => 'リセットを予約しました。Bloomeeを終了して再度開くと完了します。';
+  String get backupResetPending => 'ãƒªã‚»ãƒƒãƒˆã‚’äºˆç´„ã—ã¾ã—ãŸã€‚Viberrrã‚’çµ‚äº†ã—ã¦å†åº¦é–‹ãã¨å®Œäº†ã—ã¾ã™ã€‚';
 
   @override
   String backupPreviewCounts(int playlists, int tracks) {
-    return 'プレイリスト：$playlists件 · 曲：$tracks曲';
+    return 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆï¼š$playlistsä»¶ Â· æ›²ï¼š$tracksæ›²';
   }
 
   @override
   String backupImportResult(
       int playlists, int tracks, int history, int settings) {
-    return '読み込み完了。作成したプレイリスト：$playlists件、追加した曲の項目：$tracks件、追加した履歴：$history件、適用した設定：$settings件。';
+    return 'èª­ã¿è¾¼ã¿å®Œäº†ã€‚ä½œæˆã—ãŸãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆï¼š$playlistsä»¶ã€è¿½åŠ ã—ãŸæ›²ã®é …ç›®ï¼š$tracksä»¶ã€è¿½åŠ ã—ãŸå±¥æ­´ï¼š$historyä»¶ã€é©ç”¨ã—ãŸè¨­å®šï¼š$settingsä»¶ã€‚';
   }
 
   @override
   String get backupRefreshFailed =>
-      'データを読み込みました。すべての設定を更新するには、Bloomeeを終了して再度開いてください。';
+      'ãƒ‡ãƒ¼ã‚¿ã‚’èª­ã¿è¾¼ã¿ã¾ã—ãŸã€‚ã™ã¹ã¦ã®è¨­å®šã‚’æ›´æ–°ã™ã‚‹ã«ã¯ã€Viberrrã‚’çµ‚äº†ã—ã¦å†åº¦é–‹ã„ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get backupRecoveryCopies => '復元用コピー';
+  String get backupRecoveryCopies => 'å¾©å…ƒç”¨ã‚³ãƒ”ãƒ¼';
 
   @override
-  String get backupNoRecoveryCopies => '復元用コピーはまだありません。';
+  String get backupNoRecoveryCopies => 'å¾©å…ƒç”¨ã‚³ãƒ”ãƒ¼ã¯ã¾ã ã‚ã‚Šã¾ã›ã‚“ã€‚';
 
   @override
-  String get backupRecoveryAutomatic => '自動バックアップ';
+  String get backupRecoveryAutomatic => 'è‡ªå‹•ãƒãƒƒã‚¯ã‚¢ãƒƒãƒ—';
 
   @override
-  String get backupRecoveryBeforeImport => '読み込み前';
+  String get backupRecoveryBeforeImport => 'èª­ã¿è¾¼ã¿å‰';
 
   @override
-  String get backupRecoveryBeforeReset => 'リセット前';
+  String get backupRecoveryBeforeReset => 'ãƒªã‚»ãƒƒãƒˆå‰';
 
   @override
-  String get backupCancelReset => 'リセットを取り消す';
+  String get backupCancelReset => 'ãƒªã‚»ãƒƒãƒˆã‚’å–ã‚Šæ¶ˆã™';
 
   @override
-  String get libraryRecoveryTitle => '見つからないライブラリを復元';
+  String get libraryRecoveryTitle => 'è¦‹ã¤ã‹ã‚‰ãªã„ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã‚’å¾©å…ƒ';
 
   @override
   String get libraryRecoverySubtitle =>
-      '以前のバージョンから保持されているプレイリストとダウンロード記録を探します。';
+      'ä»¥å‰ã®ãƒãƒ¼ã‚¸ãƒ§ãƒ³ã‹ã‚‰ä¿æŒã•ã‚Œã¦ã„ã‚‹ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã¨ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰è¨˜éŒ²ã‚’æŽ¢ã—ã¾ã™ã€‚';
 
   @override
   String get libraryRecoveryChooseSource =>
-      'スキャンする保存済みデータベースを選択してください。現在のライブラリと元のファイルは保持されます。';
+      'ã‚¹ã‚­ãƒ£ãƒ³ã™ã‚‹ä¿å­˜æ¸ˆã¿ãƒ‡ãƒ¼ã‚¿ãƒ™ãƒ¼ã‚¹ã‚’é¸æŠžã—ã¦ãã ã•ã„ã€‚ç¾åœ¨ã®ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã¨å…ƒã®ãƒ•ã‚¡ã‚¤ãƒ«ã¯ä¿æŒã•ã‚Œã¾ã™ã€‚';
 
   @override
   String get libraryRecoveryNoSources =>
-      '保存済みデータベースが見つかりませんでした。音声ファイルだけでは、元のプレイリストへの所属は復元できません。';
+      'ä¿å­˜æ¸ˆã¿ãƒ‡ãƒ¼ã‚¿ãƒ™ãƒ¼ã‚¹ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸã€‚éŸ³å£°ãƒ•ã‚¡ã‚¤ãƒ«ã ã‘ã§ã¯ã€å…ƒã®ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã¸ã®æ‰€å±žã¯å¾©å…ƒã§ãã¾ã›ã‚“ã€‚';
 
   @override
   String libraryRecoverySummary(
       int tracks, int playlists, int downloads, int unavailable) {
-    return '曲$tracks曲、プレイリスト$playlists件、ダウンロード記録$downloads件が見つかりました。現在利用できないファイルは$unavailable件です。これらの記録は保持されます。';
+    return 'æ›²$tracksæ›²ã€ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆ$playlistsä»¶ã€ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰è¨˜éŒ²$downloadsä»¶ãŒè¦‹ã¤ã‹ã‚Šã¾ã—ãŸã€‚ç¾åœ¨åˆ©ç”¨ã§ããªã„ãƒ•ã‚¡ã‚¤ãƒ«ã¯$unavailableä»¶ã§ã™ã€‚ã“ã‚Œã‚‰ã®è¨˜éŒ²ã¯ä¿æŒã•ã‚Œã¾ã™ã€‚';
   }
 
   @override
   String libraryRecoveryWarnings(int broken) {
-    return 'このコピーから復元できなかった破損したプレイリスト参照：$broken件。';
+    return 'ã“ã®ã‚³ãƒ”ãƒ¼ã‹ã‚‰å¾©å…ƒã§ããªã‹ã£ãŸç ´æã—ãŸãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆå‚ç…§ï¼š$brokenä»¶ã€‚';
   }
 
   @override
   String get libraryRecoveryMergeDetails =>
-      '復元では、不足している曲、プレイリスト項目、ダウンロード記録を追加します。既存のプレイリスト、ファイルの関連付け、設定は保持されます。最初に復元用コピーを作成します。別の保存済みコピーにライブラリの他のデータが含まれている場合は、そのコピーでも繰り返してください。';
+      'å¾©å…ƒã§ã¯ã€ä¸è¶³ã—ã¦ã„ã‚‹æ›²ã€ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆé …ç›®ã€ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰è¨˜éŒ²ã‚’è¿½åŠ ã—ã¾ã™ã€‚æ—¢å­˜ã®ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã€ãƒ•ã‚¡ã‚¤ãƒ«ã®é–¢é€£ä»˜ã‘ã€è¨­å®šã¯ä¿æŒã•ã‚Œã¾ã™ã€‚æœ€åˆã«å¾©å…ƒç”¨ã‚³ãƒ”ãƒ¼ã‚’ä½œæˆã—ã¾ã™ã€‚åˆ¥ã®ä¿å­˜æ¸ˆã¿ã‚³ãƒ”ãƒ¼ã«ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã®ä»–ã®ãƒ‡ãƒ¼ã‚¿ãŒå«ã¾ã‚Œã¦ã„ã‚‹å ´åˆã¯ã€ãã®ã‚³ãƒ”ãƒ¼ã§ã‚‚ç¹°ã‚Šè¿”ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get libraryRecoveryMerge => '復元したライブラリを統合';
+  String get libraryRecoveryMerge => 'å¾©å…ƒã—ãŸãƒ©ã‚¤ãƒ–ãƒ©ãƒªã‚’çµ±åˆ';
 
   @override
   String libraryRecoveryComplete(int entries, int downloads) {
-    return '復元完了。追加したプレイリスト項目：$entries件、ダウンロード記録：$downloads件。';
+    return 'å¾©å…ƒå®Œäº†ã€‚è¿½åŠ ã—ãŸãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆé …ç›®ï¼š$entriesä»¶ã€ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰è¨˜éŒ²ï¼š$downloadsä»¶ã€‚';
   }
 
   @override
-  String get backupStartupFailed => 'Bloomeeを起動できませんでした';
+  String get backupStartupFailed => 'Viberrrã‚’èµ·å‹•ã§ãã¾ã›ã‚“ã§ã—ãŸ';
 
   @override
   String get backupStartupFailedDetails =>
-      'データベースを自動修復・置換せずに起動を停止しました。アプリを終了して再試行してください。このエラーを報告する際はアプリのデータを保持してください。';
+      'ãƒ‡ãƒ¼ã‚¿ãƒ™ãƒ¼ã‚¹ã‚’è‡ªå‹•ä¿®å¾©ãƒ»ç½®æ›ã›ãšã«èµ·å‹•ã‚’åœæ­¢ã—ã¾ã—ãŸã€‚ã‚¢ãƒ—ãƒªã‚’çµ‚äº†ã—ã¦å†è©¦è¡Œã—ã¦ãã ã•ã„ã€‚ã“ã®ã‚¨ãƒ©ãƒ¼ã‚’å ±å‘Šã™ã‚‹éš›ã¯ã‚¢ãƒ—ãƒªã®ãƒ‡ãƒ¼ã‚¿ã‚’ä¿æŒã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get lyricsTitle => '歌詞';
+  String get lyricsTitle => 'æ­Œè©ž';
 
   @override
-  String get lyricsEnterFullscreen => '歌詞を全画面表示';
+  String get lyricsEnterFullscreen => 'æ­Œè©žã‚’å…¨ç”»é¢è¡¨ç¤º';
 
   @override
-  String get lyricsExitFullscreen => '全画面表示を終了';
+  String get lyricsExitFullscreen => 'å…¨ç”»é¢è¡¨ç¤ºã‚’çµ‚äº†';
 
   @override
-  String get lyricsFollowPlayback => '再生に合わせてスクロール';
+  String get lyricsFollowPlayback => 'å†ç”Ÿã«åˆã‚ã›ã¦ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«';
 
   @override
-  String get lyricsTimingEarlier => '早く表示';
+  String get lyricsTimingEarlier => 'æ—©ãè¡¨ç¤º';
 
   @override
-  String get lyricsTimingLater => '遅く表示';
+  String get lyricsTimingLater => 'é…ãè¡¨ç¤º';
 
   @override
-  String get lyricsTimingSave => '表示タイミングを保存';
+  String get lyricsTimingSave => 'è¡¨ç¤ºã‚¿ã‚¤ãƒŸãƒ³ã‚°ã‚’ä¿å­˜';
 
   @override
-  String get lyricsSaved => '歌詞を保存しました。';
+  String get lyricsSaved => 'æ­Œè©žã‚’ä¿å­˜ã—ã¾ã—ãŸã€‚';
 
   @override
-  String get lyricsSaveFailed => '歌詞を保存できませんでした。再試行してください。';
+  String get lyricsSaveFailed => 'æ­Œè©žã‚’ä¿å­˜ã§ãã¾ã›ã‚“ã§ã—ãŸã€‚å†è©¦è¡Œã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get lyricsDeleteFailed => '保存した歌詞を削除できませんでした。再試行してください。';
+  String get lyricsDeleteFailed => 'ä¿å­˜ã—ãŸæ­Œè©žã‚’å‰Šé™¤ã§ãã¾ã›ã‚“ã§ã—ãŸã€‚å†è©¦è¡Œã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get artistTopSongs => '人気の曲';
+  String get artistTopSongs => 'äººæ°—ã®æ›²';
 
   @override
-  String get artistLoadFailed => 'アーティストを読み込めませんでした';
+  String get artistLoadFailed => 'ã‚¢ãƒ¼ãƒ†ã‚£ã‚¹ãƒˆã‚’èª­ã¿è¾¼ã‚ã¾ã›ã‚“ã§ã—ãŸ';
 
   @override
-  String get artistNoTopSongs => '人気の曲はありません';
+  String get artistNoTopSongs => 'äººæ°—ã®æ›²ã¯ã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get artistNoAlbums => 'アルバムはありません';
+  String get artistNoAlbums => 'ã‚¢ãƒ«ãƒãƒ ã¯ã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get snackbarOpeningArtistPage => 'アーティストの元のページを開きます。';
+  String get snackbarOpeningArtistPage => 'ã‚¢ãƒ¼ãƒ†ã‚£ã‚¹ãƒˆã®å…ƒã®ãƒšãƒ¼ã‚¸ã‚’é–‹ãã¾ã™ã€‚';
 
   @override
-  String get snackbarOpeningPlaylistPage => 'プレイリストの元のページを開きます。';
+  String get snackbarOpeningPlaylistPage => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã®å…ƒã®ãƒšãƒ¼ã‚¸ã‚’é–‹ãã¾ã™ã€‚';
 
   @override
-  String get playlistSaveOrderFailed => 'プレイリストの順序を保存できませんでした。再試行してください。';
+  String get playlistSaveOrderFailed => 'ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã®é †åºã‚’ä¿å­˜ã§ãã¾ã›ã‚“ã§ã—ãŸã€‚å†è©¦è¡Œã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get playlistReorderTracksHint => 'ハンドルを長押しして曲順を変更';
+  String get playlistReorderTracksHint => 'ãƒãƒ³ãƒ‰ãƒ«ã‚’é•·æŠ¼ã—ã—ã¦æ›²é †ã‚’å¤‰æ›´';
 
   @override
-  String get playlistTrackCountLabel => '曲数';
+  String get playlistTrackCountLabel => 'æ›²æ•°';
 
   @override
-  String get playlistDescription => '説明';
+  String get playlistDescription => 'èª¬æ˜Ž';
 
   @override
-  String get playlistOriginalUrl => '元のURL';
+  String get playlistOriginalUrl => 'å…ƒã®URL';
 
   @override
-  String get searchSearching => '検索中…';
+  String get searchSearching => 'æ¤œç´¢ä¸­â€¦';
 
   @override
-  String get searchSuggestions => '候補';
+  String get searchSuggestions => 'å€™è£œ';
 
   @override
-  String get searchTopResults => '上位の検索結果';
+  String get searchTopResults => 'ä¸Šä½ã®æ¤œç´¢çµæžœ';
 
   @override
-  String get changelogEmpty => '変更履歴はありません。';
+  String get changelogEmpty => 'å¤‰æ›´å±¥æ­´ã¯ã‚ã‚Šã¾ã›ã‚“ã€‚';
 
   @override
-  String get changelogTitle => '新機能と変更点';
+  String get changelogTitle => 'æ–°æ©Ÿèƒ½ã¨å¤‰æ›´ç‚¹';
 
   @override
-  String get changelogLatest => '最新';
+  String get changelogLatest => 'æœ€æ–°';
 
   @override
-  String get changelogNext => '次のバージョン';
+  String get changelogNext => 'æ¬¡ã®ãƒãƒ¼ã‚¸ãƒ§ãƒ³';
 
   @override
   String changelogVersion(String version) {
-    return 'バージョン $version';
+    return 'ãƒãƒ¼ã‚¸ãƒ§ãƒ³ $version';
   }
 
   @override
-  String get pluginBootstrapIncomplete => 'セットアップ未完了';
+  String get pluginBootstrapIncomplete => 'ã‚»ãƒƒãƒˆã‚¢ãƒƒãƒ—æœªå®Œäº†';
 
   @override
   String get pluginBootstrapRetryBody =>
-      '一部のプラグインをインストールできませんでした。再試行してセットアップを完了してください。';
+      'ä¸€éƒ¨ã®ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‚’ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã§ãã¾ã›ã‚“ã§ã—ãŸã€‚å†è©¦è¡Œã—ã¦ã‚»ãƒƒãƒˆã‚¢ãƒƒãƒ—ã‚’å®Œäº†ã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get pluginBootstrapInternetTitle => 'インターネット接続が必要です';
+  String get pluginBootstrapInternetTitle => 'ã‚¤ãƒ³ã‚¿ãƒ¼ãƒãƒƒãƒˆæŽ¥ç¶šãŒå¿…è¦ã§ã™';
 
   @override
   String get pluginBootstrapInternetBody =>
-      '国の検出とプラグインエンジンの設定のため、Bloomeeは初回にインターネット接続を必要とします。';
+      'å›½ã®æ¤œå‡ºã¨ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã‚¨ãƒ³ã‚¸ãƒ³ã®è¨­å®šã®ãŸã‚ã€Viberrrã¯åˆå›žã«ã‚¤ãƒ³ã‚¿ãƒ¼ãƒãƒƒãƒˆæŽ¥ç¶šã‚’å¿…è¦ã¨ã—ã¾ã™ã€‚';
 
   @override
-  String get buttonExit => '終了';
+  String get buttonExit => 'çµ‚äº†';
 
   @override
-  String get eqSource => 'イコライザーの種類';
+  String get eqSource => 'ã‚¤ã‚³ãƒ©ã‚¤ã‚¶ãƒ¼ã®ç¨®é¡ž';
 
   @override
-  String get eqBuiltin => 'アプリ内イコライザー';
+  String get eqBuiltin => 'ã‚¢ãƒ—ãƒªå†…ã‚¤ã‚³ãƒ©ã‚¤ã‚¶ãƒ¼';
 
   @override
-  String get eqBuiltinSubtitle => '10バンドイコライザー';
+  String get eqBuiltinSubtitle => '10ãƒãƒ³ãƒ‰ã‚¤ã‚³ãƒ©ã‚¤ã‚¶ãƒ¼';
 
   @override
-  String get eqDevice => '端末のイコライザー';
+  String get eqDevice => 'ç«¯æœ«ã®ã‚¤ã‚³ãƒ©ã‚¤ã‚¶ãƒ¼';
 
   @override
-  String get eqDeviceSubtitle => 'システム / Dolby Atmos';
+  String get eqDeviceSubtitle => 'ã‚·ã‚¹ãƒ†ãƒ  / Dolby Atmos';
 
   @override
-  String get eqDeviceHint => 'アプリ内イコライザーは無効です。端末のサウンド設定でイコライザーを設定してください。';
+  String get eqDeviceHint => 'ã‚¢ãƒ—ãƒªå†…ã‚¤ã‚³ãƒ©ã‚¤ã‚¶ãƒ¼ã¯ç„¡åŠ¹ã§ã™ã€‚ç«¯æœ«ã®ã‚µã‚¦ãƒ³ãƒ‰è¨­å®šã§ã‚¤ã‚³ãƒ©ã‚¤ã‚¶ãƒ¼ã‚’è¨­å®šã—ã¦ãã ã•ã„ã€‚';
 
   @override
-  String get eqPresets => 'プリセット';
+  String get eqPresets => 'ãƒ—ãƒªã‚»ãƒƒãƒˆ';
 
   @override
-  String get eqCustomCurve => 'カスタムカーブ';
+  String get eqCustomCurve => 'ã‚«ã‚¹ã‚¿ãƒ ã‚«ãƒ¼ãƒ–';
 
   @override
-  String get shortcutMuted => 'ミュート';
+  String get shortcutMuted => 'ãƒŸãƒ¥ãƒ¼ãƒˆ';
 
   @override
-  String get shortcutUnmuted => 'ミュート解除';
+  String get shortcutUnmuted => 'ãƒŸãƒ¥ãƒ¼ãƒˆè§£é™¤';
 
   @override
-  String get shortcutShuffleOn => 'シャッフル オン';
+  String get shortcutShuffleOn => 'ã‚·ãƒ£ãƒƒãƒ•ãƒ« ã‚ªãƒ³';
 
   @override
-  String get shortcutShuffleOff => 'シャッフル オフ';
+  String get shortcutShuffleOff => 'ã‚·ãƒ£ãƒƒãƒ•ãƒ« ã‚ªãƒ•';
 
   @override
-  String get shortcutRepeatOff => 'リピート オフ';
+  String get shortcutRepeatOff => 'ãƒªãƒ”ãƒ¼ãƒˆ ã‚ªãƒ•';
 
   @override
-  String get shortcutLiked => 'お気に入りに追加しました';
+  String get shortcutLiked => 'ãŠæ°—ã«å…¥ã‚Šã«è¿½åŠ ã—ã¾ã—ãŸ';
 
   @override
-  String get shortcutUnliked => 'お気に入りから削除しました';
+  String get shortcutUnliked => 'ãŠæ°—ã«å…¥ã‚Šã‹ã‚‰å‰Šé™¤ã—ã¾ã—ãŸ';
 
   @override
   String downloadFolderSelectFailed(String error) {
-    return 'ダウンロードフォルダーを選択できませんでした：$error';
+    return 'ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ãƒ•ã‚©ãƒ«ãƒ€ãƒ¼ã‚’é¸æŠžã§ãã¾ã›ã‚“ã§ã—ãŸï¼š$error';
   }
 
   @override
-  String get aboutVersionUnavailable => 'バージョンを取得できません';
+  String get aboutVersionUnavailable => 'ãƒãƒ¼ã‚¸ãƒ§ãƒ³ã‚’å–å¾—ã§ãã¾ã›ã‚“';
 
   @override
   String get backupNewCopyDetails =>
-      '別のプレイリストを作成し、お気に入りを統合します。既存のプレイリストは保持されます。選択した履歴と設定も読み込みます。';
+      'åˆ¥ã®ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã‚’ä½œæˆã—ã€ãŠæ°—ã«å…¥ã‚Šã‚’çµ±åˆã—ã¾ã™ã€‚æ—¢å­˜ã®ãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã¯ä¿æŒã•ã‚Œã¾ã™ã€‚é¸æŠžã—ãŸå±¥æ­´ã¨è¨­å®šã‚‚èª­ã¿è¾¼ã¿ã¾ã™ã€‚';
 
   @override
-  String get changelogCurrent => '現在';
+  String get changelogCurrent => 'ç¾åœ¨';
 
   @override
-  String get backupLibrary => 'ライブラリ（プレイリスト、お気に入り、保存済みコレクション）';
+  String get backupLibrary => 'ãƒ©ã‚¤ãƒ–ãƒ©ãƒªï¼ˆãƒ—ãƒ¬ã‚¤ãƒªã‚¹ãƒˆã€ãŠæ°—ã«å…¥ã‚Šã€ä¿å­˜æ¸ˆã¿ã‚³ãƒ¬ã‚¯ã‚·ãƒ§ãƒ³ï¼‰';
 
   @override
-  String get eqPresetFlat => 'フラット';
+  String get eqPresetFlat => 'ãƒ•ãƒ©ãƒƒãƒˆ';
 
   @override
-  String get eqPresetAcoustic => 'アコースティック';
+  String get eqPresetAcoustic => 'ã‚¢ã‚³ãƒ¼ã‚¹ãƒ†ã‚£ãƒƒã‚¯';
 
   @override
-  String get eqPresetBassBoost => '低音強調';
+  String get eqPresetBassBoost => 'ä½ŽéŸ³å¼·èª¿';
 
   @override
-  String get eqPresetBassReducer => '低音低減';
+  String get eqPresetBassReducer => 'ä½ŽéŸ³ä½Žæ¸›';
 
   @override
-  String get eqPresetClassical => 'クラシック';
+  String get eqPresetClassical => 'ã‚¯ãƒ©ã‚·ãƒƒã‚¯';
 
   @override
-  String get eqPresetDance => 'ダンス';
+  String get eqPresetDance => 'ãƒ€ãƒ³ã‚¹';
 
   @override
-  String get eqPresetDeep => 'ディープ';
+  String get eqPresetDeep => 'ãƒ‡ã‚£ãƒ¼ãƒ—';
 
   @override
   String get eqPresetEDM => 'EDM';
 
   @override
-  String get eqPresetElectronic => 'エレクトロニック';
+  String get eqPresetElectronic => 'ã‚¨ãƒ¬ã‚¯ãƒˆãƒ­ãƒ‹ãƒƒã‚¯';
 
   @override
-  String get eqPresetHipHop => 'ヒップホップ';
+  String get eqPresetHipHop => 'ãƒ’ãƒƒãƒ—ãƒ›ãƒƒãƒ—';
 
   @override
-  String get eqPresetJazz => 'ジャズ';
+  String get eqPresetJazz => 'ã‚¸ãƒ£ã‚º';
 
   @override
-  String get eqPresetLatin => 'ラテン';
+  String get eqPresetLatin => 'ãƒ©ãƒ†ãƒ³';
 
   @override
-  String get eqPresetLive => 'ライブ';
+  String get eqPresetLive => 'ãƒ©ã‚¤ãƒ–';
 
   @override
-  String get eqPresetLounge => 'ラウンジ';
+  String get eqPresetLounge => 'ãƒ©ã‚¦ãƒ³ã‚¸';
 
   @override
-  String get eqPresetMetal => 'メタル';
+  String get eqPresetMetal => 'ãƒ¡ã‚¿ãƒ«';
 
   @override
-  String get eqPresetPiano => 'ピアノ';
+  String get eqPresetPiano => 'ãƒ”ã‚¢ãƒŽ';
 
   @override
-  String get eqPresetPop => 'ポップ';
+  String get eqPresetPop => 'ãƒãƒƒãƒ—';
 
   @override
   String get eqPresetRB => 'R&B';
 
   @override
-  String get eqPresetRock => 'ロック';
+  String get eqPresetRock => 'ãƒ­ãƒƒã‚¯';
 
   @override
-  String get eqPresetSmallSpeakers => '小型スピーカー';
+  String get eqPresetSmallSpeakers => 'å°åž‹ã‚¹ãƒ”ãƒ¼ã‚«ãƒ¼';
 
   @override
-  String get eqPresetSpokenWord => 'スピーチ';
+  String get eqPresetSpokenWord => 'ã‚¹ãƒ”ãƒ¼ãƒ';
 
   @override
-  String get eqPresetTrebleBoost => '高音強調';
+  String get eqPresetTrebleBoost => 'é«˜éŸ³å¼·èª¿';
 
   @override
-  String get eqPresetTrebleReducer => '高音低減';
+  String get eqPresetTrebleReducer => 'é«˜éŸ³ä½Žæ¸›';
 
   @override
-  String get eqPresetVocalBooster => 'ボーカル強調';
+  String get eqPresetVocalBooster => 'ãƒœãƒ¼ã‚«ãƒ«å¼·èª¿';
 
   @override
-  String get eqPresetCustom => 'カスタム';
+  String get eqPresetCustom => 'ã‚«ã‚¹ã‚¿ãƒ ';
 
   @override
-  String get lastfmStatusSection => 'スクロブルの状態';
+  String get lastfmStatusSection => 'ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«ã®çŠ¶æ…‹';
 
   @override
-  String get lastfmStatusSynced => 'すべて同期済み';
+  String get lastfmStatusSynced => 'ã™ã¹ã¦åŒæœŸæ¸ˆã¿';
 
   @override
-  String get lastfmStatusSending => '送信中…';
+  String get lastfmStatusSending => 'é€ä¿¡ä¸­â€¦';
 
   @override
   String lastfmStatusQueued(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count件のスクロブルが待機中',
+      other: '$countä»¶ã®ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«ãŒå¾…æ©Ÿä¸­',
     );
     return '$_temp0';
   }
 
   @override
-  String get lastfmStatusRetrying => 'オフライン · まもなく再試行します';
+  String get lastfmStatusRetrying => 'ã‚ªãƒ•ãƒ©ã‚¤ãƒ³ Â· ã¾ã‚‚ãªãå†è©¦è¡Œã—ã¾ã™';
 
   @override
-  String get lastfmStatusAuthPaused => '一時停止中 · 再度サインインしてください';
+  String get lastfmStatusAuthPaused => 'ä¸€æ™‚åœæ­¢ä¸­ Â· å†åº¦ã‚µã‚¤ãƒ³ã‚¤ãƒ³ã—ã¦ãã ã•ã„';
 
   @override
-  String get lastfmStatusOff => 'スクロブルはオフです';
+  String get lastfmStatusOff => 'ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«ã¯ã‚ªãƒ•ã§ã™';
 
   @override
-  String get lastfmStatQueued => '待機中';
+  String get lastfmStatQueued => 'å¾…æ©Ÿä¸­';
 
   @override
-  String get lastfmStatLastSent => '最後の送信';
+  String get lastfmStatLastSent => 'æœ€å¾Œã®é€ä¿¡';
 
   @override
-  String get lastfmNever => 'なし';
+  String get lastfmNever => 'ãªã—';
 
   @override
-  String get lastfmJustNow => 'たった今';
+  String get lastfmJustNow => 'ãŸã£ãŸä»Š';
 
   @override
   String lastfmMinutesAgo(int n) {
-    return '$n分前';
+    return '$nåˆ†å‰';
   }
 
   @override
   String lastfmHoursAgo(int n) {
-    return '$n時間前';
+    return '$næ™‚é–“å‰';
   }
 
   @override
   String lastfmDaysAgo(int n) {
-    return '$n日前';
+    return '$næ—¥å‰';
   }
 
   @override
-  String get lastfmLastTrack => '最後のスクロブル';
+  String get lastfmLastTrack => 'æœ€å¾Œã®ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«';
 
   @override
   String get lastfmErrorNetwork =>
-      'Last.fm に接続できませんでした。スクロブルは保存されており、自動的に送信されます。';
+      'Last.fm ã«æŽ¥ç¶šã§ãã¾ã›ã‚“ã§ã—ãŸã€‚ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«ã¯ä¿å­˜ã•ã‚Œã¦ãŠã‚Šã€è‡ªå‹•çš„ã«é€ä¿¡ã•ã‚Œã¾ã™ã€‚';
 
   @override
-  String get lastfmErrorAuth => 'Last.fm のセッションが無効になりました。キーを削除して、もう一度認証してください。';
+  String get lastfmErrorAuth => 'Last.fm ã®ã‚»ãƒƒã‚·ãƒ§ãƒ³ãŒç„¡åŠ¹ã«ãªã‚Šã¾ã—ãŸã€‚ã‚­ãƒ¼ã‚’å‰Šé™¤ã—ã¦ã€ã‚‚ã†ä¸€åº¦èªè¨¼ã—ã¦ãã ã•ã„ã€‚';
 
   @override
   String lastfmErrorRejected(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Last.fm が$count件のスクロブルを拒否したため、破棄されました。',
+      other: 'Last.fm ãŒ$countä»¶ã®ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«ã‚’æ‹’å¦ã—ãŸãŸã‚ã€ç ´æ£„ã•ã‚Œã¾ã—ãŸã€‚',
     );
     return '$_temp0';
   }
 
   @override
-  String get lastfmSyncNow => '今すぐ同期';
+  String get lastfmSyncNow => 'ä»Šã™ãåŒæœŸ';
 
   @override
-  String get lastfmClearQueue => 'キューを消去';
+  String get lastfmClearQueue => 'ã‚­ãƒ¥ãƒ¼ã‚’æ¶ˆåŽ»';
 
   @override
-  String get lastfmQueueCleared => 'スクロブルのキューを消去しました';
+  String get lastfmQueueCleared => 'ã‚¹ã‚¯ãƒ­ãƒ–ãƒ«ã®ã‚­ãƒ¥ãƒ¼ã‚’æ¶ˆåŽ»ã—ã¾ã—ãŸ';
 
   @override
   String get settingsDiscord => 'Discord';
 
   @override
-  String get settingsDiscordSubtitle => 'Rich Presence：聴いている曲を表示します。';
+  String get settingsDiscordSubtitle => 'Rich Presenceï¼šè´ã„ã¦ã„ã‚‹æ›²ã‚’è¡¨ç¤ºã—ã¾ã™ã€‚';
 
   @override
   String get discordTitle => 'Discord';
 
   @override
-  String get discordEnable => 'Discord に表示';
+  String get discordEnable => 'Discord ã«è¡¨ç¤º';
 
   @override
-  String get discordEnableSubtitle => '再生中の曲を Discord プロフィールで共有します。';
+  String get discordEnableSubtitle => 'å†ç”Ÿä¸­ã®æ›²ã‚’ Discord ãƒ—ãƒ­ãƒ•ã‚£ãƒ¼ãƒ«ã§å…±æœ‰ã—ã¾ã™ã€‚';
 
   @override
-  String get discordStatusIdle => '共有の準備完了';
+  String get discordStatusIdle => 'å…±æœ‰ã®æº–å‚™å®Œäº†';
 
   @override
-  String get discordStatusConnecting => 'Discord に接続中…';
+  String get discordStatusConnecting => 'Discord ã«æŽ¥ç¶šä¸­â€¦';
 
   @override
   String discordStatusConnected(String name) {
-    return '$name として接続中';
+    return '$name ã¨ã—ã¦æŽ¥ç¶šä¸­';
   }
 
   @override
-  String get discordStatusConnectedNoUser => 'Discord に接続済み';
+  String get discordStatusConnectedNoUser => 'Discord ã«æŽ¥ç¶šæ¸ˆã¿';
 
   @override
-  String get discordStatusNotFound => 'Discord が起動していません';
+  String get discordStatusNotFound => 'Discord ãŒèµ·å‹•ã—ã¦ã„ã¾ã›ã‚“';
 
   @override
-  String get discordStatusError => 'Discord が接続を拒否しました';
+  String get discordStatusError => 'Discord ãŒæŽ¥ç¶šã‚’æ‹’å¦ã—ã¾ã—ãŸ';
 
   @override
-  String get discordReconnect => '再接続';
+  String get discordReconnect => 'å†æŽ¥ç¶š';
 
   @override
-  String get discordSectionPreview => 'プレビュー';
+  String get discordSectionPreview => 'ãƒ—ãƒ¬ãƒ“ãƒ¥ãƒ¼';
 
   @override
-  String get discordSectionCard => '外観';
+  String get discordSectionCard => 'å¤–è¦³';
 
   @override
-  String get discordSectionPrivacy => 'プライバシー';
+  String get discordSectionPrivacy => 'ãƒ—ãƒ©ã‚¤ãƒã‚·ãƒ¼';
 
   @override
-  String get discordPreviewEmpty => '曲を再生するとカードをプレビューできます。';
+  String get discordPreviewEmpty => 'æ›²ã‚’å†ç”Ÿã™ã‚‹ã¨ã‚«ãƒ¼ãƒ‰ã‚’ãƒ—ãƒ¬ãƒ“ãƒ¥ãƒ¼ã§ãã¾ã™ã€‚';
 
   @override
-  String get discordKindListening => 'Bloomee を聴いています';
+  String get discordKindListening => 'Viberrr ã‚’è´ã„ã¦ã„ã¾ã™';
 
   @override
-  String get discordWhenPaused => '一時停止中';
+  String get discordWhenPaused => 'ä¸€æ™‚åœæ­¢ä¸­';
 
   @override
-  String get discordPausedKeep => '表示を続ける';
+  String get discordPausedKeep => 'è¡¨ç¤ºã‚’ç¶šã‘ã‚‹';
 
   @override
-  String get discordPausedHideLater => '5 分後に非表示';
+  String get discordPausedHideLater => '5 åˆ†å¾Œã«éžè¡¨ç¤º';
 
   @override
-  String get discordPausedHide => 'すぐに非表示';
+  String get discordPausedHide => 'ã™ãã«éžè¡¨ç¤º';
 
   @override
-  String get discordShowArtwork => 'アルバムアート';
+  String get discordShowArtwork => 'ã‚¢ãƒ«ãƒãƒ ã‚¢ãƒ¼ãƒˆ';
 
   @override
-  String get discordShowArtworkSubtitle => '再生／一時停止バッジ付きのジャケット。';
+  String get discordShowArtworkSubtitle => 'å†ç”Ÿï¼ä¸€æ™‚åœæ­¢ãƒãƒƒã‚¸ä»˜ãã®ã‚¸ãƒ£ã‚±ãƒƒãƒˆã€‚';
 
   @override
-  String get discordShowProgress => 'タイムバー';
+  String get discordShowProgress => 'ã‚¿ã‚¤ãƒ ãƒãƒ¼';
 
   @override
-  String get discordShowProgressSubtitle => 'シークに追従するリアルタイムの進行バー。';
+  String get discordShowProgressSubtitle => 'ã‚·ãƒ¼ã‚¯ã«è¿½å¾“ã™ã‚‹ãƒªã‚¢ãƒ«ã‚¿ã‚¤ãƒ ã®é€²è¡Œãƒãƒ¼ã€‚';
 
   @override
-  String get discordShowLinks => 'クリックできるリンク';
+  String get discordShowLinks => 'ã‚¯ãƒªãƒƒã‚¯ã§ãã‚‹ãƒªãƒ³ã‚¯';
 
   @override
-  String get discordShowLinksSubtitle => '曲・アーティスト・アルバムのページを開きます。';
+  String get discordShowLinksSubtitle => 'æ›²ãƒ»ã‚¢ãƒ¼ãƒ†ã‚£ã‚¹ãƒˆãƒ»ã‚¢ãƒ«ãƒãƒ ã®ãƒšãƒ¼ã‚¸ã‚’é–‹ãã¾ã™ã€‚';
 
   @override
-  String get discordShareLocal => 'ローカルファイルを共有';
+  String get discordShareLocal => 'ãƒ­ãƒ¼ã‚«ãƒ«ãƒ•ã‚¡ã‚¤ãƒ«ã‚’å…±æœ‰';
 
   @override
-  String get discordShareLocalSubtitle => 'ローカルライブラリの曲も表示します。';
+  String get discordShareLocalSubtitle => 'ãƒ­ãƒ¼ã‚«ãƒ«ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã®æ›²ã‚‚è¡¨ç¤ºã—ã¾ã™ã€‚';
 
   @override
   String get discordFooter =>
-      'このコンピューターで Discord デスクトップアプリが起動している必要があります。変更はすぐに反映されます。Discord の更新はおよそ 4 秒に 1 回までです。';
+      'ã“ã®ã‚³ãƒ³ãƒ”ãƒ¥ãƒ¼ã‚¿ãƒ¼ã§ Discord ãƒ‡ã‚¹ã‚¯ãƒˆãƒƒãƒ—ã‚¢ãƒ—ãƒªãŒèµ·å‹•ã—ã¦ã„ã‚‹å¿…è¦ãŒã‚ã‚Šã¾ã™ã€‚å¤‰æ›´ã¯ã™ãã«åæ˜ ã•ã‚Œã¾ã™ã€‚Discord ã®æ›´æ–°ã¯ãŠã‚ˆã 4 ç§’ã« 1 å›žã¾ã§ã§ã™ã€‚';
 
   @override
   String discordStatusRetry(int seconds) {
-    return '$seconds 秒後に再試行';
+    return '$seconds ç§’å¾Œã«å†è©¦è¡Œ';
   }
 
   @override
-  String get discordStatusIdleDetail => '音楽を再生すると自動で接続します。';
+  String get discordStatusIdleDetail => 'éŸ³æ¥½ã‚’å†ç”Ÿã™ã‚‹ã¨è‡ªå‹•ã§æŽ¥ç¶šã—ã¾ã™ã€‚';
 
   @override
-  String get discordPausedKeepSubtitle => 'タイムバーなしで一時停止バッジを表示します。';
+  String get discordPausedKeepSubtitle => 'ã‚¿ã‚¤ãƒ ãƒãƒ¼ãªã—ã§ä¸€æ™‚åœæ­¢ãƒãƒƒã‚¸ã‚’è¡¨ç¤ºã—ã¾ã™ã€‚';
 
   @override
-  String get discordPausedHideLaterSubtitle => '短い一時停止では残り、長いと消えます。';
+  String get discordPausedHideLaterSubtitle => 'çŸ­ã„ä¸€æ™‚åœæ­¢ã§ã¯æ®‹ã‚Šã€é•·ã„ã¨æ¶ˆãˆã¾ã™ã€‚';
 
   @override
-  String get discordPausedHideSubtitle => '一時停止するとすぐに消えます。';
+  String get discordPausedHideSubtitle => 'ä¸€æ™‚åœæ­¢ã™ã‚‹ã¨ã™ãã«æ¶ˆãˆã¾ã™ã€‚';
 
   @override
-  String get discordPreviewCaption => 'Discord でフレンドに見える表示です。';
+  String get discordPreviewCaption => 'Discord ã§ãƒ•ãƒ¬ãƒ³ãƒ‰ã«è¦‹ãˆã‚‹è¡¨ç¤ºã§ã™ã€‚';
 
   @override
-  String get discordStatusText => 'ステータス表示';
+  String get discordStatusText => 'ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹è¡¨ç¤º';
 
   @override
-  String get discordStatusTextSubtitle => '名前の横にフレンドから見える内容。';
+  String get discordStatusTextSubtitle => 'åå‰ã®æ¨ªã«ãƒ•ãƒ¬ãƒ³ãƒ‰ã‹ã‚‰è¦‹ãˆã‚‹å†…å®¹ã€‚';
 
   @override
-  String get discordStatusTextApp => 'アプリ名';
+  String get discordStatusTextApp => 'ã‚¢ãƒ—ãƒªå';
 
   @override
-  String get discordStatusTextArtist => 'アーティスト';
+  String get discordStatusTextArtist => 'ã‚¢ãƒ¼ãƒ†ã‚£ã‚¹ãƒˆ';
 
   @override
-  String get discordStatusTextSong => '曲名';
+  String get discordStatusTextSong => 'æ›²å';
 
   @override
-  String get libraryReorderHint => 'ドラッグして並べ替え';
+  String get libraryReorderHint => 'ãƒ‰ãƒ©ãƒƒã‚°ã—ã¦ä¸¦ã¹æ›¿ãˆ';
 
   @override
-  String get libraryReorderHintPinned => 'ドラッグして並べ替え。ピン留めした項目は上に固定されます。';
+  String get libraryReorderHintPinned => 'ãƒ‰ãƒ©ãƒƒã‚°ã—ã¦ä¸¦ã¹æ›¿ãˆã€‚ãƒ”ãƒ³ç•™ã‚ã—ãŸé …ç›®ã¯ä¸Šã«å›ºå®šã•ã‚Œã¾ã™ã€‚';
 
   @override
-  String get tooltipRemoveFromQueue => 'キューから削除';
+  String get tooltipRemoveFromQueue => 'ã‚­ãƒ¥ãƒ¼ã‹ã‚‰å‰Šé™¤';
 
   @override
-  String get windowMinimize => '最小化';
+  String get windowMinimize => 'æœ€å°åŒ–';
 
   @override
-  String get windowMaximize => '最大化';
+  String get windowMaximize => 'æœ€å¤§åŒ–';
 
   @override
-  String get windowRestore => '元に戻す (縮小)';
+  String get windowRestore => 'å…ƒã«æˆ»ã™ (ç¸®å°)';
 
   @override
-  String get windowClose => '閉じる';
+  String get windowClose => 'é–‰ã˜ã‚‹';
 
   @override
-  String get settingsWindow => 'ウィンドウとトレイ';
+  String get settingsWindow => 'ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦ã¨ãƒˆãƒ¬ã‚¤';
 
   @override
-  String get settingsWindowSubtitle => '閉じるボタン、トレイアイコン、バックグラウンド再生';
+  String get settingsWindowSubtitle => 'é–‰ã˜ã‚‹ãƒœã‚¿ãƒ³ã€ãƒˆãƒ¬ã‚¤ã‚¢ã‚¤ã‚³ãƒ³ã€ãƒãƒƒã‚¯ã‚°ãƒ©ã‚¦ãƒ³ãƒ‰å†ç”Ÿ';
 
   @override
-  String get windowCloseSection => 'ウィンドウを閉じたとき';
+  String get windowCloseSection => 'ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦ã‚’é–‰ã˜ãŸã¨ã';
 
   @override
-  String get windowCloseTray => 'システムトレイで再生を続ける';
+  String get windowCloseTray => 'ã‚·ã‚¹ãƒ†ãƒ ãƒˆãƒ¬ã‚¤ã§å†ç”Ÿã‚’ç¶šã‘ã‚‹';
 
   @override
-  String get windowCloseTrayMac => 'メニューバーで再生を続ける';
+  String get windowCloseTrayMac => 'ãƒ¡ãƒ‹ãƒ¥ãƒ¼ãƒãƒ¼ã§å†ç”Ÿã‚’ç¶šã‘ã‚‹';
 
   @override
   String get windowCloseTraySubtitle =>
-      'ウィンドウを隠して音楽を再生し続けます。リソースの使用が最も少なくなります。';
+      'ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦ã‚’éš ã—ã¦éŸ³æ¥½ã‚’å†ç”Ÿã—ç¶šã‘ã¾ã™ã€‚ãƒªã‚½ãƒ¼ã‚¹ã®ä½¿ç”¨ãŒæœ€ã‚‚å°‘ãªããªã‚Šã¾ã™ã€‚';
 
   @override
-  String get windowCloseMinimize => 'ウィンドウを最小化';
+  String get windowCloseMinimize => 'ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦ã‚’æœ€å°åŒ–';
 
   @override
-  String get windowCloseMinimizeSubtitle => 'ウィンドウをタスクバーに最小化して再生を続けます。';
+  String get windowCloseMinimizeSubtitle => 'ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦ã‚’ã‚¿ã‚¹ã‚¯ãƒãƒ¼ã«æœ€å°åŒ–ã—ã¦å†ç”Ÿã‚’ç¶šã‘ã¾ã™ã€‚';
 
   @override
-  String get windowCloseMinimizeSubtitleMac => 'ウィンドウをDockに最小化して再生を続けます。';
+  String get windowCloseMinimizeSubtitleMac => 'ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦ã‚’Dockã«æœ€å°åŒ–ã—ã¦å†ç”Ÿã‚’ç¶šã‘ã¾ã™ã€‚';
 
   @override
-  String get windowCloseQuit => 'Bloomeeを終了';
+  String get windowCloseQuit => 'Viberrrã‚’çµ‚äº†';
 
   @override
-  String get windowCloseQuitSubtitle => '再生を停止し、アプリを完全に終了します。';
+  String get windowCloseQuitSubtitle => 'å†ç”Ÿã‚’åœæ­¢ã—ã€ã‚¢ãƒ—ãƒªã‚’å®Œå…¨ã«çµ‚äº†ã—ã¾ã™ã€‚';
 
   @override
-  String get windowTrayUnavailable => 'システムトレイが使えないため、閉じるとウィンドウが最小化されます。';
+  String get windowTrayUnavailable => 'ã‚·ã‚¹ãƒ†ãƒ ãƒˆãƒ¬ã‚¤ãŒä½¿ãˆãªã„ãŸã‚ã€é–‰ã˜ã‚‹ã¨ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦ãŒæœ€å°åŒ–ã•ã‚Œã¾ã™ã€‚';
 
   @override
-  String get windowTrayMenuSection => 'トレイメニュー';
+  String get windowTrayMenuSection => 'ãƒˆãƒ¬ã‚¤ãƒ¡ãƒ‹ãƒ¥ãƒ¼';
 
   @override
-  String get windowTrayFootnote => 'トレイアイコンをクリックするとBloomeeに戻り、右クリックで再生操作ができます。';
+  String get windowTrayFootnote => 'ãƒˆãƒ¬ã‚¤ã‚¢ã‚¤ã‚³ãƒ³ã‚’ã‚¯ãƒªãƒƒã‚¯ã™ã‚‹ã¨Viberrrã«æˆ»ã‚Šã€å³ã‚¯ãƒªãƒƒã‚¯ã§å†ç”Ÿæ“ä½œãŒã§ãã¾ã™ã€‚';
 
   @override
   String get windowTrayFootnoteMac =>
-      'メニューバーのアイコンをクリックすると、再生操作やBloomeeへの復帰ができます。';
+      'ãƒ¡ãƒ‹ãƒ¥ãƒ¼ãƒãƒ¼ã®ã‚¢ã‚¤ã‚³ãƒ³ã‚’ã‚¯ãƒªãƒƒã‚¯ã™ã‚‹ã¨ã€å†ç”Ÿæ“ä½œã‚„Viberrrã¸ã®å¾©å¸°ãŒã§ãã¾ã™ã€‚';
 
   @override
   String get windowTrayFootnoteLinux =>
-      'トレイアイコンのメニューから再生を操作できます。GNOMEではAppIndicator拡張機能が必要です。';
+      'ãƒˆãƒ¬ã‚¤ã‚¢ã‚¤ã‚³ãƒ³ã®ãƒ¡ãƒ‹ãƒ¥ãƒ¼ã‹ã‚‰å†ç”Ÿã‚’æ“ä½œã§ãã¾ã™ã€‚GNOMEã§ã¯AppIndicatoræ‹¡å¼µæ©Ÿèƒ½ãŒå¿…è¦ã§ã™ã€‚';
 
   @override
-  String get trayNothingPlaying => '再生していません';
+  String get trayNothingPlaying => 'å†ç”Ÿã—ã¦ã„ã¾ã›ã‚“';
 
   @override
-  String get trayPlay => '再生';
+  String get trayPlay => 'å†ç”Ÿ';
 
   @override
-  String get trayPause => '一時停止';
+  String get trayPause => 'ä¸€æ™‚åœæ­¢';
 
   @override
-  String get trayNext => '次へ';
+  String get trayNext => 'æ¬¡ã¸';
 
   @override
-  String get trayPrevious => '前へ';
+  String get trayPrevious => 'å‰ã¸';
 
   @override
-  String get trayShowWindow => 'Bloomeeを表示';
+  String get trayShowWindow => 'Viberrrã‚’è¡¨ç¤º';
 
   @override
-  String get trayHideWindow => 'Bloomeeを隠す';
+  String get trayHideWindow => 'Viberrrã‚’éš ã™';
 
   @override
-  String get trayQuit => 'Bloomeeを終了';
+  String get trayQuit => 'Viberrrã‚’çµ‚äº†';
 
   @override
-  String get feedKindAnnouncement => 'お知らせ';
+  String get feedKindAnnouncement => 'ãŠçŸ¥ã‚‰ã›';
 
   @override
-  String get feedKindApp => '新しいアプリ';
+  String get feedKindApp => 'æ–°ã—ã„ã‚¢ãƒ—ãƒª';
 
   @override
-  String get feedKindForm => '登録';
+  String get feedKindForm => 'ç™»éŒ²';
 
   @override
-  String get feedKindNotice => '重要';
+  String get feedKindNotice => 'é‡è¦';
 
   @override
-  String get feedKindUpdate => 'アップデート';
+  String get feedKindUpdate => 'ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆ';
 
   @override
   String feedUpdateTitle(String version) {
-    return 'Bloomee $version が利用可能です';
+    return 'Viberrr $version ãŒåˆ©ç”¨å¯èƒ½ã§ã™';
   }
 
   @override
-  String get feedUpdateBody => '新機能を確認してダウンロードしましょう。';
+  String get feedUpdateBody => 'æ–°æ©Ÿèƒ½ã‚’ç¢ºèªã—ã¦ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã—ã¾ã—ã‚‡ã†ã€‚';
 
   @override
-  String get feedUpdateAction => 'アップデートを見る';
+  String get feedUpdateAction => 'ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆã‚’è¦‹ã‚‹';
 
   @override
-  String get feedOpen => '開く';
+  String get feedOpen => 'é–‹ã';
 
   @override
-  String get feedDismiss => '閉じる';
+  String get feedDismiss => 'é–‰ã˜ã‚‹';
 
   @override
-  String get feedNew => '新着';
+  String get feedNew => 'æ–°ç€';
 
   @override
-  String get feedDraft => '下書き';
+  String get feedDraft => 'ä¸‹æ›¸ã';
 
   @override
-  String get feedPreview => '下書きをプレビュー';
+  String get feedPreview => 'ä¸‹æ›¸ãã‚’ãƒ—ãƒ¬ãƒ“ãƒ¥ãƒ¼';
 
   @override
-  String get feedEmpty => '新しいお知らせはありません';
+  String get feedEmpty => 'æ–°ã—ã„ãŠçŸ¥ã‚‰ã›ã¯ã‚ã‚Šã¾ã›ã‚“';
 
   @override
-  String get feedEmptySubtitle => 'お知らせ、新しいアプリ、アップデートがここに表示されます。';
+  String get feedEmptySubtitle => 'ãŠçŸ¥ã‚‰ã›ã€æ–°ã—ã„ã‚¢ãƒ—ãƒªã€ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆãŒã“ã“ã«è¡¨ç¤ºã•ã‚Œã¾ã™ã€‚';
 
   @override
-  String get settingsNotifications => 'アップデートとお知らせ';
+  String get settingsNotifications => 'ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆã¨ãŠçŸ¥ã‚‰ã›';
 
   @override
-  String get settingsNotificationsSubtitle => 'アップデート通知、お知らせ、告知';
+  String get settingsNotificationsSubtitle => 'ã‚¢ãƒƒãƒ—ãƒ‡ãƒ¼ãƒˆé€šçŸ¥ã€ãŠçŸ¥ã‚‰ã›ã€å‘ŠçŸ¥';
 
   @override
-  String get feedSection => 'お知らせと告知';
+  String get feedSection => 'ãŠçŸ¥ã‚‰ã›ã¨å‘ŠçŸ¥';
 
   @override
-  String get feedOnHome => 'ホームに表示';
+  String get feedOnHome => 'ãƒ›ãƒ¼ãƒ ã«è¡¨ç¤º';
 
   @override
-  String get feedOnHomeSubtitle => 'お知らせや新しいアプリを小さなカードで表示します。重要なお知らせは常に表示されます。';
+  String get feedOnHomeSubtitle => 'ãŠçŸ¥ã‚‰ã›ã‚„æ–°ã—ã„ã‚¢ãƒ—ãƒªã‚’å°ã•ãªã‚«ãƒ¼ãƒ‰ã§è¡¨ç¤ºã—ã¾ã™ã€‚é‡è¦ãªãŠçŸ¥ã‚‰ã›ã¯å¸¸ã«è¡¨ç¤ºã•ã‚Œã¾ã™ã€‚';
 }

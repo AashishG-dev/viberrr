@@ -1,4 +1,4 @@
-// ignore: unused_import
+﻿// ignore: unused_import
 import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
@@ -9,579 +9,579 @@ class AppLocalizationsHi extends AppLocalizations {
   AppLocalizationsHi([String locale = 'hi']) : super(locale);
 
   @override
-  String get onboardingTitle => 'Bloomee में आपका स्वागत है';
+  String get onboardingTitle => 'Viberrr à¤®à¥‡à¤‚ à¤†à¤ªà¤•à¤¾ à¤¸à¥à¤µà¤¾à¤—à¤¤ à¤¹à¥ˆ';
 
   @override
-  String get onboardingSubtitle => 'आइए आपकी भाषा और क्षेत्र सेट करें।';
+  String get onboardingSubtitle => 'à¤†à¤‡à¤ à¤†à¤ªà¤•à¥€ à¤­à¤¾à¤·à¤¾ à¤”à¤° à¤•à¥à¤·à¥‡à¤¤à¥à¤° à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get continueButton => 'आगे बढ़ें';
+  String get continueButton => 'à¤†à¤—à¥‡ à¤¬à¤¢à¤¼à¥‡à¤‚';
 
   @override
-  String get navHome => 'होम';
+  String get navHome => 'à¤¹à¥‹à¤®';
 
   @override
-  String get navLibrary => 'लाइब्रेरी';
+  String get navLibrary => 'à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€';
 
   @override
-  String get navSearch => 'खोजें';
+  String get navSearch => 'à¤–à¥‹à¤œà¥‡à¤‚';
 
   @override
-  String get navLocal => 'लोकल';
+  String get navLocal => 'à¤²à¥‹à¤•à¤²';
 
   @override
-  String get navOffline => 'ऑफ़लाइन';
+  String get navOffline => 'à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨';
 
   @override
-  String get playerEnjoyingFrom => 'यहाँ से सुन रहे हैं';
+  String get playerEnjoyingFrom => 'à¤¯à¤¹à¤¾à¤ à¤¸à¥‡ à¤¸à¥à¤¨ à¤°à¤¹à¥‡ à¤¹à¥ˆà¤‚';
 
   @override
-  String get playerPlayWithMix => 'ऑटो-मिक्स प्ले';
+  String get playerPlayWithMix => 'à¤‘à¤Ÿà¥‹-à¤®à¤¿à¤•à¥à¤¸ à¤ªà¥à¤²à¥‡';
 
   @override
-  String get playerPlayNext => 'अगला चलाएँ';
+  String get playerPlayNext => 'à¤…à¤—à¤²à¤¾ à¤šà¤²à¤¾à¤à¤';
 
   @override
-  String get playerAddToQueue => 'कतार में जोड़ें';
+  String get playerAddToQueue => 'à¤•à¤¤à¤¾à¤° à¤®à¥‡à¤‚ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚';
 
   @override
-  String get playerAddToFavorites => 'पसंदीदा में जोड़ें';
+  String get playerAddToFavorites => 'à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤®à¥‡à¤‚ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚';
 
   @override
-  String get playerNoLyricsFound => 'कोई लिरिक्स नहीं मिले';
+  String get playerNoLyricsFound => 'à¤•à¥‹à¤ˆ à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¥‡';
 
   @override
   String get playerLyricsNoPlugin =>
-      'लिरिक्स दिखाने वाला कोई प्लगइन सेट नहीं है। इसे इंस्टॉल करने के लिए सेटिंग्स → प्लगइन्स में जाएँ।';
+      'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤¦à¤¿à¤–à¤¾à¤¨à¥‡ à¤µà¤¾à¤²à¤¾ à¤•à¥‹à¤ˆ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤¸à¥‡à¤Ÿ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤ à¤‡à¤¸à¥‡ à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—à¥à¤¸ â†’ à¤ªà¥à¤²à¤—à¤‡à¤¨à¥à¤¸ à¤®à¥‡à¤‚ à¤œà¤¾à¤à¤à¥¤';
 
   @override
-  String get localMusicTitle => 'लोकल';
+  String get localMusicTitle => 'à¤²à¥‹à¤•à¤²';
 
   @override
-  String get localMusicGrantPermission => 'अनुमति दें';
+  String get localMusicGrantPermission => 'à¤…à¤¨à¥à¤®à¤¤à¤¿ à¤¦à¥‡à¤‚';
 
   @override
-  String get localMusicStorageAccessRequired => 'स्टोरेज की अनुमति चाहिए';
+  String get localMusicStorageAccessRequired => 'à¤¸à¥à¤Ÿà¥‹à¤°à¥‡à¤œ à¤•à¥€ à¤…à¤¨à¥à¤®à¤¤à¤¿ à¤šà¤¾à¤¹à¤¿à¤';
 
   @override
   String get localMusicStorageAccessDesc =>
-      'कृपया अपने डिवाइस पर मौजूद ऑडियो फ़ाइलों को स्कैन करने और चलाने की अनुमति दें।';
+      'à¤•à¥ƒà¤ªà¤¯à¤¾ à¤…à¤ªà¤¨à¥‡ à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤ªà¤° à¤®à¥Œà¤œà¥‚à¤¦ à¤‘à¤¡à¤¿à¤¯à¥‹ à¤«à¤¼à¤¾à¤‡à¤²à¥‹à¤‚ à¤•à¥‹ à¤¸à¥à¤•à¥ˆà¤¨ à¤•à¤°à¤¨à¥‡ à¤”à¤° à¤šà¤²à¤¾à¤¨à¥‡ à¤•à¥€ à¤…à¤¨à¥à¤®à¤¤à¤¿ à¤¦à¥‡à¤‚à¥¤';
 
   @override
-  String get localMusicAddFolder => 'म्यूज़िक फ़ोल्डर जोड़ें';
+  String get localMusicAddFolder => 'à¤®à¥à¤¯à¥‚à¤œà¤¼à¤¿à¤• à¤«à¤¼à¥‹à¤²à¥à¤¡à¤° à¤œà¥‹à¤¡à¤¼à¥‡à¤‚';
 
   @override
-  String get localMusicScanNow => 'अभी स्कैन करें';
+  String get localMusicScanNow => 'à¤…à¤­à¥€ à¤¸à¥à¤•à¥ˆà¤¨ à¤•à¤°à¥‡à¤‚';
 
   @override
   String localMusicScanFailed(String message) {
-    return 'स्कैन विफल: $message';
+    return 'à¤¸à¥à¤•à¥ˆà¤¨ à¤µà¤¿à¤«à¤²: $message';
   }
 
   @override
   String get localMusicScanning =>
-      'ऑडियो फ़ाइलों के लिए डिवाइस को स्कैन किया जा रहा है...';
+      'à¤‘à¤¡à¤¿à¤¯à¥‹ à¤«à¤¼à¤¾à¤‡à¤²à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤•à¥‹ à¤¸à¥à¤•à¥ˆà¤¨ à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆ...';
 
   @override
-  String get localMusicShuffle => 'शफ़ल';
+  String get localMusicShuffle => 'à¤¶à¤«à¤¼à¤²';
 
   @override
-  String get localMusicPlayAll => 'सभी चलाएँ';
+  String get localMusicPlayAll => 'à¤¸à¤­à¥€ à¤šà¤²à¤¾à¤à¤';
 
   @override
-  String get localMusicSearchHint => 'लोकल म्यूज़िक खोजें...';
+  String get localMusicSearchHint => 'à¤²à¥‹à¤•à¤² à¤®à¥à¤¯à¥‚à¤œà¤¼à¤¿à¤• à¤–à¥‹à¤œà¥‡à¤‚...';
 
   @override
-  String get localMusicRescanDevice => 'डिवाइस को फिर से स्कैन करें';
+  String get localMusicRescanDevice => 'à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤•à¥‹ à¤«à¤¿à¤° à¤¸à¥‡ à¤¸à¥à¤•à¥ˆà¤¨ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get buttonCancel => 'रद्द करें';
+  String get buttonCancel => 'à¤°à¤¦à¥à¤¦ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get buttonDelete => 'हटाएँ';
+  String get buttonDelete => 'à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get buttonOk => 'ठीक है';
+  String get buttonOk => 'à¤ à¥€à¤• à¤¹à¥ˆ';
 
   @override
-  String get buttonUpdate => 'अपडेट करें';
+  String get buttonUpdate => 'à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get buttonDownload => 'डाउनलोड करें';
+  String get buttonDownload => 'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get buttonLater => 'बाद में';
+  String get buttonLater => 'à¤¬à¤¾à¤¦ à¤®à¥‡à¤‚';
 
   @override
-  String get buttonInfo => 'जानकारी';
+  String get buttonInfo => 'à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€';
 
   @override
-  String get buttonMore => 'और विकल्प';
+  String get buttonMore => 'à¤”à¤° à¤µà¤¿à¤•à¤²à¥à¤ª';
 
   @override
-  String get dialogDeleteTrack => 'ट्रैक हटाएँ';
+  String get dialogDeleteTrack => 'à¤Ÿà¥à¤°à¥ˆà¤• à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
   String dialogDeleteTrackMessage(String title) {
-    return 'क्या आप वाकई \"$title\" को अपने डिवाइस से हटाना चाहते हैं? यह कार्रवाई वापस नहीं ली जा सकेगी।';
+    return 'à¤•à¥à¤¯à¤¾ à¤†à¤ª à¤µà¤¾à¤•à¤ˆ \"$title\" à¤•à¥‹ à¤…à¤ªà¤¨à¥‡ à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤¸à¥‡ à¤¹à¤Ÿà¤¾à¤¨à¤¾ à¤šà¤¾à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚? à¤¯à¤¹ à¤•à¤¾à¤°à¥à¤°à¤µà¤¾à¤ˆ à¤µà¤¾à¤ªà¤¸ à¤¨à¤¹à¥€à¤‚ à¤²à¥€ à¤œà¤¾ à¤¸à¤•à¥‡à¤—à¥€à¥¤';
   }
 
   @override
   String get dialogDeleteTrackLinkedPlaylists =>
-      'यह ट्रैक यहाँ से भी हटा दिया जाएगा:';
+      'à¤¯à¤¹ à¤Ÿà¥à¤°à¥ˆà¤• à¤¯à¤¹à¤¾à¤ à¤¸à¥‡ à¤­à¥€ à¤¹à¤Ÿà¤¾ à¤¦à¤¿à¤¯à¤¾ à¤œà¤¾à¤à¤—à¤¾:';
 
   @override
-  String get dialogDontAskAgain => 'मुझसे दोबारा न पूछें';
+  String get dialogDontAskAgain => 'à¤®à¥à¤à¤¸à¥‡ à¤¦à¥‹à¤¬à¤¾à¤°à¤¾ à¤¨ à¤ªà¥‚à¤›à¥‡à¤‚';
 
   @override
-  String get dialogUpdateAvailable => 'अपडेट उपलब्ध है';
+  String get dialogUpdateAvailable => 'à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¹à¥ˆ';
 
   @override
-  String get dialogUpdateNow => 'अभी अपडेट करें';
+  String get dialogUpdateNow => 'à¤…à¤­à¥€ à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get dialogDownloadPlaylist => 'प्लेलिस्ट डाउनलोड करें';
+  String get dialogDownloadPlaylist => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¤°à¥‡à¤‚';
 
   @override
   String dialogDownloadPlaylistMessage(int count, String title) {
-    return 'क्या आप \"$title\" से $count गाने डाउनलोड करना चाहते हैं? इससे वे डाउनलोड कतार में जुड़ जाएँगे।';
+    return 'à¤•à¥à¤¯à¤¾ à¤†à¤ª \"$title\" à¤¸à¥‡ $count à¤—à¤¾à¤¨à¥‡ à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¤°à¤¨à¤¾ à¤šà¤¾à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚? à¤‡à¤¸à¤¸à¥‡ à¤µà¥‡ à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¤¤à¤¾à¤° à¤®à¥‡à¤‚ à¤œà¥à¤¡à¤¼ à¤œà¤¾à¤à¤à¤—à¥‡à¥¤';
   }
 
   @override
-  String get dialogDownloadAll => 'सभी डाउनलोड करें';
+  String get dialogDownloadAll => 'à¤¸à¤­à¥€ à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get playlistEdit => 'प्लेलिस्ट संपादित करें';
+  String get playlistEdit => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¸à¤‚à¤ªà¤¾à¤¦à¤¿à¤¤ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get playlistShareFile => 'फ़ाइल शेयर करें';
+  String get playlistShareFile => 'à¤«à¤¼à¤¾à¤‡à¤² à¤¶à¥‡à¤¯à¤° à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get playlistExportFile => 'फ़ाइल एक्सपोर्ट करें';
+  String get playlistExportFile => 'à¤«à¤¼à¤¾à¤‡à¤² à¤à¤•à¥à¤¸à¤ªà¥‹à¤°à¥à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get playlistPlay => 'चलाएँ';
+  String get playlistPlay => 'à¤šà¤²à¤¾à¤à¤';
 
   @override
-  String get playlistAddToQueue => 'कतार में प्लेलिस्ट जोड़ें';
+  String get playlistAddToQueue => 'à¤•à¤¤à¤¾à¤° à¤®à¥‡à¤‚ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚';
 
   @override
-  String get playlistShare => 'प्लेलिस्ट शेयर करें';
+  String get playlistShare => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¶à¥‡à¤¯à¤° à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get playlistDelete => 'प्लेलिस्ट हटाएँ';
+  String get playlistDelete => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get playlistEmptyState => 'अभी कोई गाने नहीं हैं!';
+  String get playlistEmptyState => 'à¤…à¤­à¥€ à¤•à¥‹à¤ˆ à¤—à¤¾à¤¨à¥‡ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¤‚!';
 
   @override
-  String get playlistAvailableOffline => 'ऑफ़लाइन उपलब्ध';
+  String get playlistAvailableOffline => 'à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨ à¤‰à¤ªà¤²à¤¬à¥à¤§';
 
   @override
-  String get playlistShuffle => 'शफ़ल';
+  String get playlistShuffle => 'à¤¶à¤«à¤¼à¤²';
 
   @override
   String get playlistNoMatchSearch =>
-      'आपकी खोज से मेल खाने वाली कोई प्लेलिस्ट नहीं है';
+      'à¤†à¤ªà¤•à¥€ à¤–à¥‹à¤œ à¤¸à¥‡ à¤®à¥‡à¤² à¤–à¤¾à¤¨à¥‡ à¤µà¤¾à¤²à¥€ à¤•à¥‹à¤ˆ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get playlistCreateNew => 'नई प्लेलिस्ट बनाएँ 😍';
+  String get playlistCreateNew => 'à¤¨à¤ˆ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¬à¤¨à¤¾à¤à¤ ðŸ˜';
 
   @override
   String get playlistCreateFirstOne =>
-      'अभी तक कोई प्लेलिस्ट नहीं है। शुरुआत करने के लिए अपनी पहली प्लेलिस्ट बनाएँ!';
+      'à¤…à¤­à¥€ à¤¤à¤• à¤•à¥‹à¤ˆ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤ à¤¶à¥à¤°à¥à¤†à¤¤ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤…à¤ªà¤¨à¥€ à¤ªà¤¹à¤²à¥€ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¬à¤¨à¤¾à¤à¤!';
 
   @override
-  String get addToPlaylistNoSongSelected => 'कोई गाना चुना नहीं गया';
+  String get addToPlaylistNoSongSelected => 'à¤•à¥‹à¤ˆ à¤—à¤¾à¤¨à¤¾ à¤šà¥à¤¨à¤¾ à¤¨à¤¹à¥€à¤‚ à¤—à¤¯à¤¾';
 
   @override
-  String get createPlaylistDialogBarrierLabel => 'प्लेलिस्ट बनाने का संवाद';
+  String get createPlaylistDialogBarrierLabel => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¬à¤¨à¤¾à¤¨à¥‡ à¤•à¤¾ à¤¸à¤‚à¤µà¤¾à¤¦';
 
   @override
-  String get createPlaylistDialogNameHint => 'समर वाइब्स';
+  String get createPlaylistDialogNameHint => 'à¤¸à¤®à¤° à¤µà¤¾à¤‡à¤¬à¥à¤¸';
 
   @override
-  String get createPlaylistDialogCreate => 'बनाएँ';
+  String get createPlaylistDialogCreate => 'à¤¬à¤¨à¤¾à¤à¤';
 
   @override
   String playlistSongCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count गाने',
-      one: '$count गाना',
+      other: '$count à¤—à¤¾à¤¨à¥‡',
+      one: '$count à¤—à¤¾à¤¨à¤¾',
     );
     return '$_temp0';
   }
 
   @override
   String playlistRemovedTrack(String title, String playlist) {
-    return '$playlist से $title हटा दिया गया';
+    return '$playlist à¤¸à¥‡ $title à¤¹à¤Ÿà¤¾ à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾';
   }
 
   @override
-  String get playlistFailedToLoad => 'प्लेलिस्ट लोड करने में विफल';
+  String get playlistFailedToLoad => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤²à¥‹à¤¡ à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤µà¤¿à¤«à¤²';
 
   @override
-  String get settingsTitle => 'सेटिंग्स';
+  String get settingsTitle => 'à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—à¥à¤¸';
 
   @override
-  String get settingsPlugins => 'प्लगइन्स';
+  String get settingsPlugins => 'à¤ªà¥à¤²à¤—à¤‡à¤¨à¥à¤¸';
 
   @override
-  String get settingsPluginsSubtitle => 'प्लगइन्स इंस्टॉल, लोड और मैनेज करें।';
+  String get settingsPluginsSubtitle => 'à¤ªà¥à¤²à¤—à¤‡à¤¨à¥à¤¸ à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤², à¤²à¥‹à¤¡ à¤”à¤° à¤®à¥ˆà¤¨à¥‡à¤œ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get settingsDownloads => 'डाउनलोड्स';
+  String get settingsDownloads => 'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡à¥à¤¸';
 
   @override
   String get settingsDownloadsSubtitle =>
-      'डाउनलोड पाथ, ऑडियो क्वालिटी और बहुत कुछ...';
+      'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤ªà¤¾à¤¥, à¤‘à¤¡à¤¿à¤¯à¥‹ à¤•à¥à¤µà¤¾à¤²à¤¿à¤Ÿà¥€ à¤”à¤° à¤¬à¤¹à¥à¤¤ à¤•à¥à¤›...';
 
   @override
-  String get settingsLocalTracks => 'लोकल ट्रैक्स';
+  String get settingsLocalTracks => 'à¤²à¥‹à¤•à¤² à¤Ÿà¥à¤°à¥ˆà¤•à¥à¤¸';
 
   @override
   String get settingsLocalTracksSubtitle =>
-      'स्कैन, फ़ोल्डर मैनेजमेंट और ऑटो-स्कैन सेटिंग्स।';
+      'à¤¸à¥à¤•à¥ˆà¤¨, à¤«à¤¼à¥‹à¤²à¥à¤¡à¤° à¤®à¥ˆà¤¨à¥‡à¤œà¤®à¥‡à¤‚à¤Ÿ à¤”à¤° à¤‘à¤Ÿà¥‹-à¤¸à¥à¤•à¥ˆà¤¨ à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—à¥à¤¸à¥¤';
 
   @override
-  String get settingsPlayer => 'प्लेयर सेटिंग्स';
+  String get settingsPlayer => 'à¤ªà¥à¤²à¥‡à¤¯à¤° à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—à¥à¤¸';
 
   @override
-  String get settingsPlayerSubtitle => 'स्ट्रीमिंग क्वालिटी, ऑटो प्ले आदि।';
+  String get settingsPlayerSubtitle => 'à¤¸à¥à¤Ÿà¥à¤°à¥€à¤®à¤¿à¤‚à¤— à¤•à¥à¤µà¤¾à¤²à¤¿à¤Ÿà¥€, à¤‘à¤Ÿà¥‹ à¤ªà¥à¤²à¥‡ à¤†à¤¦à¤¿à¥¤';
 
   @override
-  String get settingsPluginDefaults => 'प्लगइन डिफ़ॉल्ट्स';
+  String get settingsPluginDefaults => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤¡à¤¿à¤«à¤¼à¥‰à¤²à¥à¤Ÿà¥à¤¸';
 
   @override
   String get settingsPluginDefaultsSubtitle =>
-      'डिस्कवर सोर्स और रिज़ॉल्वर की प्राथमिकता सेट करें।';
+      'à¤¡à¤¿à¤¸à¥à¤•à¤µà¤° à¤¸à¥‹à¤°à¥à¤¸ à¤”à¤° à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤° à¤•à¥€ à¤ªà¥à¤°à¤¾à¤¥à¤®à¤¿à¤•à¤¤à¤¾ à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get settingsUIElements => 'UI एलिमेंट्स और सेवाएँ';
+  String get settingsUIElements => 'UI à¤à¤²à¤¿à¤®à¥‡à¤‚à¤Ÿà¥à¤¸ à¤”à¤° à¤¸à¥‡à¤µà¤¾à¤à¤';
 
   @override
   String get settingsUIElementsSubtitle =>
-      'ऑटो स्लाइड, ऐप के डिज़ाइन में बदलाव आदि।';
+      'à¤‘à¤Ÿà¥‹ à¤¸à¥à¤²à¤¾à¤‡à¤¡, à¤à¤ª à¤•à¥‡ à¤¡à¤¿à¤œà¤¼à¤¾à¤‡à¤¨ à¤®à¥‡à¤‚ à¤¬à¤¦à¤²à¤¾à¤µ à¤†à¤¦à¤¿à¥¤';
 
   @override
-  String get settingsLastFM => 'Last.FM सेटिंग्स';
+  String get settingsLastFM => 'Last.FM à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—à¥à¤¸';
 
   @override
   String get settingsLastFMSubtitle =>
-      'API Key, Secret, और स्क्रॉब्लिंग सेटिंग्स।';
+      'API Key, Secret, à¤”à¤° à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¥à¤²à¤¿à¤‚à¤— à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—à¥à¤¸à¥¤';
 
   @override
-  String get settingsStorage => 'स्टोरेज';
+  String get settingsStorage => 'à¤¸à¥à¤Ÿà¥‹à¤°à¥‡à¤œ';
 
   @override
   String get settingsStorageSubtitle =>
-      'बैकअप, कैश, हिस्ट्री, रीस्टोर और बहुत कुछ...';
+      'à¤¬à¥ˆà¤•à¤…à¤ª, à¤•à¥ˆà¤¶, à¤¹à¤¿à¤¸à¥à¤Ÿà¥à¤°à¥€, à¤°à¥€à¤¸à¥à¤Ÿà¥‹à¤° à¤”à¤° à¤¬à¤¹à¥à¤¤ à¤•à¥à¤›...';
 
   @override
-  String get settingsLanguageCountry => 'भाषा और देश';
+  String get settingsLanguageCountry => 'à¤­à¤¾à¤·à¤¾ à¤”à¤° à¤¦à¥‡à¤¶';
 
   @override
-  String get settingsLanguageCountrySubtitle => 'अपनी भाषा और देश का चयन करें।';
+  String get settingsLanguageCountrySubtitle => 'à¤…à¤ªà¤¨à¥€ à¤­à¤¾à¤·à¤¾ à¤”à¤° à¤¦à¥‡à¤¶ à¤•à¤¾ à¤šà¤¯à¤¨ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get settingsAbout => 'ऐप के बारे में';
+  String get settingsAbout => 'à¤à¤ª à¤•à¥‡ à¤¬à¤¾à¤°à¥‡ à¤®à¥‡à¤‚';
 
   @override
-  String get settingsAboutSubtitle => 'ऐप का वर्शन, डेवलपर की जानकारी आदि।';
+  String get settingsAboutSubtitle => 'à¤à¤ª à¤•à¤¾ à¤µà¤°à¥à¤¶à¤¨, à¤¡à¥‡à¤µà¤²à¤ªà¤° à¤•à¥€ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤†à¤¦à¤¿à¥¤';
 
   @override
-  String get settingsScanning => 'स्कैनिंग';
+  String get settingsScanning => 'à¤¸à¥à¤•à¥ˆà¤¨à¤¿à¤‚à¤—';
 
   @override
-  String get settingsMusicFolders => 'म्यूज़िक फ़ोल्डर्स';
+  String get settingsMusicFolders => 'à¤®à¥à¤¯à¥‚à¤œà¤¼à¤¿à¤• à¤«à¤¼à¥‹à¤²à¥à¤¡à¤°à¥à¤¸';
 
   @override
-  String get settingsQuality => 'क्वालिटी';
+  String get settingsQuality => 'à¤•à¥à¤µà¤¾à¤²à¤¿à¤Ÿà¥€';
 
   @override
-  String get settingsHistory => 'हिस्ट्री';
+  String get settingsHistory => 'à¤¹à¤¿à¤¸à¥à¤Ÿà¥à¤°à¥€';
 
   @override
-  String get settingsBackupRestore => 'बैकअप और रीस्टोर';
+  String get settingsBackupRestore => 'à¤¬à¥ˆà¤•à¤…à¤ª à¤”à¤° à¤°à¥€à¤¸à¥à¤Ÿà¥‹à¤°';
 
   @override
-  String get settingsAutomatic => 'ऑटोमैटिक';
+  String get settingsAutomatic => 'à¤‘à¤Ÿà¥‹à¤®à¥ˆà¤Ÿà¤¿à¤•';
 
   @override
-  String get settingsDangerZone => 'डेंजर ज़ोन';
+  String get settingsDangerZone => 'à¤¡à¥‡à¤‚à¤œà¤° à¤œà¤¼à¥‹à¤¨';
 
   @override
-  String get settingsScrobbling => 'स्क्रॉब्लिंग';
+  String get settingsScrobbling => 'à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¥à¤²à¤¿à¤‚à¤—';
 
   @override
-  String get settingsAuthentication => 'प्रमाणीकरण';
+  String get settingsAuthentication => 'à¤ªà¥à¤°à¤®à¤¾à¤£à¥€à¤•à¤°à¤£';
 
   @override
-  String get settingsHomeScreen => 'होम स्क्रीन';
+  String get settingsHomeScreen => 'à¤¹à¥‹à¤® à¤¸à¥à¤•à¥à¤°à¥€à¤¨';
 
   @override
-  String get settingsChartVisibility => 'चार्ट दिखाएँ';
+  String get settingsChartVisibility => 'à¤šà¤¾à¤°à¥à¤Ÿ à¤¦à¤¿à¤–à¤¾à¤à¤';
 
   @override
   String get dialogAddingToDownloadQueue =>
-      'डाउनलोड कतार में जोड़ा जा रहा है...';
+      'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¤¤à¤¾à¤° à¤®à¥‡à¤‚ à¤œà¥‹à¤¡à¤¼à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆ...';
 
   @override
-  String get emptyNoInternet => 'कोई इंटरनेट कनेक्शन नहीं!';
+  String get emptyNoInternet => 'à¤•à¥‹à¤ˆ à¤‡à¤‚à¤Ÿà¤°à¤¨à¥‡à¤Ÿ à¤•à¤¨à¥‡à¤•à¥à¤¶à¤¨ à¤¨à¤¹à¥€à¤‚!';
 
   @override
   String get emptyNoContentPlugin =>
-      'कोई कंटेंट प्लगइन मौजूद नहीं है। प्लगइन मैनेजर से एक कंटेंट रिज़ॉल्वर इंस्टॉल करें।';
+      'à¤•à¥‹à¤ˆ à¤•à¤‚à¤Ÿà¥‡à¤‚à¤Ÿ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤®à¥Œà¤œà¥‚à¤¦ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤®à¥ˆà¤¨à¥‡à¤œà¤° à¤¸à¥‡ à¤à¤• à¤•à¤‚à¤Ÿà¥‡à¤‚à¤Ÿ à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤° à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String get emptyRefreshingSource =>
-      'डिस्कवर सोर्स को रीफ्रेश किया जा रहा है... पुराना सोर्स अब उपलब्ध नहीं है।';
+      'à¤¡à¤¿à¤¸à¥à¤•à¤µà¤° à¤¸à¥‹à¤°à¥à¤¸ à¤•à¥‹ à¤°à¥€à¤«à¥à¤°à¥‡à¤¶ à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆ... à¤ªà¥à¤°à¤¾à¤¨à¤¾ à¤¸à¥‹à¤°à¥à¤¸ à¤…à¤¬ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤';
 
   @override
-  String get emptyNoTracks => 'कोई गाना मौजूद नहीं है';
+  String get emptyNoTracks => 'à¤•à¥‹à¤ˆ à¤—à¤¾à¤¨à¤¾ à¤®à¥Œà¤œà¥‚à¤¦ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get emptyNoResults => 'कोई परिणाम नहीं मिला';
+  String get emptyNoResults => 'à¤•à¥‹à¤ˆ à¤ªà¤°à¤¿à¤£à¤¾à¤® à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾';
 
   @override
   String snackbarDeletedTrack(String title) {
-    return '\"$title\" हटा दिया गया';
+    return '\"$title\" à¤¹à¤Ÿà¤¾ à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾';
   }
 
   @override
   String snackbarDeleteFailed(String title) {
-    return '\"$title\" हटाने में विफल';
+    return '\"$title\" à¤¹à¤Ÿà¤¾à¤¨à¥‡ à¤®à¥‡à¤‚ à¤µà¤¿à¤«à¤²';
   }
 
   @override
-  String get snackbarAddedToNextQueue => 'कतार में आगे जोड़ा गया';
+  String get snackbarAddedToNextQueue => 'à¤•à¤¤à¤¾à¤° à¤®à¥‡à¤‚ à¤†à¤—à¥‡ à¤œà¥‹à¤¡à¤¼à¤¾ à¤—à¤¯à¤¾';
 
   @override
-  String get snackbarAddedToQueue => 'कतार में जोड़ा गया';
+  String get snackbarAddedToQueue => 'à¤•à¤¤à¤¾à¤° à¤®à¥‡à¤‚ à¤œà¥‹à¤¡à¤¼à¤¾ à¤—à¤¯à¤¾';
 
   @override
   String snackbarAddedToLiked(String title) {
-    return '$title को पसंदीदा में जोड़ा गया!!';
+    return '$title à¤•à¥‹ à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤®à¥‡à¤‚ à¤œà¥‹à¤¡à¤¼à¤¾ à¤—à¤¯à¤¾!!';
   }
 
   @override
   String snackbarNowPlaying(String name) {
-    return '$name चल रहा है';
+    return '$name à¤šà¤² à¤°à¤¹à¤¾ à¤¹à¥ˆ';
   }
 
   @override
   String snackbarPlaylistAddedToQueue(String name) {
-    return '$name को कतार में जोड़ा गया';
+    return '$name à¤•à¥‹ à¤•à¤¤à¤¾à¤° à¤®à¥‡à¤‚ à¤œà¥‹à¤¡à¤¼à¤¾ à¤—à¤¯à¤¾';
   }
 
   @override
-  String get snackbarPlaylistUpdated => 'प्लेलिस्ट अपडेट हो गई!';
+  String get snackbarPlaylistUpdated => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤¹à¥‹ à¤—à¤ˆ!';
 
   @override
-  String get snackbarLinkCopied => 'लिंक कॉपी किया गया';
+  String get snackbarLinkCopied => 'à¤²à¤¿à¤‚à¤• à¤•à¥‰à¤ªà¥€ à¤•à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾';
 
   @override
-  String get snackbarCouldNotOpenLink => 'लिंक नहीं खोला जा सका';
+  String get snackbarCouldNotOpenLink => 'à¤²à¤¿à¤‚à¤• à¤¨à¤¹à¥€à¤‚ à¤–à¥‹à¤²à¤¾ à¤œà¤¾ à¤¸à¤•à¤¾';
 
   @override
   String snackbarSongsAddedToQueue(int count) {
-    return '$count गानों को डाउनलोड कतार में जोड़ा गया';
+    return '$count à¤—à¤¾à¤¨à¥‹à¤‚ à¤•à¥‹ à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¤¤à¤¾à¤° à¤®à¥‡à¤‚ à¤œà¥‹à¤¡à¤¼à¤¾ à¤—à¤¯à¤¾';
   }
 
   @override
-  String get searchHintExplore => 'आप क्या सुनना चाहते हैं?';
+  String get searchHintExplore => 'à¤†à¤ª à¤•à¥à¤¯à¤¾ à¤¸à¥à¤¨à¤¨à¤¾ à¤šà¤¾à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚?';
 
   @override
-  String get searchHintLibrary => 'लाइब्रेरी में खोजें...';
+  String get searchHintLibrary => 'à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤®à¥‡à¤‚ à¤–à¥‹à¤œà¥‡à¤‚...';
 
   @override
-  String get searchHintPlaylists => 'प्लेलिस्ट्स खोजें...';
+  String get searchHintPlaylists => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿà¥à¤¸ à¤–à¥‹à¤œà¥‡à¤‚...';
 
   @override
-  String get searchStartTyping => 'खोजने के लिए टाइप करना शुरू करें...';
+  String get searchStartTyping => 'à¤–à¥‹à¤œà¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤Ÿà¤¾à¤‡à¤ª à¤•à¤°à¤¨à¤¾ à¤¶à¥à¤°à¥‚ à¤•à¤°à¥‡à¤‚...';
 
   @override
-  String get searchNoSuggestions => 'कोई सुझाव नहीं मिला!';
+  String get searchNoSuggestions => 'à¤•à¥‹à¤ˆ à¤¸à¥à¤à¤¾à¤µ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾!';
 
   @override
   String get searchNoResults =>
-      'कोई परिणाम नहीं मिला!\nकुछ और खोज कर देखें या स्रोत बदलें।';
+      'à¤•à¥‹à¤ˆ à¤ªà¤°à¤¿à¤£à¤¾à¤® à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾!\nà¤•à¥à¤› à¤”à¤° à¤–à¥‹à¤œ à¤•à¤° à¤¦à¥‡à¤–à¥‡à¤‚ à¤¯à¤¾ à¤¸à¥à¤°à¥‹à¤¤ à¤¬à¤¦à¤²à¥‡à¤‚à¥¤';
 
   @override
-  String get searchFailed => 'खोज विफल रही!';
+  String get searchFailed => 'à¤–à¥‹à¤œ à¤µà¤¿à¤«à¤² à¤°à¤¹à¥€!';
 
   @override
-  String get searchDiscover => 'बेहतरीन संगीत खोजें...';
+  String get searchDiscover => 'à¤¬à¥‡à¤¹à¤¤à¤°à¥€à¤¨ à¤¸à¤‚à¤—à¥€à¤¤ à¤–à¥‹à¤œà¥‡à¤‚...';
 
   @override
-  String get searchSources => 'सोर्स';
+  String get searchSources => 'à¤¸à¥‹à¤°à¥à¤¸';
 
   @override
-  String get searchNoPlugins => 'कोई प्लगइन इंस्टॉल नहीं है';
+  String get searchNoPlugins => 'à¤•à¥‹à¤ˆ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get searchTracks => 'गाने';
+  String get searchTracks => 'à¤—à¤¾à¤¨à¥‡';
 
   @override
-  String get searchAlbums => 'एल्बम्स';
+  String get searchAlbums => 'à¤à¤²à¥à¤¬à¤®à¥à¤¸';
 
   @override
-  String get searchArtists => 'कलाकार';
+  String get searchArtists => 'à¤•à¤²à¤¾à¤•à¤¾à¤°';
 
   @override
-  String get searchPlaylists => 'प्लेलिस्ट्स';
+  String get searchPlaylists => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿà¥à¤¸';
 
   @override
-  String get exploreDiscover => 'डिस्कवर';
+  String get exploreDiscover => 'à¤¡à¤¿à¤¸à¥à¤•à¤µà¤°';
 
   @override
-  String get exploreRecently => 'हाल ही में बजाए गए';
+  String get exploreRecently => 'à¤¹à¤¾à¤² à¤¹à¥€ à¤®à¥‡à¤‚ à¤¬à¤œà¤¾à¤ à¤—à¤';
 
   @override
-  String get exploreLastFmPicks => 'Last.Fm पिक्स';
+  String get exploreLastFmPicks => 'Last.Fm à¤ªà¤¿à¤•à¥à¤¸';
 
   @override
-  String get exploreFailedToLoad => 'होम सेक्शन लोड नहीं हो पाया।';
+  String get exploreFailedToLoad => 'à¤¹à¥‹à¤® à¤¸à¥‡à¤•à¥à¤¶à¤¨ à¤²à¥‹à¤¡ à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹ à¤ªà¤¾à¤¯à¤¾à¥¤';
 
   @override
-  String get libraryTitle => 'लाइब्रेरी';
+  String get libraryTitle => 'à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€';
 
   @override
   String get libraryEmptyState =>
-      'आपकी लाइब्रेरी एकदम सूनी है। अपनी पसंद के कुछ बेहतरीन गाने जोड़ें!';
+      'à¤†à¤ªà¤•à¥€ à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤à¤•à¤¦à¤® à¤¸à¥‚à¤¨à¥€ à¤¹à¥ˆà¥¤ à¤…à¤ªà¤¨à¥€ à¤ªà¤¸à¤‚à¤¦ à¤•à¥‡ à¤•à¥à¤› à¤¬à¥‡à¤¹à¤¤à¤°à¥€à¤¨ à¤—à¤¾à¤¨à¥‡ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚!';
 
   @override
   String libraryIn(String playlistName) {
-    return '$playlistName में';
+    return '$playlistName à¤®à¥‡à¤‚';
   }
 
   @override
-  String get menuAddToPlaylist => 'प्लेलिस्ट में जोड़ें';
+  String get menuAddToPlaylist => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤®à¥‡à¤‚ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚';
 
   @override
-  String get menuSmartReplace => 'स्मार्ट रिप्लेस';
+  String get menuSmartReplace => 'à¤¸à¥à¤®à¤¾à¤°à¥à¤Ÿ à¤°à¤¿à¤ªà¥à¤²à¥‡à¤¸';
 
   @override
-  String get menuShare => 'शेयर करें';
+  String get menuShare => 'à¤¶à¥‡à¤¯à¤° à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get menuAvailableOffline => 'ऑफ़लाइन उपलब्ध';
+  String get menuAvailableOffline => 'à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨ à¤‰à¤ªà¤²à¤¬à¥à¤§';
 
   @override
-  String get menuDownload => 'डाउनलोड करें';
+  String get menuDownload => 'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get menuOpenOriginalLink => 'मूल लिंक खोलें';
+  String get menuOpenOriginalLink => 'à¤®à¥‚à¤² à¤²à¤¿à¤‚à¤• à¤–à¥‹à¤²à¥‡à¤‚';
 
   @override
-  String get menuDeleteTrack => 'हटाएँ';
+  String get menuDeleteTrack => 'à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get tooltipRemoveFromLibrary => 'लाइब्रेरी से हटाएँ';
+  String get tooltipRemoveFromLibrary => 'à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤¸à¥‡ à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get tooltipSaveToLibrary => 'लाइब्रेरी में सेव करें';
+  String get tooltipSaveToLibrary => 'à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤®à¥‡à¤‚ à¤¸à¥‡à¤µ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get tooltipOpenOriginalLink => 'मूल लिंक खोलें';
+  String get tooltipOpenOriginalLink => 'à¤®à¥‚à¤² à¤²à¤¿à¤‚à¤• à¤–à¥‹à¤²à¥‡à¤‚';
 
   @override
-  String get tooltipAvailableOffline => 'ऑफ़लाइन उपलब्ध';
+  String get tooltipAvailableOffline => 'à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨ à¤‰à¤ªà¤²à¤¬à¥à¤§';
 
   @override
-  String get tooltipMoreOptions => 'और विकल्प';
+  String get tooltipMoreOptions => 'à¤”à¤° à¤µà¤¿à¤•à¤²à¥à¤ª';
 
   @override
-  String get appuiTitle => 'UI और सेवाएँ';
+  String get appuiTitle => 'UI à¤”à¤° à¤¸à¥‡à¤µà¤¾à¤à¤';
 
   @override
-  String get appuiAutoSlideCharts => 'चार्ट्स ऑटो-स्लाइड करें';
+  String get appuiAutoSlideCharts => 'à¤šà¤¾à¤°à¥à¤Ÿà¥à¤¸ à¤‘à¤Ÿà¥‹-à¤¸à¥à¤²à¤¾à¤‡à¤¡ à¤•à¤°à¥‡à¤‚';
 
   @override
   String get appuiAutoSlideChartsSubtitle =>
-      'होम स्क्रीन पर चार्ट्स अपने आप स्लाइड होंगे।';
+      'à¤¹à¥‹à¤® à¤¸à¥à¤•à¥à¤°à¥€à¤¨ à¤ªà¤° à¤šà¤¾à¤°à¥à¤Ÿà¥à¤¸ à¤…à¤ªà¤¨à¥‡ à¤†à¤ª à¤¸à¥à¤²à¤¾à¤‡à¤¡ à¤¹à¥‹à¤‚à¤—à¥‡à¥¤';
 
   @override
   String get appuiLastFmPicksSubtitle =>
-      'Last.FM से गानों के सुझाव दिखाएँ। इसके लिए लॉगिन और ऐप को रीस्टार्ट करना ज़रूरी है।';
+      'Last.FM à¤¸à¥‡ à¤—à¤¾à¤¨à¥‹à¤‚ à¤•à¥‡ à¤¸à¥à¤à¤¾à¤µ à¤¦à¤¿à¤–à¤¾à¤à¤à¥¤ à¤‡à¤¸à¤•à¥‡ à¤²à¤¿à¤ à¤²à¥‰à¤—à¤¿à¤¨ à¤”à¤° à¤à¤ª à¤•à¥‹ à¤°à¥€à¤¸à¥à¤Ÿà¤¾à¤°à¥à¤Ÿ à¤•à¤°à¤¨à¤¾ à¤œà¤¼à¤°à¥‚à¤°à¥€ à¤¹à¥ˆà¥¤';
 
   @override
   String get appuiNoChartsAvailable =>
-      'कोई चार्ट उपलब्ध नहीं है। कृपया कोई चार्ट प्रोवाइडर प्लगइन इंस्टॉल करें।';
+      'à¤•à¥‹à¤ˆ à¤šà¤¾à¤°à¥à¤Ÿ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤ à¤•à¥ƒà¤ªà¤¯à¤¾ à¤•à¥‹à¤ˆ à¤šà¤¾à¤°à¥à¤Ÿ à¤ªà¥à¤°à¥‹à¤µà¤¾à¤‡à¤¡à¤° à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get appuiLoginToLastFm => 'कृपया पहले Last.FM में लॉगिन करें।';
+  String get appuiLoginToLastFm => 'à¤•à¥ƒà¤ªà¤¯à¤¾ à¤ªà¤¹à¤²à¥‡ Last.FM à¤®à¥‡à¤‚ à¤²à¥‰à¤—à¤¿à¤¨ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get appuiShowInCarousel => 'होम कैरोसेल में दिखाएँ।';
+  String get appuiShowInCarousel => 'à¤¹à¥‹à¤® à¤•à¥ˆà¤°à¥‹à¤¸à¥‡à¤² à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¾à¤à¤à¥¤';
 
   @override
-  String get countrySettingTitle => 'देश और भाषा';
+  String get countrySettingTitle => 'à¤¦à¥‡à¤¶ à¤”à¤° à¤­à¤¾à¤·à¤¾';
 
   @override
-  String get countrySettingAutoDetect => 'देश का स्वतः पता लगाएँ';
+  String get countrySettingAutoDetect => 'à¤¦à¥‡à¤¶ à¤•à¤¾ à¤¸à¥à¤µà¤¤à¤ƒ à¤ªà¤¤à¤¾ à¤²à¤—à¤¾à¤à¤';
 
   @override
   String get countrySettingAutoDetectSubtitle =>
-      'ऐप खुलने पर स्वचालित रूप से आपके देश की पहचान करेगा।';
+      'à¤à¤ª à¤–à¥à¤²à¤¨à¥‡ à¤ªà¤° à¤¸à¥à¤µà¤šà¤¾à¤²à¤¿à¤¤ à¤°à¥‚à¤ª à¤¸à¥‡ à¤†à¤ªà¤•à¥‡ à¤¦à¥‡à¤¶ à¤•à¥€ à¤ªà¤¹à¤šà¤¾à¤¨ à¤•à¤°à¥‡à¤—à¤¾à¥¤';
 
   @override
-  String get countrySettingCountryLabel => 'देश';
+  String get countrySettingCountryLabel => 'à¤¦à¥‡à¤¶';
 
   @override
-  String get countrySettingLanguageLabel => 'भाषा';
+  String get countrySettingLanguageLabel => 'à¤­à¤¾à¤·à¤¾';
 
   @override
-  String get countrySettingSystemDefault => 'सिस्टम डिफ़ॉल्ट';
+  String get countrySettingSystemDefault => 'à¤¸à¤¿à¤¸à¥à¤Ÿà¤® à¤¡à¤¿à¤«à¤¼à¥‰à¤²à¥à¤Ÿ';
 
   @override
-  String get downloadSettingTitle => 'डाउनलोड्स';
+  String get downloadSettingTitle => 'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡à¥à¤¸';
 
   @override
-  String get downloadSettingQuality => 'डाउनलोड क्वालिटी';
+  String get downloadSettingQuality => 'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¥à¤µà¤¾à¤²à¤¿à¤Ÿà¥€';
 
   @override
   String get downloadSettingQualitySubtitle =>
-      'डाउनलोड होने वाले सभी गानों की डिफ़ॉल्ट ऑडियो क्वालिटी।';
+      'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤¹à¥‹à¤¨à¥‡ à¤µà¤¾à¤²à¥‡ à¤¸à¤­à¥€ à¤—à¤¾à¤¨à¥‹à¤‚ à¤•à¥€ à¤¡à¤¿à¤«à¤¼à¥‰à¤²à¥à¤Ÿ à¤‘à¤¡à¤¿à¤¯à¥‹ à¤•à¥à¤µà¤¾à¤²à¤¿à¤Ÿà¥€à¥¤';
 
   @override
-  String get downloadSettingFolder => 'डाउनलोड फ़ोल्डर';
+  String get downloadSettingFolder => 'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤«à¤¼à¥‹à¤²à¥à¤¡à¤°';
 
   @override
-  String get downloadSettingResetFolder => 'डाउनलोड फ़ोल्डर रीसेट करें';
+  String get downloadSettingResetFolder => 'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤«à¤¼à¥‹à¤²à¥à¤¡à¤° à¤°à¥€à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
   String get downloadSettingResetFolderSubtitle =>
-      'डिफ़ॉल्ट डाउनलोड पाथ को वापस सेट करें।';
+      'à¤¡à¤¿à¤«à¤¼à¥‰à¤²à¥à¤Ÿ à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤ªà¤¾à¤¥ à¤•à¥‹ à¤µà¤¾à¤ªà¤¸ à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String get lastfmTitle => 'Last.FM';
 
   @override
-  String get lastfmScrobbleTracks => 'ट्रैक्स स्क्रॉबल करें';
+  String get lastfmScrobbleTracks => 'à¤Ÿà¥à¤°à¥ˆà¤•à¥à¤¸ à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¤² à¤•à¤°à¥‡à¤‚';
 
   @override
   String get lastfmScrobbleTracksSubtitle =>
-      'बजाए गए गानों को अपनी Last.FM प्रोफ़ाइल पर सिंक करें।';
+      'à¤¬à¤œà¤¾à¤ à¤—à¤ à¤—à¤¾à¤¨à¥‹à¤‚ à¤•à¥‹ à¤…à¤ªà¤¨à¥€ Last.FM à¤ªà¥à¤°à¥‹à¤«à¤¼à¤¾à¤‡à¤² à¤ªà¤° à¤¸à¤¿à¤‚à¤• à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String get lastfmAuthFirst =>
-      'पहले Last.FM API को प्रमाणित (Authenticate) करें।';
+      'à¤ªà¤¹à¤²à¥‡ Last.FM API à¤•à¥‹ à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ (Authenticate) à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get lastfmAuthenticatedAs => 'इसके रूप में प्रमाणित:';
+  String get lastfmAuthenticatedAs => 'à¤‡à¤¸à¤•à¥‡ à¤°à¥‚à¤ª à¤®à¥‡à¤‚ à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤:';
 
   @override
-  String get lastfmAuthFailed => 'प्रमाणीकरण विफल:';
+  String get lastfmAuthFailed => 'à¤ªà¥à¤°à¤®à¤¾à¤£à¥€à¤•à¤°à¤£ à¤µà¤¿à¤«à¤²:';
 
   @override
-  String get lastfmNotAuthenticated => 'प्रमाणित नहीं है';
+  String get lastfmNotAuthenticated => 'à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
   String get lastfmSteps =>
-      'प्रमाणित करने के चरण:\n1. last.fm पर अपना खाता बनाएँ या खोलें\n2. last.fm/api/account/create पर जाकर API Key बनाएँ\n3. नीचे API Key और Secret दर्ज करें\n4. \"प्रमाणीकरण शुरू करें\" पर टैप करके ब्राउज़र में अनुमति दें\n5. पूरा करने के लिए \"सेशन Key प्राप्त करें और सहेजें\" पर टैप करें';
+      'à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤šà¤°à¤£:\n1. last.fm à¤ªà¤° à¤…à¤ªà¤¨à¤¾ à¤–à¤¾à¤¤à¤¾ à¤¬à¤¨à¤¾à¤à¤ à¤¯à¤¾ à¤–à¥‹à¤²à¥‡à¤‚\n2. last.fm/api/account/create à¤ªà¤° à¤œà¤¾à¤•à¤° API Key à¤¬à¤¨à¤¾à¤à¤\n3. à¤¨à¥€à¤šà¥‡ API Key à¤”à¤° Secret à¤¦à¤°à¥à¤œ à¤•à¤°à¥‡à¤‚\n4. \"à¤ªà¥à¤°à¤®à¤¾à¤£à¥€à¤•à¤°à¤£ à¤¶à¥à¤°à¥‚ à¤•à¤°à¥‡à¤‚\" à¤ªà¤° à¤Ÿà¥ˆà¤ª à¤•à¤°à¤•à¥‡ à¤¬à¥à¤°à¤¾à¤‰à¤œà¤¼à¤° à¤®à¥‡à¤‚ à¤…à¤¨à¥à¤®à¤¤à¤¿ à¤¦à¥‡à¤‚\n5. à¤ªà¥‚à¤°à¤¾ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ \"à¤¸à¥‡à¤¶à¤¨ Key à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤ à¤•à¤°à¥‡à¤‚ à¤”à¤° à¤¸à¤¹à¥‡à¤œà¥‡à¤‚\" à¤ªà¤° à¤Ÿà¥ˆà¤ª à¤•à¤°à¥‡à¤‚';
 
   @override
   String get lastfmApiKey => 'API Key';
@@ -590,927 +590,927 @@ class AppLocalizationsHi extends AppLocalizations {
   String get lastfmApiSecret => 'API Secret';
 
   @override
-  String get lastfmStartAuth => '1. प्रमाणीकरण शुरू करें';
+  String get lastfmStartAuth => '1. à¤ªà¥à¤°à¤®à¤¾à¤£à¥€à¤•à¤°à¤£ à¤¶à¥à¤°à¥‚ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get lastfmGetSession => '2. सेशन Key प्राप्त करें और सहेजें';
+  String get lastfmGetSession => '2. à¤¸à¥‡à¤¶à¤¨ Key à¤ªà¥à¤°à¤¾à¤ªà¥à¤¤ à¤•à¤°à¥‡à¤‚ à¤”à¤° à¤¸à¤¹à¥‡à¤œà¥‡à¤‚';
 
   @override
-  String get lastfmRemoveKeys => 'Keys हटाएँ';
+  String get lastfmRemoveKeys => 'Keys à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
   String get lastfmStartAuthFirst =>
-      'पहले प्रमाणीकरण शुरू करें, फिर ब्राउज़र में स्वीकृति दें।';
+      'à¤ªà¤¹à¤²à¥‡ à¤ªà¥à¤°à¤®à¤¾à¤£à¥€à¤•à¤°à¤£ à¤¶à¥à¤°à¥‚ à¤•à¤°à¥‡à¤‚, à¤«à¤¿à¤° à¤¬à¥à¤°à¤¾à¤‰à¤œà¤¼à¤° à¤®à¥‡à¤‚ à¤¸à¥à¤µà¥€à¤•à¥ƒà¤¤à¤¿ à¤¦à¥‡à¤‚à¥¤';
 
   @override
-  String get localSettingTitle => 'लोकल ट्रैक्स';
+  String get localSettingTitle => 'à¤²à¥‹à¤•à¤² à¤Ÿà¥à¤°à¥ˆà¤•à¥à¤¸';
 
   @override
-  String get localSettingAutoScan => 'ऐप शुरू होने पर स्वतः स्कैन करें';
+  String get localSettingAutoScan => 'à¤à¤ª à¤¶à¥à¤°à¥‚ à¤¹à¥‹à¤¨à¥‡ à¤ªà¤° à¤¸à¥à¤µà¤¤à¤ƒ à¤¸à¥à¤•à¥ˆà¤¨ à¤•à¤°à¥‡à¤‚';
 
   @override
   String get localSettingAutoScanSubtitle =>
-      'ऐप खुलने पर नए लोकल गानों के लिए अपने-आप स्कैन करेगा।';
+      'à¤à¤ª à¤–à¥à¤²à¤¨à¥‡ à¤ªà¤° à¤¨à¤ à¤²à¥‹à¤•à¤² à¤—à¤¾à¤¨à¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤…à¤ªà¤¨à¥‡-à¤†à¤ª à¤¸à¥à¤•à¥ˆà¤¨ à¤•à¤°à¥‡à¤—à¤¾à¥¤';
 
   @override
-  String get localSettingLastScan => 'अंतिम स्कैन';
+  String get localSettingLastScan => 'à¤…à¤‚à¤¤à¤¿à¤® à¤¸à¥à¤•à¥ˆà¤¨';
 
   @override
-  String get localSettingNeverScanned => 'कभी नहीं';
+  String get localSettingNeverScanned => 'à¤•à¤­à¥€ à¤¨à¤¹à¥€à¤‚';
 
   @override
-  String get localSettingScanInProgress => 'स्कैनिंग जारी है…';
+  String get localSettingScanInProgress => 'à¤¸à¥à¤•à¥ˆà¤¨à¤¿à¤‚à¤— à¤œà¤¾à¤°à¥€ à¤¹à¥ˆâ€¦';
 
   @override
   String get localSettingScanNowSubtitle =>
-      'पूरी लाइब्रेरी को मैन्युअल रूप से स्कैन करें।';
+      'à¤ªà¥‚à¤°à¥€ à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤•à¥‹ à¤®à¥ˆà¤¨à¥à¤¯à¥à¤…à¤² à¤°à¥‚à¤ª à¤¸à¥‡ à¤¸à¥à¤•à¥ˆà¤¨ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String get localSettingNoFolders =>
-      'कोई फ़ोल्डर नहीं जुड़ा है। स्कैनिंग शुरू करने के लिए एक फ़ोल्डर जोड़ें।';
+      'à¤•à¥‹à¤ˆ à¤«à¤¼à¥‹à¤²à¥à¤¡à¤° à¤¨à¤¹à¥€à¤‚ à¤œà¥à¤¡à¤¼à¤¾ à¤¹à¥ˆà¥¤ à¤¸à¥à¤•à¥ˆà¤¨à¤¿à¤‚à¤— à¤¶à¥à¤°à¥‚ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤à¤• à¤«à¤¼à¥‹à¤²à¥à¤¡à¤° à¤œà¥‹à¤¡à¤¼à¥‡à¤‚à¥¤';
 
   @override
-  String get localSettingAddFolder => 'फ़ोल्डर जोड़ें';
+  String get localSettingAddFolder => 'à¤«à¤¼à¥‹à¤²à¥à¤¡à¤° à¤œà¥‹à¤¡à¤¼à¥‡à¤‚';
 
   @override
-  String get playerSettingTitle => 'प्लेयर सेटिंग्स';
+  String get playerSettingTitle => 'à¤ªà¥à¤²à¥‡à¤¯à¤° à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—à¥à¤¸';
 
   @override
-  String get playerSettingStreamingHeader => 'स्ट्रीमिंग';
+  String get playerSettingStreamingHeader => 'à¤¸à¥à¤Ÿà¥à¤°à¥€à¤®à¤¿à¤‚à¤—';
 
   @override
-  String get playerSettingStreamQuality => 'स्ट्रीमिंग क्वालिटी';
+  String get playerSettingStreamQuality => 'à¤¸à¥à¤Ÿà¥à¤°à¥€à¤®à¤¿à¤‚à¤— à¤•à¥à¤µà¤¾à¤²à¤¿à¤Ÿà¥€';
 
   @override
   String get playerSettingStreamQualitySubtitle =>
-      'ऑनलाइन गाने बजाने के लिए डिफ़ॉल्ट ऑडियो बिटरेट।';
+      'à¤‘à¤¨à¤²à¤¾à¤‡à¤¨ à¤—à¤¾à¤¨à¥‡ à¤¬à¤œà¤¾à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¡à¤¿à¤«à¤¼à¥‰à¤²à¥à¤Ÿ à¤‘à¤¡à¤¿à¤¯à¥‹ à¤¬à¤¿à¤Ÿà¤°à¥‡à¤Ÿà¥¤';
 
   @override
-  String get playerSettingQualityLow => 'कम (Low)';
+  String get playerSettingQualityLow => 'à¤•à¤® (Low)';
 
   @override
-  String get playerSettingQualityMedium => 'मध्यम (Medium)';
+  String get playerSettingQualityMedium => 'à¤®à¤§à¥à¤¯à¤® (Medium)';
 
   @override
-  String get playerSettingQualityHigh => 'उच्च (High)';
+  String get playerSettingQualityHigh => 'à¤‰à¤šà¥à¤š (High)';
 
   @override
-  String get playerSettingPlaybackHeader => 'प्लेबैक';
+  String get playerSettingPlaybackHeader => 'à¤ªà¥à¤²à¥‡à¤¬à¥ˆà¤•';
 
   @override
-  String get playerSettingAutoPlay => 'ऑटो प्ले';
+  String get playerSettingAutoPlay => 'à¤‘à¤Ÿà¥‹ à¤ªà¥à¤²à¥‡';
 
   @override
   String get playerSettingAutoPlaySubtitle =>
-      'कतार खत्म होने पर उसी तरह के अन्य गाने अपने-आप बजने लगें।';
+      'à¤•à¤¤à¤¾à¤° à¤–à¤¤à¥à¤® à¤¹à¥‹à¤¨à¥‡ à¤ªà¤° à¤‰à¤¸à¥€ à¤¤à¤°à¤¹ à¤•à¥‡ à¤…à¤¨à¥à¤¯ à¤—à¤¾à¤¨à¥‡ à¤…à¤ªà¤¨à¥‡-à¤†à¤ª à¤¬à¤œà¤¨à¥‡ à¤²à¤—à¥‡à¤‚à¥¤';
 
   @override
-  String get playerSettingAutoFallback => 'ऑटो फ़ॉलबैक प्लेबैक';
+  String get playerSettingAutoFallback => 'à¤‘à¤Ÿà¥‹ à¤«à¤¼à¥‰à¤²à¤¬à¥ˆà¤• à¤ªà¥à¤²à¥‡à¤¬à¥ˆà¤•';
 
   @override
   String get playerSettingAutoFallbackSubtitle =>
-      'यदि कोई प्लगइन काम न करे, तो गाना चलाने के लिए किसी अन्य संगत रिज़ॉल्वर का इस्तेमाल करें।';
+      'à¤¯à¤¦à¤¿ à¤•à¥‹à¤ˆ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤•à¤¾à¤® à¤¨ à¤•à¤°à¥‡, à¤¤à¥‹ à¤—à¤¾à¤¨à¤¾ à¤šà¤²à¤¾à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤•à¤¿à¤¸à¥€ à¤…à¤¨à¥à¤¯ à¤¸à¤‚à¤—à¤¤ à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤° à¤•à¤¾ à¤‡à¤¸à¥à¤¤à¥‡à¤®à¤¾à¤² à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get playerSettingCrossfade => 'क्रॉसफ़ेड (Crossfade)';
+  String get playerSettingCrossfade => 'à¤•à¥à¤°à¥‰à¤¸à¤«à¤¼à¥‡à¤¡ (Crossfade)';
 
   @override
-  String get playerSettingCrossfadeOff => 'बंद';
+  String get playerSettingCrossfadeOff => 'à¤¬à¤‚à¤¦';
 
   @override
-  String get playerSettingCrossfadeInstant => 'गाने तुरंत बदलेंगे';
+  String get playerSettingCrossfadeInstant => 'à¤—à¤¾à¤¨à¥‡ à¤¤à¥à¤°à¤‚à¤¤ à¤¬à¤¦à¤²à¥‡à¤‚à¤—à¥‡';
 
   @override
   String playerSettingCrossfadeBlend(int seconds) {
-    return 'गानों के बीच $seconds सेकंड का ब्लेंड';
+    return 'à¤—à¤¾à¤¨à¥‹à¤‚ à¤•à¥‡ à¤¬à¥€à¤š $seconds à¤¸à¥‡à¤•à¤‚à¤¡ à¤•à¤¾ à¤¬à¥à¤²à¥‡à¤‚à¤¡';
   }
 
   @override
-  String get playerSettingEqualizer => 'इक्वलाइज़र';
+  String get playerSettingEqualizer => 'à¤‡à¤•à¥à¤µà¤²à¤¾à¤‡à¤œà¤¼à¤°';
 
   @override
-  String get playerSettingEqualizerActive => 'चालू';
+  String get playerSettingEqualizerActive => 'à¤šà¤¾à¤²à¥‚';
 
   @override
   String playerSettingEqualizerActivePreset(String preset) {
-    return 'चालू — $preset प्रीसेट';
+    return 'à¤šà¤¾à¤²à¥‚ â€” $preset à¤ªà¥à¤°à¥€à¤¸à¥‡à¤Ÿ';
   }
 
   @override
   String get playerSettingEqualizerSubtitle =>
-      'FFmpeg के ज़रिए 10-बैंड पैरामेट्रिक EQ।';
+      'FFmpeg à¤•à¥‡ à¤œà¤¼à¤°à¤¿à¤ 10-à¤¬à¥ˆà¤‚à¤¡ à¤ªà¥ˆà¤°à¤¾à¤®à¥‡à¤Ÿà¥à¤°à¤¿à¤• EQà¥¤';
 
   @override
-  String get pluginDefaultsTitle => 'प्लगइन डिफ़ॉल्ट्स';
+  String get pluginDefaultsTitle => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤¡à¤¿à¤«à¤¼à¥‰à¤²à¥à¤Ÿà¥à¤¸';
 
   @override
-  String get pluginDefaultsDiscoverHeader => 'डिस्कवर सोर्स';
+  String get pluginDefaultsDiscoverHeader => 'à¤¡à¤¿à¤¸à¥à¤•à¤µà¤° à¤¸à¥‹à¤°à¥à¤¸';
 
   @override
   String get pluginDefaultsNoResolver =>
-      'कोई कंटेंट रिज़ॉल्वर इंस्टॉल नहीं है। डिस्कवर सोर्स चुनने के लिए प्लगइन लोड करें।';
+      'à¤•à¥‹à¤ˆ à¤•à¤‚à¤Ÿà¥‡à¤‚à¤Ÿ à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤° à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤ à¤¡à¤¿à¤¸à¥à¤•à¤µà¤° à¤¸à¥‹à¤°à¥à¤¸ à¤šà¥à¤¨à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤²à¥‹à¤¡ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String get pluginDefaultsAutomaticSubtitle =>
-      'जो भी पहला कंटेंट रिज़ॉल्वर उपलब्ध हो, उसका उपयोग करें।';
+      'à¤œà¥‹ à¤­à¥€ à¤ªà¤¹à¤²à¤¾ à¤•à¤‚à¤Ÿà¥‡à¤‚à¤Ÿ à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤° à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¹à¥‹, à¤‰à¤¸à¤•à¤¾ à¤‰à¤ªà¤¯à¥‹à¤— à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get pluginDefaultsPriorityHeader => 'रिज़ॉल्वर की प्राथमिकता';
+  String get pluginDefaultsPriorityHeader => 'à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤° à¤•à¥€ à¤ªà¥à¤°à¤¾à¤¥à¤®à¤¿à¤•à¤¤à¤¾';
 
   @override
   String get pluginDefaultsNoPriority =>
-      'कोई कंटेंट रिज़ॉल्वर नहीं मिला। प्लगइन्स इंस्टॉल होने के बाद आप यहाँ उनकी प्राथमिकता तय कर सकेंगे।';
+      'à¤•à¥‹à¤ˆ à¤•à¤‚à¤Ÿà¥‡à¤‚à¤Ÿ à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤° à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾à¥¤ à¤ªà¥à¤²à¤—à¤‡à¤¨à¥à¤¸ à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤¹à¥‹à¤¨à¥‡ à¤•à¥‡ à¤¬à¤¾à¤¦ à¤†à¤ª à¤¯à¤¹à¤¾à¤ à¤‰à¤¨à¤•à¥€ à¤ªà¥à¤°à¤¾à¤¥à¤®à¤¿à¤•à¤¤à¤¾ à¤¤à¤¯ à¤•à¤° à¤¸à¤•à¥‡à¤‚à¤—à¥‡à¥¤';
 
   @override
   String get pluginDefaultsPriorityDesc =>
-      'क्रम बदलने के लिए ऊपर-नीचे खींचें। गाने खोजते समय सबसे ऊपर वाले रिज़ॉल्वर को पहले आज़माया जाएगा।';
+      'à¤•à¥à¤°à¤® à¤¬à¤¦à¤²à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤Šà¤ªà¤°-à¤¨à¥€à¤šà¥‡ à¤–à¥€à¤‚à¤šà¥‡à¤‚à¥¤ à¤—à¤¾à¤¨à¥‡ à¤–à¥‹à¤œà¤¤à¥‡ à¤¸à¤®à¤¯ à¤¸à¤¬à¤¸à¥‡ à¤Šà¤ªà¤° à¤µà¤¾à¤²à¥‡ à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤° à¤•à¥‹ à¤ªà¤¹à¤²à¥‡ à¤†à¤œà¤¼à¤®à¤¾à¤¯à¤¾ à¤œà¤¾à¤à¤—à¤¾à¥¤';
 
   @override
-  String get pluginDefaultsLyricsHeader => 'लिरिक्स की प्राथमिकता';
+  String get pluginDefaultsLyricsHeader => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤•à¥€ à¤ªà¥à¤°à¤¾à¤¥à¤®à¤¿à¤•à¤¤à¤¾';
 
   @override
-  String get pluginDefaultsLyricsNone => 'लिरिक्स वाला कोई प्लगइन लोड नहीं है।';
+  String get pluginDefaultsLyricsNone => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤µà¤¾à¤²à¤¾ à¤•à¥‹à¤ˆ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤²à¥‹à¤¡ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤';
 
   @override
   String get pluginDefaultsLyricsDesc =>
-      'लिरिक्स प्रदाताओं का क्रम बदलने के लिए उन्हें खींचें।';
+      'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤ªà¥à¤°à¤¦à¤¾à¤¤à¤¾à¤“à¤‚ à¤•à¤¾ à¤•à¥à¤°à¤® à¤¬à¤¦à¤²à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤‰à¤¨à¥à¤¹à¥‡à¤‚ à¤–à¥€à¤‚à¤šà¥‡à¤‚à¥¤';
 
   @override
-  String get pluginDefaultsSuggestionsHeader => 'खोज के सुझाव';
+  String get pluginDefaultsSuggestionsHeader => 'à¤–à¥‹à¤œ à¤•à¥‡ à¤¸à¥à¤à¤¾à¤µ';
 
   @override
   String get pluginDefaultsSuggestionsNone =>
-      'खोज सुझाव वाला कोई प्लगइन मौजूद नहीं है।';
+      'à¤–à¥‹à¤œ à¤¸à¥à¤à¤¾à¤µ à¤µà¤¾à¤²à¤¾ à¤•à¥‹à¤ˆ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤®à¥Œà¤œà¥‚à¤¦ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤';
 
   @override
-  String get pluginDefaultsSuggestionsHistoryOnlyTitle => 'कोई नहीं';
+  String get pluginDefaultsSuggestionsHistoryOnlyTitle => 'à¤•à¥‹à¤ˆ à¤¨à¤¹à¥€à¤‚';
 
   @override
   String get pluginDefaultsSuggestionsHistoryOnlySubtitle =>
-      'केवल मेरी पुरानी खोज (History) का इस्तेमाल करें।';
+      'à¤•à¥‡à¤µà¤² à¤®à¥‡à¤°à¥€ à¤ªà¥à¤°à¤¾à¤¨à¥€ à¤–à¥‹à¤œ (History) à¤•à¤¾ à¤‡à¤¸à¥à¤¤à¥‡à¤®à¤¾à¤² à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get storageSettingTitle => 'स्टोरेज';
+  String get storageSettingTitle => 'à¤¸à¥à¤Ÿà¥‹à¤°à¥‡à¤œ';
 
   @override
-  String get storageClearHistoryEvery => 'हिस्ट्री कितने दिनों में साफ करें';
+  String get storageClearHistoryEvery => 'à¤¹à¤¿à¤¸à¥à¤Ÿà¥à¤°à¥€ à¤•à¤¿à¤¤à¤¨à¥‡ à¤¦à¤¿à¤¨à¥‹à¤‚ à¤®à¥‡à¤‚ à¤¸à¤¾à¤« à¤•à¤°à¥‡à¤‚';
 
   @override
   String get storageClearHistorySubtitle =>
-      'चुने गए समय के बाद सुनने की हिस्ट्री अपने-आप मिटा दी जाएगी।';
+      'à¤šà¥à¤¨à¥‡ à¤—à¤ à¤¸à¤®à¤¯ à¤•à¥‡ à¤¬à¤¾à¤¦ à¤¸à¥à¤¨à¤¨à¥‡ à¤•à¥€ à¤¹à¤¿à¤¸à¥à¤Ÿà¥à¤°à¥€ à¤…à¤ªà¤¨à¥‡-à¤†à¤ª à¤®à¤¿à¤Ÿà¤¾ à¤¦à¥€ à¤œà¤¾à¤à¤—à¥€à¥¤';
 
   @override
   String storageDays(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count दिन',
-      one: '$count दिन',
+      other: '$count à¤¦à¤¿à¤¨',
+      one: '$count à¤¦à¤¿à¤¨',
     );
     return '$_temp0';
   }
 
   @override
   String storageBackupCreatedAt(String path) {
-    return 'बैकअप $path में बन गया है';
+    return 'à¤¬à¥ˆà¤•à¤…à¤ª $path à¤®à¥‡à¤‚ à¤¬à¤¨ à¤—à¤¯à¤¾ à¤¹à¥ˆ';
   }
 
   @override
   String storageBackupShareFailed(String error) {
-    return 'बैकअप शेयर करने में विफल: $error';
+    return 'à¤¬à¥ˆà¤•à¤…à¤ª à¤¶à¥‡à¤¯à¤° à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤µà¤¿à¤«à¤²: $error';
   }
 
   @override
-  String get storageRestoreBackup => 'बैकअप रीस्टोर करें';
+  String get storageRestoreBackup => 'à¤¬à¥ˆà¤•à¤…à¤ª à¤°à¥€à¤¸à¥à¤Ÿà¥‹à¤° à¤•à¤°à¥‡à¤‚';
 
   @override
   String get storageRestoreBackupSubtitle =>
-      'किसी बैकअप फ़ाइल से अपनी सेटिंग्स और डेटा वापस लाएँ।';
+      'à¤•à¤¿à¤¸à¥€ à¤¬à¥ˆà¤•à¤…à¤ª à¤«à¤¼à¤¾à¤‡à¤² à¤¸à¥‡ à¤…à¤ªà¤¨à¥€ à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—à¥à¤¸ à¤”à¤° à¤¡à¥‡à¤Ÿà¤¾ à¤µà¤¾à¤ªà¤¸ à¤²à¤¾à¤à¤à¥¤';
 
   @override
-  String get storageAutoBackup => 'ऑटो बैकअप';
+  String get storageAutoBackup => 'à¤‘à¤Ÿà¥‹ à¤¬à¥ˆà¤•à¤…à¤ª';
 
   @override
-  String get storageAutoLyrics => 'लिरिक्स अपने-आप सेव करें';
+  String get storageAutoLyrics => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤…à¤ªà¤¨à¥‡-à¤†à¤ª à¤¸à¥‡à¤µ à¤•à¤°à¥‡à¤‚';
 
   @override
   String get storageAutoLyricsSubtitle =>
-      'गाना बजते समय उसके लिरिक्स अपने-आप डिवाइस में सेव कर लें।';
+      'à¤—à¤¾à¤¨à¤¾ à¤¬à¤œà¤¤à¥‡ à¤¸à¤®à¤¯ à¤‰à¤¸à¤•à¥‡ à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤…à¤ªà¤¨à¥‡-à¤†à¤ª à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤®à¥‡à¤‚ à¤¸à¥‡à¤µ à¤•à¤° à¤²à¥‡à¤‚à¥¤';
 
   @override
-  String get storageResetApp => 'Bloomee ऐप को रीसेट करें';
+  String get storageResetApp => 'Viberrr à¤à¤ª à¤•à¥‹ à¤°à¥€à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get storageResetConfirmTitle => 'रीसेट की पुष्टि करें';
+  String get storageResetConfirmTitle => 'à¤°à¥€à¤¸à¥‡à¤Ÿ à¤•à¥€ à¤ªà¥à¤·à¥à¤Ÿà¤¿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get storageResetButton => 'रीसेट करें';
+  String get storageResetButton => 'à¤°à¥€à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get storageRestoreOptionsTitle => 'रीस्टोर विकल्प';
+  String get storageRestoreOptionsTitle => 'à¤°à¥€à¤¸à¥à¤Ÿà¥‹à¤° à¤µà¤¿à¤•à¤²à¥à¤ª';
 
   @override
-  String get storageRestoreContinue => 'जारी रखें';
+  String get storageRestoreContinue => 'à¤œà¤¾à¤°à¥€ à¤°à¤–à¥‡à¤‚';
 
   @override
-  String get storageRestoreConfirmTitle => 'रीस्टोर की पुष्टि करें';
+  String get storageRestoreConfirmTitle => 'à¤°à¥€à¤¸à¥à¤Ÿà¥‹à¤° à¤•à¥€ à¤ªà¥à¤·à¥à¤Ÿà¤¿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get storageRestoreYes => 'हाँ, रीस्टोर करें';
+  String get storageRestoreYes => 'à¤¹à¤¾à¤, à¤°à¥€à¤¸à¥à¤Ÿà¥‹à¤° à¤•à¤°à¥‡à¤‚';
 
   @override
   String get storageRestoring =>
-      'चुना हुआ डेटा रीस्टोर किया जा रहा है…\nकृपया प्रक्रिया पूरी होने तक इंतज़ार करें।';
+      'à¤šà¥à¤¨à¤¾ à¤¹à¥à¤† à¤¡à¥‡à¤Ÿà¤¾ à¤°à¥€à¤¸à¥à¤Ÿà¥‹à¤° à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆâ€¦\nà¤•à¥ƒà¤ªà¤¯à¤¾ à¤ªà¥à¤°à¤•à¥à¤°à¤¿à¤¯à¤¾ à¤ªà¥‚à¤°à¥€ à¤¹à¥‹à¤¨à¥‡ à¤¤à¤• à¤‡à¤‚à¤¤à¤œà¤¼à¤¾à¤° à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get storageRestoreFailedTitle => 'रीस्टोर विफल';
+  String get storageRestoreFailedTitle => 'à¤°à¥€à¤¸à¥à¤Ÿà¥‹à¤° à¤µà¤¿à¤«à¤²';
 
   @override
-  String get updateSettingTitle => 'अपडेट्स';
+  String get updateSettingTitle => 'à¤…à¤ªà¤¡à¥‡à¤Ÿà¥à¤¸';
 
   @override
-  String get updateCheckForUpdates => 'अपडेट्स चेक करें';
+  String get updateCheckForUpdates => 'à¤…à¤ªà¤¡à¥‡à¤Ÿà¥à¤¸ à¤šà¥‡à¤• à¤•à¤°à¥‡à¤‚';
 
   @override
   String get updateCheckSubtitle =>
-      'देखें कि Bloomee का कोई नया वर्शन मौजूद है या नहीं।';
+      'à¤¦à¥‡à¤–à¥‡à¤‚ à¤•à¤¿ Viberrr à¤•à¤¾ à¤•à¥‹à¤ˆ à¤¨à¤¯à¤¾ à¤µà¤°à¥à¤¶à¤¨ à¤®à¥Œà¤œà¥‚à¤¦ à¤¹à¥ˆ à¤¯à¤¾ à¤¨à¤¹à¥€à¤‚à¥¤';
 
   @override
-  String get updateAutoNotify => 'ऑटो अपडेट सूचना';
+  String get updateAutoNotify => 'à¤‘à¤Ÿà¥‹ à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤¸à¥‚à¤šà¤¨à¤¾';
 
   @override
   String get updateAutoNotifySubtitle =>
-      'ऐप खोलते ही नया अपडेट उपलब्ध होने पर जानकारी पाएँ।';
+      'à¤à¤ª à¤–à¥‹à¤²à¤¤à¥‡ à¤¹à¥€ à¤¨à¤¯à¤¾ à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¹à¥‹à¤¨à¥‡ à¤ªà¤° à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤ªà¤¾à¤à¤à¥¤';
 
   @override
-  String get updateCheckTitle => 'अपडेट्स चेक करें';
+  String get updateCheckTitle => 'à¤…à¤ªà¤¡à¥‡à¤Ÿà¥à¤¸ à¤šà¥‡à¤• à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get updateUpToDate => 'Bloomee🌸 पूरी तरह से अपडेटेड है!';
+  String get updateUpToDate => 'ViberrrðŸŒ¸ à¤ªà¥‚à¤°à¥€ à¤¤à¤°à¤¹ à¤¸à¥‡ à¤…à¤ªà¤¡à¥‡à¤Ÿà¥‡à¤¡ à¤¹à¥ˆ!';
 
   @override
-  String get updateViewPreRelease => 'नया प्री-रिलीज़ वर्शन देखें';
+  String get updateViewPreRelease => 'à¤¨à¤¯à¤¾ à¤ªà¥à¤°à¥€-à¤°à¤¿à¤²à¥€à¤œà¤¼ à¤µà¤°à¥à¤¶à¤¨ à¤¦à¥‡à¤–à¥‡à¤‚';
 
   @override
   String updateCurrentVersion(String curr, String build) {
-    return 'वर्तमान वर्शन: $curr + $build';
+    return 'à¤µà¤°à¥à¤¤à¤®à¤¾à¤¨ à¤µà¤°à¥à¤¶à¤¨: $curr + $build';
   }
 
   @override
   String get updateNewVersionAvailable =>
-      'Bloomee🌸 का एक नया वर्शन उपलब्ध है!';
+      'ViberrrðŸŒ¸ à¤•à¤¾ à¤à¤• à¤¨à¤¯à¤¾ à¤µà¤°à¥à¤¶à¤¨ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¹à¥ˆ!';
 
   @override
   String updateVersion(String ver, String build) {
-    return 'वर्शन: $ver+$build';
+    return 'à¤µà¤°à¥à¤¶à¤¨: $ver+$build';
   }
 
   @override
-  String get updateDownloadNow => 'अभी डाउनलोड करें';
+  String get updateDownloadNow => 'à¤…à¤­à¥€ à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get updateChecking => 'नए वर्शन की जाँच की जा रही है!';
+  String get updateChecking => 'à¤¨à¤ à¤µà¤°à¥à¤¶à¤¨ à¤•à¥€ à¤œà¤¾à¤à¤š à¤•à¥€ à¤œà¤¾ à¤°à¤¹à¥€ à¤¹à¥ˆ!';
 
   @override
-  String get timerTitle => 'स्लीप टाइमर';
+  String get timerTitle => 'à¤¸à¥à¤²à¥€à¤ª à¤Ÿà¤¾à¤‡à¤®à¤°';
 
   @override
-  String get timerInterludeMessage => 'कुछ ही देर में संगीत रुक जाएगा…';
+  String get timerInterludeMessage => 'à¤•à¥à¤› à¤¹à¥€ à¤¦à¥‡à¤° à¤®à¥‡à¤‚ à¤¸à¤‚à¤—à¥€à¤¤ à¤°à¥à¤• à¤œà¤¾à¤à¤—à¤¾â€¦';
 
   @override
-  String get timerHours => 'घंटे';
+  String get timerHours => 'à¤˜à¤‚à¤Ÿà¥‡';
 
   @override
-  String get timerMinutes => 'मिनट';
+  String get timerMinutes => 'à¤®à¤¿à¤¨à¤Ÿ';
 
   @override
-  String get timerSeconds => 'सेकंड';
+  String get timerSeconds => 'à¤¸à¥‡à¤•à¤‚à¤¡';
 
   @override
-  String get timerStop => 'टाइमर रोकें';
+  String get timerStop => 'à¤Ÿà¤¾à¤‡à¤®à¤° à¤°à¥‹à¤•à¥‡à¤‚';
 
   @override
-  String get timerFinishedMessage => 'संगीत बंद हो गया है। शुभ रात्रि 🥰।';
+  String get timerFinishedMessage => 'à¤¸à¤‚à¤—à¥€à¤¤ à¤¬à¤‚à¤¦ à¤¹à¥‹ à¤—à¤¯à¤¾ à¤¹à¥ˆà¥¤ à¤¶à¥à¤­ à¤°à¤¾à¤¤à¥à¤°à¤¿ ðŸ¥°à¥¤';
 
   @override
-  String get timerGotIt => 'समझ गया!';
+  String get timerGotIt => 'à¤¸à¤®à¤ à¤—à¤¯à¤¾!';
 
   @override
-  String get timerSetTimeError => 'कृपया एक समय सेट करें';
+  String get timerSetTimeError => 'à¤•à¥ƒà¤ªà¤¯à¤¾ à¤à¤• à¤¸à¤®à¤¯ à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get timerStart => 'टाइमर शुरू करें';
+  String get timerStart => 'à¤Ÿà¤¾à¤‡à¤®à¤° à¤¶à¥à¤°à¥‚ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get notificationsTitle => 'नोटिफ़िकेशन्स';
+  String get notificationsTitle => 'à¤¨à¥‹à¤Ÿà¤¿à¤«à¤¼à¤¿à¤•à¥‡à¤¶à¤¨à¥à¤¸';
 
   @override
-  String get recentsTitle => 'हिस्ट्री';
+  String get recentsTitle => 'à¤¹à¤¿à¤¸à¥à¤Ÿà¥à¤°à¥€';
 
   @override
   String playlistByCreator(String creator) {
-    return '$creator के द्वारा';
+    return '$creator à¤•à¥‡ à¤¦à¥à¤µà¤¾à¤°à¤¾';
   }
 
   @override
-  String get playlistYou => 'आप';
+  String get playlistYou => 'à¤†à¤ª';
 
   @override
-  String get pluginManagerTitle => 'प्लगइन्स';
+  String get pluginManagerTitle => 'à¤ªà¥à¤²à¤—à¤‡à¤¨à¥à¤¸';
 
   @override
   String get pluginManagerEmpty =>
-      'कोई प्लगइन इंस्टॉल नहीं है।\n.bex फ़ाइल जोड़ने के लिए + पर टैप करें।';
+      'à¤•à¥‹à¤ˆ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤\n.bex à¤«à¤¼à¤¾à¤‡à¤² à¤œà¥‹à¤¡à¤¼à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ + à¤ªà¤° à¤Ÿà¥ˆà¤ª à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get pluginManagerFilterAll => 'सभी';
+  String get pluginManagerFilterAll => 'à¤¸à¤­à¥€';
 
   @override
-  String get pluginManagerFilterContent => 'कंटेंट रिज़ॉल्वर्स';
+  String get pluginManagerFilterContent => 'à¤•à¤‚à¤Ÿà¥‡à¤‚à¤Ÿ à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤°à¥à¤¸';
 
   @override
-  String get pluginManagerFilterCharts => 'चार्ट प्रदाता';
+  String get pluginManagerFilterCharts => 'à¤šà¤¾à¤°à¥à¤Ÿ à¤ªà¥à¤°à¤¦à¤¾à¤¤à¤¾';
 
   @override
-  String get pluginManagerFilterLyrics => 'लिरिक्स प्रदाता';
+  String get pluginManagerFilterLyrics => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤ªà¥à¤°à¤¦à¤¾à¤¤à¤¾';
 
   @override
-  String get pluginManagerFilterSuggestions => 'सुझाव प्रदाता';
+  String get pluginManagerFilterSuggestions => 'à¤¸à¥à¤à¤¾à¤µ à¤ªà¥à¤°à¤¦à¤¾à¤¤à¤¾';
 
   @override
-  String get pluginManagerFilterImporters => 'कंटेंट इम्पोर्टर्स';
+  String get pluginManagerFilterImporters => 'à¤•à¤‚à¤Ÿà¥‡à¤‚à¤Ÿ à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿà¤°à¥à¤¸';
 
   @override
-  String get pluginManagerTooltipRefresh => 'रीफ्रेश करें';
+  String get pluginManagerTooltipRefresh => 'à¤°à¥€à¤«à¥à¤°à¥‡à¤¶ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get pluginManagerTooltipInstall => 'प्लगइन इंस्टॉल करें';
+  String get pluginManagerTooltipInstall => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get pluginManagerNoMatch => 'इस फ़िल्टर से कोई प्लगइन मैच नहीं हुआ।';
+  String get pluginManagerNoMatch => 'à¤‡à¤¸ à¤«à¤¼à¤¿à¤²à¥à¤Ÿà¤° à¤¸à¥‡ à¤•à¥‹à¤ˆ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤®à¥ˆà¤š à¤¨à¤¹à¥€à¤‚ à¤¹à¥à¤†à¥¤';
 
   @override
   String pluginManagerPickFailed(String error) {
-    return 'फ़ाइल चुनने में दिक्कत आई: $error';
+    return 'à¤«à¤¼à¤¾à¤‡à¤² à¤šà¥à¤¨à¤¨à¥‡ à¤®à¥‡à¤‚ à¤¦à¤¿à¤•à¥à¤•à¤¤ à¤†à¤ˆ: $error';
   }
 
   @override
-  String get pluginManagerInstalling => 'प्लगइन इंस्टॉल हो रहा है...';
+  String get pluginManagerInstalling => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤¹à¥‹ à¤°à¤¹à¤¾ à¤¹à¥ˆ...';
 
   @override
-  String get pluginManagerTypeContentResolver => 'कंटेंट रिज़ॉल्वर';
+  String get pluginManagerTypeContentResolver => 'à¤•à¤‚à¤Ÿà¥‡à¤‚à¤Ÿ à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤°';
 
   @override
-  String get pluginManagerTypeChartProvider => 'चार्ट प्रदाता';
+  String get pluginManagerTypeChartProvider => 'à¤šà¤¾à¤°à¥à¤Ÿ à¤ªà¥à¤°à¤¦à¤¾à¤¤à¤¾';
 
   @override
-  String get pluginManagerTypeLyricsProvider => 'लिरिक्स प्रदाता';
+  String get pluginManagerTypeLyricsProvider => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤ªà¥à¤°à¤¦à¤¾à¤¤à¤¾';
 
   @override
-  String get pluginManagerTypeSuggestionProvider => 'खोज के सुझाव';
+  String get pluginManagerTypeSuggestionProvider => 'à¤–à¥‹à¤œ à¤•à¥‡ à¤¸à¥à¤à¤¾à¤µ';
 
   @override
-  String get pluginManagerTypeContentImporter => 'कंटेंट इम्पोर्टर';
+  String get pluginManagerTypeContentImporter => 'à¤•à¤‚à¤Ÿà¥‡à¤‚à¤Ÿ à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿà¤°';
 
   @override
-  String get pluginManagerDeleteTitle => 'प्लगइन हटाएँ?';
+  String get pluginManagerDeleteTitle => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤¹à¤Ÿà¤¾à¤à¤?';
 
   @override
   String pluginManagerDeleteMessage(String name) {
-    return 'क्या आप वाकई \"$name\" को हटाना चाहते हैं? यह इसकी फ़ाइलों को हमेशा के लिए मिटा देगा।';
+    return 'à¤•à¥à¤¯à¤¾ à¤†à¤ª à¤µà¤¾à¤•à¤ˆ \"$name\" à¤•à¥‹ à¤¹à¤Ÿà¤¾à¤¨à¤¾ à¤šà¤¾à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚? à¤¯à¤¹ à¤‡à¤¸à¤•à¥€ à¤«à¤¼à¤¾à¤‡à¤²à¥‹à¤‚ à¤•à¥‹ à¤¹à¤®à¥‡à¤¶à¤¾ à¤•à¥‡ à¤²à¤¿à¤ à¤®à¤¿à¤Ÿà¤¾ à¤¦à¥‡à¤—à¤¾à¥¤';
   }
 
   @override
-  String get pluginManagerDeleteAction => 'हटाएँ';
+  String get pluginManagerDeleteAction => 'à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get pluginManagerCancel => 'रद्द करें';
+  String get pluginManagerCancel => 'à¤°à¤¦à¥à¤¦ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get pluginManagerEnablePlugin => 'प्लगइन चालू करें';
+  String get pluginManagerEnablePlugin => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤šà¤¾à¤²à¥‚ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get pluginManagerUnloadPlugin => 'प्लगइन बंद करें';
+  String get pluginManagerUnloadPlugin => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤¬à¤‚à¤¦ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get pluginManagerDeleting => 'हटाया जा रहा है...';
+  String get pluginManagerDeleting => 'à¤¹à¤Ÿà¤¾à¤¯à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆ...';
 
   @override
   String get pluginManagerApiKeysTitle => 'API Keys';
 
   @override
-  String get pluginManagerApiKeysSaved => 'API keys सेव कर ली गई हैं';
+  String get pluginManagerApiKeysSaved => 'API keys à¤¸à¥‡à¤µ à¤•à¤° à¤²à¥€ à¤—à¤ˆ à¤¹à¥ˆà¤‚';
 
   @override
-  String get pluginManagerSave => 'सेव करें';
+  String get pluginManagerSave => 'à¤¸à¥‡à¤µ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get pluginManagerDetailVersion => 'वर्शन';
+  String get pluginManagerDetailVersion => 'à¤µà¤°à¥à¤¶à¤¨';
 
   @override
-  String get pluginManagerDetailType => 'प्रकार';
+  String get pluginManagerDetailType => 'à¤ªà¥à¤°à¤•à¤¾à¤°';
 
   @override
-  String get pluginManagerDetailPublisher => 'प्रकाशक';
+  String get pluginManagerDetailPublisher => 'à¤ªà¥à¤°à¤•à¤¾à¤¶à¤•';
 
   @override
-  String get pluginManagerDetailLastUpdated => 'अंतिम अपडेट';
+  String get pluginManagerDetailLastUpdated => 'à¤…à¤‚à¤¤à¤¿à¤® à¤…à¤ªà¤¡à¥‡à¤Ÿ';
 
   @override
-  String get pluginManagerDetailCreated => 'बनाया गया';
+  String get pluginManagerDetailCreated => 'à¤¬à¤¨à¤¾à¤¯à¤¾ à¤—à¤¯à¤¾';
 
   @override
-  String get pluginManagerDetailHomepage => 'होमपेज';
+  String get pluginManagerDetailHomepage => 'à¤¹à¥‹à¤®à¤ªà¥‡à¤œ';
 
   @override
-  String get pluginManagerDeleteStorageTitle => 'प्लगइन डेटा भी हटाएँ?';
+  String get pluginManagerDeleteStorageTitle => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤¡à¥‡à¤Ÿà¤¾ à¤­à¥€ à¤¹à¤Ÿà¤¾à¤à¤?';
 
   @override
   String pluginManagerDeleteStorageMessage(String name) {
-    return 'क्या \"$name\" के लिए सेव की गई API कुंजियाँ और सेटिंग्स भी हटा दी जाएँ?';
+    return 'à¤•à¥à¤¯à¤¾ \"$name\" à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¥‡à¤µ à¤•à¥€ à¤—à¤ˆ API à¤•à¥à¤‚à¤œà¤¿à¤¯à¤¾à¤ à¤”à¤° à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—à¥à¤¸ à¤­à¥€ à¤¹à¤Ÿà¤¾ à¤¦à¥€ à¤œà¤¾à¤à¤?';
   }
 
   @override
-  String get pluginManagerDeleteStorageKeep => 'डेटा रखें';
+  String get pluginManagerDeleteStorageKeep => 'à¤¡à¥‡à¤Ÿà¤¾ à¤°à¤–à¥‡à¤‚';
 
   @override
-  String get pluginManagerDeleteStorageRemove => 'डेटा हटाएँ';
+  String get pluginManagerDeleteStorageRemove => 'à¤¡à¥‡à¤Ÿà¤¾ à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get segmentsSheetTitle => 'सेगमेंट्स';
+  String get segmentsSheetTitle => 'à¤¸à¥‡à¤—à¤®à¥‡à¤‚à¤Ÿà¥à¤¸';
 
   @override
-  String get segmentsSheetEmpty => 'कोई सेगमेंट उपलब्ध नहीं है';
+  String get segmentsSheetEmpty => 'à¤•à¥‹à¤ˆ à¤¸à¥‡à¤—à¤®à¥‡à¤‚à¤Ÿ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get segmentsSheetUntitled => 'बिना नाम का सेगमेंट';
+  String get segmentsSheetUntitled => 'à¤¬à¤¿à¤¨à¤¾ à¤¨à¤¾à¤® à¤•à¤¾ à¤¸à¥‡à¤—à¤®à¥‡à¤‚à¤Ÿ';
 
   @override
-  String get smartReplaceTitle => 'स्मार्ट रिप्लेस';
+  String get smartReplaceTitle => 'à¤¸à¥à¤®à¤¾à¤°à¥à¤Ÿ à¤°à¤¿à¤ªà¥à¤²à¥‡à¤¸';
 
   @override
   String smartReplaceSubtitle(String title) {
-    return '\"$title\" की जगह चलने वाला कोई दूसरा ट्रैक चुनें और सेव की गई प्लेलिस्ट को अपडेट करें।';
+    return '\"$title\" à¤•à¥€ à¤œà¤—à¤¹ à¤šà¤²à¤¨à¥‡ à¤µà¤¾à¤²à¤¾ à¤•à¥‹à¤ˆ à¤¦à¥‚à¤¸à¤°à¤¾ à¤Ÿà¥à¤°à¥ˆà¤• à¤šà¥à¤¨à¥‡à¤‚ à¤”à¤° à¤¸à¥‡à¤µ à¤•à¥€ à¤—à¤ˆ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤•à¥‹ à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚à¥¤';
   }
 
   @override
-  String get smartReplaceClose => 'बंद करें';
+  String get smartReplaceClose => 'à¤¬à¤‚à¤¦ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get smartReplaceNoMatch => 'कोई विकल्प नहीं मिला';
+  String get smartReplaceNoMatch => 'à¤•à¥‹à¤ˆ à¤µà¤¿à¤•à¤²à¥à¤ª à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾';
 
   @override
   String get smartReplaceNoMatchSubtitle =>
-      'किसी भी रिज़ॉल्वर प्लगइन को सही मैच नहीं मिला।';
+      'à¤•à¤¿à¤¸à¥€ à¤­à¥€ à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤° à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤•à¥‹ à¤¸à¤¹à¥€ à¤®à¥ˆà¤š à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾à¥¤';
 
   @override
-  String get smartReplaceBestMatch => 'सर्वश्रेष्ठ मैच';
+  String get smartReplaceBestMatch => 'à¤¸à¤°à¥à¤µà¤¶à¥à¤°à¥‡à¤·à¥à¤  à¤®à¥ˆà¤š';
 
   @override
-  String get smartReplaceSearchFailed => 'खोज विफल रही';
+  String get smartReplaceSearchFailed => 'à¤–à¥‹à¤œ à¤µà¤¿à¤«à¤² à¤°à¤¹à¥€';
 
   @override
   String smartReplaceApplyFailed(String error) {
-    return 'स्मार्ट रिप्लेस विफल: $error';
+    return 'à¤¸à¥à¤®à¤¾à¤°à¥à¤Ÿ à¤°à¤¿à¤ªà¥à¤²à¥‡à¤¸ à¤µà¤¿à¤«à¤²: $error';
   }
 
   @override
   String smartReplaceApplied(String queue) {
-    return 'नया गाना लागू किया गया$queue।';
+    return 'à¤¨à¤¯à¤¾ à¤—à¤¾à¤¨à¤¾ à¤²à¤¾à¤—à¥‚ à¤•à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾$queueà¥¤';
   }
 
   @override
-  String get smartReplaceQueueUpdated => ' और कतार अपडेट की गई';
+  String get smartReplaceQueueUpdated => ' à¤”à¤° à¤•à¤¤à¤¾à¤° à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤•à¥€ à¤—à¤ˆ';
 
   @override
-  String get playerUnknownQueue => 'अज्ञात';
+  String get playerUnknownQueue => 'à¤…à¤œà¥à¤žà¤¾à¤¤';
 
   @override
   String playerLiked(String title) {
-    return '$title को पसंद किया गया!!';
+    return '$title à¤•à¥‹ à¤ªà¤¸à¤‚à¤¦ à¤•à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾!!';
   }
 
   @override
   String playerUnliked(String title) {
-    return '$title से पसंद हटाई गई!!';
+    return '$title à¤¸à¥‡ à¤ªà¤¸à¤‚à¤¦ à¤¹à¤Ÿà¤¾à¤ˆ à¤—à¤ˆ!!';
   }
 
   @override
-  String get offlineNoDownloads => 'कोई गाना डाउनलोड नहीं है';
+  String get offlineNoDownloads => 'à¤•à¥‹à¤ˆ à¤—à¤¾à¤¨à¤¾ à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get offlineTitle => 'ऑफ़लाइन';
+  String get offlineTitle => 'à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨';
 
   @override
-  String get offlineSearchHint => 'अपने गाने खोजें...';
+  String get offlineSearchHint => 'à¤…à¤ªà¤¨à¥‡ à¤—à¤¾à¤¨à¥‡ à¤–à¥‹à¤œà¥‡à¤‚...';
 
   @override
-  String get offlineRefreshTooltip => 'डाउनलोड्स रीफ्रेश करें';
+  String get offlineRefreshTooltip => 'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡à¥à¤¸ à¤°à¥€à¤«à¥à¤°à¥‡à¤¶ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get offlineCloseSearch => 'खोज बंद करें';
+  String get offlineCloseSearch => 'à¤–à¥‹à¤œ à¤¬à¤‚à¤¦ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get offlineSearchTooltip => 'खोजें';
+  String get offlineSearchTooltip => 'à¤–à¥‹à¤œà¥‡à¤‚';
 
   @override
   String get offlineOpenFailed =>
-      'इस ऑफ़लाइन ट्रैक को नहीं खोला जा सका। कृपया डाउनलोड्स को रीफ्रेश करके देखें।';
+      'à¤‡à¤¸ à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨ à¤Ÿà¥à¤°à¥ˆà¤• à¤•à¥‹ à¤¨à¤¹à¥€à¤‚ à¤–à¥‹à¤²à¤¾ à¤œà¤¾ à¤¸à¤•à¤¾à¥¤ à¤•à¥ƒà¤ªà¤¯à¤¾ à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡à¥à¤¸ à¤•à¥‹ à¤°à¥€à¤«à¥à¤°à¥‡à¤¶ à¤•à¤°à¤•à¥‡ à¤¦à¥‡à¤–à¥‡à¤‚à¥¤';
 
   @override
   String get offlinePlayFailed =>
-      'यह ऑफ़लाइन गाना नहीं चल पाया। कृपया दोबारा कोशिश करें।';
+      'à¤¯à¤¹ à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨ à¤—à¤¾à¤¨à¤¾ à¤¨à¤¹à¥€à¤‚ à¤šà¤² à¤ªà¤¾à¤¯à¤¾à¥¤ à¤•à¥ƒà¤ªà¤¯à¤¾ à¤¦à¥‹à¤¬à¤¾à¤°à¤¾ à¤•à¥‹à¤¶à¤¿à¤¶ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String albumViewTrackCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count ट्रैक्स',
-      one: '$count ट्रैक',
+      other: '$count à¤Ÿà¥à¤°à¥ˆà¤•à¥à¤¸',
+      one: '$count à¤Ÿà¥à¤°à¥ˆà¤•',
     );
     return '$_temp0';
   }
 
   @override
-  String get albumViewLoadFailed => 'एल्बम लोड नहीं हो पाया';
+  String get albumViewLoadFailed => 'à¤à¤²à¥à¤¬à¤® à¤²à¥‹à¤¡ à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹ à¤ªà¤¾à¤¯à¤¾';
 
   @override
-  String get aboutCraftingSubtitle => 'कोड के ज़रिए संगीत पिरोना।';
+  String get aboutCraftingSubtitle => 'à¤•à¥‹à¤¡ à¤•à¥‡ à¤œà¤¼à¤°à¤¿à¤ à¤¸à¤‚à¤—à¥€à¤¤ à¤ªà¤¿à¤°à¥‹à¤¨à¤¾à¥¤';
 
   @override
-  String get aboutFollowGitHub => 'GitHub पर फ़ॉलो करें';
+  String get aboutFollowGitHub => 'GitHub à¤ªà¤° à¤«à¤¼à¥‰à¤²à¥‹ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get aboutSendInquiry => 'बिज़नेस के लिए संपर्क करें';
+  String get aboutSendInquiry => 'à¤¬à¤¿à¤œà¤¼à¤¨à¥‡à¤¸ à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¤‚à¤ªà¤°à¥à¤• à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get aboutCreativeHighlights => 'अपडेट्स और रचनात्मक बातें';
+  String get aboutCreativeHighlights => 'à¤…à¤ªà¤¡à¥‡à¤Ÿà¥à¤¸ à¤”à¤° à¤°à¤šà¤¨à¤¾à¤¤à¥à¤®à¤• à¤¬à¤¾à¤¤à¥‡à¤‚';
 
   @override
   String get aboutTipQuote =>
-      'Bloomee पसंद आ रहा है? आपका छोटा-सा सहयोग इसे और बेहतर बनाने में मदद करेगा। 🌸';
+      'Viberrr à¤ªà¤¸à¤‚à¤¦ à¤† à¤°à¤¹à¤¾ à¤¹à¥ˆ? à¤†à¤ªà¤•à¤¾ à¤›à¥‹à¤Ÿà¤¾-à¤¸à¤¾ à¤¸à¤¹à¤¯à¥‹à¤— à¤‡à¤¸à¥‡ à¤”à¤° à¤¬à¥‡à¤¹à¤¤à¤° à¤¬à¤¨à¤¾à¤¨à¥‡ à¤®à¥‡à¤‚ à¤®à¤¦à¤¦ à¤•à¤°à¥‡à¤—à¤¾à¥¤ ðŸŒ¸';
 
   @override
-  String get aboutTipButton => 'मैं सहायता करना चाहता/चाहती हूँ';
+  String get aboutTipButton => 'à¤®à¥ˆà¤‚ à¤¸à¤¹à¤¾à¤¯à¤¤à¤¾ à¤•à¤°à¤¨à¤¾ à¤šà¤¾à¤¹à¤¤à¤¾/à¤šà¤¾à¤¹à¤¤à¥€ à¤¹à¥‚à¤';
 
   @override
-  String get aboutTipDesc => 'Bloomee को और बेहतर बनाने में अपना योगदान दें।';
+  String get aboutTipDesc => 'Viberrr à¤•à¥‹ à¤”à¤° à¤¬à¥‡à¤¹à¤¤à¤° à¤¬à¤¨à¤¾à¤¨à¥‡ à¤®à¥‡à¤‚ à¤…à¤ªà¤¨à¤¾ à¤¯à¥‹à¤—à¤¦à¤¾à¤¨ à¤¦à¥‡à¤‚à¥¤';
 
   @override
   String get aboutGitHub => 'GitHub';
 
   @override
-  String get songInfoSectionDetails => 'गाने का विवरण';
+  String get songInfoSectionDetails => 'à¤—à¤¾à¤¨à¥‡ à¤•à¤¾ à¤µà¤¿à¤µà¤°à¤£';
 
   @override
-  String get songInfoSectionTechnical => 'तकनीकी जानकारी';
+  String get songInfoSectionTechnical => 'à¤¤à¤•à¤¨à¥€à¤•à¥€ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€';
 
   @override
-  String get songInfoSectionActions => 'कार्रवाइयाँ';
+  String get songInfoSectionActions => 'à¤•à¤¾à¤°à¥à¤°à¤µà¤¾à¤‡à¤¯à¤¾à¤';
 
   @override
-  String get songInfoLabelTitle => 'शीर्षक';
+  String get songInfoLabelTitle => 'à¤¶à¥€à¤°à¥à¤·à¤•';
 
   @override
-  String get songInfoLabelArtist => 'कलाकार';
+  String get songInfoLabelArtist => 'à¤•à¤²à¤¾à¤•à¤¾à¤°';
 
   @override
-  String get songInfoLabelAlbum => 'एल्बम';
+  String get songInfoLabelAlbum => 'à¤à¤²à¥à¤¬à¤®';
 
   @override
-  String get songInfoLabelDuration => 'अवधि';
+  String get songInfoLabelDuration => 'à¤…à¤µà¤§à¤¿';
 
   @override
-  String get songInfoLabelSource => 'सोर्स';
+  String get songInfoLabelSource => 'à¤¸à¥‹à¤°à¥à¤¸';
 
   @override
-  String get songInfoLabelMediaId => 'मीडिया ID';
+  String get songInfoLabelMediaId => 'à¤®à¥€à¤¡à¤¿à¤¯à¤¾ ID';
 
   @override
-  String get songInfoLabelPluginId => 'प्लगइन ID';
+  String get songInfoLabelPluginId => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ ID';
 
   @override
-  String get songInfoCopyId => 'ID कॉपी करें';
+  String get songInfoCopyId => 'ID à¤•à¥‰à¤ªà¥€ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get songInfoCopyLink => 'लिंक कॉपी करें';
+  String get songInfoCopyLink => 'à¤²à¤¿à¤‚à¤• à¤•à¥‰à¤ªà¥€ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get songInfoOpenBrowser => 'ब्राउज़र में खोलें';
+  String get songInfoOpenBrowser => 'à¤¬à¥à¤°à¤¾à¤‰à¤œà¤¼à¤° à¤®à¥‡à¤‚ à¤–à¥‹à¤²à¥‡à¤‚';
 
   @override
-  String get songInfoIdCopied => 'मीडिया ID कॉपी हो गई है';
+  String get songInfoIdCopied => 'à¤®à¥€à¤¡à¤¿à¤¯à¤¾ ID à¤•à¥‰à¤ªà¥€ à¤¹à¥‹ à¤—à¤ˆ à¤¹à¥ˆ';
 
   @override
-  String get songInfoLinkCopied => 'लिंक कॉपी हो गया है';
+  String get songInfoLinkCopied => 'à¤²à¤¿à¤‚à¤• à¤•à¥‰à¤ªà¥€ à¤¹à¥‹ à¤—à¤¯à¤¾ à¤¹à¥ˆ';
 
   @override
-  String get songInfoNoLink => 'कोई लिंक मौजूद नहीं है';
+  String get songInfoNoLink => 'à¤•à¥‹à¤ˆ à¤²à¤¿à¤‚à¤• à¤®à¥Œà¤œà¥‚à¤¦ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get songInfoOpenFailed => 'लिंक नहीं खुल पाया';
+  String get songInfoOpenFailed => 'à¤²à¤¿à¤‚à¤• à¤¨à¤¹à¥€à¤‚ à¤–à¥à¤² à¤ªà¤¾à¤¯à¤¾';
 
   @override
-  String get songInfoUpdateMetadata => 'मेटाडेटा अपडेट करें';
+  String get songInfoUpdateMetadata => 'à¤®à¥‡à¤Ÿà¤¾à¤¡à¥‡à¤Ÿà¤¾ à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get songInfoMetadataUpdated => 'मेटाडेटा अपडेट कर दिया गया है';
+  String get songInfoMetadataUpdated => 'à¤®à¥‡à¤Ÿà¤¾à¤¡à¥‡à¤Ÿà¤¾ à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤•à¤° à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆ';
 
   @override
-  String get songInfoMetadataUpdateFailed => 'मेटाडेटा अपडेट नहीं हो सका';
+  String get songInfoMetadataUpdateFailed => 'à¤®à¥‡à¤Ÿà¤¾à¤¡à¥‡à¤Ÿà¤¾ à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹ à¤¸à¤•à¤¾';
 
   @override
   String get songInfoMetadataUnavailable =>
-      'इस सोर्स के लिए नया डेटा लाना उपलब्ध नहीं है';
+      'à¤‡à¤¸ à¤¸à¥‹à¤°à¥à¤¸ à¤•à¥‡ à¤²à¤¿à¤ à¤¨à¤¯à¤¾ à¤¡à¥‡à¤Ÿà¤¾ à¤²à¤¾à¤¨à¤¾ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get songInfoSearchTitle => 'Bloomee में यह गाना खोजें';
+  String get songInfoSearchTitle => 'Viberrr à¤®à¥‡à¤‚ à¤¯à¤¹ à¤—à¤¾à¤¨à¤¾ à¤–à¥‹à¤œà¥‡à¤‚';
 
   @override
-  String get songInfoSearchArtist => 'Bloomee में इस कलाकार को खोजें';
+  String get songInfoSearchArtist => 'Viberrr à¤®à¥‡à¤‚ à¤‡à¤¸ à¤•à¤²à¤¾à¤•à¤¾à¤° à¤•à¥‹ à¤–à¥‹à¤œà¥‡à¤‚';
 
   @override
-  String get songInfoSearchAlbum => 'Bloomee में इस एल्बम को खोजें';
+  String get songInfoSearchAlbum => 'Viberrr à¤®à¥‡à¤‚ à¤‡à¤¸ à¤à¤²à¥à¤¬à¤® à¤•à¥‹ à¤–à¥‹à¤œà¥‡à¤‚';
 
   @override
-  String get eqTitle => 'इक्वलाइज़र';
+  String get eqTitle => 'à¤‡à¤•à¥à¤µà¤²à¤¾à¤‡à¤œà¤¼à¤°';
 
   @override
-  String get chartNoItems => 'इस चार्ट में कोई गाना नहीं है';
+  String get chartNoItems => 'à¤‡à¤¸ à¤šà¤¾à¤°à¥à¤Ÿ à¤®à¥‡à¤‚ à¤•à¥‹à¤ˆ à¤—à¤¾à¤¨à¤¾ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get chartLoadFailed => 'चार्ट लोड करने में समस्या आई';
+  String get chartLoadFailed => 'à¤šà¤¾à¤°à¥à¤Ÿ à¤²à¥‹à¤¡ à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤¸à¤®à¤¸à¥à¤¯à¤¾ à¤†à¤ˆ';
 
   @override
-  String get chartPlay => 'चलाएँ';
+  String get chartPlay => 'à¤šà¤²à¤¾à¤à¤';
 
   @override
-  String get chartResolving => 'खोजा जा रहा है';
+  String get chartResolving => 'à¤–à¥‹à¤œà¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆ';
 
   @override
-  String get chartReady => 'तैयार';
+  String get chartReady => 'à¤¤à¥ˆà¤¯à¤¾à¤°';
 
   @override
-  String get chartAddToPlaylist => 'प्लेलिस्ट में जोड़ें';
+  String get chartAddToPlaylist => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤®à¥‡à¤‚ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚';
 
   @override
   String get chartNoResolver =>
-      'कोई कंटेंट रिज़ॉल्वर लोड नहीं है। चलाने के लिए एक प्लगइन इंस्टॉल करें।';
+      'à¤•à¥‹à¤ˆ à¤•à¤‚à¤Ÿà¥‡à¤‚à¤Ÿ à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤° à¤²à¥‹à¤¡ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤ à¤šà¤²à¤¾à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤à¤• à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String get chartResolveFailed =>
-      'गाना नहीं मिल पाया। इसके बजाय सर्च किया जा रहा है...';
+      'à¤—à¤¾à¤¨à¤¾ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤² à¤ªà¤¾à¤¯à¤¾à¥¤ à¤‡à¤¸à¤•à¥‡ à¤¬à¤œà¤¾à¤¯ à¤¸à¤°à¥à¤š à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆ...';
 
   @override
-  String get chartNoResolverAdd => 'कोई कंटेंट रिज़ॉल्वर इंस्टॉल नहीं है।';
+  String get chartNoResolverAdd => 'à¤•à¥‹à¤ˆ à¤•à¤‚à¤Ÿà¥‡à¤‚à¤Ÿ à¤°à¤¿à¤œà¤¼à¥‰à¤²à¥à¤µà¤° à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤';
 
   @override
-  String get chartNoMatch => 'कोई मैच नहीं मिला। कृपया ख़ुद सर्च करके देखें।';
+  String get chartNoMatch => 'à¤•à¥‹à¤ˆ à¤®à¥ˆà¤š à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾à¥¤ à¤•à¥ƒà¤ªà¤¯à¤¾ à¤–à¤¼à¥à¤¦ à¤¸à¤°à¥à¤š à¤•à¤°à¤•à¥‡ à¤¦à¥‡à¤–à¥‡à¤‚à¥¤';
 
   @override
-  String get chartStatPeak => 'शिखर (Peak)';
+  String get chartStatPeak => 'à¤¶à¤¿à¤–à¤° (Peak)';
 
   @override
-  String get chartStatWeeks => 'सप्ताह';
+  String get chartStatWeeks => 'à¤¸à¤ªà¥à¤¤à¤¾à¤¹';
 
   @override
-  String get chartStatChange => 'बदलाव';
+  String get chartStatChange => 'à¤¬à¤¦à¤²à¤¾à¤µ';
 
   @override
   String menuSharePreparing(String title) {
-    return '$title को शेयर करने के लिए तैयार किया जा रहा है।';
+    return '$title à¤•à¥‹ à¤¶à¥‡à¤¯à¤° à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¤à¥ˆà¤¯à¤¾à¤° à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆà¥¤';
   }
 
   @override
-  String get menuOpenLinkFailed => 'लिंक नहीं खुल पाया';
+  String get menuOpenLinkFailed => 'à¤²à¤¿à¤‚à¤• à¤¨à¤¹à¥€à¤‚ à¤–à¥à¤² à¤ªà¤¾à¤¯à¤¾';
 
   @override
-  String get localMusicFolders => 'म्यूज़िक फ़ोल्डर्स';
+  String get localMusicFolders => 'à¤®à¥à¤¯à¥‚à¤œà¤¼à¤¿à¤• à¤«à¤¼à¥‹à¤²à¥à¤¡à¤°à¥à¤¸';
 
   @override
-  String get localMusicRemoveFolder => 'फ़ोल्डर हटाएँ';
+  String get localMusicRemoveFolder => 'à¤«à¤¼à¥‹à¤²à¥à¤¡à¤° à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get localMusicCloseSearch => 'खोज बंद करें';
+  String get localMusicCloseSearch => 'à¤–à¥‹à¤œ à¤¬à¤‚à¤¦ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get localMusicOpenSearch => 'खोजें';
+  String get localMusicOpenSearch => 'à¤–à¥‹à¤œà¥‡à¤‚';
 
   @override
-  String get localMusicNoMusicFound => 'कोई लोकल गाना नहीं मिला';
+  String get localMusicNoMusicFound => 'à¤•à¥‹à¤ˆ à¤²à¥‹à¤•à¤² à¤—à¤¾à¤¨à¤¾ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾';
 
   @override
   String get localMusicNoSearchResults =>
-      'आपकी खोज से मिलता-जुलता कोई ट्रैक नहीं मिला।';
+      'à¤†à¤ªà¤•à¥€ à¤–à¥‹à¤œ à¤¸à¥‡ à¤®à¤¿à¤²à¤¤à¤¾-à¤œà¥à¤²à¤¤à¤¾ à¤•à¥‹à¤ˆ à¤Ÿà¥à¤°à¥ˆà¤• à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾à¥¤';
 
   @override
   String localMusicTrackCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count ट्रैक्स',
-      one: '$count ट्रैक',
+      other: '$count à¤Ÿà¥à¤°à¥ˆà¤•à¥à¤¸',
+      one: '$count à¤Ÿà¥à¤°à¥ˆà¤•',
     );
     return '$_temp0';
   }
 
   @override
-  String get importSongsTitle => 'गाने इम्पोर्ट करें';
+  String get importSongsTitle => 'à¤—à¤¾à¤¨à¥‡ à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
   String get importNoPluginsLoaded =>
-      'कोई इम्पोर्टर प्लगइन मौजूद नहीं है।\nबाहरी जगहों से प्लेलिस्ट लाने के लिए पहले कोई इम्पोर्टर प्लगइन इंस्टॉल करें।';
+      'à¤•à¥‹à¤ˆ à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿà¤° à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤®à¥Œà¤œà¥‚à¤¦ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤\nà¤¬à¤¾à¤¹à¤°à¥€ à¤œà¤—à¤¹à¥‹à¤‚ à¤¸à¥‡ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤²à¤¾à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤ªà¤¹à¤²à¥‡ à¤•à¥‹à¤ˆ à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿà¤° à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get importBloomeeFiles => 'Bloomee फ़ाइलें इम्पोर्ट करें';
+  String get importViberrrFiles => 'Viberrr à¤«à¤¼à¤¾à¤‡à¤²à¥‡à¤‚ à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get importM3UFiles => 'M3U प्लेलिस्ट इम्पोर्ट करें';
+  String get importM3UFiles => 'M3U à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get importM3UNameDialogTitle => 'प्लेलिस्ट का नाम';
+  String get importM3UNameDialogTitle => 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤•à¤¾ à¤¨à¤¾à¤®';
 
   @override
-  String get importM3UNameHint => 'इस प्लेलिस्ट का कोई नाम रखें';
+  String get importM3UNameHint => 'à¤‡à¤¸ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤•à¤¾ à¤•à¥‹à¤ˆ à¤¨à¤¾à¤® à¤°à¤–à¥‡à¤‚';
 
   @override
   String get importM3UNoTracks =>
-      'इस M3U फ़ाइल में कोई भी सही ट्रैक नहीं मिला।';
+      'à¤‡à¤¸ M3U à¤«à¤¼à¤¾à¤‡à¤² à¤®à¥‡à¤‚ à¤•à¥‹à¤ˆ à¤­à¥€ à¤¸à¤¹à¥€ à¤Ÿà¥à¤°à¥ˆà¤• à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾à¥¤';
 
   @override
-  String get importNoteTitle => 'नोट';
+  String get importNoteTitle => 'à¤¨à¥‹à¤Ÿ';
 
   @override
   String get importNoteMessage =>
-      'आप केवल Bloomee द्वारा बनाई गई फ़ाइलें ही इम्पोर्ट कर सकते हैं।\nयदि आपकी फ़ाइल किसी और जगह की है, तो वह काम नहीं करेगी। क्या आप फिर भी आगे बढ़ना चाहते हैं?';
+      'à¤†à¤ª à¤•à¥‡à¤µà¤² Viberrr à¤¦à¥à¤µà¤¾à¤°à¤¾ à¤¬à¤¨à¤¾à¤ˆ à¤—à¤ˆ à¤«à¤¼à¤¾à¤‡à¤²à¥‡à¤‚ à¤¹à¥€ à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿ à¤•à¤° à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤\nà¤¯à¤¦à¤¿ à¤†à¤ªà¤•à¥€ à¤«à¤¼à¤¾à¤‡à¤² à¤•à¤¿à¤¸à¥€ à¤”à¤° à¤œà¤—à¤¹ à¤•à¥€ à¤¹à¥ˆ, à¤¤à¥‹ à¤µà¤¹ à¤•à¤¾à¤® à¤¨à¤¹à¥€à¤‚ à¤•à¤°à¥‡à¤—à¥€à¥¤ à¤•à¥à¤¯à¤¾ à¤†à¤ª à¤«à¤¿à¤° à¤­à¥€ à¤†à¤—à¥‡ à¤¬à¤¢à¤¼à¤¨à¤¾ à¤šà¤¾à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚?';
 
   @override
-  String get importTitle => 'इम्पोर्ट करें';
+  String get importTitle => 'à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get importCheckingUrl => 'URL की जाँच हो रही है...';
+  String get importCheckingUrl => 'URL à¤•à¥€ à¤œà¤¾à¤à¤š à¤¹à¥‹ à¤°à¤¹à¥€ à¤¹à¥ˆ...';
 
   @override
-  String get importFetchingTracks => 'गाने लाए जा रहे हैं...';
+  String get importFetchingTracks => 'à¤—à¤¾à¤¨à¥‡ à¤²à¤¾à¤ à¤œà¤¾ à¤°à¤¹à¥‡ à¤¹à¥ˆà¤‚...';
 
   @override
-  String get importSavingToLibrary => 'लाइब्रेरी में सेव किया जा रहा है...';
+  String get importSavingToLibrary => 'à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤®à¥‡à¤‚ à¤¸à¥‡à¤µ à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆ...';
 
   @override
   String get importPasteUrlHint =>
-      'इम्पोर्ट करने के लिए किसी प्लेलिस्ट या एल्बम का URL यहाँ पेस्ट करें';
+      'à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤•à¤¿à¤¸à¥€ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¯à¤¾ à¤à¤²à¥à¤¬à¤® à¤•à¤¾ URL à¤¯à¤¹à¤¾à¤ à¤ªà¥‡à¤¸à¥à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get importAction => 'इम्पोर्ट करें';
+  String get importAction => 'à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
   String importTrackCount(int count) {
-    return '$count गाने';
+    return '$count à¤—à¤¾à¤¨à¥‡';
   }
 
   @override
   String importResolvingProgress(int done, int total) {
-    return 'गानों को ढूँढा जा रहा है: $done / $total';
+    return 'à¤—à¤¾à¤¨à¥‹à¤‚ à¤•à¥‹ à¤¢à¥‚à¤à¤¢à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆ: $done / $total';
   }
 
   @override
   String importSaveTracks(int count) {
-    return '$count गाने सेव करें';
+    return '$count à¤—à¤¾à¤¨à¥‡ à¤¸à¥‡à¤µ à¤•à¤°à¥‡à¤‚';
   }
 
   @override
   String importTracksSaved(int count) {
-    return '$count गाने सेव हो गए!';
+    return '$count à¤—à¤¾à¤¨à¥‡ à¤¸à¥‡à¤µ à¤¹à¥‹ à¤—à¤!';
   }
 
   @override
-  String get importDone => 'हो गया';
+  String get importDone => 'à¤¹à¥‹ à¤—à¤¯à¤¾';
 
   @override
-  String get importMore => 'और इम्पोर्ट करें';
+  String get importMore => 'à¤”à¤° à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get importUnknownError => 'कुछ अज्ञात समस्या आ गई';
+  String get importUnknownError => 'à¤•à¥à¤› à¤…à¤œà¥à¤žà¤¾à¤¤ à¤¸à¤®à¤¸à¥à¤¯à¤¾ à¤† à¤—à¤ˆ';
 
   @override
-  String get importTryAgain => 'दोबारा कोशिश करें';
+  String get importTryAgain => 'à¤¦à¥‹à¤¬à¤¾à¤°à¤¾ à¤•à¥‹à¤¶à¤¿à¤¶ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get importSkipTrack => 'इस गाने को छोड़ दें';
+  String get importSkipTrack => 'à¤‡à¤¸ à¤—à¤¾à¤¨à¥‡ à¤•à¥‹ à¤›à¥‹à¤¡à¤¼ à¤¦à¥‡à¤‚';
 
   @override
-  String get importMatchOptions => 'मैच के विकल्प';
+  String get importMatchOptions => 'à¤®à¥ˆà¤š à¤•à¥‡ à¤µà¤¿à¤•à¤²à¥à¤ª';
 
   @override
-  String get importSkipped => 'छोड़ दिया गया';
+  String get importSkipped => 'à¤›à¥‹à¤¡à¤¼ à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾';
 
   @override
   String get importReorderTip =>
-      'प्लेलिस्ट का क्रम बदलने के लिए उसे देर तक दबाकर रखें';
+      'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤•à¤¾ à¤•à¥à¤°à¤® à¤¬à¤¦à¤²à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤‰à¤¸à¥‡ à¤¦à¥‡à¤° à¤¤à¤• à¤¦à¤¬à¤¾à¤•à¤° à¤°à¤–à¥‡à¤‚';
 
   @override
   String get importErrorCannotHandleUrl =>
-      'यह प्लगइन इस URL को सपोर्ट नहीं करता।';
+      'à¤¯à¤¹ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤‡à¤¸ URL à¤•à¥‹ à¤¸à¤ªà¥‹à¤°à¥à¤Ÿ à¤¨à¤¹à¥€à¤‚ à¤•à¤°à¤¤à¤¾à¥¤';
 
   @override
-  String get importErrorUnexpectedResponse => 'प्लगइन से सही जवाब नहीं मिला।';
+  String get importErrorUnexpectedResponse => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤¸à¥‡ à¤¸à¤¹à¥€ à¤œà¤µà¤¾à¤¬ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾à¥¤';
 
   @override
   String importErrorFailedToCheck(String error) {
-    return 'URL जाँचने में विफल: $error';
+    return 'URL à¤œà¤¾à¤à¤šà¤¨à¥‡ à¤®à¥‡à¤‚ à¤µà¤¿à¤«à¤²: $error';
   }
 
   @override
   String importErrorFailedToFetchInfo(String error) {
-    return 'कलेक्शन की जानकारी नहीं मिल पाई: $error';
+    return 'à¤•à¤²à¥‡à¤•à¥à¤¶à¤¨ à¤•à¥€ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤² à¤ªà¤¾à¤ˆ: $error';
   }
 
   @override
   String importErrorFailedToFetchTracks(String error) {
-    return 'गाने नहीं मिल पाए: $error';
+    return 'à¤—à¤¾à¤¨à¥‡ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤² à¤ªà¤¾à¤: $error';
   }
 
   @override
   String importErrorFailedToSave(String error) {
-    return 'प्लेलिस्ट सेव करने में विफल: $error';
+    return 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¸à¥‡à¤µ à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤µà¤¿à¤«à¤²: $error';
   }
 
   @override
-  String get playlistPinToTop => 'सबसे ऊपर पिन करें';
+  String get playlistPinToTop => 'à¤¸à¤¬à¤¸à¥‡ à¤Šà¤ªà¤° à¤ªà¤¿à¤¨ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get playlistUnpin => 'अनपिन करें';
+  String get playlistUnpin => 'à¤…à¤¨à¤ªà¤¿à¤¨ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get snackbarInvalidFileFormat => 'फ़ाइल का फ़ॉर्मैट सही नहीं है';
+  String get snackbarInvalidFileFormat => 'à¤«à¤¼à¤¾à¤‡à¤² à¤•à¤¾ à¤«à¤¼à¥‰à¤°à¥à¤®à¥ˆà¤Ÿ à¤¸à¤¹à¥€ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get snackbarProcessingFile => 'फ़ाइल को प्रोसेस किया जा रहा है...';
+  String get snackbarProcessingFile => 'à¤«à¤¼à¤¾à¤‡à¤² à¤•à¥‹ à¤ªà¥à¤°à¥‹à¤¸à¥‡à¤¸ à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆ...';
 
   @override
-  String get pluginManagerTabInstalled => 'इंस्टॉल किए गए';
+  String get pluginManagerTabInstalled => 'à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤•à¤¿à¤ à¤—à¤';
 
   @override
-  String get pluginManagerTabStore => 'प्लगइन स्टोर';
+  String get pluginManagerTabStore => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤¸à¥à¤Ÿà¥‹à¤°';
 
   @override
-  String get pluginManagerSelectPackage => 'प्लगइन पैकेज (.bex) चुनें';
+  String get pluginManagerSelectPackage => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤ªà¥ˆà¤•à¥‡à¤œ (.bex) à¤šà¥à¤¨à¥‡à¤‚';
 
   @override
   String get pluginManagerOutdatedManifest =>
-      'यह प्लगइन बहुत पुराना है। कुछ फ़ीचर्स काम करना बंद कर सकते हैं। इसे अपडेट करने पर विचार करें।';
+      'à¤¯à¤¹ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤¬à¤¹à¥à¤¤ à¤ªà¥à¤°à¤¾à¤¨à¤¾ à¤¹à¥ˆà¥¤ à¤•à¥à¤› à¤«à¤¼à¥€à¤šà¤°à¥à¤¸ à¤•à¤¾à¤® à¤•à¤°à¤¨à¤¾ à¤¬à¤‚à¤¦ à¤•à¤° à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤‡à¤¸à¥‡ à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤•à¤°à¤¨à¥‡ à¤ªà¤° à¤µà¤¿à¤šà¤¾à¤° à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get pluginManagerStatusActive => 'चालू';
+  String get pluginManagerStatusActive => 'à¤šà¤¾à¤²à¥‚';
 
   @override
-  String get pluginManagerStatusInactive => 'बंद';
+  String get pluginManagerStatusInactive => 'à¤¬à¤‚à¤¦';
 
   @override
-  String get pluginRepositoryAddTitle => 'रिपॉज़िटरी जोड़ें';
+  String get pluginRepositoryAddTitle => 'à¤°à¤¿à¤ªà¥‰à¤œà¤¼à¤¿à¤Ÿà¤°à¥€ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚';
 
   @override
   String get pluginRepositoryAddSubtitle =>
-      'किसी सही प्लगइन रिपॉज़िटरी JSON फ़ाइल का URL डालें।';
+      'à¤•à¤¿à¤¸à¥€ à¤¸à¤¹à¥€ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤°à¤¿à¤ªà¥‰à¤œà¤¼à¤¿à¤Ÿà¤°à¥€ JSON à¤«à¤¼à¤¾à¤‡à¤² à¤•à¤¾ URL à¤¡à¤¾à¤²à¥‡à¤‚à¥¤';
 
   @override
-  String get pluginRepositoryAddAction => 'रिपॉज़िटरी जोड़ें';
+  String get pluginRepositoryAddAction => 'à¤°à¤¿à¤ªà¥‰à¤œà¤¼à¤¿à¤Ÿà¤°à¥€ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚';
 
   @override
-  String get pluginRepositoryTitle => 'प्लगइन रिपॉज़िटरीज़';
+  String get pluginRepositoryTitle => 'à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤°à¤¿à¤ªà¥‰à¤œà¤¼à¤¿à¤Ÿà¤°à¥€à¤œà¤¼';
 
   @override
   String get pluginRepositorySubtitle =>
-      'रिमोट प्लगइन्स ब्राउज़ करने के लिए एक JSON सोर्स जोड़ें।';
+      'à¤°à¤¿à¤®à¥‹à¤Ÿ à¤ªà¥à¤²à¤—à¤‡à¤¨à¥à¤¸ à¤¬à¥à¤°à¤¾à¤‰à¤œà¤¼ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤à¤• JSON à¤¸à¥‹à¤°à¥à¤¸ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚à¥¤';
 
   @override
-  String get pluginRepositoryEmpty => 'अभी तक कोई रिपॉज़िटरी नहीं जोड़ी गई है।';
+  String get pluginRepositoryEmpty => 'à¤…à¤­à¥€ à¤¤à¤• à¤•à¥‹à¤ˆ à¤°à¤¿à¤ªà¥‰à¤œà¤¼à¤¿à¤Ÿà¤°à¥€ à¤¨à¤¹à¥€à¤‚ à¤œà¥‹à¤¡à¤¼à¥€ à¤—à¤ˆ à¤¹à¥ˆà¥¤';
 
   @override
-  String get pluginRepositoryUnknownUpdate => 'अपडेट की जानकारी नहीं है';
+  String get pluginRepositoryUnknownUpdate => 'à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤•à¥€ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get pluginRepositoryNoDescription => 'कोई विवरण नहीं दिया गया है।';
+  String get pluginRepositoryNoDescription => 'à¤•à¥‹à¤ˆ à¤µà¤¿à¤µà¤°à¤£ à¤¨à¤¹à¥€à¤‚ à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
   String get pluginRepositoryUrlCopied =>
-      'रिपॉज़िटरी URL क्लिपबोर्ड पर कॉपी हो गया।';
+      'à¤°à¤¿à¤ªà¥‰à¤œà¤¼à¤¿à¤Ÿà¤°à¥€ URL à¤•à¥à¤²à¤¿à¤ªà¤¬à¥‹à¤°à¥à¤¡ à¤ªà¤° à¤•à¥‰à¤ªà¥€ à¤¹à¥‹ à¤—à¤¯à¤¾à¥¤';
 
   @override
   String pluginRepositoryPluginsCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count प्लगइन्स',
-      one: '$count प्लगइन',
+      other: '$count à¤ªà¥à¤²à¤—à¤‡à¤¨à¥à¤¸',
+      one: '$count à¤ªà¥à¤²à¤—à¤‡à¤¨',
     );
     return '$_temp0';
   }
 
   @override
   String pluginRepositoryUpdatedOn(String date) {
-    return '$date को अपडेट हुआ';
+    return '$date à¤•à¥‹ à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤¹à¥à¤†';
   }
 
   @override
@@ -1518,954 +1518,954 @@ class AppLocalizationsHi extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count प्लगइन्स मौजूद',
-      one: '$count प्लगइन मौजूद',
+      other: '$count à¤ªà¥à¤²à¤—à¤‡à¤¨à¥à¤¸ à¤®à¥Œà¤œà¥‚à¤¦',
+      one: '$count à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤®à¥Œà¤œà¥‚à¤¦',
     );
     return '$_temp0';
   }
 
   @override
   String get pluginRepositoryOutdatedManifest =>
-      'पुराना मैनिफेस्ट। फ़ीचर्स ठीक से काम नहीं कर सकते।';
+      'à¤ªà¥à¤°à¤¾à¤¨à¤¾ à¤®à¥ˆà¤¨à¤¿à¤«à¥‡à¤¸à¥à¤Ÿà¥¤ à¤«à¤¼à¥€à¤šà¤°à¥à¤¸ à¤ à¥€à¤• à¤¸à¥‡ à¤•à¤¾à¤® à¤¨à¤¹à¥€à¤‚ à¤•à¤° à¤¸à¤•à¤¤à¥‡à¥¤';
 
   @override
-  String get pluginRepositoryUnknownPublisher => 'प्रकाशक अज्ञात है';
+  String get pluginRepositoryUnknownPublisher => 'à¤ªà¥à¤°à¤•à¤¾à¤¶à¤• à¤…à¤œà¥à¤žà¤¾à¤¤ à¤¹à¥ˆ';
 
   @override
-  String get pluginRepositoryActionRetry => 'दोबारा कोशिश करें';
+  String get pluginRepositoryActionRetry => 'à¤¦à¥‹à¤¬à¤¾à¤°à¤¾ à¤•à¥‹à¤¶à¤¿à¤¶ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get pluginRepositoryActionOutdated => 'पुराना वर्शन';
+  String get pluginRepositoryActionOutdated => 'à¤ªà¥à¤°à¤¾à¤¨à¤¾ à¤µà¤°à¥à¤¶à¤¨';
 
   @override
-  String get pluginRepositoryActionInstalled => 'इंस्टॉल्ड';
+  String get pluginRepositoryActionInstalled => 'à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤²à¥à¤¡';
 
   @override
-  String get pluginRepositoryActionInstall => 'इंस्टॉल करें';
+  String get pluginRepositoryActionInstall => 'à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get pluginRepositoryActionUnavailable => 'उपलब्ध नहीं';
+  String get pluginRepositoryActionUnavailable => 'à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¨à¤¹à¥€à¤‚';
 
   @override
-  String get pluginRepositoryInstallFailed => 'इंस्टॉलेशन पूरा नहीं हो सका।';
+  String get pluginRepositoryInstallFailed => 'à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤²à¥‡à¤¶à¤¨ à¤ªà¥‚à¤°à¤¾ à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹ à¤¸à¤•à¤¾à¥¤';
 
   @override
   String pluginRepositoryDownloadFailed(String name) {
-    return '$name को डाउनलोड करने में समस्या आई।';
+    return '$name à¤•à¥‹ à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤¸à¤®à¤¸à¥à¤¯à¤¾ à¤†à¤ˆà¥¤';
   }
 
   @override
-  String get pluginRepositoryErrorLoad => 'रिपॉज़िटरीज़ लोड करने में विफल।';
+  String get pluginRepositoryErrorLoad => 'à¤°à¤¿à¤ªà¥‰à¤œà¤¼à¤¿à¤Ÿà¤°à¥€à¤œà¤¼ à¤²à¥‹à¤¡ à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤µà¤¿à¤«à¤²à¥¤';
 
   @override
   String get pluginRepositoryErrorInvalid =>
-      'रिपॉज़िटरी URL या फ़ाइल सही नहीं है।';
+      'à¤°à¤¿à¤ªà¥‰à¤œà¤¼à¤¿à¤Ÿà¤°à¥€ URL à¤¯à¤¾ à¤«à¤¼à¤¾à¤‡à¤² à¤¸à¤¹à¥€ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤';
 
   @override
-  String get pluginRepositoryErrorRemove => 'रिपॉज़िटरी नहीं हटाई जा सकी।';
+  String get pluginRepositoryErrorRemove => 'à¤°à¤¿à¤ªà¥‰à¤œà¤¼à¤¿à¤Ÿà¤°à¥€ à¤¨à¤¹à¥€à¤‚ à¤¹à¤Ÿà¤¾à¤ˆ à¤œà¤¾ à¤¸à¤•à¥€à¥¤';
 
   @override
   String smartReplaceAppliedPlaylistsSummary(int count, String queue) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count प्लेलिस्ट्स में गाना बदल दिया गया$queue।',
-      one: '$count प्लेलिस्ट में गाना बदल दिया गया$queue।',
+      other: '$count à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿà¥à¤¸ à¤®à¥‡à¤‚ à¤—à¤¾à¤¨à¤¾ à¤¬à¤¦à¤² à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾$queueà¥¤',
+      one: '$count à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤®à¥‡à¤‚ à¤—à¤¾à¤¨à¤¾ à¤¬à¤¦à¤² à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾$queueà¥¤',
     );
     return '$_temp0';
   }
 
   @override
-  String get lyricsSearchFieldLabel => 'लिरिक्स खोजें...';
+  String get lyricsSearchFieldLabel => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤–à¥‹à¤œà¥‡à¤‚...';
 
   @override
   String get lyricsSearchEmptyPrompt =>
-      'लिरिक्स खोजने के लिए गाने या कलाकार का नाम टाइप करें।';
+      'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤–à¥‹à¤œà¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤—à¤¾à¤¨à¥‡ à¤¯à¤¾ à¤•à¤²à¤¾à¤•à¤¾à¤° à¤•à¤¾ à¤¨à¤¾à¤® à¤Ÿà¤¾à¤‡à¤ª à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String lyricsSearchNoResults(String query) {
-    return '\"$query\" के लिए कोई लिरिक्स नहीं मिले';
+    return '\"$query\" à¤•à¥‡ à¤²à¤¿à¤ à¤•à¥‹à¤ˆ à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¥‡';
   }
 
   @override
-  String get lyricsSearchApplied => 'लिरिक्स सफलतापूर्वक सेट कर दिए गए हैं';
+  String get lyricsSearchApplied => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤¸à¤«à¤²à¤¤à¤¾à¤ªà¥‚à¤°à¥à¤µà¤• à¤¸à¥‡à¤Ÿ à¤•à¤° à¤¦à¤¿à¤ à¤—à¤ à¤¹à¥ˆà¤‚';
 
   @override
-  String get lyricsSearchFetchFailed => 'लिरिक्स नहीं मिल पाए';
+  String get lyricsSearchFetchFailed => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤² à¤ªà¤¾à¤';
 
   @override
-  String get lyricsSearchPreview => 'पूर्वावलोकन (Preview)';
+  String get lyricsSearchPreview => 'à¤ªà¥‚à¤°à¥à¤µà¤¾à¤µà¤²à¥‹à¤•à¤¨ (Preview)';
 
   @override
-  String get lyricsSearchPreviewTooltip => 'लिरिक्स का पूर्वावलोकन देखें';
+  String get lyricsSearchPreviewTooltip => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤•à¤¾ à¤ªà¥‚à¤°à¥à¤µà¤¾à¤µà¤²à¥‹à¤•à¤¨ à¤¦à¥‡à¤–à¥‡à¤‚';
 
   @override
-  String get lyricsSearchSynced => 'सिंक किए हुए';
+  String get lyricsSearchSynced => 'à¤¸à¤¿à¤‚à¤• à¤•à¤¿à¤ à¤¹à¥à¤';
 
   @override
-  String get lyricsSearchPreviewLoadFailed => 'लिरिक्स लोड नहीं हो सके।';
+  String get lyricsSearchPreviewLoadFailed => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤²à¥‹à¤¡ à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹ à¤¸à¤•à¥‡à¥¤';
 
   @override
-  String get lyricsSearchApplyAction => 'लिरिक्स लगाएँ';
+  String get lyricsSearchApplyAction => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤²à¤—à¤¾à¤à¤';
 
   @override
-  String get lyricsSettingsSearchTitle => 'कस्टम लिरिक्स खोजें';
+  String get lyricsSettingsSearchTitle => 'à¤•à¤¸à¥à¤Ÿà¤® à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤–à¥‹à¤œà¥‡à¤‚';
 
   @override
   String get lyricsSettingsSearchSubtitle =>
-      'लिरिक्स के दूसरे वर्शन ऑनलाइन खोजें';
+      'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤•à¥‡ à¤¦à¥‚à¤¸à¤°à¥‡ à¤µà¤°à¥à¤¶à¤¨ à¤‘à¤¨à¤²à¤¾à¤‡à¤¨ à¤–à¥‹à¤œà¥‡à¤‚';
 
   @override
-  String get lyricsSettingsSyncTitle => 'लिरिक्स की टाइमिंग सेट करें';
+  String get lyricsSettingsSyncTitle => 'à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤•à¥€ à¤Ÿà¤¾à¤‡à¤®à¤¿à¤‚à¤— à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
   String get lyricsSettingsSyncSubtitle =>
-      'अगर लिरिक्स गाने से आगे या पीछे चल रहे हों, तो उन्हें ठीक करें';
+      'à¤…à¤—à¤° à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤—à¤¾à¤¨à¥‡ à¤¸à¥‡ à¤†à¤—à¥‡ à¤¯à¤¾ à¤ªà¥€à¤›à¥‡ à¤šà¤² à¤°à¤¹à¥‡ à¤¹à¥‹à¤‚, à¤¤à¥‹ à¤‰à¤¨à¥à¤¹à¥‡à¤‚ à¤ à¥€à¤• à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get lyricsSettingsSaveTitle => 'ऑफ़लाइन सेव करें';
+  String get lyricsSettingsSaveTitle => 'à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨ à¤¸à¥‡à¤µ à¤•à¤°à¥‡à¤‚';
 
   @override
   String get lyricsSettingsSaveSubtitle =>
-      'इन लिरिक्स को अपने डिवाइस में हमेशा के लिए सेव करें';
+      'à¤‡à¤¨ à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤•à¥‹ à¤…à¤ªà¤¨à¥‡ à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤®à¥‡à¤‚ à¤¹à¤®à¥‡à¤¶à¤¾ à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¥‡à¤µ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get lyricsSettingsDeleteTitle => 'सेव किए गए लिरिक्स हटाएँ';
+  String get lyricsSettingsDeleteTitle => 'à¤¸à¥‡à¤µ à¤•à¤¿à¤ à¤—à¤ à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get lyricsSettingsDeleteSubtitle => 'ऑफ़लाइन लिरिक्स का डेटा हटा दें';
+  String get lyricsSettingsDeleteSubtitle => 'à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨ à¤²à¤¿à¤°à¤¿à¤•à¥à¤¸ à¤•à¤¾ à¤¡à¥‡à¤Ÿà¤¾ à¤¹à¤Ÿà¤¾ à¤¦à¥‡à¤‚';
 
   @override
-  String get lyricsSyncTapToReset => 'रीसेट करने के लिए टैप करें';
+  String get lyricsSyncTapToReset => 'à¤°à¥€à¤¸à¥‡à¤Ÿ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤Ÿà¥ˆà¤ª à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get upNextTitle => 'आगे क्या बजेगा';
+  String get upNextTitle => 'à¤†à¤—à¥‡ à¤•à¥à¤¯à¤¾ à¤¬à¤œà¥‡à¤—à¤¾';
 
   @override
   String upNextItemsInQueue(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'कतार में $count गाने हैं',
-      one: 'कतार में 1 गाना है',
+      other: 'à¤•à¤¤à¤¾à¤° à¤®à¥‡à¤‚ $count à¤—à¤¾à¤¨à¥‡ à¤¹à¥ˆà¤‚',
+      one: 'à¤•à¤¤à¤¾à¤° à¤®à¥‡à¤‚ 1 à¤—à¤¾à¤¨à¤¾ à¤¹à¥ˆ',
     );
     return '$_temp0';
   }
 
   @override
-  String get tooltipCopyToClipboard => 'क्लिपबोर्ड पर कॉपी करें';
+  String get tooltipCopyToClipboard => 'à¤•à¥à¤²à¤¿à¤ªà¤¬à¥‹à¤°à¥à¤¡ à¤ªà¤° à¤•à¥‰à¤ªà¥€ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get snackbarCopiedToClipboard => 'क्लिपबोर्ड पर कॉपी हो गया';
+  String get snackbarCopiedToClipboard => 'à¤•à¥à¤²à¤¿à¤ªà¤¬à¥‹à¤°à¥à¤¡ à¤ªà¤° à¤•à¥‰à¤ªà¥€ à¤¹à¥‹ à¤—à¤¯à¤¾';
 
   @override
-  String get tooltipSongInfo => 'गाने की जानकारी';
+  String get tooltipSongInfo => 'à¤—à¤¾à¤¨à¥‡ à¤•à¥€ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€';
 
   @override
   String get snackbarCannotDeletePlayingSong =>
-      'जो गाना अभी बज रहा है, उसे हटाया नहीं जा सकता';
+      'à¤œà¥‹ à¤—à¤¾à¤¨à¤¾ à¤…à¤­à¥€ à¤¬à¤œ à¤°à¤¹à¤¾ à¤¹à¥ˆ, à¤‰à¤¸à¥‡ à¤¹à¤Ÿà¤¾à¤¯à¤¾ à¤¨à¤¹à¥€à¤‚ à¤œà¤¾ à¤¸à¤•à¤¤à¤¾';
 
   @override
-  String get playerLoopOff => 'रिपीट बंद';
+  String get playerLoopOff => 'à¤°à¤¿à¤ªà¥€à¤Ÿ à¤¬à¤‚à¤¦';
 
   @override
-  String get playerLoopOne => 'यही गाना दोहराएँ';
+  String get playerLoopOne => 'à¤¯à¤¹à¥€ à¤—à¤¾à¤¨à¤¾ à¤¦à¥‹à¤¹à¤°à¤¾à¤à¤';
 
   @override
-  String get playerLoopAll => 'सभी दोहराएँ';
+  String get playerLoopAll => 'à¤¸à¤­à¥€ à¤¦à¥‹à¤¹à¤°à¤¾à¤à¤';
 
   @override
-  String get snackbarOpeningAlbumPage => 'मूल एल्बम का पेज खोला जा रहा है।';
+  String get snackbarOpeningAlbumPage => 'à¤®à¥‚à¤² à¤à¤²à¥à¤¬à¤® à¤•à¤¾ à¤ªà¥‡à¤œ à¤–à¥‹à¤²à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
   String updateAvailableBody(String ver, String build) {
-    return 'Bloomee🌸 का नया वर्शन आ गया है!\n\nवर्शन: $ver+$build';
+    return 'ViberrrðŸŒ¸ à¤•à¤¾ à¤¨à¤¯à¤¾ à¤µà¤°à¥à¤¶à¤¨ à¤† à¤—à¤¯à¤¾ à¤¹à¥ˆ!\n\nà¤µà¤°à¥à¤¶à¤¨: $ver+$build';
   }
 
   @override
   String pluginSnackbarInstalled(String id) {
-    return 'प्लगइन \"$id\" सफलतापूर्वक इंस्टॉल हो गया';
+    return 'à¤ªà¥à¤²à¤—à¤‡à¤¨ \"$id\" à¤¸à¤«à¤²à¤¤à¤¾à¤ªà¥‚à¤°à¥à¤µà¤• à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤¹à¥‹ à¤—à¤¯à¤¾';
   }
 
   @override
   String pluginSnackbarDeleted(String id) {
-    return 'प्लगइन \"$id\" सफलतापूर्वक हटा दिया गया';
+    return 'à¤ªà¥à¤²à¤—à¤‡à¤¨ \"$id\" à¤¸à¤«à¤²à¤¤à¤¾à¤ªà¥‚à¤°à¥à¤µà¤• à¤¹à¤Ÿà¤¾ à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾';
   }
 
   @override
-  String get pluginBootstrapTitle => 'Bloomee को तैयार किया जा रहा है';
+  String get pluginBootstrapTitle => 'Viberrr à¤•à¥‹ à¤¤à¥ˆà¤¯à¤¾à¤° à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆ';
 
   @override
   String pluginBootstrapProgress(int percent) {
-    return 'नया प्लगइन इंजन सेट हो रहा है... $percent%';
+    return 'à¤¨à¤¯à¤¾ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤‡à¤‚à¤œà¤¨ à¤¸à¥‡à¤Ÿ à¤¹à¥‹ à¤°à¤¹à¤¾ à¤¹à¥ˆ... $percent%';
   }
 
   @override
-  String get pluginBootstrapHint => 'ऐसा सिर्फ़ पहली बार होता है।';
+  String get pluginBootstrapHint => 'à¤à¤¸à¤¾ à¤¸à¤¿à¤°à¥à¤«à¤¼ à¤ªà¤¹à¤²à¥€ à¤¬à¤¾à¤° à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
-  String get backupSave => 'बैकअप JSON के रूप में सहेजें';
+  String get backupSave => 'à¤¬à¥ˆà¤•à¤…à¤ª JSON à¤•à¥‡ à¤°à¥‚à¤ª à¤®à¥‡à¤‚ à¤¸à¤¹à¥‡à¤œà¥‡à¤‚';
 
   @override
-  String get backupShare => 'JSON बैकअप साझा करें';
+  String get backupShare => 'JSON à¤¬à¥ˆà¤•à¤…à¤ª à¤¸à¤¾à¤à¤¾ à¤•à¤°à¥‡à¤‚';
 
   @override
   String get backupPortableDetails =>
-      'इसमें प्लेलिस्ट, पसंदीदा गाने, सहेजे गए संग्रह, इतिहास और दूसरे डिवाइस पर ले जाने योग्य सेटिंग शामिल हैं। ऑडियो फ़ाइलें, खाते और डिवाइस के फ़ोल्डर शामिल नहीं हैं।';
+      'à¤‡à¤¸à¤®à¥‡à¤‚ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ, à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤—à¤¾à¤¨à¥‡, à¤¸à¤¹à¥‡à¤œà¥‡ à¤—à¤ à¤¸à¤‚à¤—à¥à¤°à¤¹, à¤‡à¤¤à¤¿à¤¹à¤¾à¤¸ à¤”à¤° à¤¦à¥‚à¤¸à¤°à¥‡ à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤ªà¤° à¤²à¥‡ à¤œà¤¾à¤¨à¥‡ à¤¯à¥‹à¤—à¥à¤¯ à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤— à¤¶à¤¾à¤®à¤¿à¤² à¤¹à¥ˆà¤‚à¥¤ à¤‘à¤¡à¤¿à¤¯à¥‹ à¤«à¤¼à¤¾à¤‡à¤²à¥‡à¤‚, à¤–à¤¾à¤¤à¥‡ à¤”à¤° à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤•à¥‡ à¤«à¤¼à¥‹à¤²à¥à¤¡à¤° à¤¶à¤¾à¤®à¤¿à¤² à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¤‚à¥¤';
 
   @override
-  String get backupHistories => 'प्लेबैक और खोज का इतिहास';
+  String get backupHistories => 'à¤ªà¥à¤²à¥‡à¤¬à¥ˆà¤• à¤”à¤° à¤–à¥‹à¤œ à¤•à¤¾ à¤‡à¤¤à¤¿à¤¹à¤¾à¤¸';
 
   @override
-  String get backupPreferences => 'दूसरे डिवाइस पर ले जाने योग्य सेटिंग';
+  String get backupPreferences => 'à¤¦à¥‚à¤¸à¤°à¥‡ à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤ªà¤° à¤²à¥‡ à¤œà¤¾à¤¨à¥‡ à¤¯à¥‹à¤—à¥à¤¯ à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—';
 
   @override
-  String get backupNewCopy => 'नई प्लेलिस्ट के रूप में आयात करें';
+  String get backupNewCopy => 'à¤¨à¤ˆ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤•à¥‡ à¤°à¥‚à¤ª à¤®à¥‡à¤‚ à¤†à¤¯à¤¾à¤¤ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get backupMerge => 'मौजूदा डेटा में मिलाएँ';
+  String get backupMerge => 'à¤®à¥Œà¤œà¥‚à¤¦à¤¾ à¤¡à¥‡à¤Ÿà¤¾ à¤®à¥‡à¤‚ à¤®à¤¿à¤²à¤¾à¤à¤';
 
   @override
-  String get backupReplace => 'चुने हुए भाग बदलें';
+  String get backupReplace => 'à¤šà¥à¤¨à¥‡ à¤¹à¥à¤ à¤­à¤¾à¤— à¤¬à¤¦à¤²à¥‡à¤‚';
 
   @override
   String get backupMergeDetails =>
-      'मौजूदा गाने, मेटाडेटा और सेटिंग सुरक्षित रहते हैं। छूटे हुए गाने फ़ाइल के क्रम में अंत में जोड़े जाते हैं। पसंदीदा गानों को मिलाया जाता है।';
+      'à¤®à¥Œà¤œà¥‚à¤¦à¤¾ à¤—à¤¾à¤¨à¥‡, à¤®à¥‡à¤Ÿà¤¾à¤¡à¥‡à¤Ÿà¤¾ à¤”à¤° à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤— à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤ à¤°à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤›à¥‚à¤Ÿà¥‡ à¤¹à¥à¤ à¤—à¤¾à¤¨à¥‡ à¤«à¤¼à¤¾à¤‡à¤² à¤•à¥‡ à¤•à¥à¤°à¤® à¤®à¥‡à¤‚ à¤…à¤‚à¤¤ à¤®à¥‡à¤‚ à¤œà¥‹à¤¡à¤¼à¥‡ à¤œà¤¾à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤—à¤¾à¤¨à¥‹à¤‚ à¤•à¥‹ à¤®à¤¿à¤²à¤¾à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
   String get backupReplaceWarning =>
-      'चुने हुए भाग बदल दिए जाएँगे। लाइब्रेरी चुनने पर मौजूदा प्लेलिस्ट और पसंदीदा गाने भी बदलेंगे। न चुने गए भाग और डिवाइस की फ़ाइलें सुरक्षित रहेंगी। पहले एक निजी रिकवरी कॉपी बनाई जाएगी।';
+      'à¤šà¥à¤¨à¥‡ à¤¹à¥à¤ à¤­à¤¾à¤— à¤¬à¤¦à¤² à¤¦à¤¿à¤ à¤œà¤¾à¤à¤à¤—à¥‡à¥¤ à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤šà¥à¤¨à¤¨à¥‡ à¤ªà¤° à¤®à¥Œà¤œà¥‚à¤¦à¤¾ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤”à¤° à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤—à¤¾à¤¨à¥‡ à¤­à¥€ à¤¬à¤¦à¤²à¥‡à¤‚à¤—à¥‡à¥¤ à¤¨ à¤šà¥à¤¨à¥‡ à¤—à¤ à¤­à¤¾à¤— à¤”à¤° à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤•à¥€ à¤«à¤¼à¤¾à¤‡à¤²à¥‡à¤‚ à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤ à¤°à¤¹à¥‡à¤‚à¤—à¥€à¥¤ à¤ªà¤¹à¤²à¥‡ à¤à¤• à¤¨à¤¿à¤œà¥€ à¤°à¤¿à¤•à¤µà¤°à¥€ à¤•à¥‰à¤ªà¥€ à¤¬à¤¨à¤¾à¤ˆ à¤œà¤¾à¤à¤—à¥€à¥¤';
 
   @override
   String get backupAutoDetails =>
-      'सात निजी रिकवरी कॉपी रखता है। ऐप खुलने पर जाँच होती है, 24 घंटे में अधिकतम एक बार। ऐप अनइंस्टॉल करने पर ये कॉपी हट जाती हैं।';
+      'à¤¸à¤¾à¤¤ à¤¨à¤¿à¤œà¥€ à¤°à¤¿à¤•à¤µà¤°à¥€ à¤•à¥‰à¤ªà¥€ à¤°à¤–à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤à¤ª à¤–à¥à¤²à¤¨à¥‡ à¤ªà¤° à¤œà¤¾à¤à¤š à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆ, 24 à¤˜à¤‚à¤Ÿà¥‡ à¤®à¥‡à¤‚ à¤…à¤§à¤¿à¤•à¤¤à¤® à¤à¤• à¤¬à¤¾à¤°à¥¤ à¤à¤ª à¤…à¤¨à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤•à¤°à¤¨à¥‡ à¤ªà¤° à¤¯à¥‡ à¤•à¥‰à¤ªà¥€ à¤¹à¤Ÿ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆà¤‚à¥¤';
 
   @override
   String get backupLocationDetails =>
-      '«बैकअप सहेजें» से स्थान चुनें। निजी रिकवरी कॉपी ऐप के भीतर रखी जाती हैं।';
+      'Â«à¤¬à¥ˆà¤•à¤…à¤ª à¤¸à¤¹à¥‡à¤œà¥‡à¤‚Â» à¤¸à¥‡ à¤¸à¥à¤¥à¤¾à¤¨ à¤šà¥à¤¨à¥‡à¤‚à¥¤ à¤¨à¤¿à¤œà¥€ à¤°à¤¿à¤•à¤µà¤°à¥€ à¤•à¥‰à¤ªà¥€ à¤à¤ª à¤•à¥‡ à¤­à¥€à¤¤à¤° à¤°à¤–à¥€ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆà¤‚à¥¤';
 
   @override
   String get backupResetDetails =>
-      'ऐप अगली बार शुरू होने पर डेटाबेस का सारा डेटा रीसेट करें। डाउनलोड की गई ऑडियो फ़ाइलें और इंस्टॉल किए गए प्लगइन की फ़ाइलें डिवाइस पर रहेंगी। पहले एक निजी रिकवरी कॉपी बनाई जाएगी।';
+      'à¤à¤ª à¤…à¤—à¤²à¥€ à¤¬à¤¾à¤° à¤¶à¥à¤°à¥‚ à¤¹à¥‹à¤¨à¥‡ à¤ªà¤° à¤¡à¥‡à¤Ÿà¤¾à¤¬à¥‡à¤¸ à¤•à¤¾ à¤¸à¤¾à¤°à¤¾ à¤¡à¥‡à¤Ÿà¤¾ à¤°à¥€à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚à¥¤ à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¥€ à¤—à¤ˆ à¤‘à¤¡à¤¿à¤¯à¥‹ à¤«à¤¼à¤¾à¤‡à¤²à¥‡à¤‚ à¤”à¤° à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤•à¤¿à¤ à¤—à¤ à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤•à¥€ à¤«à¤¼à¤¾à¤‡à¤²à¥‡à¤‚ à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤ªà¤° à¤°à¤¹à¥‡à¤‚à¤—à¥€à¥¤ à¤ªà¤¹à¤²à¥‡ à¤à¤• à¤¨à¤¿à¤œà¥€ à¤°à¤¿à¤•à¤µà¤°à¥€ à¤•à¥‰à¤ªà¥€ à¤¬à¤¨à¤¾à¤ˆ à¤œà¤¾à¤à¤—à¥€à¥¤';
 
   @override
   String get backupResetPending =>
-      'रीसेट तय किया गया है। इसे पूरा करने के लिए Bloomee बंद करके फिर खोलें।';
+      'à¤°à¥€à¤¸à¥‡à¤Ÿ à¤¤à¤¯ à¤•à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆà¥¤ à¤‡à¤¸à¥‡ à¤ªà¥‚à¤°à¤¾ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ Viberrr à¤¬à¤‚à¤¦ à¤•à¤°à¤•à¥‡ à¤«à¤¿à¤° à¤–à¥‹à¤²à¥‡à¤‚à¥¤';
 
   @override
   String backupPreviewCounts(int playlists, int tracks) {
-    return 'प्लेलिस्ट: $playlists · गाने: $tracks';
+    return 'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ: $playlists Â· à¤—à¤¾à¤¨à¥‡: $tracks';
   }
 
   @override
   String backupImportResult(
       int playlists, int tracks, int history, int settings) {
-    return 'आयात पूरा हुआ। बनाई गई प्लेलिस्ट: $playlists; जोड़ी गई गानों की प्रविष्टियाँ: $tracks; जोड़े गए इतिहास रिकॉर्ड: $history; लागू की गई सेटिंग: $settings।';
+    return 'à¤†à¤¯à¤¾à¤¤ à¤ªà¥‚à¤°à¤¾ à¤¹à¥à¤†à¥¤ à¤¬à¤¨à¤¾à¤ˆ à¤—à¤ˆ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ: $playlists; à¤œà¥‹à¤¡à¤¼à¥€ à¤—à¤ˆ à¤—à¤¾à¤¨à¥‹à¤‚ à¤•à¥€ à¤ªà¥à¤°à¤µà¤¿à¤·à¥à¤Ÿà¤¿à¤¯à¤¾à¤: $tracks; à¤œà¥‹à¤¡à¤¼à¥‡ à¤—à¤ à¤‡à¤¤à¤¿à¤¹à¤¾à¤¸ à¤°à¤¿à¤•à¥‰à¤°à¥à¤¡: $history; à¤²à¤¾à¤—à¥‚ à¤•à¥€ à¤—à¤ˆ à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—: $settingsà¥¤';
   }
 
   @override
   String get backupRefreshFailed =>
-      'डेटा आयात हो गया है। सभी सेटिंग अपडेट करने के लिए Bloomee बंद करके फिर खोलें।';
+      'à¤¡à¥‡à¤Ÿà¤¾ à¤†à¤¯à¤¾à¤¤ à¤¹à¥‹ à¤—à¤¯à¤¾ à¤¹à¥ˆà¥¤ à¤¸à¤­à¥€ à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤— à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ Viberrr à¤¬à¤‚à¤¦ à¤•à¤°à¤•à¥‡ à¤«à¤¿à¤° à¤–à¥‹à¤²à¥‡à¤‚à¥¤';
 
   @override
-  String get backupRecoveryCopies => 'रिकवरी कॉपी';
+  String get backupRecoveryCopies => 'à¤°à¤¿à¤•à¤µà¤°à¥€ à¤•à¥‰à¤ªà¥€';
 
   @override
-  String get backupNoRecoveryCopies => 'अभी कोई रिकवरी कॉपी नहीं है।';
+  String get backupNoRecoveryCopies => 'à¤…à¤­à¥€ à¤•à¥‹à¤ˆ à¤°à¤¿à¤•à¤µà¤°à¥€ à¤•à¥‰à¤ªà¥€ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤';
 
   @override
-  String get backupRecoveryAutomatic => 'अपने आप लिया गया बैकअप';
+  String get backupRecoveryAutomatic => 'à¤…à¤ªà¤¨à¥‡ à¤†à¤ª à¤²à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¬à¥ˆà¤•à¤…à¤ª';
 
   @override
-  String get backupRecoveryBeforeImport => 'आयात से पहले';
+  String get backupRecoveryBeforeImport => 'à¤†à¤¯à¤¾à¤¤ à¤¸à¥‡ à¤ªà¤¹à¤²à¥‡';
 
   @override
-  String get backupRecoveryBeforeReset => 'रीसेट से पहले';
+  String get backupRecoveryBeforeReset => 'à¤°à¥€à¤¸à¥‡à¤Ÿ à¤¸à¥‡ à¤ªà¤¹à¤²à¥‡';
 
   @override
-  String get backupCancelReset => 'रीसेट रद्द करें';
+  String get backupCancelReset => 'à¤°à¥€à¤¸à¥‡à¤Ÿ à¤°à¤¦à¥à¤¦ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get libraryRecoveryTitle => 'गायब लाइब्रेरी वापस पाएँ';
+  String get libraryRecoveryTitle => 'à¤—à¤¾à¤¯à¤¬ à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤µà¤¾à¤ªà¤¸ à¤ªà¤¾à¤à¤';
 
   @override
   String get libraryRecoverySubtitle =>
-      'पुराने संस्करणों से बची हुई प्लेलिस्ट और डाउनलोड रिकॉर्ड खोजें।';
+      'à¤ªà¥à¤°à¤¾à¤¨à¥‡ à¤¸à¤‚à¤¸à¥à¤•à¤°à¤£à¥‹à¤‚ à¤¸à¥‡ à¤¬à¤šà¥€ à¤¹à¥à¤ˆ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤”à¤° à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤°à¤¿à¤•à¥‰à¤°à¥à¤¡ à¤–à¥‹à¤œà¥‡à¤‚à¥¤';
 
   @override
   String get libraryRecoveryChooseSource =>
-      'स्कैन करने के लिए बचा हुआ डेटाबेस चुनें। आपकी मौजूदा लाइब्रेरी और मूल फ़ाइलें सुरक्षित रहेंगी।';
+      'à¤¸à¥à¤•à¥ˆà¤¨ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¬à¤šà¤¾ à¤¹à¥à¤† à¤¡à¥‡à¤Ÿà¤¾à¤¬à¥‡à¤¸ à¤šà¥à¤¨à¥‡à¤‚à¥¤ à¤†à¤ªà¤•à¥€ à¤®à¥Œà¤œà¥‚à¤¦à¤¾ à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤”à¤° à¤®à¥‚à¤² à¤«à¤¼à¤¾à¤‡à¤²à¥‡à¤‚ à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤ à¤°à¤¹à¥‡à¤‚à¤—à¥€à¥¤';
 
   @override
   String get libraryRecoveryNoSources =>
-      'कोई पुराना डेटाबेस नहीं मिला। केवल ऑडियो फ़ाइलों से यह पता नहीं चल सकता कि वे पहले किन प्लेलिस्ट में थीं।';
+      'à¤•à¥‹à¤ˆ à¤ªà¥à¤°à¤¾à¤¨à¤¾ à¤¡à¥‡à¤Ÿà¤¾à¤¬à¥‡à¤¸ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾à¥¤ à¤•à¥‡à¤µà¤² à¤‘à¤¡à¤¿à¤¯à¥‹ à¤«à¤¼à¤¾à¤‡à¤²à¥‹à¤‚ à¤¸à¥‡ à¤¯à¤¹ à¤ªà¤¤à¤¾ à¤¨à¤¹à¥€à¤‚ à¤šà¤² à¤¸à¤•à¤¤à¤¾ à¤•à¤¿ à¤µà¥‡ à¤ªà¤¹à¤²à¥‡ à¤•à¤¿à¤¨ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤®à¥‡à¤‚ à¤¥à¥€à¤‚à¥¤';
 
   @override
   String libraryRecoverySummary(
       int tracks, int playlists, int downloads, int unavailable) {
-    return '$tracks गाने, $playlists प्लेलिस्ट और $downloads डाउनलोड रिकॉर्ड मिले। अभी अनुपलब्ध फ़ाइलें: $unavailable; उनके रिकॉर्ड सुरक्षित रखे जाएँगे।';
+    return '$tracks à¤—à¤¾à¤¨à¥‡, $playlists à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤”à¤° $downloads à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤°à¤¿à¤•à¥‰à¤°à¥à¤¡ à¤®à¤¿à¤²à¥‡à¥¤ à¤…à¤­à¥€ à¤…à¤¨à¥à¤ªà¤²à¤¬à¥à¤§ à¤«à¤¼à¤¾à¤‡à¤²à¥‡à¤‚: $unavailable; à¤‰à¤¨à¤•à¥‡ à¤°à¤¿à¤•à¥‰à¤°à¥à¤¡ à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤ à¤°à¤–à¥‡ à¤œà¤¾à¤à¤à¤—à¥‡à¥¤';
   }
 
   @override
   String libraryRecoveryWarnings(int broken) {
-    return 'इस कॉपी से दोबारा न बनाए जा सके टूटे हुए प्लेलिस्ट संदर्भ: $broken।';
+    return 'à¤‡à¤¸ à¤•à¥‰à¤ªà¥€ à¤¸à¥‡ à¤¦à¥‹à¤¬à¤¾à¤°à¤¾ à¤¨ à¤¬à¤¨à¤¾à¤ à¤œà¤¾ à¤¸à¤•à¥‡ à¤Ÿà¥‚à¤Ÿà¥‡ à¤¹à¥à¤ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¸à¤‚à¤¦à¤°à¥à¤­: $brokenà¥¤';
   }
 
   @override
   String get libraryRecoveryMergeDetails =>
-      'रिकवरी से छूटे हुए गाने, प्लेलिस्ट प्रविष्टियाँ और डाउनलोड रिकॉर्ड जुड़ते हैं। मौजूदा प्लेलिस्ट, फ़ाइलों के संबंध और सेटिंग सुरक्षित रहते हैं। पहले एक रिकवरी कॉपी बनाई जाती है। यदि किसी अन्य पुरानी कॉपी में आपकी लाइब्रेरी का और डेटा हो, तो उसके साथ यह प्रक्रिया दोहराएँ।';
+      'à¤°à¤¿à¤•à¤µà¤°à¥€ à¤¸à¥‡ à¤›à¥‚à¤Ÿà¥‡ à¤¹à¥à¤ à¤—à¤¾à¤¨à¥‡, à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤ªà¥à¤°à¤µà¤¿à¤·à¥à¤Ÿà¤¿à¤¯à¤¾à¤ à¤”à¤° à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤°à¤¿à¤•à¥‰à¤°à¥à¤¡ à¤œà¥à¤¡à¤¼à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤®à¥Œà¤œà¥‚à¤¦à¤¾ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ, à¤«à¤¼à¤¾à¤‡à¤²à¥‹à¤‚ à¤•à¥‡ à¤¸à¤‚à¤¬à¤‚à¤§ à¤”à¤° à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤— à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤ à¤°à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤ à¤ªà¤¹à¤²à¥‡ à¤à¤• à¤°à¤¿à¤•à¤µà¤°à¥€ à¤•à¥‰à¤ªà¥€ à¤¬à¤¨à¤¾à¤ˆ à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆà¥¤ à¤¯à¤¦à¤¿ à¤•à¤¿à¤¸à¥€ à¤…à¤¨à¥à¤¯ à¤ªà¥à¤°à¤¾à¤¨à¥€ à¤•à¥‰à¤ªà¥€ à¤®à¥‡à¤‚ à¤†à¤ªà¤•à¥€ à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤•à¤¾ à¤”à¤° à¤¡à¥‡à¤Ÿà¤¾ à¤¹à¥‹, à¤¤à¥‹ à¤‰à¤¸à¤•à¥‡ à¤¸à¤¾à¤¥ à¤¯à¤¹ à¤ªà¥à¤°à¤•à¥à¤°à¤¿à¤¯à¤¾ à¤¦à¥‹à¤¹à¤°à¤¾à¤à¤à¥¤';
 
   @override
-  String get libraryRecoveryMerge => 'वापस मिली लाइब्रेरी को मिलाएँ';
+  String get libraryRecoveryMerge => 'à¤µà¤¾à¤ªà¤¸ à¤®à¤¿à¤²à¥€ à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤•à¥‹ à¤®à¤¿à¤²à¤¾à¤à¤';
 
   @override
   String libraryRecoveryComplete(int entries, int downloads) {
-    return 'रिकवरी पूरी हुई। जोड़ी गई प्लेलिस्ट प्रविष्टियाँ: $entries; डाउनलोड रिकॉर्ड: $downloads।';
+    return 'à¤°à¤¿à¤•à¤µà¤°à¥€ à¤ªà¥‚à¤°à¥€ à¤¹à¥à¤ˆà¥¤ à¤œà¥‹à¤¡à¤¼à¥€ à¤—à¤ˆ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤ªà¥à¤°à¤µà¤¿à¤·à¥à¤Ÿà¤¿à¤¯à¤¾à¤: $entries; à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤°à¤¿à¤•à¥‰à¤°à¥à¤¡: $downloadsà¥¤';
   }
 
   @override
-  String get backupStartupFailed => 'Bloomee शुरू नहीं हो सका';
+  String get backupStartupFailed => 'Viberrr à¤¶à¥à¤°à¥‚ à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹ à¤¸à¤•à¤¾';
 
   @override
   String get backupStartupFailedDetails =>
-      'आपके डेटाबेस को अपने आप सुधारे या बदले बिना ऐप का शुरू होना रोक दिया गया। ऐप बंद करके फिर कोशिश करें। इस त्रुटि की रिपोर्ट करते समय ऐप का डेटा सुरक्षित रखें।';
+      'à¤†à¤ªà¤•à¥‡ à¤¡à¥‡à¤Ÿà¤¾à¤¬à¥‡à¤¸ à¤•à¥‹ à¤…à¤ªà¤¨à¥‡ à¤†à¤ª à¤¸à¥à¤§à¤¾à¤°à¥‡ à¤¯à¤¾ à¤¬à¤¦à¤²à¥‡ à¤¬à¤¿à¤¨à¤¾ à¤à¤ª à¤•à¤¾ à¤¶à¥à¤°à¥‚ à¤¹à¥‹à¤¨à¤¾ à¤°à¥‹à¤• à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾à¥¤ à¤à¤ª à¤¬à¤‚à¤¦ à¤•à¤°à¤•à¥‡ à¤«à¤¿à¤° à¤•à¥‹à¤¶à¤¿à¤¶ à¤•à¤°à¥‡à¤‚à¥¤ à¤‡à¤¸ à¤¤à¥à¤°à¥à¤Ÿà¤¿ à¤•à¥€ à¤°à¤¿à¤ªà¥‹à¤°à¥à¤Ÿ à¤•à¤°à¤¤à¥‡ à¤¸à¤®à¤¯ à¤à¤ª à¤•à¤¾ à¤¡à¥‡à¤Ÿà¤¾ à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤ à¤°à¤–à¥‡à¤‚à¥¤';
 
   @override
-  String get lyricsTitle => 'गाने के बोल';
+  String get lyricsTitle => 'à¤—à¤¾à¤¨à¥‡ à¤•à¥‡ à¤¬à¥‹à¤²';
 
   @override
-  String get lyricsEnterFullscreen => 'बोल पूरी स्क्रीन पर दिखाएँ';
+  String get lyricsEnterFullscreen => 'à¤¬à¥‹à¤² à¤ªà¥‚à¤°à¥€ à¤¸à¥à¤•à¥à¤°à¥€à¤¨ à¤ªà¤° à¤¦à¤¿à¤–à¤¾à¤à¤';
 
   @override
-  String get lyricsExitFullscreen => 'पूरी स्क्रीन से बाहर आएँ';
+  String get lyricsExitFullscreen => 'à¤ªà¥‚à¤°à¥€ à¤¸à¥à¤•à¥à¤°à¥€à¤¨ à¤¸à¥‡ à¤¬à¤¾à¤¹à¤° à¤†à¤à¤';
 
   @override
-  String get lyricsFollowPlayback => 'प्लेबैक के साथ स्क्रॉल करें';
+  String get lyricsFollowPlayback => 'à¤ªà¥à¤²à¥‡à¤¬à¥ˆà¤• à¤•à¥‡ à¤¸à¤¾à¤¥ à¤¸à¥à¤•à¥à¤°à¥‰à¤² à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get lyricsTimingEarlier => 'पहले दिखाएँ';
+  String get lyricsTimingEarlier => 'à¤ªà¤¹à¤²à¥‡ à¤¦à¤¿à¤–à¤¾à¤à¤';
 
   @override
-  String get lyricsTimingLater => 'बाद में दिखाएँ';
+  String get lyricsTimingLater => 'à¤¬à¤¾à¤¦ à¤®à¥‡à¤‚ à¤¦à¤¿à¤–à¤¾à¤à¤';
 
   @override
-  String get lyricsTimingSave => 'समय समायोजन सहेजें';
+  String get lyricsTimingSave => 'à¤¸à¤®à¤¯ à¤¸à¤®à¤¾à¤¯à¥‹à¤œà¤¨ à¤¸à¤¹à¥‡à¤œà¥‡à¤‚';
 
   @override
-  String get lyricsSaved => 'बोल सहेजे गए।';
+  String get lyricsSaved => 'à¤¬à¥‹à¤² à¤¸à¤¹à¥‡à¤œà¥‡ à¤—à¤à¥¤';
 
   @override
-  String get lyricsSaveFailed => 'बोल सहेजे नहीं जा सके। फिर कोशिश करें।';
+  String get lyricsSaveFailed => 'à¤¬à¥‹à¤² à¤¸à¤¹à¥‡à¤œà¥‡ à¤¨à¤¹à¥€à¤‚ à¤œà¤¾ à¤¸à¤•à¥‡à¥¤ à¤«à¤¿à¤° à¤•à¥‹à¤¶à¤¿à¤¶ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String get lyricsDeleteFailed =>
-      'सहेजे गए बोल हटाए नहीं जा सके। फिर कोशिश करें।';
+      'à¤¸à¤¹à¥‡à¤œà¥‡ à¤—à¤ à¤¬à¥‹à¤² à¤¹à¤Ÿà¤¾à¤ à¤¨à¤¹à¥€à¤‚ à¤œà¤¾ à¤¸à¤•à¥‡à¥¤ à¤«à¤¿à¤° à¤•à¥‹à¤¶à¤¿à¤¶ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get artistTopSongs => 'लोकप्रिय गाने';
+  String get artistTopSongs => 'à¤²à¥‹à¤•à¤ªà¥à¤°à¤¿à¤¯ à¤—à¤¾à¤¨à¥‡';
 
   @override
-  String get artistLoadFailed => 'कलाकार लोड नहीं हो सका';
+  String get artistLoadFailed => 'à¤•à¤²à¤¾à¤•à¤¾à¤° à¤²à¥‹à¤¡ à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹ à¤¸à¤•à¤¾';
 
   @override
-  String get artistNoTopSongs => 'कोई लोकप्रिय गाना उपलब्ध नहीं है';
+  String get artistNoTopSongs => 'à¤•à¥‹à¤ˆ à¤²à¥‹à¤•à¤ªà¥à¤°à¤¿à¤¯ à¤—à¤¾à¤¨à¤¾ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get artistNoAlbums => 'कोई एल्बम उपलब्ध नहीं है';
+  String get artistNoAlbums => 'à¤•à¥‹à¤ˆ à¤à¤²à¥à¤¬à¤® à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
-  String get snackbarOpeningArtistPage => 'कलाकार का मूल पेज खोला जा रहा है।';
+  String get snackbarOpeningArtistPage => 'à¤•à¤²à¤¾à¤•à¤¾à¤° à¤•à¤¾ à¤®à¥‚à¤² à¤ªà¥‡à¤œ à¤–à¥‹à¤²à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
   String get snackbarOpeningPlaylistPage =>
-      'प्लेलिस्ट का मूल पेज खोला जा रहा है।';
+      'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤•à¤¾ à¤®à¥‚à¤² à¤ªà¥‡à¤œ à¤–à¥‹à¤²à¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
   String get playlistSaveOrderFailed =>
-      'प्लेलिस्ट का क्रम सहेजा नहीं जा सका। फिर कोशिश करें।';
+      'à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤•à¤¾ à¤•à¥à¤°à¤® à¤¸à¤¹à¥‡à¤œà¤¾ à¤¨à¤¹à¥€à¤‚ à¤œà¤¾ à¤¸à¤•à¤¾à¥¤ à¤«à¤¿à¤° à¤•à¥‹à¤¶à¤¿à¤¶ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String get playlistReorderTracksHint =>
-      'गानों का क्रम बदलने के लिए हैंडल दबाकर रखें';
+      'à¤—à¤¾à¤¨à¥‹à¤‚ à¤•à¤¾ à¤•à¥à¤°à¤® à¤¬à¤¦à¤²à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¹à¥ˆà¤‚à¤¡à¤² à¤¦à¤¬à¤¾à¤•à¤° à¤°à¤–à¥‡à¤‚';
 
   @override
-  String get playlistTrackCountLabel => 'गानों की संख्या';
+  String get playlistTrackCountLabel => 'à¤—à¤¾à¤¨à¥‹à¤‚ à¤•à¥€ à¤¸à¤‚à¤–à¥à¤¯à¤¾';
 
   @override
-  String get playlistDescription => 'विवरण';
+  String get playlistDescription => 'à¤µà¤¿à¤µà¤°à¤£';
 
   @override
-  String get playlistOriginalUrl => 'मूल URL';
+  String get playlistOriginalUrl => 'à¤®à¥‚à¤² URL';
 
   @override
-  String get searchSearching => 'खोज जारी है…';
+  String get searchSearching => 'à¤–à¥‹à¤œ à¤œà¤¾à¤°à¥€ à¤¹à¥ˆâ€¦';
 
   @override
-  String get searchSuggestions => 'सुझाव';
+  String get searchSuggestions => 'à¤¸à¥à¤à¤¾à¤µ';
 
   @override
-  String get searchTopResults => 'मुख्य परिणाम';
+  String get searchTopResults => 'à¤®à¥à¤–à¥à¤¯ à¤ªà¤°à¤¿à¤£à¤¾à¤®';
 
   @override
-  String get changelogEmpty => 'बदलावों की जानकारी उपलब्ध नहीं है।';
+  String get changelogEmpty => 'à¤¬à¤¦à¤²à¤¾à¤µà¥‹à¤‚ à¤•à¥€ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤';
 
   @override
-  String get changelogTitle => 'नया क्या है';
+  String get changelogTitle => 'à¤¨à¤¯à¤¾ à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ';
 
   @override
-  String get changelogLatest => 'नवीनतम';
+  String get changelogLatest => 'à¤¨à¤µà¥€à¤¨à¤¤à¤®';
 
   @override
-  String get changelogNext => 'अगला संस्करण';
+  String get changelogNext => 'à¤…à¤—à¤²à¤¾ à¤¸à¤‚à¤¸à¥à¤•à¤°à¤£';
 
   @override
   String changelogVersion(String version) {
-    return 'संस्करण $version';
+    return 'à¤¸à¤‚à¤¸à¥à¤•à¤°à¤£ $version';
   }
 
   @override
-  String get pluginBootstrapIncomplete => 'सेटअप अधूरा है';
+  String get pluginBootstrapIncomplete => 'à¤¸à¥‡à¤Ÿà¤…à¤ª à¤…à¤§à¥‚à¤°à¤¾ à¤¹à¥ˆ';
 
   @override
   String get pluginBootstrapRetryBody =>
-      'कुछ प्लगइन अभी इंस्टॉल नहीं हो सके। सेटअप पूरा करने के लिए फिर कोशिश करें।';
+      'à¤•à¥à¤› à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤…à¤­à¥€ à¤‡à¤‚à¤¸à¥à¤Ÿà¥‰à¤² à¤¨à¤¹à¥€à¤‚ à¤¹à¥‹ à¤¸à¤•à¥‡à¥¤ à¤¸à¥‡à¤Ÿà¤…à¤ª à¤ªà¥‚à¤°à¤¾ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤«à¤¿à¤° à¤•à¥‹à¤¶à¤¿à¤¶ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get pluginBootstrapInternetTitle => 'इंटरनेट आवश्यक है';
+  String get pluginBootstrapInternetTitle => 'à¤‡à¤‚à¤Ÿà¤°à¤¨à¥‡à¤Ÿ à¤†à¤µà¤¶à¥à¤¯à¤• à¤¹à¥ˆ';
 
   @override
   String get pluginBootstrapInternetBody =>
-      'देश का पता लगाने और प्लगइन इंजन सेट करने के लिए Bloomee को एक बार इंटरनेट कनेक्शन चाहिए।';
+      'à¤¦à¥‡à¤¶ à¤•à¤¾ à¤ªà¤¤à¤¾ à¤²à¤—à¤¾à¤¨à¥‡ à¤”à¤° à¤ªà¥à¤²à¤—à¤‡à¤¨ à¤‡à¤‚à¤œà¤¨ à¤¸à¥‡à¤Ÿ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ Viberrr à¤•à¥‹ à¤à¤• à¤¬à¤¾à¤° à¤‡à¤‚à¤Ÿà¤°à¤¨à¥‡à¤Ÿ à¤•à¤¨à¥‡à¤•à¥à¤¶à¤¨ à¤šà¤¾à¤¹à¤¿à¤à¥¤';
 
   @override
-  String get buttonExit => 'बाहर निकलें';
+  String get buttonExit => 'à¤¬à¤¾à¤¹à¤° à¤¨à¤¿à¤•à¤²à¥‡à¤‚';
 
   @override
-  String get eqSource => 'इक्वलाइज़र स्रोत';
+  String get eqSource => 'à¤‡à¤•à¥à¤µà¤²à¤¾à¤‡à¤œà¤¼à¤° à¤¸à¥à¤°à¥‹à¤¤';
 
   @override
-  String get eqBuiltin => 'ऐप का इक्वलाइज़र';
+  String get eqBuiltin => 'à¤à¤ª à¤•à¤¾ à¤‡à¤•à¥à¤µà¤²à¤¾à¤‡à¤œà¤¼à¤°';
 
   @override
-  String get eqBuiltinSubtitle => '10-बैंड इक्वलाइज़र';
+  String get eqBuiltinSubtitle => '10-à¤¬à¥ˆà¤‚à¤¡ à¤‡à¤•à¥à¤µà¤²à¤¾à¤‡à¤œà¤¼à¤°';
 
   @override
-  String get eqDevice => 'डिवाइस का इक्वलाइज़र';
+  String get eqDevice => 'à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤•à¤¾ à¤‡à¤•à¥à¤µà¤²à¤¾à¤‡à¤œà¤¼à¤°';
 
   @override
-  String get eqDeviceSubtitle => 'सिस्टम / Dolby Atmos';
+  String get eqDeviceSubtitle => 'à¤¸à¤¿à¤¸à¥à¤Ÿà¤® / Dolby Atmos';
 
   @override
   String get eqDeviceHint =>
-      'ऐप का इक्वलाइज़र बंद है। डिवाइस की ध्वनि सेटिंग में उसका इक्वलाइज़र सेट करें।';
+      'à¤à¤ª à¤•à¤¾ à¤‡à¤•à¥à¤µà¤²à¤¾à¤‡à¤œà¤¼à¤° à¤¬à¤‚à¤¦ à¤¹à¥ˆà¥¤ à¤¡à¤¿à¤µà¤¾à¤‡à¤¸ à¤•à¥€ à¤§à¥à¤µà¤¨à¤¿ à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤— à¤®à¥‡à¤‚ à¤‰à¤¸à¤•à¤¾ à¤‡à¤•à¥à¤µà¤²à¤¾à¤‡à¤œà¤¼à¤° à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get eqPresets => 'प्रीसेट';
+  String get eqPresets => 'à¤ªà¥à¤°à¥€à¤¸à¥‡à¤Ÿ';
 
   @override
-  String get eqCustomCurve => 'कस्टम कर्व';
+  String get eqCustomCurve => 'à¤•à¤¸à¥à¤Ÿà¤® à¤•à¤°à¥à¤µ';
 
   @override
-  String get shortcutMuted => 'आवाज़ बंद';
+  String get shortcutMuted => 'à¤†à¤µà¤¾à¤œà¤¼ à¤¬à¤‚à¤¦';
 
   @override
-  String get shortcutUnmuted => 'आवाज़ चालू';
+  String get shortcutUnmuted => 'à¤†à¤µà¤¾à¤œà¤¼ à¤šà¤¾à¤²à¥‚';
 
   @override
-  String get shortcutShuffleOn => 'शफ़ल चालू';
+  String get shortcutShuffleOn => 'à¤¶à¤«à¤¼à¤² à¤šà¤¾à¤²à¥‚';
 
   @override
-  String get shortcutShuffleOff => 'शफ़ल बंद';
+  String get shortcutShuffleOff => 'à¤¶à¤«à¤¼à¤² à¤¬à¤‚à¤¦';
 
   @override
-  String get shortcutRepeatOff => 'दोहराना बंद';
+  String get shortcutRepeatOff => 'à¤¦à¥‹à¤¹à¤°à¤¾à¤¨à¤¾ à¤¬à¤‚à¤¦';
 
   @override
-  String get shortcutLiked => 'पसंदीदा में जोड़ा गया';
+  String get shortcutLiked => 'à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤®à¥‡à¤‚ à¤œà¥‹à¤¡à¤¼à¤¾ à¤—à¤¯à¤¾';
 
   @override
-  String get shortcutUnliked => 'पसंदीदा से हटाया गया';
+  String get shortcutUnliked => 'à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤¸à¥‡ à¤¹à¤Ÿà¤¾à¤¯à¤¾ à¤—à¤¯à¤¾';
 
   @override
   String downloadFolderSelectFailed(String error) {
-    return 'डाउनलोड फ़ोल्डर नहीं चुना जा सका: $error';
+    return 'à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤«à¤¼à¥‹à¤²à¥à¤¡à¤° à¤¨à¤¹à¥€à¤‚ à¤šà¥à¤¨à¤¾ à¤œà¤¾ à¤¸à¤•à¤¾: $error';
   }
 
   @override
-  String get aboutVersionUnavailable => 'संस्करण उपलब्ध नहीं है';
+  String get aboutVersionUnavailable => 'à¤¸à¤‚à¤¸à¥à¤•à¤°à¤£ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ';
 
   @override
   String get backupNewCopyDetails =>
-      'अलग प्लेलिस्ट बनाता है और पसंदीदा गाने मिलाता है। मौजूदा प्लेलिस्ट सुरक्षित रहती हैं। चुने गए इतिहास और सेटिंग भी आयात होते हैं।';
+      'à¤…à¤²à¤— à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¬à¤¨à¤¾à¤¤à¤¾ à¤¹à¥ˆ à¤”à¤° à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤—à¤¾à¤¨à¥‡ à¤®à¤¿à¤²à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤®à¥Œà¤œà¥‚à¤¦à¤¾ à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤ à¤°à¤¹à¤¤à¥€ à¤¹à¥ˆà¤‚à¥¤ à¤šà¥à¤¨à¥‡ à¤—à¤ à¤‡à¤¤à¤¿à¤¹à¤¾à¤¸ à¤”à¤° à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤— à¤­à¥€ à¤†à¤¯à¤¾à¤¤ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤';
 
   @override
-  String get changelogCurrent => 'वर्तमान';
+  String get changelogCurrent => 'à¤µà¤°à¥à¤¤à¤®à¤¾à¤¨';
 
   @override
   String get backupLibrary =>
-      'लाइब्रेरी (प्लेलिस्ट, पसंदीदा गाने और सहेजे गए संग्रह)';
+      'à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ (à¤ªà¥à¤²à¥‡à¤²à¤¿à¤¸à¥à¤Ÿ, à¤ªà¤¸à¤‚à¤¦à¥€à¤¦à¤¾ à¤—à¤¾à¤¨à¥‡ à¤”à¤° à¤¸à¤¹à¥‡à¤œà¥‡ à¤—à¤ à¤¸à¤‚à¤—à¥à¤°à¤¹)';
 
   @override
-  String get eqPresetFlat => 'सपाट';
+  String get eqPresetFlat => 'à¤¸à¤ªà¤¾à¤Ÿ';
 
   @override
-  String get eqPresetAcoustic => 'अकूस्टिक';
+  String get eqPresetAcoustic => 'à¤…à¤•à¥‚à¤¸à¥à¤Ÿà¤¿à¤•';
 
   @override
-  String get eqPresetBassBoost => 'बास बढ़ाएँ';
+  String get eqPresetBassBoost => 'à¤¬à¤¾à¤¸ à¤¬à¤¢à¤¼à¤¾à¤à¤';
 
   @override
-  String get eqPresetBassReducer => 'बास घटाएँ';
+  String get eqPresetBassReducer => 'à¤¬à¤¾à¤¸ à¤˜à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get eqPresetClassical => 'शास्त्रीय';
+  String get eqPresetClassical => 'à¤¶à¤¾à¤¸à¥à¤¤à¥à¤°à¥€à¤¯';
 
   @override
-  String get eqPresetDance => 'डांस';
+  String get eqPresetDance => 'à¤¡à¤¾à¤‚à¤¸';
 
   @override
-  String get eqPresetDeep => 'गहरा';
+  String get eqPresetDeep => 'à¤—à¤¹à¤°à¤¾';
 
   @override
-  String get eqPresetEDM => 'ईडीएम';
+  String get eqPresetEDM => 'à¤ˆà¤¡à¥€à¤à¤®';
 
   @override
-  String get eqPresetElectronic => 'इलेक्ट्रॉनिक';
+  String get eqPresetElectronic => 'à¤‡à¤²à¥‡à¤•à¥à¤Ÿà¥à¤°à¥‰à¤¨à¤¿à¤•';
 
   @override
-  String get eqPresetHipHop => 'हिप-हॉप';
+  String get eqPresetHipHop => 'à¤¹à¤¿à¤ª-à¤¹à¥‰à¤ª';
 
   @override
-  String get eqPresetJazz => 'जैज़';
+  String get eqPresetJazz => 'à¤œà¥ˆà¤œà¤¼';
 
   @override
-  String get eqPresetLatin => 'लैटिन';
+  String get eqPresetLatin => 'à¤²à¥ˆà¤Ÿà¤¿à¤¨';
 
   @override
-  String get eqPresetLive => 'लाइव';
+  String get eqPresetLive => 'à¤²à¤¾à¤‡à¤µ';
 
   @override
-  String get eqPresetLounge => 'लाउंज';
+  String get eqPresetLounge => 'à¤²à¤¾à¤‰à¤‚à¤œ';
 
   @override
-  String get eqPresetMetal => 'मेटल';
+  String get eqPresetMetal => 'à¤®à¥‡à¤Ÿà¤²';
 
   @override
-  String get eqPresetPiano => 'पियानो';
+  String get eqPresetPiano => 'à¤ªà¤¿à¤¯à¤¾à¤¨à¥‹';
 
   @override
-  String get eqPresetPop => 'पॉप';
+  String get eqPresetPop => 'à¤ªà¥‰à¤ª';
 
   @override
-  String get eqPresetRB => 'आर ऐंड बी';
+  String get eqPresetRB => 'à¤†à¤° à¤à¤‚à¤¡ à¤¬à¥€';
 
   @override
-  String get eqPresetRock => 'रॉक';
+  String get eqPresetRock => 'à¤°à¥‰à¤•';
 
   @override
-  String get eqPresetSmallSpeakers => 'छोटे स्पीकर';
+  String get eqPresetSmallSpeakers => 'à¤›à¥‹à¤Ÿà¥‡ à¤¸à¥à¤ªà¥€à¤•à¤°';
 
   @override
-  String get eqPresetSpokenWord => 'बोली गई आवाज़';
+  String get eqPresetSpokenWord => 'à¤¬à¥‹à¤²à¥€ à¤—à¤ˆ à¤†à¤µà¤¾à¤œà¤¼';
 
   @override
-  String get eqPresetTrebleBoost => 'ट्रेबल बढ़ाएँ';
+  String get eqPresetTrebleBoost => 'à¤Ÿà¥à¤°à¥‡à¤¬à¤² à¤¬à¤¢à¤¼à¤¾à¤à¤';
 
   @override
-  String get eqPresetTrebleReducer => 'ट्रेबल घटाएँ';
+  String get eqPresetTrebleReducer => 'à¤Ÿà¥à¤°à¥‡à¤¬à¤² à¤˜à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get eqPresetVocalBooster => 'गायन बढ़ाएँ';
+  String get eqPresetVocalBooster => 'à¤—à¤¾à¤¯à¤¨ à¤¬à¤¢à¤¼à¤¾à¤à¤';
 
   @override
-  String get eqPresetCustom => 'कस्टम';
+  String get eqPresetCustom => 'à¤•à¤¸à¥à¤Ÿà¤®';
 
   @override
-  String get lastfmStatusSection => 'स्क्रॉबल स्थिति';
+  String get lastfmStatusSection => 'à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¤² à¤¸à¥à¤¥à¤¿à¤¤à¤¿';
 
   @override
-  String get lastfmStatusSynced => 'सब कुछ अप टू डेट है';
+  String get lastfmStatusSynced => 'à¤¸à¤¬ à¤•à¥à¤› à¤…à¤ª à¤Ÿà¥‚ à¤¡à¥‡à¤Ÿ à¤¹à¥ˆ';
 
   @override
-  String get lastfmStatusSending => 'भेजा जा रहा है…';
+  String get lastfmStatusSending => 'à¤­à¥‡à¤œà¤¾ à¤œà¤¾ à¤°à¤¹à¤¾ à¤¹à¥ˆâ€¦';
 
   @override
   String lastfmStatusQueued(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count स्क्रॉबल प्रतीक्षा में',
-      one: '1 स्क्रॉबल प्रतीक्षा में',
+      other: '$count à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¤² à¤ªà¥à¤°à¤¤à¥€à¤•à¥à¤·à¤¾ à¤®à¥‡à¤‚',
+      one: '1 à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¤² à¤ªà¥à¤°à¤¤à¥€à¤•à¥à¤·à¤¾ à¤®à¥‡à¤‚',
     );
     return '$_temp0';
   }
 
   @override
-  String get lastfmStatusRetrying => 'ऑफ़लाइन · जल्द ही दोबारा कोशिश होगी';
+  String get lastfmStatusRetrying => 'à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨ Â· à¤œà¤²à¥à¤¦ à¤¹à¥€ à¤¦à¥‹à¤¬à¤¾à¤°à¤¾ à¤•à¥‹à¤¶à¤¿à¤¶ à¤¹à¥‹à¤—à¥€';
 
   @override
-  String get lastfmStatusAuthPaused => 'रुका हुआ · फिर से साइन इन करें';
+  String get lastfmStatusAuthPaused => 'à¤°à¥à¤•à¤¾ à¤¹à¥à¤† Â· à¤«à¤¿à¤° à¤¸à¥‡ à¤¸à¤¾à¤‡à¤¨ à¤‡à¤¨ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get lastfmStatusOff => 'स्क्रॉबलिंग बंद है';
+  String get lastfmStatusOff => 'à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¤²à¤¿à¤‚à¤— à¤¬à¤‚à¤¦ à¤¹à¥ˆ';
 
   @override
-  String get lastfmStatQueued => 'कतार में';
+  String get lastfmStatQueued => 'à¤•à¤¤à¤¾à¤° à¤®à¥‡à¤‚';
 
   @override
-  String get lastfmStatLastSent => 'अंतिम बार भेजा';
+  String get lastfmStatLastSent => 'à¤…à¤‚à¤¤à¤¿à¤® à¤¬à¤¾à¤° à¤­à¥‡à¤œà¤¾';
 
   @override
-  String get lastfmNever => 'कभी नहीं';
+  String get lastfmNever => 'à¤•à¤­à¥€ à¤¨à¤¹à¥€à¤‚';
 
   @override
-  String get lastfmJustNow => 'अभी';
+  String get lastfmJustNow => 'à¤…à¤­à¥€';
 
   @override
   String lastfmMinutesAgo(int n) {
-    return '$n मिनट पहले';
+    return '$n à¤®à¤¿à¤¨à¤Ÿ à¤ªà¤¹à¤²à¥‡';
   }
 
   @override
   String lastfmHoursAgo(int n) {
-    return '$n घंटे पहले';
+    return '$n à¤˜à¤‚à¤Ÿà¥‡ à¤ªà¤¹à¤²à¥‡';
   }
 
   @override
   String lastfmDaysAgo(int n) {
-    return '$n दिन पहले';
+    return '$n à¤¦à¤¿à¤¨ à¤ªà¤¹à¤²à¥‡';
   }
 
   @override
-  String get lastfmLastTrack => 'अंतिम स्क्रॉबल';
+  String get lastfmLastTrack => 'à¤…à¤‚à¤¤à¤¿à¤® à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¤²';
 
   @override
   String get lastfmErrorNetwork =>
-      'Last.fm तक नहीं पहुँचा जा सका। आपके स्क्रॉबल सुरक्षित हैं और अपने आप भेजे जाएँगे।';
+      'Last.fm à¤¤à¤• à¤¨à¤¹à¥€à¤‚ à¤ªà¤¹à¥à¤à¤šà¤¾ à¤œà¤¾ à¤¸à¤•à¤¾à¥¤ à¤†à¤ªà¤•à¥‡ à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¤² à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤ à¤¹à¥ˆà¤‚ à¤”à¤° à¤…à¤ªà¤¨à¥‡ à¤†à¤ª à¤­à¥‡à¤œà¥‡ à¤œà¤¾à¤à¤à¤—à¥‡à¥¤';
 
   @override
   String get lastfmErrorAuth =>
-      'आपका Last.fm सेशन अब मान्य नहीं है। कुंजियाँ हटाएँ और फिर से प्रमाणित करें।';
+      'à¤†à¤ªà¤•à¤¾ Last.fm à¤¸à¥‡à¤¶à¤¨ à¤…à¤¬ à¤®à¤¾à¤¨à¥à¤¯ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤ à¤•à¥à¤‚à¤œà¤¿à¤¯à¤¾à¤ à¤¹à¤Ÿà¤¾à¤à¤ à¤”à¤° à¤«à¤¿à¤° à¤¸à¥‡ à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String lastfmErrorRejected(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Last.fm ने $count स्क्रॉबल अस्वीकार किए और उन्हें हटा दिया गया।',
-      one: 'Last.fm ने 1 स्क्रॉबल अस्वीकार किया और उसे हटा दिया गया।',
+      other: 'Last.fm à¤¨à¥‡ $count à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¤² à¤…à¤¸à¥à¤µà¥€à¤•à¤¾à¤° à¤•à¤¿à¤ à¤”à¤° à¤‰à¤¨à¥à¤¹à¥‡à¤‚ à¤¹à¤Ÿà¤¾ à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾à¥¤',
+      one: 'Last.fm à¤¨à¥‡ 1 à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¤² à¤…à¤¸à¥à¤µà¥€à¤•à¤¾à¤° à¤•à¤¿à¤¯à¤¾ à¤”à¤° à¤‰à¤¸à¥‡ à¤¹à¤Ÿà¤¾ à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾à¥¤',
     );
     return '$_temp0';
   }
 
   @override
-  String get lastfmSyncNow => 'अभी सिंक करें';
+  String get lastfmSyncNow => 'à¤…à¤­à¥€ à¤¸à¤¿à¤‚à¤• à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get lastfmClearQueue => 'कतार साफ़ करें';
+  String get lastfmClearQueue => 'à¤•à¤¤à¤¾à¤° à¤¸à¤¾à¤«à¤¼ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get lastfmQueueCleared => 'स्क्रॉबल कतार साफ़ की गई';
+  String get lastfmQueueCleared => 'à¤¸à¥à¤•à¥à¤°à¥‰à¤¬à¤² à¤•à¤¤à¤¾à¤° à¤¸à¤¾à¤«à¤¼ à¤•à¥€ à¤—à¤ˆ';
 
   @override
   String get settingsDiscord => 'Discord';
 
   @override
   String get settingsDiscordSubtitle =>
-      'Rich Presence: दिखाएँ कि आप क्या सुन रहे हैं।';
+      'Rich Presence: à¤¦à¤¿à¤–à¤¾à¤à¤ à¤•à¤¿ à¤†à¤ª à¤•à¥à¤¯à¤¾ à¤¸à¥à¤¨ à¤°à¤¹à¥‡ à¤¹à¥ˆà¤‚à¥¤';
 
   @override
   String get discordTitle => 'Discord';
 
   @override
-  String get discordEnable => 'Discord पर दिखाएँ';
+  String get discordEnable => 'Discord à¤ªà¤° à¤¦à¤¿à¤–à¤¾à¤à¤';
 
   @override
   String get discordEnableSubtitle =>
-      'चल रहा गाना अपनी Discord प्रोफ़ाइल पर साझा करें।';
+      'à¤šà¤² à¤°à¤¹à¤¾ à¤—à¤¾à¤¨à¤¾ à¤…à¤ªà¤¨à¥€ Discord à¤ªà¥à¤°à¥‹à¤«à¤¼à¤¾à¤‡à¤² à¤ªà¤° à¤¸à¤¾à¤à¤¾ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get discordStatusIdle => 'साझा करने के लिए तैयार';
+  String get discordStatusIdle => 'à¤¸à¤¾à¤à¤¾ à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¤à¥ˆà¤¯à¤¾à¤°';
 
   @override
-  String get discordStatusConnecting => 'Discord से कनेक्ट हो रहा है…';
+  String get discordStatusConnecting => 'Discord à¤¸à¥‡ à¤•à¤¨à¥‡à¤•à¥à¤Ÿ à¤¹à¥‹ à¤°à¤¹à¤¾ à¤¹à¥ˆâ€¦';
 
   @override
   String discordStatusConnected(String name) {
-    return '$name के रूप में कनेक्टेड';
+    return '$name à¤•à¥‡ à¤°à¥‚à¤ª à¤®à¥‡à¤‚ à¤•à¤¨à¥‡à¤•à¥à¤Ÿà¥‡à¤¡';
   }
 
   @override
-  String get discordStatusConnectedNoUser => 'Discord से कनेक्टेड';
+  String get discordStatusConnectedNoUser => 'Discord à¤¸à¥‡ à¤•à¤¨à¥‡à¤•à¥à¤Ÿà¥‡à¤¡';
 
   @override
-  String get discordStatusNotFound => 'Discord नहीं चल रहा';
+  String get discordStatusNotFound => 'Discord à¤¨à¤¹à¥€à¤‚ à¤šà¤² à¤°à¤¹à¤¾';
 
   @override
-  String get discordStatusError => 'Discord ने कनेक्शन अस्वीकार किया';
+  String get discordStatusError => 'Discord à¤¨à¥‡ à¤•à¤¨à¥‡à¤•à¥à¤¶à¤¨ à¤…à¤¸à¥à¤µà¥€à¤•à¤¾à¤° à¤•à¤¿à¤¯à¤¾';
 
   @override
-  String get discordReconnect => 'फिर से कनेक्ट करें';
+  String get discordReconnect => 'à¤«à¤¿à¤° à¤¸à¥‡ à¤•à¤¨à¥‡à¤•à¥à¤Ÿ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get discordSectionPreview => 'पूर्वावलोकन';
+  String get discordSectionPreview => 'à¤ªà¥‚à¤°à¥à¤µà¤¾à¤µà¤²à¥‹à¤•à¤¨';
 
   @override
-  String get discordSectionCard => 'रूप';
+  String get discordSectionCard => 'à¤°à¥‚à¤ª';
 
   @override
-  String get discordSectionPrivacy => 'गोपनीयता';
+  String get discordSectionPrivacy => 'à¤—à¥‹à¤ªà¤¨à¥€à¤¯à¤¤à¤¾';
 
   @override
-  String get discordPreviewEmpty => 'अपना कार्ड देखने के लिए कोई गाना चलाएँ।';
+  String get discordPreviewEmpty => 'à¤…à¤ªà¤¨à¤¾ à¤•à¤¾à¤°à¥à¤¡ à¤¦à¥‡à¤–à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤•à¥‹à¤ˆ à¤—à¤¾à¤¨à¤¾ à¤šà¤²à¤¾à¤à¤à¥¤';
 
   @override
-  String get discordKindListening => 'Bloomee सुन रहे हैं';
+  String get discordKindListening => 'Viberrr à¤¸à¥à¤¨ à¤°à¤¹à¥‡ à¤¹à¥ˆà¤‚';
 
   @override
-  String get discordWhenPaused => 'रोकने पर';
+  String get discordWhenPaused => 'à¤°à¥‹à¤•à¤¨à¥‡ à¤ªà¤°';
 
   @override
-  String get discordPausedKeep => 'दिखाते रहें';
+  String get discordPausedKeep => 'à¤¦à¤¿à¤–à¤¾à¤¤à¥‡ à¤°à¤¹à¥‡à¤‚';
 
   @override
-  String get discordPausedHideLater => '5 मिनट बाद छिपाएँ';
+  String get discordPausedHideLater => '5 à¤®à¤¿à¤¨à¤Ÿ à¤¬à¤¾à¤¦ à¤›à¤¿à¤ªà¤¾à¤à¤';
 
   @override
-  String get discordPausedHide => 'तुरंत छिपाएँ';
+  String get discordPausedHide => 'à¤¤à¥à¤°à¤‚à¤¤ à¤›à¤¿à¤ªà¤¾à¤à¤';
 
   @override
-  String get discordShowArtwork => 'एल्बम कवर';
+  String get discordShowArtwork => 'à¤à¤²à¥à¤¬à¤® à¤•à¤µà¤°';
 
   @override
-  String get discordShowArtworkSubtitle => 'प्ले या पॉज़ बैज के साथ कवर।';
+  String get discordShowArtworkSubtitle => 'à¤ªà¥à¤²à¥‡ à¤¯à¤¾ à¤ªà¥‰à¤œà¤¼ à¤¬à¥ˆà¤œ à¤•à¥‡ à¤¸à¤¾à¤¥ à¤•à¤µà¤°à¥¤';
 
   @override
-  String get discordShowProgress => 'समय पट्टी';
+  String get discordShowProgress => 'à¤¸à¤®à¤¯ à¤ªà¤Ÿà¥à¤Ÿà¥€';
 
   @override
   String get discordShowProgressSubtitle =>
-      'लाइव प्रगति पट्टी जो सीक के साथ चलती है।';
+      'à¤²à¤¾à¤‡à¤µ à¤ªà¥à¤°à¤—à¤¤à¤¿ à¤ªà¤Ÿà¥à¤Ÿà¥€ à¤œà¥‹ à¤¸à¥€à¤• à¤•à¥‡ à¤¸à¤¾à¤¥ à¤šà¤²à¤¤à¥€ à¤¹à¥ˆà¥¤';
 
   @override
-  String get discordShowLinks => 'क्लिक करने योग्य लिंक';
+  String get discordShowLinks => 'à¤•à¥à¤²à¤¿à¤• à¤•à¤°à¤¨à¥‡ à¤¯à¥‹à¤—à¥à¤¯ à¤²à¤¿à¤‚à¤•';
 
   @override
   String get discordShowLinksSubtitle =>
-      'गाना, कलाकार और एल्बम अपने पेज खोलते हैं।';
+      'à¤—à¤¾à¤¨à¤¾, à¤•à¤²à¤¾à¤•à¤¾à¤° à¤”à¤° à¤à¤²à¥à¤¬à¤® à¤…à¤ªà¤¨à¥‡ à¤ªà¥‡à¤œ à¤–à¥‹à¤²à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤';
 
   @override
-  String get discordShareLocal => 'लोकल फ़ाइलें साझा करें';
+  String get discordShareLocal => 'à¤²à¥‹à¤•à¤² à¤«à¤¼à¤¾à¤‡à¤²à¥‡à¤‚ à¤¸à¤¾à¤à¤¾ à¤•à¤°à¥‡à¤‚';
 
   @override
   String get discordShareLocalSubtitle =>
-      'अपनी लोकल लाइब्रेरी के गाने भी दिखाएँ।';
+      'à¤…à¤ªà¤¨à¥€ à¤²à¥‹à¤•à¤² à¤²à¤¾à¤‡à¤¬à¥à¤°à¥‡à¤°à¥€ à¤•à¥‡ à¤—à¤¾à¤¨à¥‡ à¤­à¥€ à¤¦à¤¿à¤–à¤¾à¤à¤à¥¤';
 
   @override
   String get discordFooter =>
-      'इस कंप्यूटर पर Discord डेस्कटॉप ऐप चालू होना चाहिए। बदलाव तुरंत लागू होते हैं; Discord लगभग हर 4 सेकंड में एक अपडेट स्वीकार करता है।';
+      'à¤‡à¤¸ à¤•à¤‚à¤ªà¥à¤¯à¥‚à¤Ÿà¤° à¤ªà¤° Discord à¤¡à¥‡à¤¸à¥à¤•à¤Ÿà¥‰à¤ª à¤à¤ª à¤šà¤¾à¤²à¥‚ à¤¹à¥‹à¤¨à¤¾ à¤šà¤¾à¤¹à¤¿à¤à¥¤ à¤¬à¤¦à¤²à¤¾à¤µ à¤¤à¥à¤°à¤‚à¤¤ à¤²à¤¾à¤—à¥‚ à¤¹à¥‹à¤¤à¥‡ à¤¹à¥ˆà¤‚; Discord à¤²à¤—à¤­à¤— à¤¹à¤° 4 à¤¸à¥‡à¤•à¤‚à¤¡ à¤®à¥‡à¤‚ à¤à¤• à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤¸à¥à¤µà¥€à¤•à¤¾à¤° à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
   String discordStatusRetry(int seconds) {
-    return '$seconds सेकंड में फिर कोशिश';
+    return '$seconds à¤¸à¥‡à¤•à¤‚à¤¡ à¤®à¥‡à¤‚ à¤«à¤¿à¤° à¤•à¥‹à¤¶à¤¿à¤¶';
   }
 
   @override
-  String get discordStatusIdleDetail => 'संगीत चलते ही अपने आप कनेक्ट होगा।';
+  String get discordStatusIdleDetail => 'à¤¸à¤‚à¤—à¥€à¤¤ à¤šà¤²à¤¤à¥‡ à¤¹à¥€ à¤…à¤ªà¤¨à¥‡ à¤†à¤ª à¤•à¤¨à¥‡à¤•à¥à¤Ÿ à¤¹à¥‹à¤—à¤¾à¥¤';
 
   @override
   String get discordPausedKeepSubtitle =>
-      'टाइम बार के बिना पॉज़ बैज दिखाता है।';
+      'à¤Ÿà¤¾à¤‡à¤® à¤¬à¤¾à¤° à¤•à¥‡ à¤¬à¤¿à¤¨à¤¾ à¤ªà¥‰à¤œà¤¼ à¤¬à¥ˆà¤œ à¤¦à¤¿à¤–à¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
   String get discordPausedHideLaterSubtitle =>
-      'छोटे विराम में कार्ड रहता है, लंबे में हट जाता है।';
+      'à¤›à¥‹à¤Ÿà¥‡ à¤µà¤¿à¤°à¤¾à¤® à¤®à¥‡à¤‚ à¤•à¤¾à¤°à¥à¤¡ à¤°à¤¹à¤¤à¤¾ à¤¹à¥ˆ, à¤²à¤‚à¤¬à¥‡ à¤®à¥‡à¤‚ à¤¹à¤Ÿ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
-  String get discordPausedHideSubtitle => 'रोकते ही हट जाता है।';
+  String get discordPausedHideSubtitle => 'à¤°à¥‹à¤•à¤¤à¥‡ à¤¹à¥€ à¤¹à¤Ÿ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
-  String get discordPreviewCaption => 'Discord पर दोस्त आपको ऐसे देखते हैं।';
+  String get discordPreviewCaption => 'Discord à¤ªà¤° à¤¦à¥‹à¤¸à¥à¤¤ à¤†à¤ªà¤•à¥‹ à¤à¤¸à¥‡ à¤¦à¥‡à¤–à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤';
 
   @override
-  String get discordStatusText => 'स्टेटस टेक्स्ट';
+  String get discordStatusText => 'à¤¸à¥à¤Ÿà¥‡à¤Ÿà¤¸ à¤Ÿà¥‡à¤•à¥à¤¸à¥à¤Ÿ';
 
   @override
-  String get discordStatusTextSubtitle => 'दोस्त आपके नाम के पास क्या देखेंगे।';
+  String get discordStatusTextSubtitle => 'à¤¦à¥‹à¤¸à¥à¤¤ à¤†à¤ªà¤•à¥‡ à¤¨à¤¾à¤® à¤•à¥‡ à¤ªà¤¾à¤¸ à¤•à¥à¤¯à¤¾ à¤¦à¥‡à¤–à¥‡à¤‚à¤—à¥‡à¥¤';
 
   @override
-  String get discordStatusTextApp => 'ऐप का नाम';
+  String get discordStatusTextApp => 'à¤à¤ª à¤•à¤¾ à¤¨à¤¾à¤®';
 
   @override
-  String get discordStatusTextArtist => 'कलाकार';
+  String get discordStatusTextArtist => 'à¤•à¤²à¤¾à¤•à¤¾à¤°';
 
   @override
-  String get discordStatusTextSong => 'गाने का नाम';
+  String get discordStatusTextSong => 'à¤—à¤¾à¤¨à¥‡ à¤•à¤¾ à¤¨à¤¾à¤®';
 
   @override
-  String get libraryReorderHint => 'क्रम बदलने के लिए खींचें';
+  String get libraryReorderHint => 'à¤•à¥à¤°à¤® à¤¬à¤¦à¤²à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤–à¥€à¤‚à¤šà¥‡à¤‚';
 
   @override
   String get libraryReorderHintPinned =>
-      'क्रम बदलने के लिए खींचें। पिन किए गए आइटम ऊपर रहते हैं।';
+      'à¤•à¥à¤°à¤® à¤¬à¤¦à¤²à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤–à¥€à¤‚à¤šà¥‡à¤‚à¥¤ à¤ªà¤¿à¤¨ à¤•à¤¿à¤ à¤—à¤ à¤†à¤‡à¤Ÿà¤® à¤Šà¤ªà¤° à¤°à¤¹à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤';
 
   @override
-  String get tooltipRemoveFromQueue => 'कतार से हटाएँ';
+  String get tooltipRemoveFromQueue => 'à¤•à¤¤à¤¾à¤° à¤¸à¥‡ à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get windowMinimize => 'छोटा करें';
+  String get windowMinimize => 'à¤›à¥‹à¤Ÿà¤¾ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get windowMaximize => 'बड़ा करें';
+  String get windowMaximize => 'à¤¬à¤¡à¤¼à¤¾ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get windowRestore => 'पुनर्स्थापित करें';
+  String get windowRestore => 'à¤ªà¥à¤¨à¤°à¥à¤¸à¥à¤¥à¤¾à¤ªà¤¿à¤¤ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get windowClose => 'बंद करें';
+  String get windowClose => 'à¤¬à¤‚à¤¦ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get settingsWindow => 'विंडो और ट्रे';
+  String get settingsWindow => 'à¤µà¤¿à¤‚à¤¡à¥‹ à¤”à¤° à¤Ÿà¥à¤°à¥‡';
 
   @override
   String get settingsWindowSubtitle =>
-      'बंद करें बटन, ट्रे आइकन और बैकग्राउंड प्लेबैक';
+      'à¤¬à¤‚à¤¦ à¤•à¤°à¥‡à¤‚ à¤¬à¤Ÿà¤¨, à¤Ÿà¥à¤°à¥‡ à¤†à¤‡à¤•à¤¨ à¤”à¤° à¤¬à¥ˆà¤•à¤—à¥à¤°à¤¾à¤‰à¤‚à¤¡ à¤ªà¥à¤²à¥‡à¤¬à¥ˆà¤•';
 
   @override
-  String get windowCloseSection => 'विंडो बंद करने पर';
+  String get windowCloseSection => 'à¤µà¤¿à¤‚à¤¡à¥‹ à¤¬à¤‚à¤¦ à¤•à¤°à¤¨à¥‡ à¤ªà¤°';
 
   @override
-  String get windowCloseTray => 'सिस्टम ट्रे में चलाते रहें';
+  String get windowCloseTray => 'à¤¸à¤¿à¤¸à¥à¤Ÿà¤® à¤Ÿà¥à¤°à¥‡ à¤®à¥‡à¤‚ à¤šà¤²à¤¾à¤¤à¥‡ à¤°à¤¹à¥‡à¤‚';
 
   @override
-  String get windowCloseTrayMac => 'मेन्यू बार में चलाते रहें';
+  String get windowCloseTrayMac => 'à¤®à¥‡à¤¨à¥à¤¯à¥‚ à¤¬à¤¾à¤° à¤®à¥‡à¤‚ à¤šà¤²à¤¾à¤¤à¥‡ à¤°à¤¹à¥‡à¤‚';
 
   @override
   String get windowCloseTraySubtitle =>
-      'विंडो छिप जाती है और संगीत चलता रहता है। सबसे कम संसाधन लेता है।';
+      'à¤µà¤¿à¤‚à¤¡à¥‹ à¤›à¤¿à¤ª à¤œà¤¾à¤¤à¥€ à¤¹à¥ˆ à¤”à¤° à¤¸à¤‚à¤—à¥€à¤¤ à¤šà¤²à¤¤à¤¾ à¤°à¤¹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¸à¤¬à¤¸à¥‡ à¤•à¤® à¤¸à¤‚à¤¸à¤¾à¤§à¤¨ à¤²à¥‡à¤¤à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
-  String get windowCloseMinimize => 'विंडो छोटी करें';
+  String get windowCloseMinimize => 'à¤µà¤¿à¤‚à¤¡à¥‹ à¤›à¥‹à¤Ÿà¥€ à¤•à¤°à¥‡à¤‚';
 
   @override
   String get windowCloseMinimizeSubtitle =>
-      'विंडो टास्कबार में छोटी रहती है और संगीत चलता रहता है।';
+      'à¤µà¤¿à¤‚à¤¡à¥‹ à¤Ÿà¤¾à¤¸à¥à¤•à¤¬à¤¾à¤° à¤®à¥‡à¤‚ à¤›à¥‹à¤Ÿà¥€ à¤°à¤¹à¤¤à¥€ à¤¹à¥ˆ à¤”à¤° à¤¸à¤‚à¤—à¥€à¤¤ à¤šà¤²à¤¤à¤¾ à¤°à¤¹à¤¤à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
   String get windowCloseMinimizeSubtitleMac =>
-      'विंडो डॉक में छोटी रहती है और संगीत चलता रहता है।';
+      'à¤µà¤¿à¤‚à¤¡à¥‹ à¤¡à¥‰à¤• à¤®à¥‡à¤‚ à¤›à¥‹à¤Ÿà¥€ à¤°à¤¹à¤¤à¥€ à¤¹à¥ˆ à¤”à¤° à¤¸à¤‚à¤—à¥€à¤¤ à¤šà¤²à¤¤à¤¾ à¤°à¤¹à¤¤à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
-  String get windowCloseQuit => 'Bloomee बंद करें';
+  String get windowCloseQuit => 'Viberrr à¤¬à¤‚à¤¦ à¤•à¤°à¥‡à¤‚';
 
   @override
   String get windowCloseQuitSubtitle =>
-      'प्लेबैक रोककर ऐप को पूरी तरह बंद कर देता है।';
+      'à¤ªà¥à¤²à¥‡à¤¬à¥ˆà¤• à¤°à¥‹à¤•à¤•à¤° à¤à¤ª à¤•à¥‹ à¤ªà¥‚à¤°à¥€ à¤¤à¤°à¤¹ à¤¬à¤‚à¤¦ à¤•à¤° à¤¦à¥‡à¤¤à¤¾ à¤¹à¥ˆà¥¤';
 
   @override
   String get windowTrayUnavailable =>
-      'कोई सिस्टम ट्रे उपलब्ध नहीं है, इसलिए बंद करने पर विंडो छोटी हो जाएगी।';
+      'à¤•à¥‹à¤ˆ à¤¸à¤¿à¤¸à¥à¤Ÿà¤® à¤Ÿà¥à¤°à¥‡ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆ, à¤‡à¤¸à¤²à¤¿à¤ à¤¬à¤‚à¤¦ à¤•à¤°à¤¨à¥‡ à¤ªà¤° à¤µà¤¿à¤‚à¤¡à¥‹ à¤›à¥‹à¤Ÿà¥€ à¤¹à¥‹ à¤œà¤¾à¤à¤—à¥€à¥¤';
 
   @override
-  String get windowTrayMenuSection => 'ट्रे मेन्यू';
+  String get windowTrayMenuSection => 'à¤Ÿà¥à¤°à¥‡ à¤®à¥‡à¤¨à¥à¤¯à¥‚';
 
   @override
   String get windowTrayFootnote =>
-      'Bloomee वापस लाने के लिए ट्रे आइकन पर क्लिक करें, या प्लेबैक कंट्रोल के लिए राइट-क्लिक करें।';
+      'Viberrr à¤µà¤¾à¤ªà¤¸ à¤²à¤¾à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤Ÿà¥à¤°à¥‡ à¤†à¤‡à¤•à¤¨ à¤ªà¤° à¤•à¥à¤²à¤¿à¤• à¤•à¤°à¥‡à¤‚, à¤¯à¤¾ à¤ªà¥à¤²à¥‡à¤¬à¥ˆà¤• à¤•à¤‚à¤Ÿà¥à¤°à¥‹à¤² à¤•à¥‡ à¤²à¤¿à¤ à¤°à¤¾à¤‡à¤Ÿ-à¤•à¥à¤²à¤¿à¤• à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String get windowTrayFootnoteMac =>
-      'प्लेबैक कंट्रोल या Bloomee वापस लाने के लिए मेन्यू बार आइकन पर क्लिक करें।';
+      'à¤ªà¥à¤²à¥‡à¤¬à¥ˆà¤• à¤•à¤‚à¤Ÿà¥à¤°à¥‹à¤² à¤¯à¤¾ Viberrr à¤µà¤¾à¤ªà¤¸ à¤²à¤¾à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤®à¥‡à¤¨à¥à¤¯à¥‚ à¤¬à¤¾à¤° à¤†à¤‡à¤•à¤¨ à¤ªà¤° à¤•à¥à¤²à¤¿à¤• à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
   String get windowTrayFootnoteLinux =>
-      'प्लेबैक कंट्रोल के लिए ट्रे आइकन का मेन्यू खोलें। GNOME पर ट्रे आइकन के लिए AppIndicator एक्सटेंशन चाहिए।';
+      'à¤ªà¥à¤²à¥‡à¤¬à¥ˆà¤• à¤•à¤‚à¤Ÿà¥à¤°à¥‹à¤² à¤•à¥‡ à¤²à¤¿à¤ à¤Ÿà¥à¤°à¥‡ à¤†à¤‡à¤•à¤¨ à¤•à¤¾ à¤®à¥‡à¤¨à¥à¤¯à¥‚ à¤–à¥‹à¤²à¥‡à¤‚à¥¤ GNOME à¤ªà¤° à¤Ÿà¥à¤°à¥‡ à¤†à¤‡à¤•à¤¨ à¤•à¥‡ à¤²à¤¿à¤ AppIndicator à¤à¤•à¥à¤¸à¤Ÿà¥‡à¤‚à¤¶à¤¨ à¤šà¤¾à¤¹à¤¿à¤à¥¤';
 
   @override
-  String get trayNothingPlaying => 'कुछ नहीं चल रहा';
+  String get trayNothingPlaying => 'à¤•à¥à¤› à¤¨à¤¹à¥€à¤‚ à¤šà¤² à¤°à¤¹à¤¾';
 
   @override
-  String get trayPlay => 'चलाएँ';
+  String get trayPlay => 'à¤šà¤²à¤¾à¤à¤';
 
   @override
-  String get trayPause => 'रोकें';
+  String get trayPause => 'à¤°à¥‹à¤•à¥‡à¤‚';
 
   @override
-  String get trayNext => 'अगला';
+  String get trayNext => 'à¤…à¤—à¤²à¤¾';
 
   @override
-  String get trayPrevious => 'पिछला';
+  String get trayPrevious => 'à¤ªà¤¿à¤›à¤²à¤¾';
 
   @override
-  String get trayShowWindow => 'Bloomee दिखाएँ';
+  String get trayShowWindow => 'Viberrr à¤¦à¤¿à¤–à¤¾à¤à¤';
 
   @override
-  String get trayHideWindow => 'Bloomee छिपाएँ';
+  String get trayHideWindow => 'Viberrr à¤›à¤¿à¤ªà¤¾à¤à¤';
 
   @override
-  String get trayQuit => 'Bloomee बंद करें';
+  String get trayQuit => 'Viberrr à¤¬à¤‚à¤¦ à¤•à¤°à¥‡à¤‚';
 
   @override
-  String get feedKindAnnouncement => 'समाचार';
+  String get feedKindAnnouncement => 'à¤¸à¤®à¤¾à¤šà¤¾à¤°';
 
   @override
-  String get feedKindApp => 'नया ऐप';
+  String get feedKindApp => 'à¤¨à¤¯à¤¾ à¤à¤ª';
 
   @override
-  String get feedKindForm => 'साइन अप';
+  String get feedKindForm => 'à¤¸à¤¾à¤‡à¤¨ à¤…à¤ª';
 
   @override
-  String get feedKindNotice => 'ज़रूरी';
+  String get feedKindNotice => 'à¤œà¤¼à¤°à¥‚à¤°à¥€';
 
   @override
-  String get feedKindUpdate => 'अपडेट';
+  String get feedKindUpdate => 'à¤…à¤ªà¤¡à¥‡à¤Ÿ';
 
   @override
   String feedUpdateTitle(String version) {
-    return 'Bloomee $version उपलब्ध है';
+    return 'Viberrr $version à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¹à¥ˆ';
   }
 
   @override
-  String get feedUpdateBody => 'नया क्या है देखें और डाउनलोड करें।';
+  String get feedUpdateBody => 'à¤¨à¤¯à¤¾ à¤•à¥à¤¯à¤¾ à¤¹à¥ˆ à¤¦à¥‡à¤–à¥‡à¤‚ à¤”à¤° à¤¡à¤¾à¤‰à¤¨à¤²à¥‹à¤¡ à¤•à¤°à¥‡à¤‚à¥¤';
 
   @override
-  String get feedUpdateAction => 'अपडेट देखें';
+  String get feedUpdateAction => 'à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤¦à¥‡à¤–à¥‡à¤‚';
 
   @override
-  String get feedOpen => 'खोलें';
+  String get feedOpen => 'à¤–à¥‹à¤²à¥‡à¤‚';
 
   @override
-  String get feedDismiss => 'हटाएँ';
+  String get feedDismiss => 'à¤¹à¤Ÿà¤¾à¤à¤';
 
   @override
-  String get feedNew => 'नया';
+  String get feedNew => 'à¤¨à¤¯à¤¾';
 
   @override
-  String get feedDraft => 'ड्राफ़्ट';
+  String get feedDraft => 'à¤¡à¥à¤°à¤¾à¤«à¤¼à¥à¤Ÿ';
 
   @override
-  String get feedPreview => 'ड्राफ़्ट देखें';
+  String get feedPreview => 'à¤¡à¥à¤°à¤¾à¤«à¤¼à¥à¤Ÿ à¤¦à¥‡à¤–à¥‡à¤‚';
 
   @override
-  String get feedEmpty => 'आप पूरी तरह अप-टू-डेट हैं';
+  String get feedEmpty => 'à¤†à¤ª à¤ªà¥‚à¤°à¥€ à¤¤à¤°à¤¹ à¤…à¤ª-à¤Ÿà¥‚-à¤¡à¥‡à¤Ÿ à¤¹à¥ˆà¤‚';
 
   @override
-  String get feedEmptySubtitle => 'समाचार, नए ऐप और अपडेट यहाँ दिखेंगे।';
+  String get feedEmptySubtitle => 'à¤¸à¤®à¤¾à¤šà¤¾à¤°, à¤¨à¤ à¤à¤ª à¤”à¤° à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤¯à¤¹à¤¾à¤ à¤¦à¤¿à¤–à¥‡à¤‚à¤—à¥‡à¥¤';
 
   @override
-  String get settingsNotifications => 'अपडेट और समाचार';
+  String get settingsNotifications => 'à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤”à¤° à¤¸à¤®à¤¾à¤šà¤¾à¤°';
 
   @override
   String get settingsNotificationsSubtitle =>
-      'अपडेट सूचनाएँ, समाचार और घोषणाएँ';
+      'à¤…à¤ªà¤¡à¥‡à¤Ÿ à¤¸à¥‚à¤šà¤¨à¤¾à¤à¤, à¤¸à¤®à¤¾à¤šà¤¾à¤° à¤”à¤° à¤˜à¥‹à¤·à¤£à¤¾à¤à¤';
 
   @override
-  String get feedSection => 'समाचार और घोषणाएँ';
+  String get feedSection => 'à¤¸à¤®à¤¾à¤šà¤¾à¤° à¤”à¤° à¤˜à¥‹à¤·à¤£à¤¾à¤à¤';
 
   @override
-  String get feedOnHome => 'होम पर दिखाएँ';
+  String get feedOnHome => 'à¤¹à¥‹à¤® à¤ªà¤° à¤¦à¤¿à¤–à¤¾à¤à¤';
 
   @override
   String get feedOnHomeSubtitle =>
-      'समाचार और नए ऐप के लिए एक छोटा कार्ड। ज़रूरी सूचनाएँ हमेशा दिखती हैं।';
+      'à¤¸à¤®à¤¾à¤šà¤¾à¤° à¤”à¤° à¤¨à¤ à¤à¤ª à¤•à¥‡ à¤²à¤¿à¤ à¤à¤• à¤›à¥‹à¤Ÿà¤¾ à¤•à¤¾à¤°à¥à¤¡à¥¤ à¤œà¤¼à¤°à¥‚à¤°à¥€ à¤¸à¥‚à¤šà¤¨à¤¾à¤à¤ à¤¹à¤®à¥‡à¤¶à¤¾ à¤¦à¤¿à¤–à¤¤à¥€ à¤¹à¥ˆà¤‚à¥¤';
 }

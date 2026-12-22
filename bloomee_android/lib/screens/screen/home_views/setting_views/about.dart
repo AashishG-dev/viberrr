@@ -7,30 +7,29 @@ import 'dart:math';
 
 // Color palette
 // Darken background slightly for higher contrast against foreground elements
-const Color kBackgroundColor = Color(0xFF0B0710);
-const Color kPrimaryTextColor = Colors.white;
-const Color kSecondaryTextColor = Color(0xFFC3B9CF);
-// Make the frosted card a bit less translucent so it reads clearer on darkbg
-const Color kCardBackgroundColor = Color.fromRGBO(40, 32, 50, 0.18);
+const Color kBackgroundColor = Color(0xFF09090B);
+const Color kPrimaryTextColor = Color(0xFFF4F4F5);
+const Color kSecondaryTextColor = Color(0xFFA1A1AA);
+const Color kCardBackgroundColor = Color(0xFF111114);
 
 // Gradients
 const Gradient kTitleGradient = LinearGradient(
-  colors: [Color(0xFFFEBD88), Color(0xFFF17C98)],
+  colors: [Color(0xFFFFFFFF), Color(0xFF22D3EE)],
   begin: Alignment.topLeft,
   end: Alignment.bottomRight,
 );
 const Gradient kButtonGradient = LinearGradient(
-  colors: [Color(0xFFFFB88C), Color(0xFFDE6262)],
+  colors: [Color(0xFF22D3EE), Color(0xFF0EA5E0)],
   begin: Alignment.topLeft,
   end: Alignment.bottomRight,
 );
 const Gradient kHandleGradient = LinearGradient(
-  colors: [Color(0xFFFFB88C), Color(0xFFF88A6B)],
+  colors: [Color(0xFF22D3EE), Color(0xFF67E8F9)],
   begin: Alignment.topLeft,
   end: Alignment.bottomRight,
 );
 const Gradient kWaveformGradient = LinearGradient(
-  colors: [Color(0xFFE3729A), Color(0xFFF88A6B)],
+  colors: [Color(0xFF22D3EE), Color(0xFF38BDF8)],
   begin: Alignment.centerLeft,
   end: Alignment.centerRight,
 );
@@ -93,8 +92,6 @@ class _AboutState extends State<About> {
                             const Spacer(),
                             RepaintBoundary(
                                 child: _buildInfoCard(context, l10n)),
-                            const SizedBox(height: 50),
-                            RepaintBoundary(child: _buildSupportSection(l10n)),
                             const Spacer(),
                             // Footer moved to bottom of screen
                             const SizedBox(height: 12),
@@ -123,7 +120,7 @@ class _AboutState extends State<About> {
           gradient: const LinearGradient(
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
-            colors: [Color(0xF22B1D2A), Color(0xF216121E)],
+            colors: [Color(0xFF141418), Color(0xFF0D0D10)],
           ),
           borderRadius: BorderRadius.circular(28.0),
           border: Border.all(color: Colors.white.withValues(alpha: 0.1)),
@@ -145,15 +142,14 @@ class _AboutState extends State<About> {
                   spacing: 6,
                   children: [
                     Text(
-                      'BloomeeTunes',
+                      'Viberrr',
                       style: TextStyle(
                         fontSize: 28,
                         fontWeight: FontWeight.bold,
                         fontFamily: 'Gilroy',
                       ),
                     ),
-                    // Small animated flower
-                    GentleRotatingFlower(size: 28),
+                    Icon(Icons.graphic_eq_rounded, size: 28),
                   ],
                 ),
               ),
@@ -193,7 +189,7 @@ class _AboutState extends State<About> {
                   const SizedBox(width: 12),
                   Flexible(
                     child: Text(
-                      '@iamhemant.in',
+                      '@AashishG-dev',
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
                         color: kPrimaryTextColor,
@@ -223,43 +219,21 @@ class _AboutState extends State<About> {
               runSpacing: 12.0, // Spacing when items wrap to the next line
               spacing: 12.0, // Horizontal spacing
               children: [
-                // Parent site for all Bloomeex apps
                 _InfoPill(
                     icon: Icons.language,
-                    text: 'Bloomeex',
-                    tooltip: 'bloomeex.org',
+                    text: 'Website',
+                    tooltip: 'viberrr.pages.dev',
                     onTap: () {
-                      launchUrl(Uri.parse('https://bloomeex.org'),
+                      launchUrl(Uri.parse('https://viberrr.pages.dev/'),
                           mode: LaunchMode.externalApplication);
                     }),
-                // Maintainer opens GitHub account
                 _InfoPill(
-                    icon: Icons.shield_outlined,
-                    text: 'Maintainer',
-                    tooltip: l10n.aboutFollowGitHub,
-                    onTap: () {
-                      launchUrl(Uri.parse('https://github.com/HemantKArya'),
-                          mode: LaunchMode.externalApplication);
-                    }),
-                // Short label 'Email' opens mail composer
-                _InfoPill(
-                    icon: FontAwesome.x_twitter_brand,
-                    text: 'Contact',
-                    tooltip: l10n.aboutSendInquiry,
+                    icon: Icons.code_rounded,
+                    text: 'GitHub',
+                    tooltip: 'AashishG-dev/viberrr',
                     onTap: () {
                       launchUrl(
-                        Uri.parse('https://x.com/iamhemantindia'),
-                        mode: LaunchMode.externalApplication,
-                      );
-                    }),
-                // Short label 'Linkedin' opens Linkedin profile
-                _InfoPill(
-                    icon: FontAwesome.linkedin_brand,
-                    text: 'Linkedin',
-                    tooltip: l10n.aboutCreativeHighlights,
-                    onTap: () {
-                      launchUrl(
-                          Uri.parse('https://linkedin.com/in/iamhemantindia'),
+                          Uri.parse('https://github.com/AashishG-dev/viberrr'),
                           mode: LaunchMode.externalApplication);
                     }),
               ],
@@ -267,87 +241,6 @@ class _AboutState extends State<About> {
           ],
         ),
       ),
-    );
-  }
-
-  Widget _buildSupportSection(AppLocalizations l10n) {
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 12.0),
-          child: Text(
-            l10n.aboutTipQuote,
-            textAlign: TextAlign.center,
-            style: const TextStyle(
-                color: kSecondaryTextColor, fontSize: 14, fontFamily: 'Gilroy'),
-          ),
-        ),
-        const SizedBox(height: 12),
-        Container(
-          decoration: BoxDecoration(
-            gradient: kButtonGradient,
-            // slightly larger radius for a more prominent pill
-            borderRadius: BorderRadius.circular(34.0),
-            boxShadow: [
-              BoxShadow(
-                color: const Color(0xFFDE6262).withValues(alpha: 0.5),
-                blurRadius: 25,
-                offset: const Offset(0, 8),
-              ),
-            ],
-          ),
-          child: Material(
-            color: Colors.transparent,
-            child: InkWell(
-              // increase the ink response radius to match the larger pill
-              borderRadius: BorderRadius.circular(32.0),
-              onTap: () {
-                launchUrl(
-                  Uri.parse("https://hemantkarya.github.io/BloomeeTunes/"),
-                  mode: LaunchMode.externalApplication,
-                );
-              },
-              child: Container(
-                // increased padding for a larger touch target
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 44, vertical: 16),
-                decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(32.0),
-                  border:
-                      Border.all(color: Colors.white.withValues(alpha: 0.15)),
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  children: [
-                    const Icon(Icons.favorite,
-                        color: kPrimaryTextColor, size: 20),
-                    const SizedBox(width: 10),
-                    Flexible(
-                        child: Text(
-                      l10n.aboutTipButton,
-                      style: const TextStyle(
-                        color: kPrimaryTextColor,
-                        fontSize: 18,
-                        fontWeight: FontWeight.w700,
-                        fontFamily: 'Gilroy',
-                      ),
-                    )),
-                  ],
-                ),
-              ),
-            ),
-          ),
-        ),
-        const SizedBox(height: 20),
-        Text(
-          l10n.aboutTipDesc,
-          textAlign: TextAlign.center,
-          style: const TextStyle(
-              color: kSecondaryTextColor, fontSize: 14, fontFamily: 'Gilroy'),
-        ),
-      ],
     );
   }
 

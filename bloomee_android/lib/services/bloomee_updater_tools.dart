@@ -168,7 +168,7 @@ Future<Map<String, dynamic>> sourceforgeUpdate(
 Future<Map<String, dynamic>> githubUpdate(
     {Duration timeout = const Duration(seconds: 6)}) async {
   final url =
-      'https://api.github.com/repos/HemantKArya/BloomeeTunes/releases/latest';
+      'https://api.github.com/repos/AashishG-dev/viberrr/releases/latest';
   PackageInfo packageInfo = await PackageInfo.fromPlatform();
   try {
     final response = await http.get(Uri.parse(url)).timeout(timeout);
@@ -242,29 +242,23 @@ Future<Map<String, dynamic>> _checkForUpdates() async {
     try {
       updates = await githubUpdate();
     } catch (e) {
-      log('GitHub check failed, trying SourceForge: $e', name: 'UpdaterTools');
+      log('GitHub release check failed: $e', name: 'UpdaterTools');
       try {
-        updates = await sourceforgeUpdate();
-      } catch (e2) {
-        log('SourceForge check failed: $e2', name: 'UpdaterTools');
-        // Final fallback: return structured failure map with current info
-        try {
-          final packageInfo = await PackageInfo.fromPlatform();
-          updates = {
-            'results': false,
-            'error': 'Failed to check remote releases',
-            'currVer': packageInfo.version,
-            'currBuild': packageInfo.buildNumber,
-            'source': 'none',
-          };
-        } catch (e3) {
-          updates = {
-            'results': false,
-            'error':
-                'Failed to check remote releases and failed to read local package info',
-            'source': 'none',
-          };
-        }
+        final packageInfo = await PackageInfo.fromPlatform();
+        updates = {
+          'results': false,
+          'error': 'Failed to check remote releases',
+          'currVer': packageInfo.version,
+          'currBuild': packageInfo.buildNumber,
+          'source': 'none',
+        };
+      } catch (e3) {
+        updates = {
+          'results': false,
+          'error':
+              'Failed to check remote releases and failed to read local package info',
+          'source': 'none',
+        };
       }
     }
   }
@@ -300,21 +294,7 @@ Future<Map<String, dynamic>> _checkForUpdates() async {
 /// Returns the changelog text on success, or null on any failure.
 Future<String?> fetchChangelog(
     {Duration timeout = const Duration(seconds: 6)}) async {
-  const changelogUrl =
-      'https://hemantkarya.github.io/BloomeeTunes/CHANGELOG.md';
-  try {
-    final response = await http.get(Uri.parse(changelogUrl)).timeout(timeout);
-    if (response.statusCode == 200) {
-      return response.body;
-    } else {
-      log('Changelog fetch returned status ${response.statusCode}',
-          name: 'UpdaterTools');
-      return null;
-    }
-  } catch (e, st) {
-    log('Failed to fetch changelog: $e\n$st', name: 'UpdaterTools');
-    return null;
-  }
+  return null;
 }
 
 String? extractUpUrl(Map<String, dynamic> data) {

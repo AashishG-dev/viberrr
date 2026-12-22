@@ -1,4 +1,4 @@
-// ignore: unused_import
+﻿// ignore: unused_import
 import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
@@ -9,10 +9,10 @@ class AppLocalizationsEs extends AppLocalizations {
   AppLocalizationsEs([String locale = 'es']) : super(locale);
 
   @override
-  String get onboardingTitle => 'Bienvenido a Bloomee';
+  String get onboardingTitle => 'Bienvenido a Viberrr';
 
   @override
-  String get onboardingSubtitle => 'Selecciona tu idioma y región.';
+  String get onboardingSubtitle => 'Selecciona tu idioma y regiÃ³n.';
 
   @override
   String get continueButton => 'Continuar';
@@ -30,29 +30,29 @@ class AppLocalizationsEs extends AppLocalizations {
   String get navLocal => 'En el dispositivo';
 
   @override
-  String get navOffline => 'Sin conexión';
+  String get navOffline => 'Sin conexiÃ³n';
 
   @override
   String get playerEnjoyingFrom => 'Escuchando desde';
 
   @override
-  String get playerPlayWithMix => 'Reproducir con mezcla automática';
+  String get playerPlayWithMix => 'Reproducir con mezcla automÃ¡tica';
 
   @override
-  String get playerPlayNext => 'Reproducir a continuación';
+  String get playerPlayNext => 'Reproducir a continuaciÃ³n';
 
   @override
-  String get playerAddToQueue => 'Añadir a la cola';
+  String get playerAddToQueue => 'AÃ±adir a la cola';
 
   @override
-  String get playerAddToFavorites => 'Añadir a favoritos';
+  String get playerAddToFavorites => 'AÃ±adir a favoritos';
 
   @override
   String get playerNoLyricsFound => 'No se encontraron letras';
 
   @override
   String get playerLyricsNoPlugin =>
-      'No hay un proveedor de letras configurado. Ve a Ajustes → Complementos para instalar uno.';
+      'No hay un proveedor de letras configurado. Ve a Ajustes â†’ Complementos para instalar uno.';
 
   @override
   String get localMusicTitle => 'En el dispositivo';
@@ -69,7 +69,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Permite el acceso para buscar y reproducir los archivos de audio de tu dispositivo.';
 
   @override
-  String get localMusicAddFolder => 'Añadir carpeta de música';
+  String get localMusicAddFolder => 'AÃ±adir carpeta de mÃºsica';
 
   @override
   String get localMusicScanNow => 'Escanear ahora';
@@ -81,7 +81,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get localMusicScanning =>
-      'Buscando archivos de audio en el dispositivo…';
+      'Buscando archivos de audio en el dispositivoâ€¦';
 
   @override
   String get localMusicShuffle => 'Aleatorio';
@@ -90,7 +90,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get localMusicPlayAll => 'Reproducir todo';
 
   @override
-  String get localMusicSearchHint => 'Buscar música local...';
+  String get localMusicSearchHint => 'Buscar mÃºsica local...';
 
   @override
   String get localMusicRescanDevice => 'Volver a escanear dispositivo';
@@ -111,31 +111,31 @@ class AppLocalizationsEs extends AppLocalizations {
   String get buttonDownload => 'Descargar';
 
   @override
-  String get buttonLater => 'Más tarde';
+  String get buttonLater => 'MÃ¡s tarde';
 
   @override
-  String get buttonInfo => 'Información';
+  String get buttonInfo => 'InformaciÃ³n';
 
   @override
-  String get buttonMore => 'Más';
+  String get buttonMore => 'MÃ¡s';
 
   @override
   String get dialogDeleteTrack => 'Eliminar pista';
 
   @override
   String dialogDeleteTrackMessage(String title) {
-    return '¿Quieres eliminar «$title» del dispositivo? Esta acción no se puede deshacer.';
+    return 'Â¿Quieres eliminar Â«$titleÂ» del dispositivo? Esta acciÃ³n no se puede deshacer.';
   }
 
   @override
   String get dialogDeleteTrackLinkedPlaylists =>
-      'Esta pista también se eliminará de:';
+      'Esta pista tambiÃ©n se eliminarÃ¡ de:';
 
   @override
   String get dialogDontAskAgain => 'No volver a preguntar';
 
   @override
-  String get dialogUpdateAvailable => 'Actualización disponible';
+  String get dialogUpdateAvailable => 'ActualizaciÃ³n disponible';
 
   @override
   String get dialogUpdateNow => 'Actualizar ahora';
@@ -145,7 +145,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String dialogDownloadPlaylistMessage(int count, String title) {
-    return '¿Quieres descargar las canciones de «$title»? Total: $count. Se añadirán a la cola de descargas.';
+    return 'Â¿Quieres descargar las canciones de Â«$titleÂ»? Total: $count. Se aÃ±adirÃ¡n a la cola de descargas.';
   }
 
   @override
@@ -164,7 +164,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get playlistPlay => 'Reproducir';
 
   @override
-  String get playlistAddToQueue => 'Añadir lista a la cola';
+  String get playlistAddToQueue => 'AÃ±adir lista a la cola';
 
   @override
   String get playlistShare => 'Compartir lista';
@@ -173,33 +173,33 @@ class AppLocalizationsEs extends AppLocalizations {
   String get playlistDelete => 'Eliminar lista';
 
   @override
-  String get playlistEmptyState => 'Aún no hay canciones';
+  String get playlistEmptyState => 'AÃºn no hay canciones';
 
   @override
-  String get playlistAvailableOffline => 'Disponible sin conexión';
+  String get playlistAvailableOffline => 'Disponible sin conexiÃ³n';
 
   @override
   String get playlistShuffle => 'Aleatorio';
 
   @override
-  String get playlistNoMatchSearch => 'Ninguna lista coincide con tu búsqueda';
+  String get playlistNoMatchSearch => 'Ninguna lista coincide con tu bÃºsqueda';
 
   @override
-  String get playlistCreateNew => 'Crear lista de reproducción';
+  String get playlistCreateNew => 'Crear lista de reproducciÃ³n';
 
   @override
   String get playlistCreateFirstOne =>
-      'Aún no tienes listas de reproducción. Crea una para empezar.';
+      'AÃºn no tienes listas de reproducciÃ³n. Crea una para empezar.';
 
   @override
-  String get addToPlaylistNoSongSelected => 'No hay canción seleccionada';
+  String get addToPlaylistNoSongSelected => 'No hay canciÃ³n seleccionada';
 
   @override
   String get createPlaylistDialogBarrierLabel =>
-      'Ventana para crear una lista de reproducción';
+      'Ventana para crear una lista de reproducciÃ³n';
 
   @override
-  String get createPlaylistDialogNameHint => 'Música de verano';
+  String get createPlaylistDialogNameHint => 'MÃºsica de verano';
 
   @override
   String get createPlaylistDialogCreate => 'Crear';
@@ -210,7 +210,7 @@ class AppLocalizationsEs extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count canciones',
-      one: '1 canción',
+      one: '1 canciÃ³n',
     );
     return '$_temp0';
   }
@@ -245,14 +245,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settingsLocalTracksSubtitle =>
-      'Búsqueda de archivos, carpetas y búsqueda automática';
+      'BÃºsqueda de archivos, carpetas y bÃºsqueda automÃ¡tica';
 
   @override
   String get settingsPlayer => 'Ajustes del reproductor';
 
   @override
   String get settingsPlayerSubtitle =>
-      'Calidad de audio, reproducción automática y otras opciones';
+      'Calidad de audio, reproducciÃ³n automÃ¡tica y otras opciones';
 
   @override
   String get settingsPluginDefaults => 'Complementos predeterminados';
@@ -266,40 +266,40 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settingsUIElementsSubtitle =>
-      'Ajustes visuales, carrusel automático, etc.';
+      'Ajustes visuales, carrusel automÃ¡tico, etc.';
 
   @override
   String get settingsLastFM => 'Ajustes de Last.fm';
 
   @override
   String get settingsLastFMSubtitle =>
-      'Claves API y envío del historial de reproducción';
+      'Claves API y envÃ­o del historial de reproducciÃ³n';
 
   @override
   String get settingsStorage => 'Almacenamiento';
 
   @override
   String get settingsStorageSubtitle =>
-      'Copias de seguridad, caché, historial y restauración.';
+      'Copias de seguridad, cachÃ©, historial y restauraciÃ³n.';
 
   @override
-  String get settingsLanguageCountry => 'Idioma y región';
+  String get settingsLanguageCountry => 'Idioma y regiÃ³n';
 
   @override
-  String get settingsLanguageCountrySubtitle => 'Selecciona tu idioma y país.';
+  String get settingsLanguageCountrySubtitle => 'Selecciona tu idioma y paÃ­s.';
 
   @override
   String get settingsAbout => 'Acerca de';
 
   @override
   String get settingsAboutSubtitle =>
-      'Versión, desarrollador y más información.';
+      'VersiÃ³n, desarrollador y mÃ¡s informaciÃ³n.';
 
   @override
-  String get settingsScanning => 'Búsqueda de archivos';
+  String get settingsScanning => 'BÃºsqueda de archivos';
 
   @override
-  String get settingsMusicFolders => 'Carpetas de música';
+  String get settingsMusicFolders => 'Carpetas de mÃºsica';
 
   @override
   String get settingsQuality => 'Calidad';
@@ -308,31 +308,31 @@ class AppLocalizationsEs extends AppLocalizations {
   String get settingsHistory => 'Historial';
 
   @override
-  String get settingsBackupRestore => 'Copia de seguridad y restauración';
+  String get settingsBackupRestore => 'Copia de seguridad y restauraciÃ³n';
 
   @override
-  String get settingsAutomatic => 'Automático';
+  String get settingsAutomatic => 'AutomÃ¡tico';
 
   @override
   String get settingsDangerZone => 'Restablecimiento de datos';
 
   @override
-  String get settingsScrobbling => 'Envío del historial de reproducción';
+  String get settingsScrobbling => 'EnvÃ­o del historial de reproducciÃ³n';
 
   @override
-  String get settingsAuthentication => 'Autenticación';
+  String get settingsAuthentication => 'AutenticaciÃ³n';
 
   @override
   String get settingsHomeScreen => 'Pantalla de inicio';
 
   @override
-  String get settingsChartVisibility => 'Visibilidad de listas de éxitos';
+  String get settingsChartVisibility => 'Visibilidad de listas de Ã©xitos';
 
   @override
-  String get dialogAddingToDownloadQueue => 'Añadiendo a la cola de descarga';
+  String get dialogAddingToDownloadQueue => 'AÃ±adiendo a la cola de descarga';
 
   @override
-  String get emptyNoInternet => 'Sin conexión a internet';
+  String get emptyNoInternet => 'Sin conexiÃ³n a internet';
 
   @override
   String get emptyNoContentPlugin =>
@@ -340,7 +340,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get emptyRefreshingSource =>
-      'Actualizando la fuente de Descubrir… La fuente anterior ya no está disponible.';
+      'Actualizando la fuente de Descubrirâ€¦ La fuente anterior ya no estÃ¡ disponible.';
 
   @override
   String get emptyNoTracks => 'No hay pistas disponibles';
@@ -350,7 +350,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String snackbarDeletedTrack(String title) {
-    return 'Se eliminó \"$title\"';
+    return 'Se eliminÃ³ \"$title\"';
   }
 
   @override
@@ -360,14 +360,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get snackbarAddedToNextQueue =>
-      'Añadido para reproducir a continuación';
+      'AÃ±adido para reproducir a continuaciÃ³n';
 
   @override
-  String get snackbarAddedToQueue => 'Añadido a la cola';
+  String get snackbarAddedToQueue => 'AÃ±adido a la cola';
 
   @override
   String snackbarAddedToLiked(String title) {
-    return '$title añadido a favoritos';
+    return '$title aÃ±adido a favoritos';
   }
 
   @override
@@ -377,11 +377,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String snackbarPlaylistAddedToQueue(String name) {
-    return 'Se añadió $name a la cola';
+    return 'Se aÃ±adiÃ³ $name a la cola';
   }
 
   @override
-  String get snackbarPlaylistUpdated => 'Lista de reproducción actualizada';
+  String get snackbarPlaylistUpdated => 'Lista de reproducciÃ³n actualizada';
 
   @override
   String get snackbarLinkCopied => 'Enlace copiado';
@@ -391,11 +391,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String snackbarSongsAddedToQueue(int count) {
-    return 'Se añadieron $count canciones a la cola de descarga';
+    return 'Se aÃ±adieron $count canciones a la cola de descarga';
   }
 
   @override
-  String get searchHintExplore => '¿Qué quieres escuchar?';
+  String get searchHintExplore => 'Â¿QuÃ© quieres escuchar?';
 
   @override
   String get searchHintLibrary => 'Buscar en la biblioteca...';
@@ -411,13 +411,13 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get searchNoResults =>
-      'No se encontraron resultados.\nPrueba con otro término u otra fuente.';
+      'No se encontraron resultados.\nPrueba con otro tÃ©rmino u otra fuente.';
 
   @override
-  String get searchFailed => 'Error en la búsqueda';
+  String get searchFailed => 'Error en la bÃºsqueda';
 
   @override
-  String get searchDiscover => 'Descubre nueva música';
+  String get searchDiscover => 'Descubre nueva mÃºsica';
 
   @override
   String get searchSources => 'Fuentes';
@@ -429,7 +429,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get searchTracks => 'Canciones';
 
   @override
-  String get searchAlbums => 'Álbumes';
+  String get searchAlbums => 'Ãlbumes';
 
   @override
   String get searchArtists => 'Artistas';
@@ -454,7 +454,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get libraryEmptyState =>
-      'Tu biblioteca está vacía. Añade canciones y listas de reproducción para empezar.';
+      'Tu biblioteca estÃ¡ vacÃ­a. AÃ±ade canciones y listas de reproducciÃ³n para empezar.';
 
   @override
   String libraryIn(String playlistName) {
@@ -462,7 +462,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get menuAddToPlaylist => 'Añadir a lista';
+  String get menuAddToPlaylist => 'AÃ±adir a lista';
 
   @override
   String get menuSmartReplace => 'Reemplazo inteligente';
@@ -471,7 +471,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get menuShare => 'Compartir';
 
   @override
-  String get menuAvailableOffline => 'Disponible sin conexión';
+  String get menuAvailableOffline => 'Disponible sin conexiÃ³n';
 
   @override
   String get menuDownload => 'Descargar';
@@ -492,47 +492,47 @@ class AppLocalizationsEs extends AppLocalizations {
   String get tooltipOpenOriginalLink => 'Abrir enlace original';
 
   @override
-  String get tooltipAvailableOffline => 'Disponible sin conexión';
+  String get tooltipAvailableOffline => 'Disponible sin conexiÃ³n';
 
   @override
-  String get tooltipMoreOptions => 'Más opciones';
+  String get tooltipMoreOptions => 'MÃ¡s opciones';
 
   @override
   String get appuiTitle => 'Interfaz y servicios';
 
   @override
-  String get appuiAutoSlideCharts => 'Carrusel automático';
+  String get appuiAutoSlideCharts => 'Carrusel automÃ¡tico';
 
   @override
   String get appuiAutoSlideChartsSubtitle =>
-      'Deslizar las listas automáticamente en el inicio.';
+      'Deslizar las listas automÃ¡ticamente en el inicio.';
 
   @override
   String get appuiLastFmPicksSubtitle =>
-      'Muestra recomendaciones de Last.fm. Debes iniciar sesión y reiniciar la aplicación.';
+      'Muestra recomendaciones de Last.fm. Debes iniciar sesiÃ³n y reiniciar la aplicaciÃ³n.';
 
   @override
   String get appuiNoChartsAvailable =>
-      'No hay listas de éxitos disponibles. Activa un complemento de listas de éxitos.';
+      'No hay listas de Ã©xitos disponibles. Activa un complemento de listas de Ã©xitos.';
 
   @override
-  String get appuiLoginToLastFm => 'Inicia sesión en Last.fm primero.';
+  String get appuiLoginToLastFm => 'Inicia sesiÃ³n en Last.fm primero.';
 
   @override
   String get appuiShowInCarousel => 'Mostrar en el carrusel de inicio.';
 
   @override
-  String get countrySettingTitle => 'País e idioma';
+  String get countrySettingTitle => 'PaÃ­s e idioma';
 
   @override
-  String get countrySettingAutoDetect => 'Detectar país automáticamente';
+  String get countrySettingAutoDetect => 'Detectar paÃ­s automÃ¡ticamente';
 
   @override
   String get countrySettingAutoDetectSubtitle =>
-      'Detectar tu país al abrir la aplicación.';
+      'Detectar tu paÃ­s al abrir la aplicaciÃ³n.';
 
   @override
-  String get countrySettingCountryLabel => 'País';
+  String get countrySettingCountryLabel => 'PaÃ­s';
 
   @override
   String get countrySettingLanguageLabel => 'Idioma';
@@ -564,7 +564,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get lastfmTitle => 'Last.fm';
 
   @override
-  String get lastfmScrobbleTracks => 'Enviar historial de reproducción';
+  String get lastfmScrobbleTracks => 'Enviar historial de reproducciÃ³n';
 
   @override
   String get lastfmScrobbleTracksSubtitle =>
@@ -577,14 +577,14 @@ class AppLocalizationsEs extends AppLocalizations {
   String get lastfmAuthenticatedAs => 'Autenticado como';
 
   @override
-  String get lastfmAuthFailed => 'Error de autenticación:';
+  String get lastfmAuthFailed => 'Error de autenticaciÃ³n:';
 
   @override
   String get lastfmNotAuthenticated => 'No autenticado';
 
   @override
   String get lastfmSteps =>
-      'Pasos para autenticar:\n1. Crea una cuenta o inicia sesión en last.fm.\n2. Genera una clave API en last.fm/api/account/create.\n3. Introduce la clave API y la clave secreta abajo.\n4. Toca «1. Iniciar autorización» y confirma en el navegador.\n5. Toca «2. Obtener y guardar clave de sesión».';
+      'Pasos para autenticar:\n1. Crea una cuenta o inicia sesiÃ³n en last.fm.\n2. Genera una clave API en last.fm/api/account/create.\n3. Introduce la clave API y la clave secreta abajo.\n4. Toca Â«1. Iniciar autorizaciÃ³nÂ» y confirma en el navegador.\n5. Toca Â«2. Obtener y guardar clave de sesiÃ³nÂ».';
 
   @override
   String get lastfmApiKey => 'Clave API';
@@ -593,17 +593,17 @@ class AppLocalizationsEs extends AppLocalizations {
   String get lastfmApiSecret => 'Clave secreta API';
 
   @override
-  String get lastfmStartAuth => '1. Iniciar autorización';
+  String get lastfmStartAuth => '1. Iniciar autorizaciÃ³n';
 
   @override
-  String get lastfmGetSession => '2. Obtener y guardar clave de sesión';
+  String get lastfmGetSession => '2. Obtener y guardar clave de sesiÃ³n';
 
   @override
   String get lastfmRemoveKeys => 'Eliminar claves';
 
   @override
   String get lastfmStartAuthFirst =>
-      'Inicia la autenticación primero, luego aprueba en el navegador.';
+      'Inicia la autenticaciÃ³n primero, luego aprueba en el navegador.';
 
   @override
   String get localSettingTitle => 'Pistas locales';
@@ -613,16 +613,16 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get localSettingAutoScanSubtitle =>
-      'Escanear música local automáticamente al abrir la app.';
+      'Escanear mÃºsica local automÃ¡ticamente al abrir la app.';
 
   @override
-  String get localSettingLastScan => 'Último escaneo';
+  String get localSettingLastScan => 'Ãšltimo escaneo';
 
   @override
   String get localSettingNeverScanned => 'Nunca';
 
   @override
-  String get localSettingScanInProgress => 'Escaneo en curso…';
+  String get localSettingScanInProgress => 'Escaneo en cursoâ€¦';
 
   @override
   String get localSettingScanNowSubtitle =>
@@ -630,23 +630,23 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get localSettingNoFolders =>
-      'No hay carpetas. Añade una para empezar a escanear.';
+      'No hay carpetas. AÃ±ade una para empezar a escanear.';
 
   @override
-  String get localSettingAddFolder => 'Añadir carpeta';
+  String get localSettingAddFolder => 'AÃ±adir carpeta';
 
   @override
   String get playerSettingTitle => 'Ajustes del reproductor';
 
   @override
-  String get playerSettingStreamingHeader => 'Audio en línea';
+  String get playerSettingStreamingHeader => 'Audio en lÃ­nea';
 
   @override
-  String get playerSettingStreamQuality => 'Calidad de audio en línea';
+  String get playerSettingStreamQuality => 'Calidad de audio en lÃ­nea';
 
   @override
   String get playerSettingStreamQualitySubtitle =>
-      'Tasa de bits del audio para la reproducción en línea.';
+      'Tasa de bits del audio para la reproducciÃ³n en lÃ­nea.';
 
   @override
   String get playerSettingQualityLow => 'Baja';
@@ -658,21 +658,21 @@ class AppLocalizationsEs extends AppLocalizations {
   String get playerSettingQualityHigh => 'Alta';
 
   @override
-  String get playerSettingPlaybackHeader => 'Reproducción';
+  String get playerSettingPlaybackHeader => 'ReproducciÃ³n';
 
   @override
-  String get playerSettingAutoPlay => 'Reproducción automática';
+  String get playerSettingAutoPlay => 'ReproducciÃ³n automÃ¡tica';
 
   @override
   String get playerSettingAutoPlaySubtitle =>
-      'Añadir canciones similares cuando termine la cola.';
+      'AÃ±adir canciones similares cuando termine la cola.';
 
   @override
   String get playerSettingAutoFallback => 'Usar una fuente alternativa';
 
   @override
   String get playerSettingAutoFallbackSubtitle =>
-      'Si un complemento no está disponible o no proporciona audio, prueba una fuente compatible solo para reproducir.';
+      'Si un complemento no estÃ¡ disponible o no proporciona audio, prueba una fuente compatible solo para reproducir.';
 
   @override
   String get playerSettingCrossfade => 'Fundido entre canciones';
@@ -681,7 +681,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get playerSettingCrossfadeOff => 'Desactivado';
 
   @override
-  String get playerSettingCrossfadeInstant => 'Cambio instantáneo';
+  String get playerSettingCrossfadeInstant => 'Cambio instantÃ¡neo';
 
   @override
   String playerSettingCrossfadeBlend(int seconds) {
@@ -696,12 +696,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String playerSettingEqualizerActivePreset(String preset) {
-    return 'Habilitado — Perfil $preset';
+    return 'Habilitado â€” Perfil $preset';
   }
 
   @override
   String get playerSettingEqualizerSubtitle =>
-      'Ecualizador paramétrico de 10 bandas (vía FFmpeg).';
+      'Ecualizador paramÃ©trico de 10 bandas (vÃ­a FFmpeg).';
 
   @override
   String get pluginDefaultsTitle => 'Complementos predeterminados';
@@ -723,11 +723,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pluginDefaultsNoPriority =>
-      'No hay fuentes de contenido activas. El orden de prioridad aparecerá aquí cuando se activen los complementos.';
+      'No hay fuentes de contenido activas. El orden de prioridad aparecerÃ¡ aquÃ­ cuando se activen los complementos.';
 
   @override
   String get pluginDefaultsPriorityDesc =>
-      'Arrastra para reordenar. Las fuentes con mayor prioridad se prueban primero para encontrar versiones reproducibles de las canciones importadas o de las listas de éxitos.';
+      'Arrastra para reordenar. Las fuentes con mayor prioridad se prueban primero para encontrar versiones reproducibles de las canciones importadas o de las listas de Ã©xitos.';
 
   @override
   String get pluginDefaultsLyricsHeader => 'Prioridad de letras';
@@ -740,7 +740,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Arrastra para reordenar los proveedores de letras. Se prueba primero el que aparece al principio.';
 
   @override
-  String get pluginDefaultsSuggestionsHeader => 'Sugerencias de búsqueda';
+  String get pluginDefaultsSuggestionsHeader => 'Sugerencias de bÃºsqueda';
 
   @override
   String get pluginDefaultsSuggestionsNone =>
@@ -751,7 +751,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pluginDefaultsSuggestionsHistoryOnlySubtitle =>
-      'Usar solo el historial de búsqueda.';
+      'Usar solo el historial de bÃºsqueda.';
 
   @override
   String get storageSettingTitle => 'Almacenamiento';
@@ -768,8 +768,8 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count días',
-      one: '1 día',
+      other: '$count dÃ­as',
+      one: '1 dÃ­a',
     );
     return '$_temp0';
   }
@@ -792,17 +792,17 @@ class AppLocalizationsEs extends AppLocalizations {
       'Restaura tus datos desde un archivo de copia de seguridad.';
 
   @override
-  String get storageAutoBackup => 'Copia automática';
+  String get storageAutoBackup => 'Copia automÃ¡tica';
 
   @override
   String get storageAutoLyrics => 'Autoguardado de letras';
 
   @override
   String get storageAutoLyricsSubtitle =>
-      'Guardar letras automáticamente al reproducir una canción.';
+      'Guardar letras automÃ¡ticamente al reproducir una canciÃ³n.';
 
   @override
-  String get storageResetApp => 'Restablecer Bloomee';
+  String get storageResetApp => 'Restablecer Viberrr';
 
   @override
   String get storageResetConfirmTitle => 'Confirmar restablecimiento';
@@ -811,23 +811,23 @@ class AppLocalizationsEs extends AppLocalizations {
   String get storageResetButton => 'Restablecer';
 
   @override
-  String get storageRestoreOptionsTitle => 'Opciones de restauración';
+  String get storageRestoreOptionsTitle => 'Opciones de restauraciÃ³n';
 
   @override
   String get storageRestoreContinue => 'Continuar';
 
   @override
-  String get storageRestoreConfirmTitle => 'Confirmar restauración';
+  String get storageRestoreConfirmTitle => 'Confirmar restauraciÃ³n';
 
   @override
-  String get storageRestoreYes => 'Sí, restaurar';
+  String get storageRestoreYes => 'SÃ­, restaurar';
 
   @override
   String get storageRestoring =>
-      'Restaurando datos seleccionados…\nPor favor, espera.';
+      'Restaurando datos seleccionadosâ€¦\nPor favor, espera.';
 
   @override
-  String get storageRestoreFailedTitle => 'Fallo en la restauración';
+  String get storageRestoreFailedTitle => 'Fallo en la restauraciÃ³n';
 
   @override
   String get updateSettingTitle => 'Actualizaciones';
@@ -837,36 +837,36 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get updateCheckSubtitle =>
-      'Comprobar si hay una versión más nueva de Bloomee.';
+      'Comprobar si hay una versiÃ³n mÃ¡s nueva de Viberrr.';
 
   @override
   String get updateAutoNotify => 'Notificar actualizaciones';
 
   @override
   String get updateAutoNotifySubtitle =>
-      'Avisar al abrir la app si hay una actualización disponible.';
+      'Avisar al abrir la app si hay una actualizaciÃ³n disponible.';
 
   @override
-  String get updateCheckTitle => 'Búsqueda de actualizaciones';
+  String get updateCheckTitle => 'BÃºsqueda de actualizaciones';
 
   @override
-  String get updateUpToDate => 'Bloomee está actualizado';
+  String get updateUpToDate => 'Viberrr estÃ¡ actualizado';
 
   @override
-  String get updateViewPreRelease => 'Ver la última versión preliminar';
+  String get updateViewPreRelease => 'Ver la Ãºltima versiÃ³n preliminar';
 
   @override
   String updateCurrentVersion(String curr, String build) {
-    return 'Versión actual: $curr + $build';
+    return 'VersiÃ³n actual: $curr + $build';
   }
 
   @override
   String get updateNewVersionAvailable =>
-      'Hay una nueva versión de Bloomee disponible';
+      'Hay una nueva versiÃ³n de Viberrr disponible';
 
   @override
   String updateVersion(String ver, String build) {
-    return 'Versión: $ver+$build';
+    return 'VersiÃ³n: $ver+$build';
   }
 
   @override
@@ -879,7 +879,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get timerTitle => 'Temporizador de apagado';
 
   @override
-  String get timerInterludeMessage => 'La música se detendrá en…';
+  String get timerInterludeMessage => 'La mÃºsica se detendrÃ¡ enâ€¦';
 
   @override
   String get timerHours => 'Horas';
@@ -895,7 +895,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get timerFinishedMessage =>
-      'El temporizador ha detenido la reproducción.';
+      'El temporizador ha detenido la reproducciÃ³n.';
 
   @override
   String get timerGotIt => 'Entendido';
@@ -918,14 +918,14 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get playlistYou => 'Tú';
+  String get playlistYou => 'TÃº';
 
   @override
   String get pluginManagerTitle => 'Complementos';
 
   @override
   String get pluginManagerEmpty =>
-      'No hay complementos instalados.\nToca + para añadir un archivo .bex.';
+      'No hay complementos instalados.\nToca + para aÃ±adir un archivo .bex.';
 
   @override
   String get pluginManagerFilterAll => 'Todos';
@@ -934,7 +934,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get pluginManagerFilterContent => 'Fuentes de contenido';
 
   @override
-  String get pluginManagerFilterCharts => 'Proveedores de listas de éxitos';
+  String get pluginManagerFilterCharts => 'Proveedores de listas de Ã©xitos';
 
   @override
   String get pluginManagerFilterLyrics => 'Proveedores de letras';
@@ -953,7 +953,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pluginManagerNoMatch =>
-      'Ningún complemento coincide con el filtro';
+      'NingÃºn complemento coincide con el filtro';
 
   @override
   String pluginManagerPickFailed(String error) {
@@ -967,23 +967,23 @@ class AppLocalizationsEs extends AppLocalizations {
   String get pluginManagerTypeContentResolver => 'Fuente de contenido';
 
   @override
-  String get pluginManagerTypeChartProvider => 'Proveedor de listas de éxitos';
+  String get pluginManagerTypeChartProvider => 'Proveedor de listas de Ã©xitos';
 
   @override
   String get pluginManagerTypeLyricsProvider => 'Proveedor de letras';
 
   @override
-  String get pluginManagerTypeSuggestionProvider => 'Sugerencias de búsqueda';
+  String get pluginManagerTypeSuggestionProvider => 'Sugerencias de bÃºsqueda';
 
   @override
   String get pluginManagerTypeContentImporter => 'Importador';
 
   @override
-  String get pluginManagerDeleteTitle => '¿Eliminar complemento?';
+  String get pluginManagerDeleteTitle => 'Â¿Eliminar complemento?';
 
   @override
   String pluginManagerDeleteMessage(String name) {
-    return '¿Seguro que quieres eliminar \"$name\"? Se borrarán sus archivos.';
+    return 'Â¿Seguro que quieres eliminar \"$name\"? Se borrarÃ¡n sus archivos.';
   }
 
   @override
@@ -1011,7 +1011,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get pluginManagerSave => 'Guardar';
 
   @override
-  String get pluginManagerDetailVersion => 'Versión';
+  String get pluginManagerDetailVersion => 'VersiÃ³n';
 
   @override
   String get pluginManagerDetailType => 'Tipo';
@@ -1020,7 +1020,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get pluginManagerDetailPublisher => 'Editor';
 
   @override
-  String get pluginManagerDetailLastUpdated => 'Última actualización';
+  String get pluginManagerDetailLastUpdated => 'Ãšltima actualizaciÃ³n';
 
   @override
   String get pluginManagerDetailCreated => 'Creado el';
@@ -1030,11 +1030,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pluginManagerDeleteStorageTitle =>
-      '¿Borrar datos del complemento?';
+      'Â¿Borrar datos del complemento?';
 
   @override
   String pluginManagerDeleteStorageMessage(String name) {
-    return '¿Quieres borrar también las claves API y ajustes de \"$name\"?';
+    return 'Â¿Quieres borrar tambiÃ©n las claves API y ajustes de \"$name\"?';
   }
 
   @override
@@ -1050,31 +1050,31 @@ class AppLocalizationsEs extends AppLocalizations {
   String get segmentsSheetEmpty => 'No hay segmentos disponibles';
 
   @override
-  String get segmentsSheetUntitled => 'Segmento sin título';
+  String get segmentsSheetUntitled => 'Segmento sin tÃ­tulo';
 
   @override
   String get smartReplaceTitle => 'Reemplazo inteligente';
 
   @override
   String smartReplaceSubtitle(String title) {
-    return 'Elige una versión reproducible de «$title» para actualizar sus referencias en las listas guardadas.';
+    return 'Elige una versiÃ³n reproducible de Â«$titleÂ» para actualizar sus referencias en las listas guardadas.';
   }
 
   @override
   String get smartReplaceClose => 'Cerrar';
 
   @override
-  String get smartReplaceNoMatch => 'No se encontró reemplazo';
+  String get smartReplaceNoMatch => 'No se encontrÃ³ reemplazo';
 
   @override
   String get smartReplaceNoMatchSubtitle =>
-      'Ninguna de las fuentes de contenido activas encontró una coincidencia adecuada.';
+      'Ninguna de las fuentes de contenido activas encontrÃ³ una coincidencia adecuada.';
 
   @override
   String get smartReplaceBestMatch => 'Mejor coincidencia';
 
   @override
-  String get smartReplaceSearchFailed => 'Fallo en la búsqueda';
+  String get smartReplaceSearchFailed => 'Fallo en la bÃºsqueda';
 
   @override
   String smartReplaceApplyFailed(String error) {
@@ -1087,14 +1087,14 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get smartReplaceQueueUpdated => ' y se actualizó la cola';
+  String get smartReplaceQueueUpdated => ' y se actualizÃ³ la cola';
 
   @override
   String get playerUnknownQueue => 'Desconocido';
 
   @override
   String playerLiked(String title) {
-    return '$title añadido a favoritos';
+    return '$title aÃ±adido a favoritos';
   }
 
   @override
@@ -1106,7 +1106,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get offlineNoDownloads => 'No hay descargas';
 
   @override
-  String get offlineTitle => 'Sin conexión';
+  String get offlineTitle => 'Sin conexiÃ³n';
 
   @override
   String get offlineSearchHint => 'Buscar en tus canciones...';
@@ -1115,7 +1115,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get offlineRefreshTooltip => 'Actualizar descargas';
 
   @override
-  String get offlineCloseSearch => 'Cerrar búsqueda';
+  String get offlineCloseSearch => 'Cerrar bÃºsqueda';
 
   @override
   String get offlineSearchTooltip => 'Buscar';
@@ -1125,7 +1125,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'No se pudo abrir esta pista. Prueba a actualizar las descargas.';
 
   @override
-  String get offlinePlayFailed => 'No se pudo reproducir. Inténtalo de nuevo.';
+  String get offlinePlayFailed => 'No se pudo reproducir. IntÃ©ntalo de nuevo.';
 
   @override
   String albumViewTrackCount(int count) {
@@ -1139,13 +1139,13 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get albumViewLoadFailed => 'Fallo al cargar álbum';
+  String get albumViewLoadFailed => 'Fallo al cargar Ã¡lbum';
 
   @override
-  String get aboutCraftingSubtitle => 'Desarrollado para la música.';
+  String get aboutCraftingSubtitle => 'Desarrollado para la mÃºsica.';
 
   @override
-  String get aboutFollowGitHub => 'Síguelo en GitHub';
+  String get aboutFollowGitHub => 'SÃ­guelo en GitHub';
 
   @override
   String get aboutSendInquiry => 'Consulta de negocios';
@@ -1154,37 +1154,37 @@ class AppLocalizationsEs extends AppLocalizations {
   String get aboutCreativeHighlights => 'Actualizaciones y contenido creativo';
 
   @override
-  String get aboutTipQuote => '¿Te gusta Bloomee? Puedes apoyar su desarrollo.';
+  String get aboutTipQuote => 'Â¿Te gusta Viberrr? Puedes apoyar su desarrollo.';
 
   @override
   String get aboutTipButton => 'Apoyar el proyecto';
 
   @override
-  String get aboutTipDesc => 'Tu aportación ayuda a mejorar Bloomee.';
+  String get aboutTipDesc => 'Tu aportaciÃ³n ayuda a mejorar Viberrr.';
 
   @override
   String get aboutGitHub => 'GitHub';
 
   @override
-  String get songInfoSectionDetails => 'Detalles de la canción';
+  String get songInfoSectionDetails => 'Detalles de la canciÃ³n';
 
   @override
-  String get songInfoSectionTechnical => 'Información técnica';
+  String get songInfoSectionTechnical => 'InformaciÃ³n tÃ©cnica';
 
   @override
   String get songInfoSectionActions => 'Acciones';
 
   @override
-  String get songInfoLabelTitle => 'Título';
+  String get songInfoLabelTitle => 'TÃ­tulo';
 
   @override
   String get songInfoLabelArtist => 'Artista';
 
   @override
-  String get songInfoLabelAlbum => 'Álbum';
+  String get songInfoLabelAlbum => 'Ãlbum';
 
   @override
-  String get songInfoLabelDuration => 'Duración';
+  String get songInfoLabelDuration => 'DuraciÃ³n';
 
   @override
   String get songInfoLabelSource => 'Fuente';
@@ -1227,16 +1227,16 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get songInfoMetadataUnavailable =>
-      'Actualización no disponible para esta fuente';
+      'ActualizaciÃ³n no disponible para esta fuente';
 
   @override
-  String get songInfoSearchTitle => 'Buscar esta canción en Bloomee';
+  String get songInfoSearchTitle => 'Buscar esta canciÃ³n en Viberrr';
 
   @override
-  String get songInfoSearchArtist => 'Buscar este artista en Bloomee';
+  String get songInfoSearchArtist => 'Buscar este artista en Viberrr';
 
   @override
-  String get songInfoSearchAlbum => 'Buscar este álbum en Bloomee';
+  String get songInfoSearchAlbum => 'Buscar este Ã¡lbum en Viberrr';
 
   @override
   String get eqTitle => 'Ecualizador';
@@ -1245,7 +1245,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get chartNoItems => 'No hay elementos en esta lista';
 
   @override
-  String get chartLoadFailed => 'Fallo al cargar lista de éxitos';
+  String get chartLoadFailed => 'Fallo al cargar lista de Ã©xitos';
 
   @override
   String get chartPlay => 'Reproducir';
@@ -1257,14 +1257,14 @@ class AppLocalizationsEs extends AppLocalizations {
   String get chartReady => 'Listo';
 
   @override
-  String get chartAddToPlaylist => 'Añadir a lista';
+  String get chartAddToPlaylist => 'AÃ±adir a lista';
 
   @override
   String get chartNoResolver =>
       'No hay fuentes de contenido activas. Instala un complemento para reproducir.';
 
   @override
-  String get chartResolveFailed => 'No se encontró fuente directa. Buscando...';
+  String get chartResolveFailed => 'No se encontrÃ³ fuente directa. Buscando...';
 
   @override
   String get chartNoResolverAdd => 'No hay fuentes de contenido activas.';
@@ -1273,7 +1273,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get chartNoMatch => 'Sin coincidencias. Prueba a buscar manualmente.';
 
   @override
-  String get chartStatPeak => 'Mejor posición';
+  String get chartStatPeak => 'Mejor posiciÃ³n';
 
   @override
   String get chartStatWeeks => 'Semanas';
@@ -1290,22 +1290,22 @@ class AppLocalizationsEs extends AppLocalizations {
   String get menuOpenLinkFailed => 'No se pudo abrir el enlace';
 
   @override
-  String get localMusicFolders => 'Carpetas de música';
+  String get localMusicFolders => 'Carpetas de mÃºsica';
 
   @override
   String get localMusicRemoveFolder => 'Quitar carpeta';
 
   @override
-  String get localMusicCloseSearch => 'Cerrar búsqueda';
+  String get localMusicCloseSearch => 'Cerrar bÃºsqueda';
 
   @override
   String get localMusicOpenSearch => 'Buscar';
 
   @override
-  String get localMusicNoMusicFound => 'No se encontró música local';
+  String get localMusicNoMusicFound => 'No se encontrÃ³ mÃºsica local';
 
   @override
-  String get localMusicNoSearchResults => 'Sin resultados para tu búsqueda.';
+  String get localMusicNoSearchResults => 'Sin resultados para tu bÃºsqueda.';
 
   @override
   String localMusicTrackCount(int count) {
@@ -1326,7 +1326,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'No hay complementos importadores cargados.\nInstala uno para importar desde servicios externos.';
 
   @override
-  String get importBloomeeFiles => 'Importar archivos Bloomee';
+  String get importViberrrFiles => 'Importar archivos Viberrr';
 
   @override
   String get importM3UFiles => 'Importar lista M3U';
@@ -1339,14 +1339,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get importM3UNoTracks =>
-      'No se encontraron pistas válidas en el archivo M3U.';
+      'No se encontraron pistas vÃ¡lidas en el archivo M3U.';
 
   @override
   String get importNoteTitle => 'Nota';
 
   @override
   String get importNoteMessage =>
-      'Solo puedes importar archivos creados por Bloomee.\nSi es de otra fuente, no funcionará. ¿Continuar?';
+      'Solo puedes importar archivos creados por Viberrr.\nSi es de otra fuente, no funcionarÃ¡. Â¿Continuar?';
 
   @override
   String get importTitle => 'Importar';
@@ -1361,7 +1361,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get importSavingToLibrary => 'Guardando en la biblioteca...';
 
   @override
-  String get importPasteUrlHint => 'Pega la URL de una lista o álbum';
+  String get importPasteUrlHint => 'Pega la URL de una lista o Ã¡lbum';
 
   @override
   String get importAction => 'Importar';
@@ -1396,7 +1396,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get importDone => 'Hecho';
 
   @override
-  String get importMore => 'Importar más';
+  String get importMore => 'Importar mÃ¡s';
 
   @override
   String get importUnknownError => 'Error desconocido';
@@ -1414,7 +1414,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get importSkipped => 'Omitida';
 
   @override
-  String get importReorderTip => 'Mantén presionado para reordenar las listas';
+  String get importReorderTip => 'MantÃ©n presionado para reordenar las listas';
 
   @override
   String get importErrorCannotHandleUrl =>
@@ -1431,7 +1431,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String importErrorFailedToFetchInfo(String error) {
-    return 'Error al obtener información: $error';
+    return 'Error al obtener informaciÃ³n: $error';
   }
 
   @override
@@ -1451,7 +1451,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get playlistUnpin => 'Desfijar';
 
   @override
-  String get snackbarInvalidFileFormat => 'Formato de archivo no válido';
+  String get snackbarInvalidFileFormat => 'Formato de archivo no vÃ¡lido';
 
   @override
   String get snackbarProcessingFile => 'Procesando archivo...';
@@ -1467,7 +1467,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pluginManagerOutdatedManifest =>
-      'El complemento usa un manifiesto antiguo. Algunas funciones podrían fallar.';
+      'El complemento usa un manifiesto antiguo. Algunas funciones podrÃ­an fallar.';
 
   @override
   String get pluginManagerStatusActive => 'Activo';
@@ -1476,31 +1476,31 @@ class AppLocalizationsEs extends AppLocalizations {
   String get pluginManagerStatusInactive => 'Inactivo';
 
   @override
-  String get pluginRepositoryAddTitle => 'Añadir repositorio';
+  String get pluginRepositoryAddTitle => 'AÃ±adir repositorio';
 
   @override
   String get pluginRepositoryAddSubtitle =>
-      'Introduce el enlace de un archivo JSON válido de un repositorio de complementos.';
+      'Introduce el enlace de un archivo JSON vÃ¡lido de un repositorio de complementos.';
 
   @override
-  String get pluginRepositoryAddAction => 'Añadir repositorio';
+  String get pluginRepositoryAddAction => 'AÃ±adir repositorio';
 
   @override
   String get pluginRepositoryTitle => 'Repositorios de complementos';
 
   @override
   String get pluginRepositorySubtitle =>
-      'Añade una fuente JSON para explorar complementos disponibles en línea.';
+      'AÃ±ade una fuente JSON para explorar complementos disponibles en lÃ­nea.';
 
   @override
-  String get pluginRepositoryEmpty => 'No hay repositorios aún.';
+  String get pluginRepositoryEmpty => 'No hay repositorios aÃºn.';
 
   @override
   String get pluginRepositoryUnknownUpdate =>
-      'Sin información de actualización';
+      'Sin informaciÃ³n de actualizaciÃ³n';
 
   @override
-  String get pluginRepositoryNoDescription => 'Sin descripción.';
+  String get pluginRepositoryNoDescription => 'Sin descripciÃ³n.';
 
   @override
   String get pluginRepositoryUrlCopied => 'URL copiada al portapapeles';
@@ -1555,7 +1555,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get pluginRepositoryActionUnavailable => 'No disponible';
 
   @override
-  String get pluginRepositoryInstallFailed => 'Fallo en la instalación.';
+  String get pluginRepositoryInstallFailed => 'Fallo en la instalaciÃ³n.';
 
   @override
   String pluginRepositoryDownloadFailed(String name) {
@@ -1567,7 +1567,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pluginRepositoryErrorInvalid =>
-      'URL o archivo de repositorio no válido.';
+      'URL o archivo de repositorio no vÃ¡lido.';
 
   @override
   String get pluginRepositoryErrorRemove => 'Fallo al eliminar el repositorio.';
@@ -1588,7 +1588,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get lyricsSearchEmptyPrompt =>
-      'Escribe el nombre de una canción o de un artista para encontrar letras.';
+      'Escribe el nombre de una canciÃ³n o de un artista para encontrar letras.';
 
   @override
   String lyricsSearchNoResults(String query) {
@@ -1621,17 +1621,17 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get lyricsSettingsSearchSubtitle =>
-      'Encuentra otras versiones en línea';
+      'Encuentra otras versiones en lÃ­nea';
 
   @override
-  String get lyricsSettingsSyncTitle => 'Ajustar sincronización';
+  String get lyricsSettingsSyncTitle => 'Ajustar sincronizaciÃ³n';
 
   @override
   String get lyricsSettingsSyncSubtitle =>
       'Corrige letras adelantadas o atrasadas';
 
   @override
-  String get lyricsSettingsSaveTitle => 'Guardar sin conexión';
+  String get lyricsSettingsSaveTitle => 'Guardar sin conexiÃ³n';
 
   @override
   String get lyricsSettingsSaveSubtitle =>
@@ -1642,13 +1642,13 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get lyricsSettingsDeleteSubtitle =>
-      'Elimina la letra guardada sin conexión';
+      'Elimina la letra guardada sin conexiÃ³n';
 
   @override
   String get lyricsSyncTapToReset => 'Toca para restablecer';
 
   @override
-  String get upNextTitle => 'A continuación';
+  String get upNextTitle => 'A continuaciÃ³n';
 
   @override
   String upNextItemsInQueue(int count) {
@@ -1668,11 +1668,11 @@ class AppLocalizationsEs extends AppLocalizations {
   String get snackbarCopiedToClipboard => 'Copiado al portapapeles';
 
   @override
-  String get tooltipSongInfo => 'Info de la canción';
+  String get tooltipSongInfo => 'Info de la canciÃ³n';
 
   @override
   String get snackbarCannotDeletePlayingSong =>
-      'No se puede borrar la canción que suena';
+      'No se puede borrar la canciÃ³n que suena';
 
   @override
   String get playerLoopOff => 'No repetir';
@@ -1684,25 +1684,25 @@ class AppLocalizationsEs extends AppLocalizations {
   String get playerLoopAll => 'Repetir todas';
 
   @override
-  String get snackbarOpeningAlbumPage => 'Abriendo página original del álbum.';
+  String get snackbarOpeningAlbumPage => 'Abriendo pÃ¡gina original del Ã¡lbum.';
 
   @override
   String updateAvailableBody(String ver, String build) {
-    return 'Hay una nueva versión de Bloomee disponible.\n\nVersión: $ver+$build';
+    return 'Hay una nueva versiÃ³n de Viberrr disponible.\n\nVersiÃ³n: $ver+$build';
   }
 
   @override
   String pluginSnackbarInstalled(String id) {
-    return 'Complemento \"$id\" instalado con éxito';
+    return 'Complemento \"$id\" instalado con Ã©xito';
   }
 
   @override
   String pluginSnackbarDeleted(String id) {
-    return 'Complemento \"$id\" eliminado con éxito';
+    return 'Complemento \"$id\" eliminado con Ã©xito';
   }
 
   @override
-  String get pluginBootstrapTitle => 'Configurando Bloomee';
+  String get pluginBootstrapTitle => 'Configurando Viberrr';
 
   @override
   String pluginBootstrapProgress(int percent) {
@@ -1723,7 +1723,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Incluye listas, favoritos, colecciones guardadas, historiales y preferencias transferibles. No incluye archivos de audio, cuentas ni carpetas del dispositivo.';
 
   @override
-  String get backupHistories => 'Historiales de reproducción y búsqueda';
+  String get backupHistories => 'Historiales de reproducciÃ³n y bÃºsqueda';
 
   @override
   String get backupPreferences => 'Preferencias transferibles';
@@ -1739,54 +1739,54 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get backupMergeDetails =>
-      'Se conservan las pistas, los metadatos y las preferencias existentes. Las pistas que faltan se añaden en el orden del archivo. Los favoritos se combinan.';
+      'Se conservan las pistas, los metadatos y las preferencias existentes. Las pistas que faltan se aÃ±aden en el orden del archivo. Los favoritos se combinan.';
 
   @override
   String get backupReplaceWarning =>
-      'Se reemplazarán las secciones seleccionadas, incluidas las listas y los favoritos existentes si seleccionas la biblioteca. Se conservarán las secciones no seleccionadas y los archivos del dispositivo. Primero se creará una copia de recuperación privada.';
+      'Se reemplazarÃ¡n las secciones seleccionadas, incluidas las listas y los favoritos existentes si seleccionas la biblioteca. Se conservarÃ¡n las secciones no seleccionadas y los archivos del dispositivo. Primero se crearÃ¡ una copia de recuperaciÃ³n privada.';
 
   @override
   String get backupAutoDetails =>
-      'Conserva siete copias de recuperación privadas. Se comprueba al abrir la aplicación, como máximo una vez cada 24 horas. Estas copias se eliminan al desinstalarla.';
+      'Conserva siete copias de recuperaciÃ³n privadas. Se comprueba al abrir la aplicaciÃ³n, como mÃ¡ximo una vez cada 24 horas. Estas copias se eliminan al desinstalarla.';
 
   @override
   String get backupLocationDetails =>
-      'Elige un destino con «Guardar copia de seguridad». Las copias de recuperación privadas se guardan dentro de la aplicación.';
+      'Elige un destino con Â«Guardar copia de seguridadÂ». Las copias de recuperaciÃ³n privadas se guardan dentro de la aplicaciÃ³n.';
 
   @override
   String get backupResetDetails =>
-      'Restablece todos los datos de la base de datos al iniciar de nuevo la aplicación. Los archivos de audio descargados y los archivos de complementos instalados permanecen en el dispositivo. Primero se creará una copia de recuperación privada.';
+      'Restablece todos los datos de la base de datos al iniciar de nuevo la aplicaciÃ³n. Los archivos de audio descargados y los archivos de complementos instalados permanecen en el dispositivo. Primero se crearÃ¡ una copia de recuperaciÃ³n privada.';
 
   @override
   String get backupResetPending =>
-      'Restablecimiento programado. Cierra y vuelve a abrir Bloomee para completarlo.';
+      'Restablecimiento programado. Cierra y vuelve a abrir Viberrr para completarlo.';
 
   @override
   String backupPreviewCounts(int playlists, int tracks) {
-    return 'Listas: $playlists · Pistas: $tracks';
+    return 'Listas: $playlists Â· Pistas: $tracks';
   }
 
   @override
   String backupImportResult(
       int playlists, int tracks, int history, int settings) {
-    return 'Importación completada. Listas creadas: $playlists; entradas de pistas añadidas: $tracks; registros de historial añadidos: $history; preferencias aplicadas: $settings.';
+    return 'ImportaciÃ³n completada. Listas creadas: $playlists; entradas de pistas aÃ±adidas: $tracks; registros de historial aÃ±adidos: $history; preferencias aplicadas: $settings.';
   }
 
   @override
   String get backupRefreshFailed =>
-      'Los datos se han importado. Cierra y vuelve a abrir Bloomee para actualizar todas las preferencias.';
+      'Los datos se han importado. Cierra y vuelve a abrir Viberrr para actualizar todas las preferencias.';
 
   @override
-  String get backupRecoveryCopies => 'Copias de recuperación';
+  String get backupRecoveryCopies => 'Copias de recuperaciÃ³n';
 
   @override
-  String get backupNoRecoveryCopies => 'Aún no hay copias de recuperación.';
+  String get backupNoRecoveryCopies => 'AÃºn no hay copias de recuperaciÃ³n.';
 
   @override
-  String get backupRecoveryAutomatic => 'Copia de seguridad automática';
+  String get backupRecoveryAutomatic => 'Copia de seguridad automÃ¡tica';
 
   @override
-  String get backupRecoveryBeforeImport => 'Antes de una importación';
+  String get backupRecoveryBeforeImport => 'Antes de una importaciÃ³n';
 
   @override
   String get backupRecoveryBeforeReset => 'Antes de un restablecimiento';
@@ -1803,41 +1803,41 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get libraryRecoveryChooseSource =>
-      'Elige una base de datos conservada para analizarla. Tu biblioteca actual y los archivos originales se conservarán.';
+      'Elige una base de datos conservada para analizarla. Tu biblioteca actual y los archivos originales se conservarÃ¡n.';
 
   @override
   String get libraryRecoveryNoSources =>
-      'No se encontraron bases de datos conservadas. Los archivos de audio por sí solos no permiten recuperar las listas a las que pertenecían.';
+      'No se encontraron bases de datos conservadas. Los archivos de audio por sÃ­ solos no permiten recuperar las listas a las que pertenecÃ­an.';
 
   @override
   String libraryRecoverySummary(
       int tracks, int playlists, int downloads, int unavailable) {
-    return 'Se encontraron $tracks pistas, $playlists listas y $downloads registros de descargas. Archivos no disponibles actualmente: $unavailable; sus registros se conservarán.';
+    return 'Se encontraron $tracks pistas, $playlists listas y $downloads registros de descargas. Archivos no disponibles actualmente: $unavailable; sus registros se conservarÃ¡n.';
   }
 
   @override
   String libraryRecoveryWarnings(int broken) {
-    return 'Referencias de listas dañadas que no se pudieron reconstruir a partir de esta copia: $broken.';
+    return 'Referencias de listas daÃ±adas que no se pudieron reconstruir a partir de esta copia: $broken.';
   }
 
   @override
   String get libraryRecoveryMergeDetails =>
-      'La recuperación añade las pistas, las entradas de listas y los registros de descargas que faltan. Se conservan las listas, las asociaciones de archivos y los ajustes existentes. Primero se crea una copia de recuperación. Repite el proceso con otra copia conservada si contiene más elementos de tu biblioteca.';
+      'La recuperaciÃ³n aÃ±ade las pistas, las entradas de listas y los registros de descargas que faltan. Se conservan las listas, las asociaciones de archivos y los ajustes existentes. Primero se crea una copia de recuperaciÃ³n. Repite el proceso con otra copia conservada si contiene mÃ¡s elementos de tu biblioteca.';
 
   @override
   String get libraryRecoveryMerge => 'Combinar biblioteca recuperada';
 
   @override
   String libraryRecoveryComplete(int entries, int downloads) {
-    return 'Recuperación completada. Entradas de listas añadidas: $entries; registros de descargas añadidos: $downloads.';
+    return 'RecuperaciÃ³n completada. Entradas de listas aÃ±adidas: $entries; registros de descargas aÃ±adidos: $downloads.';
   }
 
   @override
-  String get backupStartupFailed => 'Bloomee no pudo iniciarse';
+  String get backupStartupFailed => 'Viberrr no pudo iniciarse';
 
   @override
   String get backupStartupFailedDetails =>
-      'El inicio se detuvo sin reparar ni reemplazar automáticamente tu base de datos. Cierra la aplicación y vuelve a intentarlo. Conserva los datos de la aplicación al informar de este error.';
+      'El inicio se detuvo sin reparar ni reemplazar automÃ¡ticamente tu base de datos. Cierra la aplicaciÃ³n y vuelve a intentarlo. Conserva los datos de la aplicaciÃ³n al informar de este error.';
 
   @override
   String get lyricsTitle => 'Letra';
@@ -1849,27 +1849,27 @@ class AppLocalizationsEs extends AppLocalizations {
   String get lyricsExitFullscreen => 'Salir de pantalla completa';
 
   @override
-  String get lyricsFollowPlayback => 'Seguir la reproducción';
+  String get lyricsFollowPlayback => 'Seguir la reproducciÃ³n';
 
   @override
   String get lyricsTimingEarlier => 'Mostrar antes';
 
   @override
-  String get lyricsTimingLater => 'Mostrar después';
+  String get lyricsTimingLater => 'Mostrar despuÃ©s';
 
   @override
-  String get lyricsTimingSave => 'Guardar sincronización';
+  String get lyricsTimingSave => 'Guardar sincronizaciÃ³n';
 
   @override
   String get lyricsSaved => 'Letra guardada.';
 
   @override
   String get lyricsSaveFailed =>
-      'No se pudo guardar la letra. Inténtalo de nuevo.';
+      'No se pudo guardar la letra. IntÃ©ntalo de nuevo.';
 
   @override
   String get lyricsDeleteFailed =>
-      'No se pudo eliminar la letra guardada. Inténtalo de nuevo.';
+      'No se pudo eliminar la letra guardada. IntÃ©ntalo de nuevo.';
 
   @override
   String get artistTopSongs => 'Canciones populares';
@@ -1881,35 +1881,35 @@ class AppLocalizationsEs extends AppLocalizations {
   String get artistNoTopSongs => 'No hay canciones populares disponibles';
 
   @override
-  String get artistNoAlbums => 'No hay álbumes disponibles';
+  String get artistNoAlbums => 'No hay Ã¡lbumes disponibles';
 
   @override
   String get snackbarOpeningArtistPage =>
-      'Abriendo la página original del artista.';
+      'Abriendo la pÃ¡gina original del artista.';
 
   @override
   String get snackbarOpeningPlaylistPage =>
-      'Abriendo la página original de la lista.';
+      'Abriendo la pÃ¡gina original de la lista.';
 
   @override
   String get playlistSaveOrderFailed =>
-      'No se pudo guardar el orden de la lista. Inténtalo de nuevo.';
+      'No se pudo guardar el orden de la lista. IntÃ©ntalo de nuevo.';
 
   @override
   String get playlistReorderTracksHint =>
-      'Mantén pulsado el control para reordenar las pistas';
+      'MantÃ©n pulsado el control para reordenar las pistas';
 
   @override
-  String get playlistTrackCountLabel => 'Número de pistas';
+  String get playlistTrackCountLabel => 'NÃºmero de pistas';
 
   @override
-  String get playlistDescription => 'Descripción';
+  String get playlistDescription => 'DescripciÃ³n';
 
   @override
   String get playlistOriginalUrl => 'URL original';
 
   @override
-  String get searchSearching => 'Buscando…';
+  String get searchSearching => 'Buscandoâ€¦';
 
   @override
   String get searchSuggestions => 'Sugerencias';
@@ -1918,35 +1918,35 @@ class AppLocalizationsEs extends AppLocalizations {
   String get searchTopResults => 'Resultados principales';
 
   @override
-  String get changelogEmpty => 'No hay información de cambios disponible.';
+  String get changelogEmpty => 'No hay informaciÃ³n de cambios disponible.';
 
   @override
   String get changelogTitle => 'Novedades';
 
   @override
-  String get changelogLatest => 'Última';
+  String get changelogLatest => 'Ãšltima';
 
   @override
-  String get changelogNext => 'Próxima versión';
+  String get changelogNext => 'PrÃ³xima versiÃ³n';
 
   @override
   String changelogVersion(String version) {
-    return 'Versión $version';
+    return 'VersiÃ³n $version';
   }
 
   @override
-  String get pluginBootstrapIncomplete => 'Configuración incompleta';
+  String get pluginBootstrapIncomplete => 'ConfiguraciÃ³n incompleta';
 
   @override
   String get pluginBootstrapRetryBody =>
-      'No se pudieron instalar algunos complementos. Reinténtalo para completar la configuración.';
+      'No se pudieron instalar algunos complementos. ReintÃ©ntalo para completar la configuraciÃ³n.';
 
   @override
-  String get pluginBootstrapInternetTitle => 'Se requiere conexión a internet';
+  String get pluginBootstrapInternetTitle => 'Se requiere conexiÃ³n a internet';
 
   @override
   String get pluginBootstrapInternetBody =>
-      'Bloomee necesita conectarse a internet una vez para detectar tu país y configurar el motor de complementos.';
+      'Viberrr necesita conectarse a internet una vez para detectar tu paÃ­s y configurar el motor de complementos.';
 
   @override
   String get buttonExit => 'Salir';
@@ -1955,7 +1955,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get eqSource => 'Origen del ecualizador';
 
   @override
-  String get eqBuiltin => 'Ecualizador de la aplicación';
+  String get eqBuiltin => 'Ecualizador de la aplicaciÃ³n';
 
   @override
   String get eqBuiltinSubtitle => 'Ecualizador de 10 bandas';
@@ -1968,7 +1968,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get eqDeviceHint =>
-      'El ecualizador de la aplicación está desactivado. Configura el ecualizador del dispositivo en sus ajustes de sonido.';
+      'El ecualizador de la aplicaciÃ³n estÃ¡ desactivado. Configura el ecualizador del dispositivo en sus ajustes de sonido.';
 
   @override
   String get eqPresets => 'Preajustes';
@@ -1983,16 +1983,16 @@ class AppLocalizationsEs extends AppLocalizations {
   String get shortcutUnmuted => 'Sonido activado';
 
   @override
-  String get shortcutShuffleOn => 'Reproducción aleatoria activada';
+  String get shortcutShuffleOn => 'ReproducciÃ³n aleatoria activada';
 
   @override
-  String get shortcutShuffleOff => 'Reproducción aleatoria desactivada';
+  String get shortcutShuffleOff => 'ReproducciÃ³n aleatoria desactivada';
 
   @override
-  String get shortcutRepeatOff => 'Repetición desactivada';
+  String get shortcutRepeatOff => 'RepeticiÃ³n desactivada';
 
   @override
-  String get shortcutLiked => 'Añadido a favoritos';
+  String get shortcutLiked => 'AÃ±adido a favoritos';
 
   @override
   String get shortcutUnliked => 'Eliminado de favoritos';
@@ -2003,11 +2003,11 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get aboutVersionUnavailable => 'Versión no disponible';
+  String get aboutVersionUnavailable => 'VersiÃ³n no disponible';
 
   @override
   String get backupNewCopyDetails =>
-      'Crea listas independientes y combina los favoritos. Se conservan las listas existentes. También se importan los historiales y las preferencias seleccionados.';
+      'Crea listas independientes y combina los favoritos. Se conservan las listas existentes. TambiÃ©n se importan los historiales y las preferencias seleccionados.';
 
   @override
   String get changelogCurrent => 'Actual';
@@ -2020,16 +2020,16 @@ class AppLocalizationsEs extends AppLocalizations {
   String get eqPresetFlat => 'Plano';
 
   @override
-  String get eqPresetAcoustic => 'Acústico';
+  String get eqPresetAcoustic => 'AcÃºstico';
 
   @override
   String get eqPresetBassBoost => 'Refuerzo de graves';
 
   @override
-  String get eqPresetBassReducer => 'Reducción de graves';
+  String get eqPresetBassReducer => 'ReducciÃ³n de graves';
 
   @override
-  String get eqPresetClassical => 'Clásica';
+  String get eqPresetClassical => 'ClÃ¡sica';
 
   @override
   String get eqPresetDance => 'Dance';
@@ -2041,7 +2041,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get eqPresetEDM => 'EDM';
 
   @override
-  String get eqPresetElectronic => 'Electrónica';
+  String get eqPresetElectronic => 'ElectrÃ³nica';
 
   @override
   String get eqPresetHipHop => 'Hip-hop';
@@ -2074,7 +2074,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get eqPresetRock => 'Rock';
 
   @override
-  String get eqPresetSmallSpeakers => 'Altavoces pequeños';
+  String get eqPresetSmallSpeakers => 'Altavoces pequeÃ±os';
 
   @override
   String get eqPresetSpokenWord => 'Voz hablada';
@@ -2083,7 +2083,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get eqPresetTrebleBoost => 'Refuerzo de agudos';
 
   @override
-  String get eqPresetTrebleReducer => 'Reducción de agudos';
+  String get eqPresetTrebleReducer => 'ReducciÃ³n de agudos';
 
   @override
   String get eqPresetVocalBooster => 'Refuerzo de voz';
@@ -2095,10 +2095,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get lastfmStatusSection => 'Estado de scrobbling';
 
   @override
-  String get lastfmStatusSynced => 'Todo al día';
+  String get lastfmStatusSynced => 'Todo al dÃ­a';
 
   @override
-  String get lastfmStatusSending => 'Enviando…';
+  String get lastfmStatusSending => 'Enviandoâ€¦';
 
   @override
   String lastfmStatusQueued(int count) {
@@ -2112,19 +2112,19 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get lastfmStatusRetrying => 'Sin conexión · se reintentará pronto';
+  String get lastfmStatusRetrying => 'Sin conexiÃ³n Â· se reintentarÃ¡ pronto';
 
   @override
-  String get lastfmStatusAuthPaused => 'En pausa · inicia sesión de nuevo';
+  String get lastfmStatusAuthPaused => 'En pausa Â· inicia sesiÃ³n de nuevo';
 
   @override
-  String get lastfmStatusOff => 'El scrobbling está desactivado';
+  String get lastfmStatusOff => 'El scrobbling estÃ¡ desactivado';
 
   @override
   String get lastfmStatQueued => 'En cola';
 
   @override
-  String get lastfmStatLastSent => 'Último envío';
+  String get lastfmStatLastSent => 'Ãšltimo envÃ­o';
 
   @override
   String get lastfmNever => 'Nunca';
@@ -2148,23 +2148,23 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get lastfmLastTrack => 'Último scrobble';
+  String get lastfmLastTrack => 'Ãšltimo scrobble';
 
   @override
   String get lastfmErrorNetwork =>
-      'No se pudo contactar con Last.fm. Tus scrobbles están a salvo y se enviarán automáticamente.';
+      'No se pudo contactar con Last.fm. Tus scrobbles estÃ¡n a salvo y se enviarÃ¡n automÃ¡ticamente.';
 
   @override
   String get lastfmErrorAuth =>
-      'Tu sesión de Last.fm ya no es válida. Elimina las claves y autentícate de nuevo.';
+      'Tu sesiÃ³n de Last.fm ya no es vÃ¡lida. Elimina las claves y autentÃ­cate de nuevo.';
 
   @override
   String lastfmErrorRejected(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Last.fm rechazó $count scrobbles y se descartaron.',
-      one: 'Last.fm rechazó 1 scrobble y se descartó.',
+      other: 'Last.fm rechazÃ³ $count scrobbles y se descartaron.',
+      one: 'Last.fm rechazÃ³ 1 scrobble y se descartÃ³.',
     );
     return '$_temp0';
   }
@@ -2183,7 +2183,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settingsDiscordSubtitle =>
-      'Rich Presence: muestra lo que estás escuchando.';
+      'Rich Presence: muestra lo que estÃ¡s escuchando.';
 
   @override
   String get discordTitle => 'Discord';
@@ -2193,13 +2193,13 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get discordEnableSubtitle =>
-      'Comparte la canción que suena en tu perfil de Discord.';
+      'Comparte la canciÃ³n que suena en tu perfil de Discord.';
 
   @override
   String get discordStatusIdle => 'Listo para compartir';
 
   @override
-  String get discordStatusConnecting => 'Conectando con Discord…';
+  String get discordStatusConnecting => 'Conectando con Discordâ€¦';
 
   @override
   String discordStatusConnected(String name) {
@@ -2210,10 +2210,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get discordStatusConnectedNoUser => 'Conectado a Discord';
 
   @override
-  String get discordStatusNotFound => 'Discord no se está ejecutando';
+  String get discordStatusNotFound => 'Discord no se estÃ¡ ejecutando';
 
   @override
-  String get discordStatusError => 'Discord rechazó la conexión';
+  String get discordStatusError => 'Discord rechazÃ³ la conexiÃ³n';
 
   @override
   String get discordReconnect => 'Reconectar';
@@ -2229,10 +2229,10 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get discordPreviewEmpty =>
-      'Reproduce una canción para ver tu tarjeta.';
+      'Reproduce una canciÃ³n para ver tu tarjeta.';
 
   @override
-  String get discordKindListening => 'Escuchando Bloomee';
+  String get discordKindListening => 'Escuchando Viberrr';
 
   @override
   String get discordWhenPaused => 'En pausa';
@@ -2247,7 +2247,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get discordPausedHide => 'Ocultar al instante';
 
   @override
-  String get discordShowArtwork => 'Portada del álbum';
+  String get discordShowArtwork => 'Portada del Ã¡lbum';
 
   @override
   String get discordShowArtworkSubtitle =>
@@ -2265,18 +2265,18 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get discordShowLinksSubtitle =>
-      'Canción, artista y álbum abren sus páginas.';
+      'CanciÃ³n, artista y Ã¡lbum abren sus pÃ¡ginas.';
 
   @override
   String get discordShareLocal => 'Compartir archivos locales';
 
   @override
   String get discordShareLocalSubtitle =>
-      'Publica también canciones de tu biblioteca local.';
+      'Publica tambiÃ©n canciones de tu biblioteca local.';
 
   @override
   String get discordFooter =>
-      'Necesita la app de escritorio de Discord abierta en este equipo. Los cambios se aplican al instante; Discord acepta una actualización cada 4 segundos aprox.';
+      'Necesita la app de escritorio de Discord abierta en este equipo. Los cambios se aplican al instante; Discord acepta una actualizaciÃ³n cada 4 segundos aprox.';
 
   @override
   String discordStatusRetry(int seconds) {
@@ -2284,7 +2284,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get discordStatusIdleDetail => 'Se conecta solo cuando suena música.';
+  String get discordStatusIdleDetail => 'Se conecta solo cuando suena mÃºsica.';
 
   @override
   String get discordPausedKeepSubtitle =>
@@ -2298,7 +2298,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get discordPausedHideSubtitle => 'Se quita en cuanto pausas.';
 
   @override
-  String get discordPreviewCaption => 'Así te ven tus amigos en Discord.';
+  String get discordPreviewCaption => 'AsÃ­ te ven tus amigos en Discord.';
 
   @override
   String get discordStatusText => 'Texto de estado';
@@ -2314,7 +2314,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get discordStatusTextArtist => 'Artista';
 
   @override
-  String get discordStatusTextSong => 'Título de la canción';
+  String get discordStatusTextSong => 'TÃ­tulo de la canciÃ³n';
 
   @override
   String get libraryReorderHint => 'Arrastra para reordenar';
@@ -2343,7 +2343,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settingsWindowSubtitle =>
-      'Botón de cerrar, icono de la bandeja y reproducción en segundo plano';
+      'BotÃ³n de cerrar, icono de la bandeja y reproducciÃ³n en segundo plano';
 
   @override
   String get windowCloseSection => 'Al cerrar la ventana';
@@ -2353,11 +2353,11 @@ class AppLocalizationsEs extends AppLocalizations {
       'Seguir reproduciendo en la bandeja del sistema';
 
   @override
-  String get windowCloseTrayMac => 'Seguir reproduciendo en la barra de menús';
+  String get windowCloseTrayMac => 'Seguir reproduciendo en la barra de menÃºs';
 
   @override
   String get windowCloseTraySubtitle =>
-      'Oculta la ventana y la música sigue sonando. Usa la menor cantidad de recursos.';
+      'Oculta la ventana y la mÃºsica sigue sonando. Usa la menor cantidad de recursos.';
 
   @override
   String get windowCloseMinimize => 'Minimizar la ventana';
@@ -2371,30 +2371,30 @@ class AppLocalizationsEs extends AppLocalizations {
       'Sigue reproduciendo con la ventana minimizada en el Dock.';
 
   @override
-  String get windowCloseQuit => 'Salir de Bloomee';
+  String get windowCloseQuit => 'Salir de Viberrr';
 
   @override
   String get windowCloseQuitSubtitle =>
-      'Detiene la reproducción y cierra la aplicación por completo.';
+      'Detiene la reproducciÃ³n y cierra la aplicaciÃ³n por completo.';
 
   @override
   String get windowTrayUnavailable =>
-      'No hay bandeja del sistema disponible, así que al cerrar se minimiza la ventana.';
+      'No hay bandeja del sistema disponible, asÃ­ que al cerrar se minimiza la ventana.';
 
   @override
-  String get windowTrayMenuSection => 'Menú de la bandeja';
+  String get windowTrayMenuSection => 'MenÃº de la bandeja';
 
   @override
   String get windowTrayFootnote =>
-      'Haz clic en el icono de la bandeja para volver a Bloomee, o clic derecho para los controles de reproducción.';
+      'Haz clic en el icono de la bandeja para volver a Viberrr, o clic derecho para los controles de reproducciÃ³n.';
 
   @override
   String get windowTrayFootnoteMac =>
-      'Haz clic en el icono de la barra de menús para los controles o para volver a Bloomee.';
+      'Haz clic en el icono de la barra de menÃºs para los controles o para volver a Viberrr.';
 
   @override
   String get windowTrayFootnoteLinux =>
-      'Abre el menú del icono de la bandeja para los controles. En GNOME, los iconos de bandeja necesitan la extensión AppIndicator.';
+      'Abre el menÃº del icono de la bandeja para los controles. En GNOME, los iconos de bandeja necesitan la extensiÃ³n AppIndicator.';
 
   @override
   String get trayNothingPlaying => 'No se reproduce nada';
@@ -2412,13 +2412,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get trayPrevious => 'Anterior';
 
   @override
-  String get trayShowWindow => 'Mostrar Bloomee';
+  String get trayShowWindow => 'Mostrar Viberrr';
 
   @override
-  String get trayHideWindow => 'Ocultar Bloomee';
+  String get trayHideWindow => 'Ocultar Viberrr';
 
   @override
-  String get trayQuit => 'Salir de Bloomee';
+  String get trayQuit => 'Salir de Viberrr';
 
   @override
   String get feedKindAnnouncement => 'Novedades';
@@ -2427,24 +2427,24 @@ class AppLocalizationsEs extends AppLocalizations {
   String get feedKindApp => 'Nueva app';
 
   @override
-  String get feedKindForm => 'Regístrate';
+  String get feedKindForm => 'RegÃ­strate';
 
   @override
   String get feedKindNotice => 'Importante';
 
   @override
-  String get feedKindUpdate => 'Actualización';
+  String get feedKindUpdate => 'ActualizaciÃ³n';
 
   @override
   String feedUpdateTitle(String version) {
-    return 'Bloomee $version está disponible';
+    return 'Viberrr $version estÃ¡ disponible';
   }
 
   @override
-  String get feedUpdateBody => 'Mira las novedades y descárgala.';
+  String get feedUpdateBody => 'Mira las novedades y descÃ¡rgala.';
 
   @override
-  String get feedUpdateAction => 'Ver actualización';
+  String get feedUpdateAction => 'Ver actualizaciÃ³n';
 
   @override
   String get feedOpen => 'Abrir';
@@ -2462,18 +2462,18 @@ class AppLocalizationsEs extends AppLocalizations {
   String get feedPreview => 'Ver borradores';
 
   @override
-  String get feedEmpty => 'Estás al día';
+  String get feedEmpty => 'EstÃ¡s al dÃ­a';
 
   @override
   String get feedEmptySubtitle =>
-      'Aquí aparecerán novedades, nuevas apps y actualizaciones.';
+      'AquÃ­ aparecerÃ¡n novedades, nuevas apps y actualizaciones.';
 
   @override
   String get settingsNotifications => 'Actualizaciones y novedades';
 
   @override
   String get settingsNotificationsSubtitle =>
-      'Avisos de actualización, novedades y anuncios';
+      'Avisos de actualizaciÃ³n, novedades y anuncios';
 
   @override
   String get feedSection => 'Novedades y anuncios';
@@ -2483,5 +2483,5 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get feedOnHomeSubtitle =>
-      'Una pequeña tarjeta con novedades y nuevas apps. Los avisos importantes siempre se muestran.';
+      'Una pequeÃ±a tarjeta con novedades y nuevas apps. Los avisos importantes siempre se muestran.';
 }

@@ -1,4 +1,4 @@
-// ignore: unused_import
+﻿// ignore: unused_import
 import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
@@ -9,549 +9,549 @@ class AppLocalizationsKo extends AppLocalizations {
   AppLocalizationsKo([String locale = 'ko']) : super(locale);
 
   @override
-  String get onboardingTitle => 'Bloomee에 오신 것을 환영합니다';
+  String get onboardingTitle => 'Viberrrì— ì˜¤ì‹  ê²ƒì„ í™˜ì˜í•©ë‹ˆë‹¤';
 
   @override
-  String get onboardingSubtitle => '언어와 지역 설정을 시작합니다.';
+  String get onboardingSubtitle => 'ì–¸ì–´ì™€ ì§€ì—­ ì„¤ì •ì„ ì‹œìž‘í•©ë‹ˆë‹¤.';
 
   @override
-  String get continueButton => '계속하기';
+  String get continueButton => 'ê³„ì†í•˜ê¸°';
 
   @override
-  String get navHome => '홈';
+  String get navHome => 'í™ˆ';
 
   @override
-  String get navLibrary => '보관함';
+  String get navLibrary => 'ë³´ê´€í•¨';
 
   @override
-  String get navSearch => '검색';
+  String get navSearch => 'ê²€ìƒ‰';
 
   @override
-  String get navLocal => '로컬';
+  String get navLocal => 'ë¡œì»¬';
 
   @override
-  String get navOffline => '오프라인';
+  String get navOffline => 'ì˜¤í”„ë¼ì¸';
 
   @override
-  String get playerEnjoyingFrom => '재생 중인 소스';
+  String get playerEnjoyingFrom => 'ìž¬ìƒ ì¤‘ì¸ ì†ŒìŠ¤';
 
   @override
-  String get playerPlayWithMix => '자동 믹스 재생';
+  String get playerPlayWithMix => 'ìžë™ ë¯¹ìŠ¤ ìž¬ìƒ';
 
   @override
-  String get playerPlayNext => '다음에 재생';
+  String get playerPlayNext => 'ë‹¤ìŒì— ìž¬ìƒ';
 
   @override
-  String get playerAddToQueue => '대기열에 추가';
+  String get playerAddToQueue => 'ëŒ€ê¸°ì—´ì— ì¶”ê°€';
 
   @override
-  String get playerAddToFavorites => '즐겨찾기에 추가';
+  String get playerAddToFavorites => 'ì¦ê²¨ì°¾ê¸°ì— ì¶”ê°€';
 
   @override
-  String get playerNoLyricsFound => '가사를 찾을 수 없습니다';
+  String get playerNoLyricsFound => 'ê°€ì‚¬ë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get playerLyricsNoPlugin => '설정된 가사 제공자가 없습니다. 설정 → 플러그인에서 설치해 주세요.';
+  String get playerLyricsNoPlugin => 'ì„¤ì •ëœ ê°€ì‚¬ ì œê³µìžê°€ ì—†ìŠµë‹ˆë‹¤. ì„¤ì • â†’ í”ŒëŸ¬ê·¸ì¸ì—ì„œ ì„¤ì¹˜í•´ ì£¼ì„¸ìš”.';
 
   @override
-  String get localMusicTitle => '로컬 음악';
+  String get localMusicTitle => 'ë¡œì»¬ ìŒì•…';
 
   @override
-  String get localMusicGrantPermission => '권한 허용';
+  String get localMusicGrantPermission => 'ê¶Œí•œ í—ˆìš©';
 
   @override
-  String get localMusicStorageAccessRequired => '저장공간 액세스 권한 필요';
+  String get localMusicStorageAccessRequired => 'ì €ìž¥ê³µê°„ ì•¡ì„¸ìŠ¤ ê¶Œí•œ í•„ìš”';
 
   @override
   String get localMusicStorageAccessDesc =>
-      '기기에 저장된 오디오 파일을 스캔하고 재생하려면 권한 허용이 필요합니다.';
+      'ê¸°ê¸°ì— ì €ìž¥ëœ ì˜¤ë””ì˜¤ íŒŒì¼ì„ ìŠ¤ìº”í•˜ê³  ìž¬ìƒí•˜ë ¤ë©´ ê¶Œí•œ í—ˆìš©ì´ í•„ìš”í•©ë‹ˆë‹¤.';
 
   @override
-  String get localMusicAddFolder => '음악 폴더 추가';
+  String get localMusicAddFolder => 'ìŒì•… í´ë” ì¶”ê°€';
 
   @override
-  String get localMusicScanNow => '지금 스캔';
+  String get localMusicScanNow => 'ì§€ê¸ˆ ìŠ¤ìº”';
 
   @override
   String localMusicScanFailed(String message) {
-    return '스캔 실패: $message';
+    return 'ìŠ¤ìº” ì‹¤íŒ¨: $message';
   }
 
   @override
-  String get localMusicScanning => '오디오 파일을 찾는 중...';
+  String get localMusicScanning => 'ì˜¤ë””ì˜¤ íŒŒì¼ì„ ì°¾ëŠ” ì¤‘...';
 
   @override
-  String get localMusicShuffle => '셔플 재생';
+  String get localMusicShuffle => 'ì…”í”Œ ìž¬ìƒ';
 
   @override
-  String get localMusicPlayAll => '전체 재생';
+  String get localMusicPlayAll => 'ì „ì²´ ìž¬ìƒ';
 
   @override
-  String get localMusicSearchHint => '로컬 음악 검색...';
+  String get localMusicSearchHint => 'ë¡œì»¬ ìŒì•… ê²€ìƒ‰...';
 
   @override
-  String get localMusicRescanDevice => '기기 다시 스캔';
+  String get localMusicRescanDevice => 'ê¸°ê¸° ë‹¤ì‹œ ìŠ¤ìº”';
 
   @override
-  String get buttonCancel => '취소';
+  String get buttonCancel => 'ì·¨ì†Œ';
 
   @override
-  String get buttonDelete => '삭제';
+  String get buttonDelete => 'ì‚­ì œ';
 
   @override
-  String get buttonOk => '확인';
+  String get buttonOk => 'í™•ì¸';
 
   @override
-  String get buttonUpdate => '업데이트';
+  String get buttonUpdate => 'ì—…ë°ì´íŠ¸';
 
   @override
-  String get buttonDownload => '다운로드';
+  String get buttonDownload => 'ë‹¤ìš´ë¡œë“œ';
 
   @override
-  String get buttonLater => '나중에';
+  String get buttonLater => 'ë‚˜ì¤‘ì—';
 
   @override
-  String get buttonInfo => '정보';
+  String get buttonInfo => 'ì •ë³´';
 
   @override
-  String get buttonMore => '더보기';
+  String get buttonMore => 'ë”ë³´ê¸°';
 
   @override
-  String get dialogDeleteTrack => '트랙 삭제';
+  String get dialogDeleteTrack => 'íŠ¸ëž™ ì‚­ì œ';
 
   @override
   String dialogDeleteTrackMessage(String title) {
-    return '기기에서 \"$title\" 트랙을 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.';
+    return 'ê¸°ê¸°ì—ì„œ \"$title\" íŠ¸ëž™ì„ ì‚­ì œí•˜ì‹œê² ìŠµë‹ˆê¹Œ? ì´ ìž‘ì—…ì€ ì·¨ì†Œí•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤.';
   }
 
   @override
-  String get dialogDeleteTrackLinkedPlaylists => '이 트랙은 다음 항목에서도 삭제됩니다:';
+  String get dialogDeleteTrackLinkedPlaylists => 'ì´ íŠ¸ëž™ì€ ë‹¤ìŒ í•­ëª©ì—ì„œë„ ì‚­ì œë©ë‹ˆë‹¤:';
 
   @override
-  String get dialogDontAskAgain => '다시 묻지 않음';
+  String get dialogDontAskAgain => 'ë‹¤ì‹œ ë¬»ì§€ ì•ŠìŒ';
 
   @override
-  String get dialogUpdateAvailable => '업데이트 가능';
+  String get dialogUpdateAvailable => 'ì—…ë°ì´íŠ¸ ê°€ëŠ¥';
 
   @override
-  String get dialogUpdateNow => '지금 업데이트';
+  String get dialogUpdateNow => 'ì§€ê¸ˆ ì—…ë°ì´íŠ¸';
 
   @override
-  String get dialogDownloadPlaylist => '플레이리스트 다운로드';
+  String get dialogDownloadPlaylist => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ë‹¤ìš´ë¡œë“œ';
 
   @override
   String dialogDownloadPlaylistMessage(int count, String title) {
-    return '\"$title\"에서 $count곡을 다운로드하시겠습니까? 다운로드 대기열에 추가됩니다.';
+    return '\"$title\"ì—ì„œ $countê³¡ì„ ë‹¤ìš´ë¡œë“œí•˜ì‹œê² ìŠµë‹ˆê¹Œ? ë‹¤ìš´ë¡œë“œ ëŒ€ê¸°ì—´ì— ì¶”ê°€ë©ë‹ˆë‹¤.';
   }
 
   @override
-  String get dialogDownloadAll => '모두 다운로드';
+  String get dialogDownloadAll => 'ëª¨ë‘ ë‹¤ìš´ë¡œë“œ';
 
   @override
-  String get playlistEdit => '플레이리스트 수정';
+  String get playlistEdit => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ìˆ˜ì •';
 
   @override
-  String get playlistShareFile => '파일 공유';
+  String get playlistShareFile => 'íŒŒì¼ ê³µìœ ';
 
   @override
-  String get playlistExportFile => '파일 내보내기';
+  String get playlistExportFile => 'íŒŒì¼ ë‚´ë³´ë‚´ê¸°';
 
   @override
-  String get playlistPlay => '재생';
+  String get playlistPlay => 'ìž¬ìƒ';
 
   @override
-  String get playlistAddToQueue => '플레이리스트를 대기열에 추가';
+  String get playlistAddToQueue => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ë¥¼ ëŒ€ê¸°ì—´ì— ì¶”ê°€';
 
   @override
-  String get playlistShare => '플레이리스트 공유';
+  String get playlistShare => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ê³µìœ ';
 
   @override
-  String get playlistDelete => '플레이리스트 삭제';
+  String get playlistDelete => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ì‚­ì œ';
 
   @override
-  String get playlistEmptyState => '곡이 아직 없습니다';
+  String get playlistEmptyState => 'ê³¡ì´ ì•„ì§ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get playlistAvailableOffline => '오프라인 사용 가능';
+  String get playlistAvailableOffline => 'ì˜¤í”„ë¼ì¸ ì‚¬ìš© ê°€ëŠ¥';
 
   @override
-  String get playlistShuffle => '셔플 재생';
+  String get playlistShuffle => 'ì…”í”Œ ìž¬ìƒ';
 
   @override
-  String get playlistNoMatchSearch => '일치하는 플레이리스트가 없습니다';
+  String get playlistNoMatchSearch => 'ì¼ì¹˜í•˜ëŠ” í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ê°€ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get playlistCreateNew => '새 플레이리스트 만들기 😍';
+  String get playlistCreateNew => 'ìƒˆ í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ë§Œë“¤ê¸° ðŸ˜';
 
   @override
-  String get playlistCreateFirstOne => '플레이리스트가 없습니다. 첫 번째 리스트를 만들어 보세요!';
+  String get playlistCreateFirstOne => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ê°€ ì—†ìŠµë‹ˆë‹¤. ì²« ë²ˆì§¸ ë¦¬ìŠ¤íŠ¸ë¥¼ ë§Œë“¤ì–´ ë³´ì„¸ìš”!';
 
   @override
-  String get addToPlaylistNoSongSelected => '선택된 곡이 없습니다';
+  String get addToPlaylistNoSongSelected => 'ì„ íƒëœ ê³¡ì´ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get createPlaylistDialogBarrierLabel => '플레이리스트 생성 대화상자';
+  String get createPlaylistDialogBarrierLabel => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ìƒì„± ëŒ€í™”ìƒìž';
 
   @override
-  String get createPlaylistDialogNameHint => '썸머 바이브';
+  String get createPlaylistDialogNameHint => 'ì¸ë¨¸ ë°”ì´ë¸Œ';
 
   @override
-  String get createPlaylistDialogCreate => '만들기';
+  String get createPlaylistDialogCreate => 'ë§Œë“¤ê¸°';
 
   @override
   String playlistSongCount(int count) {
-    return '곡 $count개';
+    return 'ê³¡ $countê°œ';
   }
 
   @override
   String playlistRemovedTrack(String title, String playlist) {
-    return '$playlist에서 $title 삭제됨';
+    return '$playlistì—ì„œ $title ì‚­ì œë¨';
   }
 
   @override
-  String get playlistFailedToLoad => '플레이리스트를 불러오지 못했습니다';
+  String get playlistFailedToLoad => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ë¥¼ ë¶ˆëŸ¬ì˜¤ì§€ ëª»í–ˆìŠµë‹ˆë‹¤';
 
   @override
-  String get settingsTitle => '설정';
+  String get settingsTitle => 'ì„¤ì •';
 
   @override
-  String get settingsPlugins => '플러그인';
+  String get settingsPlugins => 'í”ŒëŸ¬ê·¸ì¸';
 
   @override
-  String get settingsPluginsSubtitle => '플러그인 설치 및 관리';
+  String get settingsPluginsSubtitle => 'í”ŒëŸ¬ê·¸ì¸ ì„¤ì¹˜ ë° ê´€ë¦¬';
 
   @override
-  String get settingsDownloads => '다운로드';
+  String get settingsDownloads => 'ë‹¤ìš´ë¡œë“œ';
 
   @override
-  String get settingsDownloadsSubtitle => '경로, 품질 및 기타 설정';
+  String get settingsDownloadsSubtitle => 'ê²½ë¡œ, í’ˆì§ˆ ë° ê¸°íƒ€ ì„¤ì •';
 
   @override
-  String get settingsLocalTracks => '로컬 트랙';
+  String get settingsLocalTracks => 'ë¡œì»¬ íŠ¸ëž™';
 
   @override
-  String get settingsLocalTracksSubtitle => '폴더 관리 및 자동 스캔';
+  String get settingsLocalTracksSubtitle => 'í´ë” ê´€ë¦¬ ë° ìžë™ ìŠ¤ìº”';
 
   @override
-  String get settingsPlayer => '플레이어 설정';
+  String get settingsPlayer => 'í”Œë ˆì´ì–´ ì„¤ì •';
 
   @override
-  String get settingsPlayerSubtitle => '스트리밍 품질, 자동 재생 등';
+  String get settingsPlayerSubtitle => 'ìŠ¤íŠ¸ë¦¬ë° í’ˆì§ˆ, ìžë™ ìž¬ìƒ ë“±';
 
   @override
-  String get settingsPluginDefaults => '기본 플러그인';
+  String get settingsPluginDefaults => 'ê¸°ë³¸ í”ŒëŸ¬ê·¸ì¸';
 
   @override
-  String get settingsPluginDefaultsSubtitle => '검색 소스 및 우선순위 설정';
+  String get settingsPluginDefaultsSubtitle => 'ê²€ìƒ‰ ì†ŒìŠ¤ ë° ìš°ì„ ìˆœìœ„ ì„¤ì •';
 
   @override
-  String get settingsUIElements => 'UI 및 서비스';
+  String get settingsUIElements => 'UI ë° ì„œë¹„ìŠ¤';
 
   @override
-  String get settingsUIElementsSubtitle => '디자인 및 UI 트윅 설정';
+  String get settingsUIElementsSubtitle => 'ë””ìžì¸ ë° UI íŠ¸ìœ… ì„¤ì •';
 
   @override
-  String get settingsLastFM => 'Last.FM 설정';
+  String get settingsLastFM => 'Last.FM ì„¤ì •';
 
   @override
-  String get settingsLastFMSubtitle => '계정 연동 및 스크로블링 설정';
+  String get settingsLastFMSubtitle => 'ê³„ì • ì—°ë™ ë° ìŠ¤í¬ë¡œë¸”ë§ ì„¤ì •';
 
   @override
-  String get settingsStorage => '저장공간';
+  String get settingsStorage => 'ì €ìž¥ê³µê°„';
 
   @override
-  String get settingsStorageSubtitle => '백업, 캐시 및 데이터 복구';
+  String get settingsStorageSubtitle => 'ë°±ì—…, ìºì‹œ ë° ë°ì´í„° ë³µêµ¬';
 
   @override
-  String get settingsLanguageCountry => '언어 및 지역';
+  String get settingsLanguageCountry => 'ì–¸ì–´ ë° ì§€ì—­';
 
   @override
-  String get settingsLanguageCountrySubtitle => '사용할 언어와 지역 선택';
+  String get settingsLanguageCountrySubtitle => 'ì‚¬ìš©í•  ì–¸ì–´ì™€ ì§€ì—­ ì„ íƒ';
 
   @override
-  String get settingsAbout => '정보';
+  String get settingsAbout => 'ì •ë³´';
 
   @override
-  String get settingsAboutSubtitle => '앱 버전, 개발자 정보 등';
+  String get settingsAboutSubtitle => 'ì•± ë²„ì „, ê°œë°œìž ì •ë³´ ë“±';
 
   @override
-  String get settingsScanning => '스캔 중';
+  String get settingsScanning => 'ìŠ¤ìº” ì¤‘';
 
   @override
-  String get settingsMusicFolders => '음악 폴더';
+  String get settingsMusicFolders => 'ìŒì•… í´ë”';
 
   @override
-  String get settingsQuality => '음질';
+  String get settingsQuality => 'ìŒì§ˆ';
 
   @override
-  String get settingsHistory => '기록';
+  String get settingsHistory => 'ê¸°ë¡';
 
   @override
-  String get settingsBackupRestore => '백업 및 복구';
+  String get settingsBackupRestore => 'ë°±ì—… ë° ë³µêµ¬';
 
   @override
-  String get settingsAutomatic => '자동';
+  String get settingsAutomatic => 'ìžë™';
 
   @override
-  String get settingsDangerZone => '데이터 주의';
+  String get settingsDangerZone => 'ë°ì´í„° ì£¼ì˜';
 
   @override
-  String get settingsScrobbling => '스크로블링';
+  String get settingsScrobbling => 'ìŠ¤í¬ë¡œë¸”ë§';
 
   @override
-  String get settingsAuthentication => '인증';
+  String get settingsAuthentication => 'ì¸ì¦';
 
   @override
-  String get settingsHomeScreen => '홈 화면';
+  String get settingsHomeScreen => 'í™ˆ í™”ë©´';
 
   @override
-  String get settingsChartVisibility => '차트 표시 설정';
+  String get settingsChartVisibility => 'ì°¨íŠ¸ í‘œì‹œ ì„¤ì •';
 
   @override
-  String get dialogAddingToDownloadQueue => '다운로드 대기열에 추가 중';
+  String get dialogAddingToDownloadQueue => 'ë‹¤ìš´ë¡œë“œ ëŒ€ê¸°ì—´ì— ì¶”ê°€ ì¤‘';
 
   @override
-  String get emptyNoInternet => '인터넷 연결 없음';
+  String get emptyNoInternet => 'ì¸í„°ë„· ì—°ê²° ì—†ìŒ';
 
   @override
-  String get emptyNoContentPlugin => '로드된 콘텐츠 플러그인이 없습니다. 설정에서 추가해 주세요.';
+  String get emptyNoContentPlugin => 'ë¡œë“œëœ ì½˜í…ì¸  í”ŒëŸ¬ê·¸ì¸ì´ ì—†ìŠµë‹ˆë‹¤. ì„¤ì •ì—ì„œ ì¶”ê°€í•´ ì£¼ì„¸ìš”.';
 
   @override
-  String get emptyRefreshingSource => '소스를 새로고침하는 중...';
+  String get emptyRefreshingSource => 'ì†ŒìŠ¤ë¥¼ ìƒˆë¡œê³ ì¹¨í•˜ëŠ” ì¤‘...';
 
   @override
-  String get emptyNoTracks => '곡이 없습니다';
+  String get emptyNoTracks => 'ê³¡ì´ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get emptyNoResults => '결과가 없습니다';
+  String get emptyNoResults => 'ê²°ê³¼ê°€ ì—†ìŠµë‹ˆë‹¤';
 
   @override
   String snackbarDeletedTrack(String title) {
-    return '\"$title\" 삭제됨';
+    return '\"$title\" ì‚­ì œë¨';
   }
 
   @override
   String snackbarDeleteFailed(String title) {
-    return '\"$title\" 삭제 실패';
+    return '\"$title\" ì‚­ì œ ì‹¤íŒ¨';
   }
 
   @override
-  String get snackbarAddedToNextQueue => '다음에 재생될 대기열에 추가됨';
+  String get snackbarAddedToNextQueue => 'ë‹¤ìŒì— ìž¬ìƒë  ëŒ€ê¸°ì—´ì— ì¶”ê°€ë¨';
 
   @override
-  String get snackbarAddedToQueue => '대기열에 추가됨';
+  String get snackbarAddedToQueue => 'ëŒ€ê¸°ì—´ì— ì¶”ê°€ë¨';
 
   @override
   String snackbarAddedToLiked(String title) {
-    return '$title 곡을 좋아함에 추가했습니다!';
+    return '$title ê³¡ì„ ì¢‹ì•„í•¨ì— ì¶”ê°€í–ˆìŠµë‹ˆë‹¤!';
   }
 
   @override
   String snackbarNowPlaying(String name) {
-    return '$name 재생 중';
+    return '$name ìž¬ìƒ ì¤‘';
   }
 
   @override
   String snackbarPlaylistAddedToQueue(String name) {
-    return '$name 플레이리스트를 대기열에 추가함';
+    return '$name í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ë¥¼ ëŒ€ê¸°ì—´ì— ì¶”ê°€í•¨';
   }
 
   @override
-  String get snackbarPlaylistUpdated => '플레이리스트 업데이트 완료!';
+  String get snackbarPlaylistUpdated => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ì—…ë°ì´íŠ¸ ì™„ë£Œ!';
 
   @override
-  String get snackbarLinkCopied => '링크 복사됨';
+  String get snackbarLinkCopied => 'ë§í¬ ë³µì‚¬ë¨';
 
   @override
-  String get snackbarCouldNotOpenLink => '링크를 열 수 없습니다';
+  String get snackbarCouldNotOpenLink => 'ë§í¬ë¥¼ ì—´ ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
 
   @override
   String snackbarSongsAddedToQueue(int count) {
-    return '$count곡을 다운로드 대기열에 추가함';
+    return '$countê³¡ì„ ë‹¤ìš´ë¡œë“œ ëŒ€ê¸°ì—´ì— ì¶”ê°€í•¨';
   }
 
   @override
-  String get searchHintExplore => '어떤 음악을 듣고 싶으신가요?';
+  String get searchHintExplore => 'ì–´ë–¤ ìŒì•…ì„ ë“£ê³  ì‹¶ìœ¼ì‹ ê°€ìš”?';
 
   @override
-  String get searchHintLibrary => '보관함 검색...';
+  String get searchHintLibrary => 'ë³´ê´€í•¨ ê²€ìƒ‰...';
 
   @override
-  String get searchHintPlaylists => '플레이리스트 검색...';
+  String get searchHintPlaylists => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ê²€ìƒ‰...';
 
   @override
-  String get searchStartTyping => '검색어를 입력하세요...';
+  String get searchStartTyping => 'ê²€ìƒ‰ì–´ë¥¼ ìž…ë ¥í•˜ì„¸ìš”...';
 
   @override
-  String get searchNoSuggestions => '추천 검색어가 없습니다';
+  String get searchNoSuggestions => 'ì¶”ì²œ ê²€ìƒ‰ì–´ê°€ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get searchNoResults => '검색 결과가 없습니다.\n다른 키워드나 소스를 시도해 보세요.';
+  String get searchNoResults => 'ê²€ìƒ‰ ê²°ê³¼ê°€ ì—†ìŠµë‹ˆë‹¤.\në‹¤ë¥¸ í‚¤ì›Œë“œë‚˜ ì†ŒìŠ¤ë¥¼ ì‹œë„í•´ ë³´ì„¸ìš”.';
 
   @override
-  String get searchFailed => '검색 실패';
+  String get searchFailed => 'ê²€ìƒ‰ ì‹¤íŒ¨';
 
   @override
-  String get searchDiscover => '새로운 음악을 찾아보세요...';
+  String get searchDiscover => 'ìƒˆë¡œìš´ ìŒì•…ì„ ì°¾ì•„ë³´ì„¸ìš”...';
 
   @override
-  String get searchSources => '소스';
+  String get searchSources => 'ì†ŒìŠ¤';
 
   @override
-  String get searchNoPlugins => '설치된 플러그인이 없습니다';
+  String get searchNoPlugins => 'ì„¤ì¹˜ëœ í”ŒëŸ¬ê·¸ì¸ì´ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get searchTracks => '곡';
+  String get searchTracks => 'ê³¡';
 
   @override
-  String get searchAlbums => '앨범';
+  String get searchAlbums => 'ì•¨ë²”';
 
   @override
-  String get searchArtists => '아티스트';
+  String get searchArtists => 'ì•„í‹°ìŠ¤íŠ¸';
 
   @override
-  String get searchPlaylists => '플레이리스트';
+  String get searchPlaylists => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸';
 
   @override
-  String get exploreDiscover => '둘러보기';
+  String get exploreDiscover => 'ë‘˜ëŸ¬ë³´ê¸°';
 
   @override
-  String get exploreRecently => '최근 감상';
+  String get exploreRecently => 'ìµœê·¼ ê°ìƒ';
 
   @override
-  String get exploreLastFmPicks => 'Last.Fm 추천';
+  String get exploreLastFmPicks => 'Last.Fm ì¶”ì²œ';
 
   @override
-  String get exploreFailedToLoad => '섹션을 불러오지 못했습니다.';
+  String get exploreFailedToLoad => 'ì„¹ì…˜ì„ ë¶ˆëŸ¬ì˜¤ì§€ ëª»í–ˆìŠµë‹ˆë‹¤.';
 
   @override
-  String get libraryTitle => '보관함';
+  String get libraryTitle => 'ë³´ê´€í•¨';
 
   @override
-  String get libraryEmptyState => '보관함이 비어 있습니다. 좋아하는 음악을 채워보세요!';
+  String get libraryEmptyState => 'ë³´ê´€í•¨ì´ ë¹„ì–´ ìžˆìŠµë‹ˆë‹¤. ì¢‹ì•„í•˜ëŠ” ìŒì•…ì„ ì±„ì›Œë³´ì„¸ìš”!';
 
   @override
   String libraryIn(String playlistName) {
-    return '$playlistName 수록';
+    return '$playlistName ìˆ˜ë¡';
   }
 
   @override
-  String get menuAddToPlaylist => '플레이리스트에 추가';
+  String get menuAddToPlaylist => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ì— ì¶”ê°€';
 
   @override
-  String get menuSmartReplace => '스마트 교체';
+  String get menuSmartReplace => 'ìŠ¤ë§ˆíŠ¸ êµì²´';
 
   @override
-  String get menuShare => '공유';
+  String get menuShare => 'ê³µìœ ';
 
   @override
-  String get menuAvailableOffline => '오프라인 사용 가능';
+  String get menuAvailableOffline => 'ì˜¤í”„ë¼ì¸ ì‚¬ìš© ê°€ëŠ¥';
 
   @override
-  String get menuDownload => '다운로드';
+  String get menuDownload => 'ë‹¤ìš´ë¡œë“œ';
 
   @override
-  String get menuOpenOriginalLink => '원본 링크 열기';
+  String get menuOpenOriginalLink => 'ì›ë³¸ ë§í¬ ì—´ê¸°';
 
   @override
-  String get menuDeleteTrack => '삭제';
+  String get menuDeleteTrack => 'ì‚­ì œ';
 
   @override
-  String get tooltipRemoveFromLibrary => '보관함에서 제거';
+  String get tooltipRemoveFromLibrary => 'ë³´ê´€í•¨ì—ì„œ ì œê±°';
 
   @override
-  String get tooltipSaveToLibrary => '보관함에 저장';
+  String get tooltipSaveToLibrary => 'ë³´ê´€í•¨ì— ì €ìž¥';
 
   @override
-  String get tooltipOpenOriginalLink => '원본 링크 열기';
+  String get tooltipOpenOriginalLink => 'ì›ë³¸ ë§í¬ ì—´ê¸°';
 
   @override
-  String get tooltipAvailableOffline => '오프라인 사용 가능';
+  String get tooltipAvailableOffline => 'ì˜¤í”„ë¼ì¸ ì‚¬ìš© ê°€ëŠ¥';
 
   @override
-  String get tooltipMoreOptions => '추가 옵션';
+  String get tooltipMoreOptions => 'ì¶”ê°€ ì˜µì…˜';
 
   @override
-  String get appuiTitle => 'UI 및 서비스';
+  String get appuiTitle => 'UI ë° ì„œë¹„ìŠ¤';
 
   @override
-  String get appuiAutoSlideCharts => '차트 자동 슬라이드';
+  String get appuiAutoSlideCharts => 'ì°¨íŠ¸ ìžë™ ìŠ¬ë¼ì´ë“œ';
 
   @override
-  String get appuiAutoSlideChartsSubtitle => '홈 화면에서 차트를 자동으로 넘깁니다.';
+  String get appuiAutoSlideChartsSubtitle => 'í™ˆ í™”ë©´ì—ì„œ ì°¨íŠ¸ë¥¼ ìžë™ìœ¼ë¡œ ë„˜ê¹ë‹ˆë‹¤.';
 
   @override
-  String get appuiLastFmPicksSubtitle => 'Last.FM 추천 곡을 표시합니다. (로그인 및 재시작 필요)';
+  String get appuiLastFmPicksSubtitle => 'Last.FM ì¶”ì²œ ê³¡ì„ í‘œì‹œí•©ë‹ˆë‹¤. (ë¡œê·¸ì¸ ë° ìž¬ì‹œìž‘ í•„ìš”)';
 
   @override
-  String get appuiNoChartsAvailable => '표시할 차트가 없습니다. 차트 제공 플러그인을 설치하세요.';
+  String get appuiNoChartsAvailable => 'í‘œì‹œí•  ì°¨íŠ¸ê°€ ì—†ìŠµë‹ˆë‹¤. ì°¨íŠ¸ ì œê³µ í”ŒëŸ¬ê·¸ì¸ì„ ì„¤ì¹˜í•˜ì„¸ìš”.';
 
   @override
-  String get appuiLoginToLastFm => '먼저 Last.FM에 로그인해 주세요.';
+  String get appuiLoginToLastFm => 'ë¨¼ì € Last.FMì— ë¡œê·¸ì¸í•´ ì£¼ì„¸ìš”.';
 
   @override
-  String get appuiShowInCarousel => '홈 캐러셀에 표시';
+  String get appuiShowInCarousel => 'í™ˆ ìºëŸ¬ì…€ì— í‘œì‹œ';
 
   @override
-  String get countrySettingTitle => '국가 및 언어';
+  String get countrySettingTitle => 'êµ­ê°€ ë° ì–¸ì–´';
 
   @override
-  String get countrySettingAutoDetect => '국가 자동 감지';
+  String get countrySettingAutoDetect => 'êµ­ê°€ ìžë™ ê°ì§€';
 
   @override
-  String get countrySettingAutoDetectSubtitle => '앱 실행 시 국가를 자동으로 감지합니다.';
+  String get countrySettingAutoDetectSubtitle => 'ì•± ì‹¤í–‰ ì‹œ êµ­ê°€ë¥¼ ìžë™ìœ¼ë¡œ ê°ì§€í•©ë‹ˆë‹¤.';
 
   @override
-  String get countrySettingCountryLabel => '국가';
+  String get countrySettingCountryLabel => 'êµ­ê°€';
 
   @override
-  String get countrySettingLanguageLabel => '언어';
+  String get countrySettingLanguageLabel => 'ì–¸ì–´';
 
   @override
-  String get countrySettingSystemDefault => '시스템 기본값';
+  String get countrySettingSystemDefault => 'ì‹œìŠ¤í…œ ê¸°ë³¸ê°’';
 
   @override
-  String get downloadSettingTitle => '다운로드';
+  String get downloadSettingTitle => 'ë‹¤ìš´ë¡œë“œ';
 
   @override
-  String get downloadSettingQuality => '다운로드 음질';
+  String get downloadSettingQuality => 'ë‹¤ìš´ë¡œë“œ ìŒì§ˆ';
 
   @override
-  String get downloadSettingQualitySubtitle => '다운로드 시 적용할 기본 음질 설정입니다.';
+  String get downloadSettingQualitySubtitle => 'ë‹¤ìš´ë¡œë“œ ì‹œ ì ìš©í•  ê¸°ë³¸ ìŒì§ˆ ì„¤ì •ìž…ë‹ˆë‹¤.';
 
   @override
-  String get downloadSettingFolder => '다운로드 폴더';
+  String get downloadSettingFolder => 'ë‹¤ìš´ë¡œë“œ í´ë”';
 
   @override
-  String get downloadSettingResetFolder => '다운로드 폴더 재설정';
+  String get downloadSettingResetFolder => 'ë‹¤ìš´ë¡œë“œ í´ë” ìž¬ì„¤ì •';
 
   @override
-  String get downloadSettingResetFolderSubtitle => '기본 다운로드 경로로 복원합니다.';
+  String get downloadSettingResetFolderSubtitle => 'ê¸°ë³¸ ë‹¤ìš´ë¡œë“œ ê²½ë¡œë¡œ ë³µì›í•©ë‹ˆë‹¤.';
 
   @override
   String get lastfmTitle => 'Last.FM';
 
   @override
-  String get lastfmScrobbleTracks => '트랙 스크로블';
+  String get lastfmScrobbleTracks => 'íŠ¸ëž™ ìŠ¤í¬ë¡œë¸”';
 
   @override
-  String get lastfmScrobbleTracksSubtitle => '재생한 곡을 Last.FM 프로필에 기록합니다.';
+  String get lastfmScrobbleTracksSubtitle => 'ìž¬ìƒí•œ ê³¡ì„ Last.FM í”„ë¡œí•„ì— ê¸°ë¡í•©ë‹ˆë‹¤.';
 
   @override
-  String get lastfmAuthFirst => '먼저 Last.FM API 인증을 진행하세요.';
+  String get lastfmAuthFirst => 'ë¨¼ì € Last.FM API ì¸ì¦ì„ ì§„í–‰í•˜ì„¸ìš”.';
 
   @override
-  String get lastfmAuthenticatedAs => '인증된 계정:';
+  String get lastfmAuthenticatedAs => 'ì¸ì¦ëœ ê³„ì •:';
 
   @override
-  String get lastfmAuthFailed => '인증 실패:';
+  String get lastfmAuthFailed => 'ì¸ì¦ ì‹¤íŒ¨:';
 
   @override
-  String get lastfmNotAuthenticated => '인증되지 않음';
+  String get lastfmNotAuthenticated => 'ì¸ì¦ë˜ì§€ ì•ŠìŒ';
 
   @override
   String get lastfmSteps =>
-      '인증 단계:\n1. last.fm 계정 생성/로그인\n2. last.fm/api/account/create에서 API Key 생성\n3. API Key와 Secret 입력\n4. \'인증 시작\' 클릭 후 브라우저에서 승인\n5. \'세션 키 저장\' 클릭하여 완료';
+      'ì¸ì¦ ë‹¨ê³„:\n1. last.fm ê³„ì • ìƒì„±/ë¡œê·¸ì¸\n2. last.fm/api/account/createì—ì„œ API Key ìƒì„±\n3. API Keyì™€ Secret ìž…ë ¥\n4. \'ì¸ì¦ ì‹œìž‘\' í´ë¦­ í›„ ë¸Œë¼ìš°ì €ì—ì„œ ìŠ¹ì¸\n5. \'ì„¸ì…˜ í‚¤ ì €ìž¥\' í´ë¦­í•˜ì—¬ ì™„ë£Œ';
 
   @override
   String get lastfmApiKey => 'API Key';
@@ -560,1771 +560,1771 @@ class AppLocalizationsKo extends AppLocalizations {
   String get lastfmApiSecret => 'API Secret';
 
   @override
-  String get lastfmStartAuth => '1. 인증 시작';
+  String get lastfmStartAuth => '1. ì¸ì¦ ì‹œìž‘';
 
   @override
-  String get lastfmGetSession => '2. 세션 키 저장';
+  String get lastfmGetSession => '2. ì„¸ì…˜ í‚¤ ì €ìž¥';
 
   @override
-  String get lastfmRemoveKeys => '키 삭제';
+  String get lastfmRemoveKeys => 'í‚¤ ì‚­ì œ';
 
   @override
-  String get lastfmStartAuthFirst => '먼저 인증을 시작하고 브라우저에서 승인해 주세요.';
+  String get lastfmStartAuthFirst => 'ë¨¼ì € ì¸ì¦ì„ ì‹œìž‘í•˜ê³  ë¸Œë¼ìš°ì €ì—ì„œ ìŠ¹ì¸í•´ ì£¼ì„¸ìš”.';
 
   @override
-  String get localSettingTitle => '로컬 트랙';
+  String get localSettingTitle => 'ë¡œì»¬ íŠ¸ëž™';
 
   @override
-  String get localSettingAutoScan => '시작 시 자동 스캔';
+  String get localSettingAutoScan => 'ì‹œìž‘ ì‹œ ìžë™ ìŠ¤ìº”';
 
   @override
-  String get localSettingAutoScanSubtitle => '앱을 열 때마다 새로운 로컬 파일을 스캔합니다.';
+  String get localSettingAutoScanSubtitle => 'ì•±ì„ ì—´ ë•Œë§ˆë‹¤ ìƒˆë¡œìš´ ë¡œì»¬ íŒŒì¼ì„ ìŠ¤ìº”í•©ë‹ˆë‹¤.';
 
   @override
-  String get localSettingLastScan => '최근 스캔';
+  String get localSettingLastScan => 'ìµœê·¼ ìŠ¤ìº”';
 
   @override
-  String get localSettingNeverScanned => '기록 없음';
+  String get localSettingNeverScanned => 'ê¸°ë¡ ì—†ìŒ';
 
   @override
-  String get localSettingScanInProgress => '스캔 중…';
+  String get localSettingScanInProgress => 'ìŠ¤ìº” ì¤‘â€¦';
 
   @override
-  String get localSettingScanNowSubtitle => '전체 라이브러리를 수동으로 스캔합니다.';
+  String get localSettingScanNowSubtitle => 'ì „ì²´ ë¼ì´ë¸ŒëŸ¬ë¦¬ë¥¼ ìˆ˜ë™ìœ¼ë¡œ ìŠ¤ìº”í•©ë‹ˆë‹¤.';
 
   @override
-  String get localSettingNoFolders => '추가된 폴더가 없습니다. 폴더를 추가하여 스캔을 시작하세요.';
+  String get localSettingNoFolders => 'ì¶”ê°€ëœ í´ë”ê°€ ì—†ìŠµë‹ˆë‹¤. í´ë”ë¥¼ ì¶”ê°€í•˜ì—¬ ìŠ¤ìº”ì„ ì‹œìž‘í•˜ì„¸ìš”.';
 
   @override
-  String get localSettingAddFolder => '폴더 추가';
+  String get localSettingAddFolder => 'í´ë” ì¶”ê°€';
 
   @override
-  String get playerSettingTitle => '플레이어 설정';
+  String get playerSettingTitle => 'í”Œë ˆì´ì–´ ì„¤ì •';
 
   @override
-  String get playerSettingStreamingHeader => '스트리밍';
+  String get playerSettingStreamingHeader => 'ìŠ¤íŠ¸ë¦¬ë°';
 
   @override
-  String get playerSettingStreamQuality => '스트리밍 음질';
+  String get playerSettingStreamQuality => 'ìŠ¤íŠ¸ë¦¬ë° ìŒì§ˆ';
 
   @override
-  String get playerSettingStreamQualitySubtitle => '온라인 재생 시 적용할 기본 비트레이트입니다.';
+  String get playerSettingStreamQualitySubtitle => 'ì˜¨ë¼ì¸ ìž¬ìƒ ì‹œ ì ìš©í•  ê¸°ë³¸ ë¹„íŠ¸ë ˆì´íŠ¸ìž…ë‹ˆë‹¤.';
 
   @override
-  String get playerSettingQualityLow => '낮음';
+  String get playerSettingQualityLow => 'ë‚®ìŒ';
 
   @override
-  String get playerSettingQualityMedium => '중간';
+  String get playerSettingQualityMedium => 'ì¤‘ê°„';
 
   @override
-  String get playerSettingQualityHigh => '높음';
+  String get playerSettingQualityHigh => 'ë†’ìŒ';
 
   @override
-  String get playerSettingPlaybackHeader => '재생';
+  String get playerSettingPlaybackHeader => 'ìž¬ìƒ';
 
   @override
-  String get playerSettingAutoPlay => '자동 재생';
+  String get playerSettingAutoPlay => 'ìžë™ ìž¬ìƒ';
 
   @override
-  String get playerSettingAutoPlaySubtitle => '대기열이 끝나면 유사한 곡을 자동으로 추가합니다.';
+  String get playerSettingAutoPlaySubtitle => 'ëŒ€ê¸°ì—´ì´ ëë‚˜ë©´ ìœ ì‚¬í•œ ê³¡ì„ ìžë™ìœ¼ë¡œ ì¶”ê°€í•©ë‹ˆë‹¤.';
 
   @override
-  String get playerSettingAutoFallback => '자동 폴백 재생';
+  String get playerSettingAutoFallback => 'ìžë™ í´ë°± ìž¬ìƒ';
 
   @override
   String get playerSettingAutoFallbackSubtitle =>
-      '사용 중인 플러그인에 오류가 있을 시 다른 호환 소스를 찾습니다.';
+      'ì‚¬ìš© ì¤‘ì¸ í”ŒëŸ¬ê·¸ì¸ì— ì˜¤ë¥˜ê°€ ìžˆì„ ì‹œ ë‹¤ë¥¸ í˜¸í™˜ ì†ŒìŠ¤ë¥¼ ì°¾ìŠµë‹ˆë‹¤.';
 
   @override
-  String get playerSettingCrossfade => '크로스페이드';
+  String get playerSettingCrossfade => 'í¬ë¡œìŠ¤íŽ˜ì´ë“œ';
 
   @override
-  String get playerSettingCrossfadeOff => '꺼짐';
+  String get playerSettingCrossfadeOff => 'êº¼ì§';
 
   @override
-  String get playerSettingCrossfadeInstant => '곡 전환 즉시';
+  String get playerSettingCrossfadeInstant => 'ê³¡ ì „í™˜ ì¦‰ì‹œ';
 
   @override
   String playerSettingCrossfadeBlend(int seconds) {
-    return '트랙 간 $seconds초 페이드 적용';
+    return 'íŠ¸ëž™ ê°„ $secondsì´ˆ íŽ˜ì´ë“œ ì ìš©';
   }
 
   @override
-  String get playerSettingEqualizer => '이퀄라이저';
+  String get playerSettingEqualizer => 'ì´í€„ë¼ì´ì €';
 
   @override
-  String get playerSettingEqualizerActive => '활성화됨';
+  String get playerSettingEqualizerActive => 'í™œì„±í™”ë¨';
 
   @override
   String playerSettingEqualizerActivePreset(String preset) {
-    return '활성화됨 — $preset 프리셋';
+    return 'í™œì„±í™”ë¨ â€” $preset í”„ë¦¬ì…‹';
   }
 
   @override
-  String get playerSettingEqualizerSubtitle => 'FFmpeg 기반 10밴드 파라메트릭 EQ입니다.';
+  String get playerSettingEqualizerSubtitle => 'FFmpeg ê¸°ë°˜ 10ë°´ë“œ íŒŒë¼ë©”íŠ¸ë¦­ EQìž…ë‹ˆë‹¤.';
 
   @override
-  String get pluginDefaultsTitle => '플러그인 기본 설정';
+  String get pluginDefaultsTitle => 'í”ŒëŸ¬ê·¸ì¸ ê¸°ë³¸ ì„¤ì •';
 
   @override
-  String get pluginDefaultsDiscoverHeader => '검색 소스';
+  String get pluginDefaultsDiscoverHeader => 'ê²€ìƒ‰ ì†ŒìŠ¤';
 
   @override
   String get pluginDefaultsNoResolver =>
-      '콘텐츠 플러그인이 없습니다. 소스를 선택하려면 플러그인을 설치하세요.';
+      'ì½˜í…ì¸  í”ŒëŸ¬ê·¸ì¸ì´ ì—†ìŠµë‹ˆë‹¤. ì†ŒìŠ¤ë¥¼ ì„ íƒí•˜ë ¤ë©´ í”ŒëŸ¬ê·¸ì¸ì„ ì„¤ì¹˜í•˜ì„¸ìš”.';
 
   @override
-  String get pluginDefaultsAutomaticSubtitle => '사용 가능한 첫 번째 소스를 사용합니다.';
+  String get pluginDefaultsAutomaticSubtitle => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì²« ë²ˆì§¸ ì†ŒìŠ¤ë¥¼ ì‚¬ìš©í•©ë‹ˆë‹¤.';
 
   @override
-  String get pluginDefaultsPriorityHeader => '소스 우선순위';
+  String get pluginDefaultsPriorityHeader => 'ì†ŒìŠ¤ ìš°ì„ ìˆœìœ„';
 
   @override
-  String get pluginDefaultsNoPriority => '플러그인을 로드하면 드래그하여 우선순위를 정할 수 있습니다.';
+  String get pluginDefaultsNoPriority => 'í”ŒëŸ¬ê·¸ì¸ì„ ë¡œë“œí•˜ë©´ ë“œëž˜ê·¸í•˜ì—¬ ìš°ì„ ìˆœìœ„ë¥¼ ì •í•  ìˆ˜ ìžˆìŠµë‹ˆë‹¤.';
 
   @override
   String get pluginDefaultsPriorityDesc =>
-      '드래그하여 순서를 변경하세요. 상단에 있을수록 재생 시 먼저 사용됩니다.';
+      'ë“œëž˜ê·¸í•˜ì—¬ ìˆœì„œë¥¼ ë³€ê²½í•˜ì„¸ìš”. ìƒë‹¨ì— ìžˆì„ìˆ˜ë¡ ìž¬ìƒ ì‹œ ë¨¼ì € ì‚¬ìš©ë©ë‹ˆë‹¤.';
 
   @override
-  String get pluginDefaultsLyricsHeader => '가사 우선순위';
+  String get pluginDefaultsLyricsHeader => 'ê°€ì‚¬ ìš°ì„ ìˆœìœ„';
 
   @override
-  String get pluginDefaultsLyricsNone => '설치된 가사 소스가 없습니다.';
+  String get pluginDefaultsLyricsNone => 'ì„¤ì¹˜ëœ ê°€ì‚¬ ì†ŒìŠ¤ê°€ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
-  String get pluginDefaultsLyricsDesc => '가사를 가져올 서비스의 순서를 정하세요.';
+  String get pluginDefaultsLyricsDesc => 'ê°€ì‚¬ë¥¼ ê°€ì ¸ì˜¬ ì„œë¹„ìŠ¤ì˜ ìˆœì„œë¥¼ ì •í•˜ì„¸ìš”.';
 
   @override
-  String get pluginDefaultsSuggestionsHeader => '검색어 추천';
+  String get pluginDefaultsSuggestionsHeader => 'ê²€ìƒ‰ì–´ ì¶”ì²œ';
 
   @override
-  String get pluginDefaultsSuggestionsNone => '설치된 추천 검색어 소스가 없습니다.';
+  String get pluginDefaultsSuggestionsNone => 'ì„¤ì¹˜ëœ ì¶”ì²œ ê²€ìƒ‰ì–´ ì†ŒìŠ¤ê°€ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
-  String get pluginDefaultsSuggestionsHistoryOnlyTitle => '없음';
+  String get pluginDefaultsSuggestionsHistoryOnlyTitle => 'ì—†ìŒ';
 
   @override
-  String get pluginDefaultsSuggestionsHistoryOnlySubtitle => '검색 기록만 사용합니다.';
+  String get pluginDefaultsSuggestionsHistoryOnlySubtitle => 'ê²€ìƒ‰ ê¸°ë¡ë§Œ ì‚¬ìš©í•©ë‹ˆë‹¤.';
 
   @override
-  String get storageSettingTitle => '저장공간';
+  String get storageSettingTitle => 'ì €ìž¥ê³µê°„';
 
   @override
-  String get storageClearHistoryEvery => '기록 삭제 주기';
+  String get storageClearHistoryEvery => 'ê¸°ë¡ ì‚­ì œ ì£¼ê¸°';
 
   @override
-  String get storageClearHistorySubtitle => '일정 기간이 지난 청취 기록을 자동으로 삭제합니다.';
+  String get storageClearHistorySubtitle => 'ì¼ì • ê¸°ê°„ì´ ì§€ë‚œ ì²­ì·¨ ê¸°ë¡ì„ ìžë™ìœ¼ë¡œ ì‚­ì œí•©ë‹ˆë‹¤.';
 
   @override
   String storageDays(int count) {
-    return '$count일';
+    return '$countì¼';
   }
 
   @override
   String storageBackupCreatedAt(String path) {
-    return '백업 생성 위치: $path';
+    return 'ë°±ì—… ìƒì„± ìœ„ì¹˜: $path';
   }
 
   @override
   String storageBackupShareFailed(String error) {
-    return '백업 공유 실패: $error';
+    return 'ë°±ì—… ê³µìœ  ì‹¤íŒ¨: $error';
   }
 
   @override
-  String get storageRestoreBackup => '백업 복구';
+  String get storageRestoreBackup => 'ë°±ì—… ë³µêµ¬';
 
   @override
-  String get storageRestoreBackupSubtitle => '백업 파일로부터 데이터와 설정을 복원합니다.';
+  String get storageRestoreBackupSubtitle => 'ë°±ì—… íŒŒì¼ë¡œë¶€í„° ë°ì´í„°ì™€ ì„¤ì •ì„ ë³µì›í•©ë‹ˆë‹¤.';
 
   @override
-  String get storageAutoBackup => '자동 백업';
+  String get storageAutoBackup => 'ìžë™ ë°±ì—…';
 
   @override
-  String get storageAutoLyrics => '가사 자동 저장';
+  String get storageAutoLyrics => 'ê°€ì‚¬ ìžë™ ì €ìž¥';
 
   @override
-  String get storageAutoLyricsSubtitle => '재생 시 가사를 자동으로 기기에 저장합니다.';
+  String get storageAutoLyricsSubtitle => 'ìž¬ìƒ ì‹œ ê°€ì‚¬ë¥¼ ìžë™ìœ¼ë¡œ ê¸°ê¸°ì— ì €ìž¥í•©ë‹ˆë‹¤.';
 
   @override
-  String get storageResetApp => '앱 초기화';
+  String get storageResetApp => 'ì•± ì´ˆê¸°í™”';
 
   @override
-  String get storageResetConfirmTitle => '초기화 확인';
+  String get storageResetConfirmTitle => 'ì´ˆê¸°í™” í™•ì¸';
 
   @override
-  String get storageResetButton => '초기화';
+  String get storageResetButton => 'ì´ˆê¸°í™”';
 
   @override
-  String get storageRestoreOptionsTitle => '복구 옵션';
+  String get storageRestoreOptionsTitle => 'ë³µêµ¬ ì˜µì…˜';
 
   @override
-  String get storageRestoreContinue => '계속';
+  String get storageRestoreContinue => 'ê³„ì†';
 
   @override
-  String get storageRestoreConfirmTitle => '복구 진행 확인';
+  String get storageRestoreConfirmTitle => 'ë³µêµ¬ ì§„í–‰ í™•ì¸';
 
   @override
-  String get storageRestoreYes => '네, 복구합니다';
+  String get storageRestoreYes => 'ë„¤, ë³µêµ¬í•©ë‹ˆë‹¤';
 
   @override
-  String get storageRestoring => '데이터를 복구하는 중…\n잠시만 기다려 주세요.';
+  String get storageRestoring => 'ë°ì´í„°ë¥¼ ë³µêµ¬í•˜ëŠ” ì¤‘â€¦\nìž ì‹œë§Œ ê¸°ë‹¤ë ¤ ì£¼ì„¸ìš”.';
 
   @override
-  String get storageRestoreFailedTitle => '복구 실패';
+  String get storageRestoreFailedTitle => 'ë³µêµ¬ ì‹¤íŒ¨';
 
   @override
-  String get updateSettingTitle => '업데이트';
+  String get updateSettingTitle => 'ì—…ë°ì´íŠ¸';
 
   @override
-  String get updateCheckForUpdates => '업데이트 확인';
+  String get updateCheckForUpdates => 'ì—…ë°ì´íŠ¸ í™•ì¸';
 
   @override
-  String get updateCheckSubtitle => '최신 버전이 있는지 확인합니다.';
+  String get updateCheckSubtitle => 'ìµœì‹  ë²„ì „ì´ ìžˆëŠ”ì§€ í™•ì¸í•©ë‹ˆë‹¤.';
 
   @override
-  String get updateAutoNotify => '업데이트 자동 알림';
+  String get updateAutoNotify => 'ì—…ë°ì´íŠ¸ ìžë™ ì•Œë¦¼';
 
   @override
-  String get updateAutoNotifySubtitle => '새 버전이 있을 시 앱 시작 시 알려줍니다.';
+  String get updateAutoNotifySubtitle => 'ìƒˆ ë²„ì „ì´ ìžˆì„ ì‹œ ì•± ì‹œìž‘ ì‹œ ì•Œë ¤ì¤ë‹ˆë‹¤.';
 
   @override
-  String get updateCheckTitle => '버전 확인';
+  String get updateCheckTitle => 'ë²„ì „ í™•ì¸';
 
   @override
-  String get updateUpToDate => '최신 버전입니다!';
+  String get updateUpToDate => 'ìµœì‹  ë²„ì „ìž…ë‹ˆë‹¤!';
 
   @override
-  String get updateViewPreRelease => '최신 프리릴리즈 확인';
+  String get updateViewPreRelease => 'ìµœì‹  í”„ë¦¬ë¦´ë¦¬ì¦ˆ í™•ì¸';
 
   @override
   String updateCurrentVersion(String curr, String build) {
-    return '현재 버전: $curr + $build';
+    return 'í˜„ìž¬ ë²„ì „: $curr + $build';
   }
 
   @override
-  String get updateNewVersionAvailable => '새로운 버전의 Bloomee🌸가 출시되었습니다!';
+  String get updateNewVersionAvailable => 'ìƒˆë¡œìš´ ë²„ì „ì˜ ViberrrðŸŒ¸ê°€ ì¶œì‹œë˜ì—ˆìŠµë‹ˆë‹¤!';
 
   @override
   String updateVersion(String ver, String build) {
-    return '버전: $ver+$build';
+    return 'ë²„ì „: $ver+$build';
   }
 
   @override
-  String get updateDownloadNow => '지금 다운로드';
+  String get updateDownloadNow => 'ì§€ê¸ˆ ë‹¤ìš´ë¡œë“œ';
 
   @override
-  String get updateChecking => '업데이트 확인 중...';
+  String get updateChecking => 'ì—…ë°ì´íŠ¸ í™•ì¸ ì¤‘...';
 
   @override
-  String get timerTitle => '취침 예약';
+  String get timerTitle => 'ì·¨ì¹¨ ì˜ˆì•½';
 
   @override
-  String get timerInterludeMessage => '잠시 후 음악이 멈춥니다…';
+  String get timerInterludeMessage => 'ìž ì‹œ í›„ ìŒì•…ì´ ë©ˆì¶¥ë‹ˆë‹¤â€¦';
 
   @override
-  String get timerHours => '시간';
+  String get timerHours => 'ì‹œê°„';
 
   @override
-  String get timerMinutes => '분';
+  String get timerMinutes => 'ë¶„';
 
   @override
-  String get timerSeconds => '초';
+  String get timerSeconds => 'ì´ˆ';
 
   @override
-  String get timerStop => '타이머 중지';
+  String get timerStop => 'íƒ€ì´ë¨¸ ì¤‘ì§€';
 
   @override
-  String get timerFinishedMessage => '음악이 멈췄습니다. 좋은 꿈 꾸세요 🥰.';
+  String get timerFinishedMessage => 'ìŒì•…ì´ ë©ˆì·„ìŠµë‹ˆë‹¤. ì¢‹ì€ ê¿ˆ ê¾¸ì„¸ìš” ðŸ¥°.';
 
   @override
-  String get timerGotIt => '확인';
+  String get timerGotIt => 'í™•ì¸';
 
   @override
-  String get timerSetTimeError => '시간을 설정해 주세요';
+  String get timerSetTimeError => 'ì‹œê°„ì„ ì„¤ì •í•´ ì£¼ì„¸ìš”';
 
   @override
-  String get timerStart => '타이머 시작';
+  String get timerStart => 'íƒ€ì´ë¨¸ ì‹œìž‘';
 
   @override
-  String get notificationsTitle => '알림';
+  String get notificationsTitle => 'ì•Œë¦¼';
 
   @override
-  String get recentsTitle => '감상 기록';
+  String get recentsTitle => 'ê°ìƒ ê¸°ë¡';
 
   @override
   String playlistByCreator(String creator) {
-    return '$creator 작성';
+    return '$creator ìž‘ì„±';
   }
 
   @override
-  String get playlistYou => '사용자';
+  String get playlistYou => 'ì‚¬ìš©ìž';
 
   @override
-  String get pluginManagerTitle => '플러그인';
+  String get pluginManagerTitle => 'í”ŒëŸ¬ê·¸ì¸';
 
   @override
-  String get pluginManagerEmpty => '설치된 플러그인이 없습니다.\n+ 아이콘을 눌러 .bex 파일을 추가하세요.';
+  String get pluginManagerEmpty => 'ì„¤ì¹˜ëœ í”ŒëŸ¬ê·¸ì¸ì´ ì—†ìŠµë‹ˆë‹¤.\n+ ì•„ì´ì½˜ì„ ëˆŒëŸ¬ .bex íŒŒì¼ì„ ì¶”ê°€í•˜ì„¸ìš”.';
 
   @override
-  String get pluginManagerFilterAll => '전체';
+  String get pluginManagerFilterAll => 'ì „ì²´';
 
   @override
-  String get pluginManagerFilterContent => '콘텐츠 소스';
+  String get pluginManagerFilterContent => 'ì½˜í…ì¸  ì†ŒìŠ¤';
 
   @override
-  String get pluginManagerFilterCharts => '차트 제공';
+  String get pluginManagerFilterCharts => 'ì°¨íŠ¸ ì œê³µ';
 
   @override
-  String get pluginManagerFilterLyrics => '가사 제공';
+  String get pluginManagerFilterLyrics => 'ê°€ì‚¬ ì œê³µ';
 
   @override
-  String get pluginManagerFilterSuggestions => '검색어 추천';
+  String get pluginManagerFilterSuggestions => 'ê²€ìƒ‰ì–´ ì¶”ì²œ';
 
   @override
-  String get pluginManagerFilterImporters => '데이터 가져오기';
+  String get pluginManagerFilterImporters => 'ë°ì´í„° ê°€ì ¸ì˜¤ê¸°';
 
   @override
-  String get pluginManagerTooltipRefresh => '새로고침';
+  String get pluginManagerTooltipRefresh => 'ìƒˆë¡œê³ ì¹¨';
 
   @override
-  String get pluginManagerTooltipInstall => '플러그인 설치';
+  String get pluginManagerTooltipInstall => 'í”ŒëŸ¬ê·¸ì¸ ì„¤ì¹˜';
 
   @override
-  String get pluginManagerNoMatch => '일치하는 플러그인이 없습니다';
+  String get pluginManagerNoMatch => 'ì¼ì¹˜í•˜ëŠ” í”ŒëŸ¬ê·¸ì¸ì´ ì—†ìŠµë‹ˆë‹¤';
 
   @override
   String pluginManagerPickFailed(String error) {
-    return '파일 선택 실패: $error';
+    return 'íŒŒì¼ ì„ íƒ ì‹¤íŒ¨: $error';
   }
 
   @override
-  String get pluginManagerInstalling => '플러그인 설치 중...';
+  String get pluginManagerInstalling => 'í”ŒëŸ¬ê·¸ì¸ ì„¤ì¹˜ ì¤‘...';
 
   @override
-  String get pluginManagerTypeContentResolver => '콘텐츠 리졸버';
+  String get pluginManagerTypeContentResolver => 'ì½˜í…ì¸  ë¦¬ì¡¸ë²„';
 
   @override
-  String get pluginManagerTypeChartProvider => '차트 제공자';
+  String get pluginManagerTypeChartProvider => 'ì°¨íŠ¸ ì œê³µìž';
 
   @override
-  String get pluginManagerTypeLyricsProvider => '가사 제공자';
+  String get pluginManagerTypeLyricsProvider => 'ê°€ì‚¬ ì œê³µìž';
 
   @override
-  String get pluginManagerTypeSuggestionProvider => '검색어 추천';
+  String get pluginManagerTypeSuggestionProvider => 'ê²€ìƒ‰ì–´ ì¶”ì²œ';
 
   @override
-  String get pluginManagerTypeContentImporter => '콘텐츠 임포터';
+  String get pluginManagerTypeContentImporter => 'ì½˜í…ì¸  ìž„í¬í„°';
 
   @override
-  String get pluginManagerDeleteTitle => '플러그인 삭제';
+  String get pluginManagerDeleteTitle => 'í”ŒëŸ¬ê·¸ì¸ ì‚­ì œ';
 
   @override
   String pluginManagerDeleteMessage(String name) {
-    return '\"$name\"을(를) 정말 삭제하시겠습니까?';
+    return '\"$name\"ì„(ë¥¼) ì •ë§ ì‚­ì œí•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
   }
 
   @override
-  String get pluginManagerDeleteAction => '삭제';
+  String get pluginManagerDeleteAction => 'ì‚­ì œ';
 
   @override
-  String get pluginManagerCancel => '취소';
+  String get pluginManagerCancel => 'ì·¨ì†Œ';
 
   @override
-  String get pluginManagerEnablePlugin => '플러그인 활성화';
+  String get pluginManagerEnablePlugin => 'í”ŒëŸ¬ê·¸ì¸ í™œì„±í™”';
 
   @override
-  String get pluginManagerUnloadPlugin => '플러그인 해제';
+  String get pluginManagerUnloadPlugin => 'í”ŒëŸ¬ê·¸ì¸ í•´ì œ';
 
   @override
-  String get pluginManagerDeleting => '삭제 중...';
+  String get pluginManagerDeleting => 'ì‚­ì œ ì¤‘...';
 
   @override
-  String get pluginManagerApiKeysTitle => 'API 키';
+  String get pluginManagerApiKeysTitle => 'API í‚¤';
 
   @override
-  String get pluginManagerApiKeysSaved => 'API 키 저장됨';
+  String get pluginManagerApiKeysSaved => 'API í‚¤ ì €ìž¥ë¨';
 
   @override
-  String get pluginManagerSave => '저장';
+  String get pluginManagerSave => 'ì €ìž¥';
 
   @override
-  String get pluginManagerDetailVersion => '버전';
+  String get pluginManagerDetailVersion => 'ë²„ì „';
 
   @override
-  String get pluginManagerDetailType => '유형';
+  String get pluginManagerDetailType => 'ìœ í˜•';
 
   @override
-  String get pluginManagerDetailPublisher => '게시자';
+  String get pluginManagerDetailPublisher => 'ê²Œì‹œìž';
 
   @override
-  String get pluginManagerDetailLastUpdated => '최근 업데이트';
+  String get pluginManagerDetailLastUpdated => 'ìµœê·¼ ì—…ë°ì´íŠ¸';
 
   @override
-  String get pluginManagerDetailCreated => '생성일';
+  String get pluginManagerDetailCreated => 'ìƒì„±ì¼';
 
   @override
-  String get pluginManagerDetailHomepage => '홈페이지';
+  String get pluginManagerDetailHomepage => 'í™ˆíŽ˜ì´ì§€';
 
   @override
-  String get pluginManagerDeleteStorageTitle => '데이터도 삭제하시겠습니까?';
+  String get pluginManagerDeleteStorageTitle => 'ë°ì´í„°ë„ ì‚­ì œí•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
 
   @override
   String pluginManagerDeleteStorageMessage(String name) {
-    return '\"$name\"에 저장된 API 키와 설정 데이터도 삭제할까요?';
+    return '\"$name\"ì— ì €ìž¥ëœ API í‚¤ì™€ ì„¤ì • ë°ì´í„°ë„ ì‚­ì œí• ê¹Œìš”?';
   }
 
   @override
-  String get pluginManagerDeleteStorageKeep => '데이터 유지';
+  String get pluginManagerDeleteStorageKeep => 'ë°ì´í„° ìœ ì§€';
 
   @override
-  String get pluginManagerDeleteStorageRemove => '데이터 삭제';
+  String get pluginManagerDeleteStorageRemove => 'ë°ì´í„° ì‚­ì œ';
 
   @override
-  String get segmentsSheetTitle => '구간 정보';
+  String get segmentsSheetTitle => 'êµ¬ê°„ ì •ë³´';
 
   @override
-  String get segmentsSheetEmpty => '사용 가능한 구간이 없습니다';
+  String get segmentsSheetEmpty => 'ì‚¬ìš© ê°€ëŠ¥í•œ êµ¬ê°„ì´ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get segmentsSheetUntitled => '제목 없는 구간';
+  String get segmentsSheetUntitled => 'ì œëª© ì—†ëŠ” êµ¬ê°„';
 
   @override
-  String get smartReplaceTitle => '스마트 교체';
+  String get smartReplaceTitle => 'ìŠ¤ë§ˆíŠ¸ êµì²´';
 
   @override
   String smartReplaceSubtitle(String title) {
-    return '\"$title\" 트랙을 대체할 재생 가능한 곡을 찾아 플레이리스트 정보를 업데이트합니다.';
+    return '\"$title\" íŠ¸ëž™ì„ ëŒ€ì²´í•  ìž¬ìƒ ê°€ëŠ¥í•œ ê³¡ì„ ì°¾ì•„ í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ì •ë³´ë¥¼ ì—…ë°ì´íŠ¸í•©ë‹ˆë‹¤.';
   }
 
   @override
-  String get smartReplaceClose => '닫기';
+  String get smartReplaceClose => 'ë‹«ê¸°';
 
   @override
-  String get smartReplaceNoMatch => '대체 항목을 찾지 못함';
+  String get smartReplaceNoMatch => 'ëŒ€ì²´ í•­ëª©ì„ ì°¾ì§€ ëª»í•¨';
 
   @override
-  String get smartReplaceNoMatchSubtitle => '로드된 플러그인 중 충분히 일치하는 곡이 없습니다.';
+  String get smartReplaceNoMatchSubtitle => 'ë¡œë“œëœ í”ŒëŸ¬ê·¸ì¸ ì¤‘ ì¶©ë¶„ížˆ ì¼ì¹˜í•˜ëŠ” ê³¡ì´ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
-  String get smartReplaceBestMatch => '가장 유사한 곡';
+  String get smartReplaceBestMatch => 'ê°€ìž¥ ìœ ì‚¬í•œ ê³¡';
 
   @override
-  String get smartReplaceSearchFailed => '검색 실패';
+  String get smartReplaceSearchFailed => 'ê²€ìƒ‰ ì‹¤íŒ¨';
 
   @override
   String smartReplaceApplyFailed(String error) {
-    return '교체 실패: $error';
+    return 'êµì²´ ì‹¤íŒ¨: $error';
   }
 
   @override
   String smartReplaceApplied(String queue) {
-    return '대체 곡이 적용되었습니다$queue.';
+    return 'ëŒ€ì²´ ê³¡ì´ ì ìš©ë˜ì—ˆìŠµë‹ˆë‹¤$queue.';
   }
 
   @override
-  String get smartReplaceQueueUpdated => ' (대기열 포함)';
+  String get smartReplaceQueueUpdated => ' (ëŒ€ê¸°ì—´ í¬í•¨)';
 
   @override
-  String get playerUnknownQueue => '알 수 없음';
+  String get playerUnknownQueue => 'ì•Œ ìˆ˜ ì—†ìŒ';
 
   @override
   String playerLiked(String title) {
-    return '$title 곡을 좋아함에 추가했습니다!';
+    return '$title ê³¡ì„ ì¢‹ì•„í•¨ì— ì¶”ê°€í–ˆìŠµë‹ˆë‹¤!';
   }
 
   @override
   String playerUnliked(String title) {
-    return '$title 곡을 좋아함에서 해제했습니다!';
+    return '$title ê³¡ì„ ì¢‹ì•„í•¨ì—ì„œ í•´ì œí–ˆìŠµë‹ˆë‹¤!';
   }
 
   @override
-  String get offlineNoDownloads => '다운로드한 곡 없음';
+  String get offlineNoDownloads => 'ë‹¤ìš´ë¡œë“œí•œ ê³¡ ì—†ìŒ';
 
   @override
-  String get offlineTitle => '오프라인';
+  String get offlineTitle => 'ì˜¤í”„ë¼ì¸';
 
   @override
-  String get offlineSearchHint => '내 곡 검색...';
+  String get offlineSearchHint => 'ë‚´ ê³¡ ê²€ìƒ‰...';
 
   @override
-  String get offlineRefreshTooltip => '목록 새로고침';
+  String get offlineRefreshTooltip => 'ëª©ë¡ ìƒˆë¡œê³ ì¹¨';
 
   @override
-  String get offlineCloseSearch => '검색 닫기';
+  String get offlineCloseSearch => 'ê²€ìƒ‰ ë‹«ê¸°';
 
   @override
-  String get offlineSearchTooltip => '검색';
+  String get offlineSearchTooltip => 'ê²€ìƒ‰';
 
   @override
-  String get offlineOpenFailed => '오프라인 트랙을 열 수 없습니다. 새로고침 후 다시 시도해 주세요.';
+  String get offlineOpenFailed => 'ì˜¤í”„ë¼ì¸ íŠ¸ëž™ì„ ì—´ ìˆ˜ ì—†ìŠµë‹ˆë‹¤. ìƒˆë¡œê³ ì¹¨ í›„ ë‹¤ì‹œ ì‹œë„í•´ ì£¼ì„¸ìš”.';
 
   @override
-  String get offlinePlayFailed => '재생할 수 없습니다.';
+  String get offlinePlayFailed => 'ìž¬ìƒí•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
   String albumViewTrackCount(int count) {
-    return '곡 $count개';
+    return 'ê³¡ $countê°œ';
   }
 
   @override
-  String get albumViewLoadFailed => '앨범 정보를 불러오지 못했습니다';
+  String get albumViewLoadFailed => 'ì•¨ë²” ì •ë³´ë¥¼ ë¶ˆëŸ¬ì˜¤ì§€ ëª»í–ˆìŠµë‹ˆë‹¤';
 
   @override
-  String get aboutCraftingSubtitle => '코드로 음악적 감성을 만듭니다.';
+  String get aboutCraftingSubtitle => 'ì½”ë“œë¡œ ìŒì•…ì  ê°ì„±ì„ ë§Œë“­ë‹ˆë‹¤.';
 
   @override
-  String get aboutFollowGitHub => 'GitHub 팔로우';
+  String get aboutFollowGitHub => 'GitHub íŒ”ë¡œìš°';
 
   @override
-  String get aboutSendInquiry => '비즈니스 문의';
+  String get aboutSendInquiry => 'ë¹„ì¦ˆë‹ˆìŠ¤ ë¬¸ì˜';
 
   @override
-  String get aboutCreativeHighlights => '업데이트 및 주요 소식';
+  String get aboutCreativeHighlights => 'ì—…ë°ì´íŠ¸ ë° ì£¼ìš” ì†Œì‹';
 
   @override
-  String get aboutTipQuote => 'Bloomee가 마음에 드시나요? 소중한 후원이 더 멋진 발전을 만듭니다. 🌸';
+  String get aboutTipQuote => 'Viberrrê°€ ë§ˆìŒì— ë“œì‹œë‚˜ìš”? ì†Œì¤‘í•œ í›„ì›ì´ ë” ë©‹ì§„ ë°œì „ì„ ë§Œë“­ë‹ˆë‹¤. ðŸŒ¸';
 
   @override
-  String get aboutTipButton => '후원하기';
+  String get aboutTipButton => 'í›„ì›í•˜ê¸°';
 
   @override
-  String get aboutTipDesc => '지속적인 앱 개선에 힘을 보태주세요.';
+  String get aboutTipDesc => 'ì§€ì†ì ì¸ ì•± ê°œì„ ì— íž˜ì„ ë³´íƒœì£¼ì„¸ìš”.';
 
   @override
   String get aboutGitHub => 'GitHub';
 
   @override
-  String get songInfoSectionDetails => '곡 정보';
+  String get songInfoSectionDetails => 'ê³¡ ì •ë³´';
 
   @override
-  String get songInfoSectionTechnical => '기술적 정보';
+  String get songInfoSectionTechnical => 'ê¸°ìˆ ì  ì •ë³´';
 
   @override
-  String get songInfoSectionActions => '작업';
+  String get songInfoSectionActions => 'ìž‘ì—…';
 
   @override
-  String get songInfoLabelTitle => '제목';
+  String get songInfoLabelTitle => 'ì œëª©';
 
   @override
-  String get songInfoLabelArtist => '아티스트';
+  String get songInfoLabelArtist => 'ì•„í‹°ìŠ¤íŠ¸';
 
   @override
-  String get songInfoLabelAlbum => '앨범';
+  String get songInfoLabelAlbum => 'ì•¨ë²”';
 
   @override
-  String get songInfoLabelDuration => '길이';
+  String get songInfoLabelDuration => 'ê¸¸ì´';
 
   @override
-  String get songInfoLabelSource => '소스';
+  String get songInfoLabelSource => 'ì†ŒìŠ¤';
 
   @override
-  String get songInfoLabelMediaId => '미디어 ID';
+  String get songInfoLabelMediaId => 'ë¯¸ë””ì–´ ID';
 
   @override
-  String get songInfoLabelPluginId => '플러그인 ID';
+  String get songInfoLabelPluginId => 'í”ŒëŸ¬ê·¸ì¸ ID';
 
   @override
-  String get songInfoCopyId => 'ID 복사';
+  String get songInfoCopyId => 'ID ë³µì‚¬';
 
   @override
-  String get songInfoCopyLink => '링크 복사';
+  String get songInfoCopyLink => 'ë§í¬ ë³µì‚¬';
 
   @override
-  String get songInfoOpenBrowser => '브라우저에서 열기';
+  String get songInfoOpenBrowser => 'ë¸Œë¼ìš°ì €ì—ì„œ ì—´ê¸°';
 
   @override
-  String get songInfoIdCopied => '미디어 ID 복사됨';
+  String get songInfoIdCopied => 'ë¯¸ë””ì–´ ID ë³µì‚¬ë¨';
 
   @override
-  String get songInfoLinkCopied => '링크 복사됨';
+  String get songInfoLinkCopied => 'ë§í¬ ë³µì‚¬ë¨';
 
   @override
-  String get songInfoNoLink => '사용 가능한 링크 없음';
+  String get songInfoNoLink => 'ì‚¬ìš© ê°€ëŠ¥í•œ ë§í¬ ì—†ìŒ';
 
   @override
-  String get songInfoOpenFailed => '링크를 열지 못했습니다';
+  String get songInfoOpenFailed => 'ë§í¬ë¥¼ ì—´ì§€ ëª»í–ˆìŠµë‹ˆë‹¤';
 
   @override
-  String get songInfoUpdateMetadata => '최신 메타데이터 가져오기';
+  String get songInfoUpdateMetadata => 'ìµœì‹  ë©”íƒ€ë°ì´í„° ê°€ì ¸ì˜¤ê¸°';
 
   @override
-  String get songInfoMetadataUpdated => '정보 업데이트 완료';
+  String get songInfoMetadataUpdated => 'ì •ë³´ ì—…ë°ì´íŠ¸ ì™„ë£Œ';
 
   @override
-  String get songInfoMetadataUpdateFailed => '정보 업데이트 실패';
+  String get songInfoMetadataUpdateFailed => 'ì •ë³´ ì—…ë°ì´íŠ¸ ì‹¤íŒ¨';
 
   @override
-  String get songInfoMetadataUnavailable => '이 소스는 정보 새로고침을 지원하지 않습니다';
+  String get songInfoMetadataUnavailable => 'ì´ ì†ŒìŠ¤ëŠ” ì •ë³´ ìƒˆë¡œê³ ì¹¨ì„ ì§€ì›í•˜ì§€ ì•ŠìŠµë‹ˆë‹¤';
 
   @override
-  String get songInfoSearchTitle => '이 노래로 검색';
+  String get songInfoSearchTitle => 'ì´ ë…¸ëž˜ë¡œ ê²€ìƒ‰';
 
   @override
-  String get songInfoSearchArtist => '이 아티스트로 검색';
+  String get songInfoSearchArtist => 'ì´ ì•„í‹°ìŠ¤íŠ¸ë¡œ ê²€ìƒ‰';
 
   @override
-  String get songInfoSearchAlbum => '이 앨범으로 검색';
+  String get songInfoSearchAlbum => 'ì´ ì•¨ë²”ìœ¼ë¡œ ê²€ìƒ‰';
 
   @override
-  String get eqTitle => '이퀄라이저';
+  String get eqTitle => 'ì´í€„ë¼ì´ì €';
 
   @override
-  String get chartNoItems => '차트 데이터가 없습니다';
+  String get chartNoItems => 'ì°¨íŠ¸ ë°ì´í„°ê°€ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get chartLoadFailed => '차트를 불러오지 못했습니다';
+  String get chartLoadFailed => 'ì°¨íŠ¸ë¥¼ ë¶ˆëŸ¬ì˜¤ì§€ ëª»í–ˆìŠµë‹ˆë‹¤';
 
   @override
-  String get chartPlay => '재생';
+  String get chartPlay => 'ìž¬ìƒ';
 
   @override
-  String get chartResolving => '곡 매칭 중';
+  String get chartResolving => 'ê³¡ ë§¤ì¹­ ì¤‘';
 
   @override
-  String get chartReady => '준비 완료';
+  String get chartReady => 'ì¤€ë¹„ ì™„ë£Œ';
 
   @override
-  String get chartAddToPlaylist => '플레이리스트에 추가';
+  String get chartAddToPlaylist => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ì— ì¶”ê°€';
 
   @override
-  String get chartNoResolver => '재생을 위한 콘텐츠 플러그인이 없습니다.';
+  String get chartNoResolver => 'ìž¬ìƒì„ ìœ„í•œ ì½˜í…ì¸  í”ŒëŸ¬ê·¸ì¸ì´ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
-  String get chartResolveFailed => '곡을 찾지 못해 직접 검색으로 전환합니다...';
+  String get chartResolveFailed => 'ê³¡ì„ ì°¾ì§€ ëª»í•´ ì§ì ‘ ê²€ìƒ‰ìœ¼ë¡œ ì „í™˜í•©ë‹ˆë‹¤...';
 
   @override
-  String get chartNoResolverAdd => '설치된 플러그인이 없습니다.';
+  String get chartNoResolverAdd => 'ì„¤ì¹˜ëœ í”ŒëŸ¬ê·¸ì¸ì´ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
-  String get chartNoMatch => '일치하는 곡이 없습니다. 수동 검색을 사용해 주세요.';
+  String get chartNoMatch => 'ì¼ì¹˜í•˜ëŠ” ê³¡ì´ ì—†ìŠµë‹ˆë‹¤. ìˆ˜ë™ ê²€ìƒ‰ì„ ì‚¬ìš©í•´ ì£¼ì„¸ìš”.';
 
   @override
-  String get chartStatPeak => '최고';
+  String get chartStatPeak => 'ìµœê³ ';
 
   @override
-  String get chartStatWeeks => '주간';
+  String get chartStatWeeks => 'ì£¼ê°„';
 
   @override
-  String get chartStatChange => '변동';
+  String get chartStatChange => 'ë³€ë™';
 
   @override
   String menuSharePreparing(String title) {
-    return '$title 공유 준비 중...';
+    return '$title ê³µìœ  ì¤€ë¹„ ì¤‘...';
   }
 
   @override
-  String get menuOpenLinkFailed => '링크를 열 수 없습니다';
+  String get menuOpenLinkFailed => 'ë§í¬ë¥¼ ì—´ ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get localMusicFolders => '음악 폴더';
+  String get localMusicFolders => 'ìŒì•… í´ë”';
 
   @override
-  String get localMusicRemoveFolder => '폴더 제거';
+  String get localMusicRemoveFolder => 'í´ë” ì œê±°';
 
   @override
-  String get localMusicCloseSearch => '검색 닫기';
+  String get localMusicCloseSearch => 'ê²€ìƒ‰ ë‹«ê¸°';
 
   @override
-  String get localMusicOpenSearch => '검색';
+  String get localMusicOpenSearch => 'ê²€ìƒ‰';
 
   @override
-  String get localMusicNoMusicFound => '로컬 음악이 없습니다';
+  String get localMusicNoMusicFound => 'ë¡œì»¬ ìŒì•…ì´ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get localMusicNoSearchResults => '검색 결과가 없습니다.';
+  String get localMusicNoSearchResults => 'ê²€ìƒ‰ ê²°ê³¼ê°€ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
   String localMusicTrackCount(int count) {
-    return '곡 $count개';
+    return 'ê³¡ $countê°œ';
   }
 
   @override
-  String get importSongsTitle => '곡 가져오기';
+  String get importSongsTitle => 'ê³¡ ê°€ì ¸ì˜¤ê¸°';
 
   @override
   String get importNoPluginsLoaded =>
-      '가져오기 플러그인이 없습니다. 외부 플레이리스트를 가져오려면 플러그인을 설치하세요.';
+      'ê°€ì ¸ì˜¤ê¸° í”ŒëŸ¬ê·¸ì¸ì´ ì—†ìŠµë‹ˆë‹¤. ì™¸ë¶€ í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ë¥¼ ê°€ì ¸ì˜¤ë ¤ë©´ í”ŒëŸ¬ê·¸ì¸ì„ ì„¤ì¹˜í•˜ì„¸ìš”.';
 
   @override
-  String get importBloomeeFiles => 'Bloomee 파일 가져오기';
+  String get importViberrrFiles => 'Viberrr íŒŒì¼ ê°€ì ¸ì˜¤ê¸°';
 
   @override
-  String get importM3UFiles => 'M3U 플레이리스트 가져오기';
+  String get importM3UFiles => 'M3U í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ê°€ì ¸ì˜¤ê¸°';
 
   @override
-  String get importM3UNameDialogTitle => '플레이리스트 이름';
+  String get importM3UNameDialogTitle => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ì´ë¦„';
 
   @override
-  String get importM3UNameHint => '이름을 입력하세요';
+  String get importM3UNameHint => 'ì´ë¦„ì„ ìž…ë ¥í•˜ì„¸ìš”';
 
   @override
-  String get importM3UNoTracks => 'M3U 파일에서 유효한 곡을 찾지 못했습니다.';
+  String get importM3UNoTracks => 'M3U íŒŒì¼ì—ì„œ ìœ íš¨í•œ ê³¡ì„ ì°¾ì§€ ëª»í–ˆìŠµë‹ˆë‹¤.';
 
   @override
-  String get importNoteTitle => '주의';
+  String get importNoteTitle => 'ì£¼ì˜';
 
   @override
   String get importNoteMessage =>
-      'Bloomee에서 생성한 파일만 정상적으로 가져올 수 있습니다. 계속하시겠습니까?';
+      'Viberrrì—ì„œ ìƒì„±í•œ íŒŒì¼ë§Œ ì •ìƒì ìœ¼ë¡œ ê°€ì ¸ì˜¬ ìˆ˜ ìžˆìŠµë‹ˆë‹¤. ê³„ì†í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
 
   @override
-  String get importTitle => '가져오기';
+  String get importTitle => 'ê°€ì ¸ì˜¤ê¸°';
 
   @override
-  String get importCheckingUrl => 'URL 확인 중...';
+  String get importCheckingUrl => 'URL í™•ì¸ ì¤‘...';
 
   @override
-  String get importFetchingTracks => '곡 목록 가져오는 중...';
+  String get importFetchingTracks => 'ê³¡ ëª©ë¡ ê°€ì ¸ì˜¤ëŠ” ì¤‘...';
 
   @override
-  String get importSavingToLibrary => '보관함에 저장 중...';
+  String get importSavingToLibrary => 'ë³´ê´€í•¨ì— ì €ìž¥ ì¤‘...';
 
   @override
-  String get importPasteUrlHint => '가져올 플레이리스트 또는 앨범 URL 입력';
+  String get importPasteUrlHint => 'ê°€ì ¸ì˜¬ í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ë˜ëŠ” ì•¨ë²” URL ìž…ë ¥';
 
   @override
-  String get importAction => '가져오기';
+  String get importAction => 'ê°€ì ¸ì˜¤ê¸°';
 
   @override
   String importTrackCount(int count) {
-    return '곡 $count개';
+    return 'ê³¡ $countê°œ';
   }
 
   @override
   String importResolvingProgress(int done, int total) {
-    return '매칭 중: $done / $total';
+    return 'ë§¤ì¹­ ì¤‘: $done / $total';
   }
 
   @override
   String importSaveTracks(int count) {
-    return '$count곡 저장';
+    return '$countê³¡ ì €ìž¥';
   }
 
   @override
   String importTracksSaved(int count) {
-    return '$count곡 저장됨!';
+    return '$countê³¡ ì €ìž¥ë¨!';
   }
 
   @override
-  String get importDone => '완료';
+  String get importDone => 'ì™„ë£Œ';
 
   @override
-  String get importMore => '추가 가져오기';
+  String get importMore => 'ì¶”ê°€ ê°€ì ¸ì˜¤ê¸°';
 
   @override
-  String get importUnknownError => '알 수 없는 오류';
+  String get importUnknownError => 'ì•Œ ìˆ˜ ì—†ëŠ” ì˜¤ë¥˜';
 
   @override
-  String get importTryAgain => '다시 시도';
+  String get importTryAgain => 'ë‹¤ì‹œ ì‹œë„';
 
   @override
-  String get importSkipTrack => '이 트랙 건너뛰기';
+  String get importSkipTrack => 'ì´ íŠ¸ëž™ ê±´ë„ˆë›°ê¸°';
 
   @override
-  String get importMatchOptions => '매치 옵션';
+  String get importMatchOptions => 'ë§¤ì¹˜ ì˜µì…˜';
 
   @override
-  String get importSkipped => '건너뜀';
+  String get importSkipped => 'ê±´ë„ˆëœ€';
 
   @override
-  String get importReorderTip => '길게 눌러 순서를 변경하세요';
+  String get importReorderTip => 'ê¸¸ê²Œ ëˆŒëŸ¬ ìˆœì„œë¥¼ ë³€ê²½í•˜ì„¸ìš”';
 
   @override
-  String get importErrorCannotHandleUrl => '이 플러그인이 처리할 수 없는 URL입니다.';
+  String get importErrorCannotHandleUrl => 'ì´ í”ŒëŸ¬ê·¸ì¸ì´ ì²˜ë¦¬í•  ìˆ˜ ì—†ëŠ” URLìž…ë‹ˆë‹¤.';
 
   @override
-  String get importErrorUnexpectedResponse => '플러그인에서 예상치 못한 응답을 받았습니다.';
+  String get importErrorUnexpectedResponse => 'í”ŒëŸ¬ê·¸ì¸ì—ì„œ ì˜ˆìƒì¹˜ ëª»í•œ ì‘ë‹µì„ ë°›ì•˜ìŠµë‹ˆë‹¤.';
 
   @override
   String importErrorFailedToCheck(String error) {
-    return 'URL 확인 실패: $error';
+    return 'URL í™•ì¸ ì‹¤íŒ¨: $error';
   }
 
   @override
   String importErrorFailedToFetchInfo(String error) {
-    return '정보 가져오기 실패: $error';
+    return 'ì •ë³´ ê°€ì ¸ì˜¤ê¸° ì‹¤íŒ¨: $error';
   }
 
   @override
   String importErrorFailedToFetchTracks(String error) {
-    return '곡 가져오기 실패: $error';
+    return 'ê³¡ ê°€ì ¸ì˜¤ê¸° ì‹¤íŒ¨: $error';
   }
 
   @override
   String importErrorFailedToSave(String error) {
-    return '플레이리스트 저장 실패: $error';
+    return 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ ì €ìž¥ ì‹¤íŒ¨: $error';
   }
 
   @override
-  String get playlistPinToTop => '맨 위에 고정';
+  String get playlistPinToTop => 'ë§¨ ìœ„ì— ê³ ì •';
 
   @override
-  String get playlistUnpin => '고정 해제';
+  String get playlistUnpin => 'ê³ ì • í•´ì œ';
 
   @override
-  String get snackbarInvalidFileFormat => '유효하지 않은 파일 형식';
+  String get snackbarInvalidFileFormat => 'ìœ íš¨í•˜ì§€ ì•Šì€ íŒŒì¼ í˜•ì‹';
 
   @override
-  String get snackbarProcessingFile => '파일 처리 중...';
+  String get snackbarProcessingFile => 'íŒŒì¼ ì²˜ë¦¬ ì¤‘...';
 
   @override
-  String get pluginManagerTabInstalled => '설치됨';
+  String get pluginManagerTabInstalled => 'ì„¤ì¹˜ë¨';
 
   @override
-  String get pluginManagerTabStore => '플러그인 스토어';
+  String get pluginManagerTabStore => 'í”ŒëŸ¬ê·¸ì¸ ìŠ¤í† ì–´';
 
   @override
-  String get pluginManagerSelectPackage => '플러그인 패키지(.bex) 선택';
+  String get pluginManagerSelectPackage => 'í”ŒëŸ¬ê·¸ì¸ íŒ¨í‚¤ì§€(.bex) ì„ íƒ';
 
   @override
-  String get pluginManagerOutdatedManifest => '오래된 버전의 플러그인입니다. 업데이트를 권장합니다.';
+  String get pluginManagerOutdatedManifest => 'ì˜¤ëž˜ëœ ë²„ì „ì˜ í”ŒëŸ¬ê·¸ì¸ìž…ë‹ˆë‹¤. ì—…ë°ì´íŠ¸ë¥¼ ê¶Œìž¥í•©ë‹ˆë‹¤.';
 
   @override
-  String get pluginManagerStatusActive => '활성';
+  String get pluginManagerStatusActive => 'í™œì„±';
 
   @override
-  String get pluginManagerStatusInactive => '비활성';
+  String get pluginManagerStatusInactive => 'ë¹„í™œì„±';
 
   @override
-  String get pluginRepositoryAddTitle => '저장소 추가';
+  String get pluginRepositoryAddTitle => 'ì €ìž¥ì†Œ ì¶”ê°€';
 
   @override
-  String get pluginRepositoryAddSubtitle => '플러그인 저장소 JSON URL을 입력하세요.';
+  String get pluginRepositoryAddSubtitle => 'í”ŒëŸ¬ê·¸ì¸ ì €ìž¥ì†Œ JSON URLì„ ìž…ë ¥í•˜ì„¸ìš”.';
 
   @override
-  String get pluginRepositoryAddAction => '저장소 추가';
+  String get pluginRepositoryAddAction => 'ì €ìž¥ì†Œ ì¶”ê°€';
 
   @override
-  String get pluginRepositoryTitle => '플러-그인 저장소';
+  String get pluginRepositoryTitle => 'í”ŒëŸ¬-ê·¸ì¸ ì €ìž¥ì†Œ';
 
   @override
-  String get pluginRepositorySubtitle => '원격 저장소를 추가하여 탐색하세요.';
+  String get pluginRepositorySubtitle => 'ì›ê²© ì €ìž¥ì†Œë¥¼ ì¶”ê°€í•˜ì—¬ íƒìƒ‰í•˜ì„¸ìš”.';
 
   @override
-  String get pluginRepositoryEmpty => '추가된 저장소가 없습니다.';
+  String get pluginRepositoryEmpty => 'ì¶”ê°€ëœ ì €ìž¥ì†Œê°€ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
-  String get pluginRepositoryUnknownUpdate => '업데이트 정보 없음';
+  String get pluginRepositoryUnknownUpdate => 'ì—…ë°ì´íŠ¸ ì •ë³´ ì—†ìŒ';
 
   @override
-  String get pluginRepositoryNoDescription => '설명이 없습니다.';
+  String get pluginRepositoryNoDescription => 'ì„¤ëª…ì´ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
-  String get pluginRepositoryUrlCopied => '클립보드에 복사됨';
+  String get pluginRepositoryUrlCopied => 'í´ë¦½ë³´ë“œì— ë³µì‚¬ë¨';
 
   @override
   String pluginRepositoryPluginsCount(int count) {
-    return '플러그인 $count개';
+    return 'í”ŒëŸ¬ê·¸ì¸ $countê°œ';
   }
 
   @override
   String pluginRepositoryUpdatedOn(String date) {
-    return '$date 업데이트됨';
+    return '$date ì—…ë°ì´íŠ¸ë¨';
   }
 
   @override
   String pluginRepositoryAvailableCount(int count) {
-    return '$count개의 플러그인 설치 가능';
+    return '$countê°œì˜ í”ŒëŸ¬ê·¸ì¸ ì„¤ì¹˜ ê°€ëŠ¥';
   }
 
   @override
-  String get pluginRepositoryOutdatedManifest => '매니페스트 버전이 낮아 기능이 제한될 수 있습니다.';
+  String get pluginRepositoryOutdatedManifest => 'ë§¤ë‹ˆíŽ˜ìŠ¤íŠ¸ ë²„ì „ì´ ë‚®ì•„ ê¸°ëŠ¥ì´ ì œí•œë  ìˆ˜ ìžˆìŠµë‹ˆë‹¤.';
 
   @override
-  String get pluginRepositoryUnknownPublisher => '알 수 없는 게시자';
+  String get pluginRepositoryUnknownPublisher => 'ì•Œ ìˆ˜ ì—†ëŠ” ê²Œì‹œìž';
 
   @override
-  String get pluginRepositoryActionRetry => '다시 시도';
+  String get pluginRepositoryActionRetry => 'ë‹¤ì‹œ ì‹œë„';
 
   @override
-  String get pluginRepositoryActionOutdated => '업데이트 필요';
+  String get pluginRepositoryActionOutdated => 'ì—…ë°ì´íŠ¸ í•„ìš”';
 
   @override
-  String get pluginRepositoryActionInstalled => '설치됨';
+  String get pluginRepositoryActionInstalled => 'ì„¤ì¹˜ë¨';
 
   @override
-  String get pluginRepositoryActionInstall => '설치';
+  String get pluginRepositoryActionInstall => 'ì„¤ì¹˜';
 
   @override
-  String get pluginRepositoryActionUnavailable => '사용 불가';
+  String get pluginRepositoryActionUnavailable => 'ì‚¬ìš© ë¶ˆê°€';
 
   @override
-  String get pluginRepositoryInstallFailed => '설치에 실패했습니다.';
+  String get pluginRepositoryInstallFailed => 'ì„¤ì¹˜ì— ì‹¤íŒ¨í–ˆìŠµë‹ˆë‹¤.';
 
   @override
   String pluginRepositoryDownloadFailed(String name) {
-    return '$name 다운로드 실패.';
+    return '$name ë‹¤ìš´ë¡œë“œ ì‹¤íŒ¨.';
   }
 
   @override
-  String get pluginRepositoryErrorLoad => '저장소를 불러올 수 없습니다.';
+  String get pluginRepositoryErrorLoad => 'ì €ìž¥ì†Œë¥¼ ë¶ˆëŸ¬ì˜¬ ìˆ˜ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
-  String get pluginRepositoryErrorInvalid => '잘못된 저장소 파일 형식입니다.';
+  String get pluginRepositoryErrorInvalid => 'ìž˜ëª»ëœ ì €ìž¥ì†Œ íŒŒì¼ í˜•ì‹ìž…ë‹ˆë‹¤.';
 
   @override
-  String get pluginRepositoryErrorRemove => '저장소 제거에 실패했습니다.';
+  String get pluginRepositoryErrorRemove => 'ì €ìž¥ì†Œ ì œê±°ì— ì‹¤íŒ¨í–ˆìŠµë‹ˆë‹¤.';
 
   @override
   String smartReplaceAppliedPlaylistsSummary(int count, String queue) {
-    return '$count개의 플레이리스트에서 곡이 교체되었습니다$queue.';
+    return '$countê°œì˜ í”Œë ˆì´ë¦¬ìŠ¤íŠ¸ì—ì„œ ê³¡ì´ êµì²´ë˜ì—ˆìŠµë‹ˆë‹¤$queue.';
   }
 
   @override
-  String get lyricsSearchFieldLabel => '가사 검색...';
+  String get lyricsSearchFieldLabel => 'ê°€ì‚¬ ê²€ìƒ‰...';
 
   @override
-  String get lyricsSearchEmptyPrompt => '곡명 또는 아티스트명을 입력해 가사를 찾으세요.';
+  String get lyricsSearchEmptyPrompt => 'ê³¡ëª… ë˜ëŠ” ì•„í‹°ìŠ¤íŠ¸ëª…ì„ ìž…ë ¥í•´ ê°€ì‚¬ë¥¼ ì°¾ìœ¼ì„¸ìš”.';
 
   @override
   String lyricsSearchNoResults(String query) {
-    return '\"$query\"에 대한 가사가 없습니다';
+    return '\"$query\"ì— ëŒ€í•œ ê°€ì‚¬ê°€ ì—†ìŠµë‹ˆë‹¤';
   }
 
   @override
-  String get lyricsSearchApplied => '가사 적용 완료';
+  String get lyricsSearchApplied => 'ê°€ì‚¬ ì ìš© ì™„ë£Œ';
 
   @override
-  String get lyricsSearchFetchFailed => '가사를 가져오지 못했습니다';
+  String get lyricsSearchFetchFailed => 'ê°€ì‚¬ë¥¼ ê°€ì ¸ì˜¤ì§€ ëª»í–ˆìŠµë‹ˆë‹¤';
 
   @override
-  String get lyricsSearchPreview => '미리보기';
+  String get lyricsSearchPreview => 'ë¯¸ë¦¬ë³´ê¸°';
 
   @override
-  String get lyricsSearchPreviewTooltip => '가사 미리보기';
+  String get lyricsSearchPreviewTooltip => 'ê°€ì‚¬ ë¯¸ë¦¬ë³´ê¸°';
 
   @override
-  String get lyricsSearchSynced => '동기화됨';
+  String get lyricsSearchSynced => 'ë™ê¸°í™”ë¨';
 
   @override
-  String get lyricsSearchPreviewLoadFailed => '가사를 불러오지 못했습니다.';
+  String get lyricsSearchPreviewLoadFailed => 'ê°€ì‚¬ë¥¼ ë¶ˆëŸ¬ì˜¤ì§€ ëª»í–ˆìŠµë‹ˆë‹¤.';
 
   @override
-  String get lyricsSearchApplyAction => '가사 적용';
+  String get lyricsSearchApplyAction => 'ê°€ì‚¬ ì ìš©';
 
   @override
-  String get lyricsSettingsSearchTitle => '커스텀 가사 검색';
+  String get lyricsSettingsSearchTitle => 'ì»¤ìŠ¤í…€ ê°€ì‚¬ ê²€ìƒ‰';
 
   @override
-  String get lyricsSettingsSearchSubtitle => '온라인에서 다른 가사 찾기';
+  String get lyricsSettingsSearchSubtitle => 'ì˜¨ë¼ì¸ì—ì„œ ë‹¤ë¥¸ ê°€ì‚¬ ì°¾ê¸°';
 
   @override
-  String get lyricsSettingsSyncTitle => '동기화 조절 (지연/오프셋)';
+  String get lyricsSettingsSyncTitle => 'ë™ê¸°í™” ì¡°ì ˆ (ì§€ì—°/ì˜¤í”„ì…‹)';
 
   @override
-  String get lyricsSettingsSyncSubtitle => '가사 싱크가 맞지 않을 때 수정하세요';
+  String get lyricsSettingsSyncSubtitle => 'ê°€ì‚¬ ì‹±í¬ê°€ ë§žì§€ ì•Šì„ ë•Œ ìˆ˜ì •í•˜ì„¸ìš”';
 
   @override
-  String get lyricsSettingsSaveTitle => '오프라인 저장';
+  String get lyricsSettingsSaveTitle => 'ì˜¤í”„ë¼ì¸ ì €ìž¥';
 
   @override
-  String get lyricsSettingsSaveSubtitle => '가사를 기기에 저장합니다';
+  String get lyricsSettingsSaveSubtitle => 'ê°€ì‚¬ë¥¼ ê¸°ê¸°ì— ì €ìž¥í•©ë‹ˆë‹¤';
 
   @override
-  String get lyricsSettingsDeleteTitle => '저장된 가사 삭제';
+  String get lyricsSettingsDeleteTitle => 'ì €ìž¥ëœ ê°€ì‚¬ ì‚­ì œ';
 
   @override
-  String get lyricsSettingsDeleteSubtitle => '저장된 오프라인 가사 데이터 삭제';
+  String get lyricsSettingsDeleteSubtitle => 'ì €ìž¥ëœ ì˜¤í”„ë¼ì¸ ê°€ì‚¬ ë°ì´í„° ì‚­ì œ';
 
   @override
-  String get lyricsSyncTapToReset => '초기화하려면 탭하세요';
+  String get lyricsSyncTapToReset => 'ì´ˆê¸°í™”í•˜ë ¤ë©´ íƒ­í•˜ì„¸ìš”';
 
   @override
-  String get upNextTitle => '다음 재생 예정';
+  String get upNextTitle => 'ë‹¤ìŒ ìž¬ìƒ ì˜ˆì •';
 
   @override
   String upNextItemsInQueue(int count) {
-    return '대기열에 $count곡 있음';
+    return 'ëŒ€ê¸°ì—´ì— $countê³¡ ìžˆìŒ';
   }
 
   @override
-  String get tooltipCopyToClipboard => '클립보드에 복사';
+  String get tooltipCopyToClipboard => 'í´ë¦½ë³´ë“œì— ë³µì‚¬';
 
   @override
-  String get snackbarCopiedToClipboard => '복사되었습니다';
+  String get snackbarCopiedToClipboard => 'ë³µì‚¬ë˜ì—ˆìŠµë‹ˆë‹¤';
 
   @override
-  String get tooltipSongInfo => '곡 정보';
+  String get tooltipSongInfo => 'ê³¡ ì •ë³´';
 
   @override
-  String get snackbarCannotDeletePlayingSong => '현재 재생 중인 곡은 삭제할 수 없습니다';
+  String get snackbarCannotDeletePlayingSong => 'í˜„ìž¬ ìž¬ìƒ ì¤‘ì¸ ê³¡ì€ ì‚­ì œí•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get playerLoopOff => '반복 안 함';
+  String get playerLoopOff => 'ë°˜ë³µ ì•ˆ í•¨';
 
   @override
-  String get playerLoopOne => '한 곡 반복';
+  String get playerLoopOne => 'í•œ ê³¡ ë°˜ë³µ';
 
   @override
-  String get playerLoopAll => '전체 반복';
+  String get playerLoopAll => 'ì „ì²´ ë°˜ë³µ';
 
   @override
-  String get snackbarOpeningAlbumPage => '원본 앨범 페이지를 엽니다.';
+  String get snackbarOpeningAlbumPage => 'ì›ë³¸ ì•¨ë²” íŽ˜ì´ì§€ë¥¼ ì—½ë‹ˆë‹¤.';
 
   @override
   String updateAvailableBody(String ver, String build) {
-    return '새로운 버전의 Bloomee🌸가 출시되었습니다!\n\n버전: $ver+$build';
+    return 'ìƒˆë¡œìš´ ë²„ì „ì˜ ViberrrðŸŒ¸ê°€ ì¶œì‹œë˜ì—ˆìŠµë‹ˆë‹¤!\n\në²„ì „: $ver+$build';
   }
 
   @override
   String pluginSnackbarInstalled(String id) {
-    return '플러그인 \"$id\" 설치됨';
+    return 'í”ŒëŸ¬ê·¸ì¸ \"$id\" ì„¤ì¹˜ë¨';
   }
 
   @override
   String pluginSnackbarDeleted(String id) {
-    return '플러그인 \"$id\" 삭제됨';
+    return 'í”ŒëŸ¬ê·¸ì¸ \"$id\" ì‚­ì œë¨';
   }
 
   @override
-  String get pluginBootstrapTitle => 'Bloomee 설정 중';
+  String get pluginBootstrapTitle => 'Viberrr ì„¤ì • ì¤‘';
 
   @override
   String pluginBootstrapProgress(int percent) {
-    return '플러그인 엔진 설정 중... $percent%';
+    return 'í”ŒëŸ¬ê·¸ì¸ ì—”ì§„ ì„¤ì • ì¤‘... $percent%';
   }
 
   @override
-  String get pluginBootstrapHint => '이 과정은 처음 한 번만 진행됩니다.';
+  String get pluginBootstrapHint => 'ì´ ê³¼ì •ì€ ì²˜ìŒ í•œ ë²ˆë§Œ ì§„í–‰ë©ë‹ˆë‹¤.';
 
   @override
-  String get backupSave => '백업을 JSON으로 저장';
+  String get backupSave => 'ë°±ì—…ì„ JSONìœ¼ë¡œ ì €ìž¥';
 
   @override
-  String get backupShare => 'JSON 백업 공유';
+  String get backupShare => 'JSON ë°±ì—… ê³µìœ ';
 
   @override
   String get backupPortableDetails =>
-      '재생목록, 좋아요, 저장한 컬렉션, 기록 및 다른 기기로 옮길 수 있는 설정이 포함됩니다. 오디오 파일, 계정 및 기기 폴더는 제외됩니다.';
+      'ìž¬ìƒëª©ë¡, ì¢‹ì•„ìš”, ì €ìž¥í•œ ì»¬ë ‰ì…˜, ê¸°ë¡ ë° ë‹¤ë¥¸ ê¸°ê¸°ë¡œ ì˜®ê¸¸ ìˆ˜ ìžˆëŠ” ì„¤ì •ì´ í¬í•¨ë©ë‹ˆë‹¤. ì˜¤ë””ì˜¤ íŒŒì¼, ê³„ì • ë° ê¸°ê¸° í´ë”ëŠ” ì œì™¸ë©ë‹ˆë‹¤.';
 
   @override
-  String get backupHistories => '재생 및 검색 기록';
+  String get backupHistories => 'ìž¬ìƒ ë° ê²€ìƒ‰ ê¸°ë¡';
 
   @override
-  String get backupPreferences => '다른 기기로 옮길 수 있는 설정';
+  String get backupPreferences => 'ë‹¤ë¥¸ ê¸°ê¸°ë¡œ ì˜®ê¸¸ ìˆ˜ ìžˆëŠ” ì„¤ì •';
 
   @override
-  String get backupNewCopy => '새 재생목록으로 가져오기';
+  String get backupNewCopy => 'ìƒˆ ìž¬ìƒëª©ë¡ìœ¼ë¡œ ê°€ì ¸ì˜¤ê¸°';
 
   @override
-  String get backupMerge => '기존 데이터와 병합';
+  String get backupMerge => 'ê¸°ì¡´ ë°ì´í„°ì™€ ë³‘í•©';
 
   @override
-  String get backupReplace => '선택한 항목 바꾸기';
+  String get backupReplace => 'ì„ íƒí•œ í•­ëª© ë°”ê¾¸ê¸°';
 
   @override
   String get backupMergeDetails =>
-      '기존 트랙, 메타데이터 및 설정은 유지됩니다. 누락된 트랙은 파일 순서대로 끝에 추가됩니다. 좋아요는 병합됩니다.';
+      'ê¸°ì¡´ íŠ¸ëž™, ë©”íƒ€ë°ì´í„° ë° ì„¤ì •ì€ ìœ ì§€ë©ë‹ˆë‹¤. ëˆ„ë½ëœ íŠ¸ëž™ì€ íŒŒì¼ ìˆœì„œëŒ€ë¡œ ëì— ì¶”ê°€ë©ë‹ˆë‹¤. ì¢‹ì•„ìš”ëŠ” ë³‘í•©ë©ë‹ˆë‹¤.';
 
   @override
   String get backupReplaceWarning =>
-      '선택한 항목을 바꿉니다. 라이브러리를 선택하면 기존 재생목록과 좋아요도 바뀝니다. 선택하지 않은 항목과 기기 파일은 유지됩니다. 먼저 비공개 복구 사본이 생성됩니다.';
+      'ì„ íƒí•œ í•­ëª©ì„ ë°”ê¿‰ë‹ˆë‹¤. ë¼ì´ë¸ŒëŸ¬ë¦¬ë¥¼ ì„ íƒí•˜ë©´ ê¸°ì¡´ ìž¬ìƒëª©ë¡ê³¼ ì¢‹ì•„ìš”ë„ ë°”ë€ë‹ˆë‹¤. ì„ íƒí•˜ì§€ ì•Šì€ í•­ëª©ê³¼ ê¸°ê¸° íŒŒì¼ì€ ìœ ì§€ë©ë‹ˆë‹¤. ë¨¼ì € ë¹„ê³µê°œ ë³µêµ¬ ì‚¬ë³¸ì´ ìƒì„±ë©ë‹ˆë‹¤.';
 
   @override
   String get backupAutoDetails =>
-      '비공개 복구 사본 7개를 보관합니다. 앱을 열 때 확인하며, 24시간에 최대 한 번 생성합니다. 앱을 삭제하면 이 사본도 삭제됩니다.';
+      'ë¹„ê³µê°œ ë³µêµ¬ ì‚¬ë³¸ 7ê°œë¥¼ ë³´ê´€í•©ë‹ˆë‹¤. ì•±ì„ ì—´ ë•Œ í™•ì¸í•˜ë©°, 24ì‹œê°„ì— ìµœëŒ€ í•œ ë²ˆ ìƒì„±í•©ë‹ˆë‹¤. ì•±ì„ ì‚­ì œí•˜ë©´ ì´ ì‚¬ë³¸ë„ ì‚­ì œë©ë‹ˆë‹¤.';
 
   @override
   String get backupLocationDetails =>
-      '‘백업 저장’으로 저장 위치를 선택하세요. 비공개 복구 사본은 앱 내부에 보관됩니다.';
+      'â€˜ë°±ì—… ì €ìž¥â€™ìœ¼ë¡œ ì €ìž¥ ìœ„ì¹˜ë¥¼ ì„ íƒí•˜ì„¸ìš”. ë¹„ê³µê°œ ë³µêµ¬ ì‚¬ë³¸ì€ ì•± ë‚´ë¶€ì— ë³´ê´€ë©ë‹ˆë‹¤.';
 
   @override
   String get backupResetDetails =>
-      '다음 앱 시작 시 데이터베이스의 모든 데이터를 초기화합니다. 다운로드한 오디오 파일과 설치된 플러그인 파일은 기기에 남습니다. 먼저 비공개 복구 사본이 생성됩니다.';
+      'ë‹¤ìŒ ì•± ì‹œìž‘ ì‹œ ë°ì´í„°ë² ì´ìŠ¤ì˜ ëª¨ë“  ë°ì´í„°ë¥¼ ì´ˆê¸°í™”í•©ë‹ˆë‹¤. ë‹¤ìš´ë¡œë“œí•œ ì˜¤ë””ì˜¤ íŒŒì¼ê³¼ ì„¤ì¹˜ëœ í”ŒëŸ¬ê·¸ì¸ íŒŒì¼ì€ ê¸°ê¸°ì— ë‚¨ìŠµë‹ˆë‹¤. ë¨¼ì € ë¹„ê³µê°œ ë³µêµ¬ ì‚¬ë³¸ì´ ìƒì„±ë©ë‹ˆë‹¤.';
 
   @override
-  String get backupResetPending => '초기화가 예약되었습니다. Bloomee를 닫았다가 다시 열면 완료됩니다.';
+  String get backupResetPending => 'ì´ˆê¸°í™”ê°€ ì˜ˆì•½ë˜ì—ˆìŠµë‹ˆë‹¤. Viberrrë¥¼ ë‹«ì•˜ë‹¤ê°€ ë‹¤ì‹œ ì—´ë©´ ì™„ë£Œë©ë‹ˆë‹¤.';
 
   @override
   String backupPreviewCounts(int playlists, int tracks) {
-    return '재생목록: $playlists개 · 트랙: $tracks개';
+    return 'ìž¬ìƒëª©ë¡: $playlistsê°œ Â· íŠ¸ëž™: $tracksê°œ';
   }
 
   @override
   String backupImportResult(
       int playlists, int tracks, int history, int settings) {
-    return '가져오기 완료. 생성된 재생목록: $playlists개, 추가된 트랙 항목: $tracks개, 추가된 기록: $history개, 적용된 설정: $settings개.';
+    return 'ê°€ì ¸ì˜¤ê¸° ì™„ë£Œ. ìƒì„±ëœ ìž¬ìƒëª©ë¡: $playlistsê°œ, ì¶”ê°€ëœ íŠ¸ëž™ í•­ëª©: $tracksê°œ, ì¶”ê°€ëœ ê¸°ë¡: $historyê°œ, ì ìš©ëœ ì„¤ì •: $settingsê°œ.';
   }
 
   @override
   String get backupRefreshFailed =>
-      '데이터를 가져왔습니다. 모든 설정을 새로 적용하려면 Bloomee를 닫았다가 다시 여세요.';
+      'ë°ì´í„°ë¥¼ ê°€ì ¸ì™”ìŠµë‹ˆë‹¤. ëª¨ë“  ì„¤ì •ì„ ìƒˆë¡œ ì ìš©í•˜ë ¤ë©´ Viberrrë¥¼ ë‹«ì•˜ë‹¤ê°€ ë‹¤ì‹œ ì—¬ì„¸ìš”.';
 
   @override
-  String get backupRecoveryCopies => '복구 사본';
+  String get backupRecoveryCopies => 'ë³µêµ¬ ì‚¬ë³¸';
 
   @override
-  String get backupNoRecoveryCopies => '아직 복구 사본이 없습니다.';
+  String get backupNoRecoveryCopies => 'ì•„ì§ ë³µêµ¬ ì‚¬ë³¸ì´ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
-  String get backupRecoveryAutomatic => '자동 백업';
+  String get backupRecoveryAutomatic => 'ìžë™ ë°±ì—…';
 
   @override
-  String get backupRecoveryBeforeImport => '가져오기 전';
+  String get backupRecoveryBeforeImport => 'ê°€ì ¸ì˜¤ê¸° ì „';
 
   @override
-  String get backupRecoveryBeforeReset => '초기화 전';
+  String get backupRecoveryBeforeReset => 'ì´ˆê¸°í™” ì „';
 
   @override
-  String get backupCancelReset => '초기화 취소';
+  String get backupCancelReset => 'ì´ˆê¸°í™” ì·¨ì†Œ';
 
   @override
-  String get libraryRecoveryTitle => '사라진 라이브러리 복구';
+  String get libraryRecoveryTitle => 'ì‚¬ë¼ì§„ ë¼ì´ë¸ŒëŸ¬ë¦¬ ë³µêµ¬';
 
   @override
-  String get libraryRecoverySubtitle => '이전 버전에서 보관된 재생목록과 다운로드 기록을 찾습니다.';
+  String get libraryRecoverySubtitle => 'ì´ì „ ë²„ì „ì—ì„œ ë³´ê´€ëœ ìž¬ìƒëª©ë¡ê³¼ ë‹¤ìš´ë¡œë“œ ê¸°ë¡ì„ ì°¾ìŠµë‹ˆë‹¤.';
 
   @override
   String get libraryRecoveryChooseSource =>
-      '검색할 보관된 데이터베이스를 선택하세요. 현재 라이브러리와 원본 파일은 유지됩니다.';
+      'ê²€ìƒ‰í•  ë³´ê´€ëœ ë°ì´í„°ë² ì´ìŠ¤ë¥¼ ì„ íƒí•˜ì„¸ìš”. í˜„ìž¬ ë¼ì´ë¸ŒëŸ¬ë¦¬ì™€ ì›ë³¸ íŒŒì¼ì€ ìœ ì§€ë©ë‹ˆë‹¤.';
 
   @override
   String get libraryRecoveryNoSources =>
-      '보관된 데이터베이스를 찾지 못했습니다. 오디오 파일만으로는 원래 어떤 재생목록에 속했는지 복구할 수 없습니다.';
+      'ë³´ê´€ëœ ë°ì´í„°ë² ì´ìŠ¤ë¥¼ ì°¾ì§€ ëª»í–ˆìŠµë‹ˆë‹¤. ì˜¤ë””ì˜¤ íŒŒì¼ë§Œìœ¼ë¡œëŠ” ì›ëž˜ ì–´ë–¤ ìž¬ìƒëª©ë¡ì— ì†í–ˆëŠ”ì§€ ë³µêµ¬í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
   String libraryRecoverySummary(
       int tracks, int playlists, int downloads, int unavailable) {
-    return '트랙 $tracks개, 재생목록 $playlists개, 다운로드 기록 $downloads개를 찾았습니다. 현재 사용할 수 없는 파일은 $unavailable개이며, 해당 기록은 유지됩니다.';
+    return 'íŠ¸ëž™ $tracksê°œ, ìž¬ìƒëª©ë¡ $playlistsê°œ, ë‹¤ìš´ë¡œë“œ ê¸°ë¡ $downloadsê°œë¥¼ ì°¾ì•˜ìŠµë‹ˆë‹¤. í˜„ìž¬ ì‚¬ìš©í•  ìˆ˜ ì—†ëŠ” íŒŒì¼ì€ $unavailableê°œì´ë©°, í•´ë‹¹ ê¸°ë¡ì€ ìœ ì§€ë©ë‹ˆë‹¤.';
   }
 
   @override
   String libraryRecoveryWarnings(int broken) {
-    return '이 사본에서 복구하지 못한 손상된 재생목록 참조: $broken개.';
+    return 'ì´ ì‚¬ë³¸ì—ì„œ ë³µêµ¬í•˜ì§€ ëª»í•œ ì†ìƒëœ ìž¬ìƒëª©ë¡ ì°¸ì¡°: $brokenê°œ.';
   }
 
   @override
   String get libraryRecoveryMergeDetails =>
-      '복구하면 누락된 트랙, 재생목록 항목 및 다운로드 기록이 추가됩니다. 기존 재생목록, 파일 연결 및 설정은 유지됩니다. 먼저 복구 사본이 생성됩니다. 다른 보관 사본에 라이브러리의 나머지 데이터가 있다면 해당 사본으로 반복하세요.';
+      'ë³µêµ¬í•˜ë©´ ëˆ„ë½ëœ íŠ¸ëž™, ìž¬ìƒëª©ë¡ í•­ëª© ë° ë‹¤ìš´ë¡œë“œ ê¸°ë¡ì´ ì¶”ê°€ë©ë‹ˆë‹¤. ê¸°ì¡´ ìž¬ìƒëª©ë¡, íŒŒì¼ ì—°ê²° ë° ì„¤ì •ì€ ìœ ì§€ë©ë‹ˆë‹¤. ë¨¼ì € ë³µêµ¬ ì‚¬ë³¸ì´ ìƒì„±ë©ë‹ˆë‹¤. ë‹¤ë¥¸ ë³´ê´€ ì‚¬ë³¸ì— ë¼ì´ë¸ŒëŸ¬ë¦¬ì˜ ë‚˜ë¨¸ì§€ ë°ì´í„°ê°€ ìžˆë‹¤ë©´ í•´ë‹¹ ì‚¬ë³¸ìœ¼ë¡œ ë°˜ë³µí•˜ì„¸ìš”.';
 
   @override
-  String get libraryRecoveryMerge => '복구한 라이브러리 병합';
+  String get libraryRecoveryMerge => 'ë³µêµ¬í•œ ë¼ì´ë¸ŒëŸ¬ë¦¬ ë³‘í•©';
 
   @override
   String libraryRecoveryComplete(int entries, int downloads) {
-    return '복구 완료. 추가된 재생목록 항목: $entries개, 다운로드 기록: $downloads개.';
+    return 'ë³µêµ¬ ì™„ë£Œ. ì¶”ê°€ëœ ìž¬ìƒëª©ë¡ í•­ëª©: $entriesê°œ, ë‹¤ìš´ë¡œë“œ ê¸°ë¡: $downloadsê°œ.';
   }
 
   @override
-  String get backupStartupFailed => 'Bloomee를 시작할 수 없습니다';
+  String get backupStartupFailed => 'Viberrrë¥¼ ì‹œìž‘í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
 
   @override
   String get backupStartupFailedDetails =>
-      '데이터베이스를 자동으로 복구하거나 바꾸지 않고 시작을 중단했습니다. 앱을 닫고 다시 시도하세요. 이 오류를 보고할 때 앱 데이터를 보관해 주세요.';
+      'ë°ì´í„°ë² ì´ìŠ¤ë¥¼ ìžë™ìœ¼ë¡œ ë³µêµ¬í•˜ê±°ë‚˜ ë°”ê¾¸ì§€ ì•Šê³  ì‹œìž‘ì„ ì¤‘ë‹¨í–ˆìŠµë‹ˆë‹¤. ì•±ì„ ë‹«ê³  ë‹¤ì‹œ ì‹œë„í•˜ì„¸ìš”. ì´ ì˜¤ë¥˜ë¥¼ ë³´ê³ í•  ë•Œ ì•± ë°ì´í„°ë¥¼ ë³´ê´€í•´ ì£¼ì„¸ìš”.';
 
   @override
-  String get lyricsTitle => '가사';
+  String get lyricsTitle => 'ê°€ì‚¬';
 
   @override
-  String get lyricsEnterFullscreen => '가사 전체 화면';
+  String get lyricsEnterFullscreen => 'ê°€ì‚¬ ì „ì²´ í™”ë©´';
 
   @override
-  String get lyricsExitFullscreen => '전체 화면 종료';
+  String get lyricsExitFullscreen => 'ì „ì²´ í™”ë©´ ì¢…ë£Œ';
 
   @override
-  String get lyricsFollowPlayback => '재생에 맞춰 스크롤';
+  String get lyricsFollowPlayback => 'ìž¬ìƒì— ë§žì¶° ìŠ¤í¬ë¡¤';
 
   @override
-  String get lyricsTimingEarlier => '더 일찍 표시';
+  String get lyricsTimingEarlier => 'ë” ì¼ì° í‘œì‹œ';
 
   @override
-  String get lyricsTimingLater => '더 늦게 표시';
+  String get lyricsTimingLater => 'ë” ëŠ¦ê²Œ í‘œì‹œ';
 
   @override
-  String get lyricsTimingSave => '표시 시간 저장';
+  String get lyricsTimingSave => 'í‘œì‹œ ì‹œê°„ ì €ìž¥';
 
   @override
-  String get lyricsSaved => '가사를 저장했습니다.';
+  String get lyricsSaved => 'ê°€ì‚¬ë¥¼ ì €ìž¥í–ˆìŠµë‹ˆë‹¤.';
 
   @override
-  String get lyricsSaveFailed => '가사를 저장하지 못했습니다. 다시 시도하세요.';
+  String get lyricsSaveFailed => 'ê°€ì‚¬ë¥¼ ì €ìž¥í•˜ì§€ ëª»í–ˆìŠµë‹ˆë‹¤. ë‹¤ì‹œ ì‹œë„í•˜ì„¸ìš”.';
 
   @override
-  String get lyricsDeleteFailed => '저장된 가사를 삭제하지 못했습니다. 다시 시도하세요.';
+  String get lyricsDeleteFailed => 'ì €ìž¥ëœ ê°€ì‚¬ë¥¼ ì‚­ì œí•˜ì§€ ëª»í–ˆìŠµë‹ˆë‹¤. ë‹¤ì‹œ ì‹œë„í•˜ì„¸ìš”.';
 
   @override
-  String get artistTopSongs => '인기곡';
+  String get artistTopSongs => 'ì¸ê¸°ê³¡';
 
   @override
-  String get artistLoadFailed => '아티스트를 불러오지 못했습니다';
+  String get artistLoadFailed => 'ì•„í‹°ìŠ¤íŠ¸ë¥¼ ë¶ˆëŸ¬ì˜¤ì§€ ëª»í–ˆìŠµë‹ˆë‹¤';
 
   @override
-  String get artistNoTopSongs => '인기곡이 없습니다';
+  String get artistNoTopSongs => 'ì¸ê¸°ê³¡ì´ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get artistNoAlbums => '앨범이 없습니다';
+  String get artistNoAlbums => 'ì•¨ë²”ì´ ì—†ìŠµë‹ˆë‹¤';
 
   @override
-  String get snackbarOpeningArtistPage => '아티스트의 원본 페이지를 엽니다.';
+  String get snackbarOpeningArtistPage => 'ì•„í‹°ìŠ¤íŠ¸ì˜ ì›ë³¸ íŽ˜ì´ì§€ë¥¼ ì—½ë‹ˆë‹¤.';
 
   @override
-  String get snackbarOpeningPlaylistPage => '재생목록의 원본 페이지를 엽니다.';
+  String get snackbarOpeningPlaylistPage => 'ìž¬ìƒëª©ë¡ì˜ ì›ë³¸ íŽ˜ì´ì§€ë¥¼ ì—½ë‹ˆë‹¤.';
 
   @override
-  String get playlistSaveOrderFailed => '재생목록 순서를 저장하지 못했습니다. 다시 시도하세요.';
+  String get playlistSaveOrderFailed => 'ìž¬ìƒëª©ë¡ ìˆœì„œë¥¼ ì €ìž¥í•˜ì§€ ëª»í–ˆìŠµë‹ˆë‹¤. ë‹¤ì‹œ ì‹œë„í•˜ì„¸ìš”.';
 
   @override
-  String get playlistReorderTracksHint => '핸들을 길게 눌러 트랙 순서를 바꾸세요';
+  String get playlistReorderTracksHint => 'í•¸ë“¤ì„ ê¸¸ê²Œ ëˆŒëŸ¬ íŠ¸ëž™ ìˆœì„œë¥¼ ë°”ê¾¸ì„¸ìš”';
 
   @override
-  String get playlistTrackCountLabel => '트랙 수';
+  String get playlistTrackCountLabel => 'íŠ¸ëž™ ìˆ˜';
 
   @override
-  String get playlistDescription => '설명';
+  String get playlistDescription => 'ì„¤ëª…';
 
   @override
-  String get playlistOriginalUrl => '원본 URL';
+  String get playlistOriginalUrl => 'ì›ë³¸ URL';
 
   @override
-  String get searchSearching => '검색 중…';
+  String get searchSearching => 'ê²€ìƒ‰ ì¤‘â€¦';
 
   @override
-  String get searchSuggestions => '추천';
+  String get searchSuggestions => 'ì¶”ì²œ';
 
   @override
-  String get searchTopResults => '주요 결과';
+  String get searchTopResults => 'ì£¼ìš” ê²°ê³¼';
 
   @override
-  String get changelogEmpty => '변경 내역이 없습니다.';
+  String get changelogEmpty => 'ë³€ê²½ ë‚´ì—­ì´ ì—†ìŠµë‹ˆë‹¤.';
 
   @override
-  String get changelogTitle => '새로운 기능';
+  String get changelogTitle => 'ìƒˆë¡œìš´ ê¸°ëŠ¥';
 
   @override
-  String get changelogLatest => '최신';
+  String get changelogLatest => 'ìµœì‹ ';
 
   @override
-  String get changelogNext => '다음 버전';
+  String get changelogNext => 'ë‹¤ìŒ ë²„ì „';
 
   @override
   String changelogVersion(String version) {
-    return '버전 $version';
+    return 'ë²„ì „ $version';
   }
 
   @override
-  String get pluginBootstrapIncomplete => '설정이 완료되지 않았습니다';
+  String get pluginBootstrapIncomplete => 'ì„¤ì •ì´ ì™„ë£Œë˜ì§€ ì•Šì•˜ìŠµë‹ˆë‹¤';
 
   @override
   String get pluginBootstrapRetryBody =>
-      '일부 플러그인을 설치하지 못했습니다. 다시 시도하여 설정을 완료하세요.';
+      'ì¼ë¶€ í”ŒëŸ¬ê·¸ì¸ì„ ì„¤ì¹˜í•˜ì§€ ëª»í–ˆìŠµë‹ˆë‹¤. ë‹¤ì‹œ ì‹œë„í•˜ì—¬ ì„¤ì •ì„ ì™„ë£Œí•˜ì„¸ìš”.';
 
   @override
-  String get pluginBootstrapInternetTitle => '인터넷 연결 필요';
+  String get pluginBootstrapInternetTitle => 'ì¸í„°ë„· ì—°ê²° í•„ìš”';
 
   @override
   String get pluginBootstrapInternetBody =>
-      '국가를 감지하고 플러그인 엔진을 설정하려면 Bloomee에 한 번 인터넷 연결이 필요합니다.';
+      'êµ­ê°€ë¥¼ ê°ì§€í•˜ê³  í”ŒëŸ¬ê·¸ì¸ ì—”ì§„ì„ ì„¤ì •í•˜ë ¤ë©´ Viberrrì— í•œ ë²ˆ ì¸í„°ë„· ì—°ê²°ì´ í•„ìš”í•©ë‹ˆë‹¤.';
 
   @override
-  String get buttonExit => '종료';
+  String get buttonExit => 'ì¢…ë£Œ';
 
   @override
-  String get eqSource => '이퀄라이저 소스';
+  String get eqSource => 'ì´í€„ë¼ì´ì € ì†ŒìŠ¤';
 
   @override
-  String get eqBuiltin => '앱 내 이퀄라이저';
+  String get eqBuiltin => 'ì•± ë‚´ ì´í€„ë¼ì´ì €';
 
   @override
-  String get eqBuiltinSubtitle => '10밴드 이퀄라이저';
+  String get eqBuiltinSubtitle => '10ë°´ë“œ ì´í€„ë¼ì´ì €';
 
   @override
-  String get eqDevice => '기기 이퀄라이저';
+  String get eqDevice => 'ê¸°ê¸° ì´í€„ë¼ì´ì €';
 
   @override
-  String get eqDeviceSubtitle => '시스템 / Dolby Atmos';
+  String get eqDeviceSubtitle => 'ì‹œìŠ¤í…œ / Dolby Atmos';
 
   @override
-  String get eqDeviceHint => '앱 내 이퀄라이저가 비활성화되었습니다. 기기의 소리 설정에서 이퀄라이저를 설정하세요.';
+  String get eqDeviceHint => 'ì•± ë‚´ ì´í€„ë¼ì´ì €ê°€ ë¹„í™œì„±í™”ë˜ì—ˆìŠµë‹ˆë‹¤. ê¸°ê¸°ì˜ ì†Œë¦¬ ì„¤ì •ì—ì„œ ì´í€„ë¼ì´ì €ë¥¼ ì„¤ì •í•˜ì„¸ìš”.';
 
   @override
-  String get eqPresets => '프리셋';
+  String get eqPresets => 'í”„ë¦¬ì…‹';
 
   @override
-  String get eqCustomCurve => '사용자 지정 곡선';
+  String get eqCustomCurve => 'ì‚¬ìš©ìž ì§€ì • ê³¡ì„ ';
 
   @override
-  String get shortcutMuted => '음소거됨';
+  String get shortcutMuted => 'ìŒì†Œê±°ë¨';
 
   @override
-  String get shortcutUnmuted => '음소거 해제됨';
+  String get shortcutUnmuted => 'ìŒì†Œê±° í•´ì œë¨';
 
   @override
-  String get shortcutShuffleOn => '셔플 켜짐';
+  String get shortcutShuffleOn => 'ì…”í”Œ ì¼œì§';
 
   @override
-  String get shortcutShuffleOff => '셔플 꺼짐';
+  String get shortcutShuffleOff => 'ì…”í”Œ êº¼ì§';
 
   @override
-  String get shortcutRepeatOff => '반복 꺼짐';
+  String get shortcutRepeatOff => 'ë°˜ë³µ êº¼ì§';
 
   @override
-  String get shortcutLiked => '즐겨찾기에 추가됨';
+  String get shortcutLiked => 'ì¦ê²¨ì°¾ê¸°ì— ì¶”ê°€ë¨';
 
   @override
-  String get shortcutUnliked => '즐겨찾기에서 삭제됨';
+  String get shortcutUnliked => 'ì¦ê²¨ì°¾ê¸°ì—ì„œ ì‚­ì œë¨';
 
   @override
   String downloadFolderSelectFailed(String error) {
-    return '다운로드 폴더를 선택하지 못했습니다: $error';
+    return 'ë‹¤ìš´ë¡œë“œ í´ë”ë¥¼ ì„ íƒí•˜ì§€ ëª»í–ˆìŠµë‹ˆë‹¤: $error';
   }
 
   @override
-  String get aboutVersionUnavailable => '버전 정보를 가져올 수 없습니다';
+  String get aboutVersionUnavailable => 'ë²„ì „ ì •ë³´ë¥¼ ê°€ì ¸ì˜¬ ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
 
   @override
   String get backupNewCopyDetails =>
-      '별도의 재생목록을 만들고 좋아요를 병합합니다. 기존 재생목록은 유지됩니다. 선택한 기록과 설정도 가져옵니다.';
+      'ë³„ë„ì˜ ìž¬ìƒëª©ë¡ì„ ë§Œë“¤ê³  ì¢‹ì•„ìš”ë¥¼ ë³‘í•©í•©ë‹ˆë‹¤. ê¸°ì¡´ ìž¬ìƒëª©ë¡ì€ ìœ ì§€ë©ë‹ˆë‹¤. ì„ íƒí•œ ê¸°ë¡ê³¼ ì„¤ì •ë„ ê°€ì ¸ì˜µë‹ˆë‹¤.';
 
   @override
-  String get changelogCurrent => '현재';
+  String get changelogCurrent => 'í˜„ìž¬';
 
   @override
-  String get backupLibrary => '라이브러리 (재생목록, 좋아요 및 저장한 컬렉션)';
+  String get backupLibrary => 'ë¼ì´ë¸ŒëŸ¬ë¦¬ (ìž¬ìƒëª©ë¡, ì¢‹ì•„ìš” ë° ì €ìž¥í•œ ì»¬ë ‰ì…˜)';
 
   @override
-  String get eqPresetFlat => '플랫';
+  String get eqPresetFlat => 'í”Œëž«';
 
   @override
-  String get eqPresetAcoustic => '어쿠스틱';
+  String get eqPresetAcoustic => 'ì–´ì¿ ìŠ¤í‹±';
 
   @override
-  String get eqPresetBassBoost => '저음 강화';
+  String get eqPresetBassBoost => 'ì €ìŒ ê°•í™”';
 
   @override
-  String get eqPresetBassReducer => '저음 감소';
+  String get eqPresetBassReducer => 'ì €ìŒ ê°ì†Œ';
 
   @override
-  String get eqPresetClassical => '클래식';
+  String get eqPresetClassical => 'í´ëž˜ì‹';
 
   @override
-  String get eqPresetDance => '댄스';
+  String get eqPresetDance => 'ëŒ„ìŠ¤';
 
   @override
-  String get eqPresetDeep => '딥';
+  String get eqPresetDeep => 'ë”¥';
 
   @override
   String get eqPresetEDM => 'EDM';
 
   @override
-  String get eqPresetElectronic => '일렉트로닉';
+  String get eqPresetElectronic => 'ì¼ë ‰íŠ¸ë¡œë‹‰';
 
   @override
-  String get eqPresetHipHop => '힙합';
+  String get eqPresetHipHop => 'íž™í•©';
 
   @override
-  String get eqPresetJazz => '재즈';
+  String get eqPresetJazz => 'ìž¬ì¦ˆ';
 
   @override
-  String get eqPresetLatin => '라틴';
+  String get eqPresetLatin => 'ë¼í‹´';
 
   @override
-  String get eqPresetLive => '라이브';
+  String get eqPresetLive => 'ë¼ì´ë¸Œ';
 
   @override
-  String get eqPresetLounge => '라운지';
+  String get eqPresetLounge => 'ë¼ìš´ì§€';
 
   @override
-  String get eqPresetMetal => '메탈';
+  String get eqPresetMetal => 'ë©”íƒˆ';
 
   @override
-  String get eqPresetPiano => '피아노';
+  String get eqPresetPiano => 'í”¼ì•„ë…¸';
 
   @override
-  String get eqPresetPop => '팝';
+  String get eqPresetPop => 'íŒ';
 
   @override
   String get eqPresetRB => 'R&B';
 
   @override
-  String get eqPresetRock => '록';
+  String get eqPresetRock => 'ë¡';
 
   @override
-  String get eqPresetSmallSpeakers => '소형 스피커';
+  String get eqPresetSmallSpeakers => 'ì†Œí˜• ìŠ¤í”¼ì»¤';
 
   @override
-  String get eqPresetSpokenWord => '음성';
+  String get eqPresetSpokenWord => 'ìŒì„±';
 
   @override
-  String get eqPresetTrebleBoost => '고음 강화';
+  String get eqPresetTrebleBoost => 'ê³ ìŒ ê°•í™”';
 
   @override
-  String get eqPresetTrebleReducer => '고음 감소';
+  String get eqPresetTrebleReducer => 'ê³ ìŒ ê°ì†Œ';
 
   @override
-  String get eqPresetVocalBooster => '보컬 강화';
+  String get eqPresetVocalBooster => 'ë³´ì»¬ ê°•í™”';
 
   @override
-  String get eqPresetCustom => '사용자 지정';
+  String get eqPresetCustom => 'ì‚¬ìš©ìž ì§€ì •';
 
   @override
-  String get lastfmStatusSection => '스크로블 상태';
+  String get lastfmStatusSection => 'ìŠ¤í¬ë¡œë¸” ìƒíƒœ';
 
   @override
-  String get lastfmStatusSynced => '모두 최신 상태';
+  String get lastfmStatusSynced => 'ëª¨ë‘ ìµœì‹  ìƒíƒœ';
 
   @override
-  String get lastfmStatusSending => '전송 중…';
+  String get lastfmStatusSending => 'ì „ì†¡ ì¤‘â€¦';
 
   @override
   String lastfmStatusQueued(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '스크로블 $count개 대기 중',
+      other: 'ìŠ¤í¬ë¡œë¸” $countê°œ ëŒ€ê¸° ì¤‘',
     );
     return '$_temp0';
   }
 
   @override
-  String get lastfmStatusRetrying => '오프라인 · 곧 다시 시도합니다';
+  String get lastfmStatusRetrying => 'ì˜¤í”„ë¼ì¸ Â· ê³§ ë‹¤ì‹œ ì‹œë„í•©ë‹ˆë‹¤';
 
   @override
-  String get lastfmStatusAuthPaused => '일시 중지됨 · 다시 로그인하세요';
+  String get lastfmStatusAuthPaused => 'ì¼ì‹œ ì¤‘ì§€ë¨ Â· ë‹¤ì‹œ ë¡œê·¸ì¸í•˜ì„¸ìš”';
 
   @override
-  String get lastfmStatusOff => '스크로블이 꺼져 있습니다';
+  String get lastfmStatusOff => 'ìŠ¤í¬ë¡œë¸”ì´ êº¼ì ¸ ìžˆìŠµë‹ˆë‹¤';
 
   @override
-  String get lastfmStatQueued => '대기 중';
+  String get lastfmStatQueued => 'ëŒ€ê¸° ì¤‘';
 
   @override
-  String get lastfmStatLastSent => '마지막 전송';
+  String get lastfmStatLastSent => 'ë§ˆì§€ë§‰ ì „ì†¡';
 
   @override
-  String get lastfmNever => '없음';
+  String get lastfmNever => 'ì—†ìŒ';
 
   @override
-  String get lastfmJustNow => '방금';
+  String get lastfmJustNow => 'ë°©ê¸ˆ';
 
   @override
   String lastfmMinutesAgo(int n) {
-    return '$n분 전';
+    return '$në¶„ ì „';
   }
 
   @override
   String lastfmHoursAgo(int n) {
-    return '$n시간 전';
+    return '$nì‹œê°„ ì „';
   }
 
   @override
   String lastfmDaysAgo(int n) {
-    return '$n일 전';
+    return '$nì¼ ì „';
   }
 
   @override
-  String get lastfmLastTrack => '마지막 스크로블';
+  String get lastfmLastTrack => 'ë§ˆì§€ë§‰ ìŠ¤í¬ë¡œë¸”';
 
   @override
   String get lastfmErrorNetwork =>
-      'Last.fm에 연결할 수 없습니다. 스크로블은 안전하게 보관되며 자동으로 전송됩니다.';
+      'Last.fmì— ì—°ê²°í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤. ìŠ¤í¬ë¡œë¸”ì€ ì•ˆì „í•˜ê²Œ ë³´ê´€ë˜ë©° ìžë™ìœ¼ë¡œ ì „ì†¡ë©ë‹ˆë‹¤.';
 
   @override
-  String get lastfmErrorAuth => 'Last.fm 세션이 더 이상 유효하지 않습니다. 키를 삭제하고 다시 인증하세요.';
+  String get lastfmErrorAuth => 'Last.fm ì„¸ì…˜ì´ ë” ì´ìƒ ìœ íš¨í•˜ì§€ ì•ŠìŠµë‹ˆë‹¤. í‚¤ë¥¼ ì‚­ì œí•˜ê³  ë‹¤ì‹œ ì¸ì¦í•˜ì„¸ìš”.';
 
   @override
   String lastfmErrorRejected(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Last.fm이 스크로블 $count개를 거부하여 삭제되었습니다.',
+      other: 'Last.fmì´ ìŠ¤í¬ë¡œë¸” $countê°œë¥¼ ê±°ë¶€í•˜ì—¬ ì‚­ì œë˜ì—ˆìŠµë‹ˆë‹¤.',
     );
     return '$_temp0';
   }
 
   @override
-  String get lastfmSyncNow => '지금 동기화';
+  String get lastfmSyncNow => 'ì§€ê¸ˆ ë™ê¸°í™”';
 
   @override
-  String get lastfmClearQueue => '대기열 비우기';
+  String get lastfmClearQueue => 'ëŒ€ê¸°ì—´ ë¹„ìš°ê¸°';
 
   @override
-  String get lastfmQueueCleared => '스크로블 대기열을 비웠습니다';
+  String get lastfmQueueCleared => 'ìŠ¤í¬ë¡œë¸” ëŒ€ê¸°ì—´ì„ ë¹„ì› ìŠµë‹ˆë‹¤';
 
   @override
   String get settingsDiscord => 'Discord';
 
   @override
-  String get settingsDiscordSubtitle => 'Rich Presence: 듣고 있는 음악을 보여 줍니다.';
+  String get settingsDiscordSubtitle => 'Rich Presence: ë“£ê³  ìžˆëŠ” ìŒì•…ì„ ë³´ì—¬ ì¤ë‹ˆë‹¤.';
 
   @override
   String get discordTitle => 'Discord';
 
   @override
-  String get discordEnable => 'Discord에 표시';
+  String get discordEnable => 'Discordì— í‘œì‹œ';
 
   @override
-  String get discordEnableSubtitle => '재생 중인 곡을 Discord 프로필에 공유합니다.';
+  String get discordEnableSubtitle => 'ìž¬ìƒ ì¤‘ì¸ ê³¡ì„ Discord í”„ë¡œí•„ì— ê³µìœ í•©ë‹ˆë‹¤.';
 
   @override
-  String get discordStatusIdle => '공유 준비 완료';
+  String get discordStatusIdle => 'ê³µìœ  ì¤€ë¹„ ì™„ë£Œ';
 
   @override
-  String get discordStatusConnecting => 'Discord에 연결 중…';
+  String get discordStatusConnecting => 'Discordì— ì—°ê²° ì¤‘â€¦';
 
   @override
   String discordStatusConnected(String name) {
-    return '$name(으)로 연결됨';
+    return '$name(ìœ¼)ë¡œ ì—°ê²°ë¨';
   }
 
   @override
-  String get discordStatusConnectedNoUser => 'Discord에 연결됨';
+  String get discordStatusConnectedNoUser => 'Discordì— ì—°ê²°ë¨';
 
   @override
-  String get discordStatusNotFound => 'Discord가 실행 중이 아닙니다';
+  String get discordStatusNotFound => 'Discordê°€ ì‹¤í–‰ ì¤‘ì´ ì•„ë‹™ë‹ˆë‹¤';
 
   @override
-  String get discordStatusError => 'Discord가 연결을 거부했습니다';
+  String get discordStatusError => 'Discordê°€ ì—°ê²°ì„ ê±°ë¶€í–ˆìŠµë‹ˆë‹¤';
 
   @override
-  String get discordReconnect => '다시 연결';
+  String get discordReconnect => 'ë‹¤ì‹œ ì—°ê²°';
 
   @override
-  String get discordSectionPreview => '미리 보기';
+  String get discordSectionPreview => 'ë¯¸ë¦¬ ë³´ê¸°';
 
   @override
-  String get discordSectionCard => '모양';
+  String get discordSectionCard => 'ëª¨ì–‘';
 
   @override
-  String get discordSectionPrivacy => '개인정보';
+  String get discordSectionPrivacy => 'ê°œì¸ì •ë³´';
 
   @override
-  String get discordPreviewEmpty => '곡을 재생하면 카드를 미리 볼 수 있습니다.';
+  String get discordPreviewEmpty => 'ê³¡ì„ ìž¬ìƒí•˜ë©´ ì¹´ë“œë¥¼ ë¯¸ë¦¬ ë³¼ ìˆ˜ ìžˆìŠµë‹ˆë‹¤.';
 
   @override
-  String get discordKindListening => 'Bloomee 듣는 중';
+  String get discordKindListening => 'Viberrr ë“£ëŠ” ì¤‘';
 
   @override
-  String get discordWhenPaused => '일시정지 시';
+  String get discordWhenPaused => 'ì¼ì‹œì •ì§€ ì‹œ';
 
   @override
-  String get discordPausedKeep => '계속 표시';
+  String get discordPausedKeep => 'ê³„ì† í‘œì‹œ';
 
   @override
-  String get discordPausedHideLater => '5분 후 숨기기';
+  String get discordPausedHideLater => '5ë¶„ í›„ ìˆ¨ê¸°ê¸°';
 
   @override
-  String get discordPausedHide => '바로 숨기기';
+  String get discordPausedHide => 'ë°”ë¡œ ìˆ¨ê¸°ê¸°';
 
   @override
-  String get discordShowArtwork => '앨범 아트';
+  String get discordShowArtwork => 'ì•¨ë²” ì•„íŠ¸';
 
   @override
-  String get discordShowArtworkSubtitle => '재생 또는 일시정지 배지가 있는 커버입니다.';
+  String get discordShowArtworkSubtitle => 'ìž¬ìƒ ë˜ëŠ” ì¼ì‹œì •ì§€ ë°°ì§€ê°€ ìžˆëŠ” ì»¤ë²„ìž…ë‹ˆë‹¤.';
 
   @override
-  String get discordShowProgress => '타임 바';
+  String get discordShowProgress => 'íƒ€ìž„ ë°”';
 
   @override
-  String get discordShowProgressSubtitle => '탐색을 따라가는 실시간 진행 바입니다.';
+  String get discordShowProgressSubtitle => 'íƒìƒ‰ì„ ë”°ë¼ê°€ëŠ” ì‹¤ì‹œê°„ ì§„í–‰ ë°”ìž…ë‹ˆë‹¤.';
 
   @override
-  String get discordShowLinks => '클릭 가능한 링크';
+  String get discordShowLinks => 'í´ë¦­ ê°€ëŠ¥í•œ ë§í¬';
 
   @override
-  String get discordShowLinksSubtitle => '곡, 아티스트, 앨범이 각 페이지를 엽니다.';
+  String get discordShowLinksSubtitle => 'ê³¡, ì•„í‹°ìŠ¤íŠ¸, ì•¨ë²”ì´ ê° íŽ˜ì´ì§€ë¥¼ ì—½ë‹ˆë‹¤.';
 
   @override
-  String get discordShareLocal => '로컬 파일 공유';
+  String get discordShareLocal => 'ë¡œì»¬ íŒŒì¼ ê³µìœ ';
 
   @override
-  String get discordShareLocalSubtitle => '로컬 보관함의 곡도 표시합니다.';
+  String get discordShareLocalSubtitle => 'ë¡œì»¬ ë³´ê´€í•¨ì˜ ê³¡ë„ í‘œì‹œí•©ë‹ˆë‹¤.';
 
   @override
   String get discordFooter =>
-      '이 컴퓨터에서 Discord 데스크톱 앱이 실행 중이어야 합니다. 변경 사항은 즉시 적용되며, Discord는 약 4초마다 한 번씩 업데이트를 받습니다.';
+      'ì´ ì»´í“¨í„°ì—ì„œ Discord ë°ìŠ¤í¬í†± ì•±ì´ ì‹¤í–‰ ì¤‘ì´ì–´ì•¼ í•©ë‹ˆë‹¤. ë³€ê²½ ì‚¬í•­ì€ ì¦‰ì‹œ ì ìš©ë˜ë©°, DiscordëŠ” ì•½ 4ì´ˆë§ˆë‹¤ í•œ ë²ˆì”© ì—…ë°ì´íŠ¸ë¥¼ ë°›ìŠµë‹ˆë‹¤.';
 
   @override
   String discordStatusRetry(int seconds) {
-    return '$seconds초 후 다시 시도';
+    return '$secondsì´ˆ í›„ ë‹¤ì‹œ ì‹œë„';
   }
 
   @override
-  String get discordStatusIdleDetail => '음악을 재생하면 자동으로 연결됩니다.';
+  String get discordStatusIdleDetail => 'ìŒì•…ì„ ìž¬ìƒí•˜ë©´ ìžë™ìœ¼ë¡œ ì—°ê²°ë©ë‹ˆë‹¤.';
 
   @override
-  String get discordPausedKeepSubtitle => '타임 바 없이 일시정지 배지를 표시합니다.';
+  String get discordPausedKeepSubtitle => 'íƒ€ìž„ ë°” ì—†ì´ ì¼ì‹œì •ì§€ ë°°ì§€ë¥¼ í‘œì‹œí•©ë‹ˆë‹¤.';
 
   @override
-  String get discordPausedHideLaterSubtitle => '잠깐 멈추면 유지되고, 오래 멈추면 사라집니다.';
+  String get discordPausedHideLaterSubtitle => 'ìž ê¹ ë©ˆì¶”ë©´ ìœ ì§€ë˜ê³ , ì˜¤ëž˜ ë©ˆì¶”ë©´ ì‚¬ë¼ì§‘ë‹ˆë‹¤.';
 
   @override
-  String get discordPausedHideSubtitle => '일시정지하면 바로 사라집니다.';
+  String get discordPausedHideSubtitle => 'ì¼ì‹œì •ì§€í•˜ë©´ ë°”ë¡œ ì‚¬ë¼ì§‘ë‹ˆë‹¤.';
 
   @override
-  String get discordPreviewCaption => 'Discord에서 친구들에게 보이는 모습입니다.';
+  String get discordPreviewCaption => 'Discordì—ì„œ ì¹œêµ¬ë“¤ì—ê²Œ ë³´ì´ëŠ” ëª¨ìŠµìž…ë‹ˆë‹¤.';
 
   @override
-  String get discordStatusText => '상태 텍스트';
+  String get discordStatusText => 'ìƒíƒœ í…ìŠ¤íŠ¸';
 
   @override
-  String get discordStatusTextSubtitle => '친구들이 이름 옆에서 보게 되는 내용입니다.';
+  String get discordStatusTextSubtitle => 'ì¹œêµ¬ë“¤ì´ ì´ë¦„ ì˜†ì—ì„œ ë³´ê²Œ ë˜ëŠ” ë‚´ìš©ìž…ë‹ˆë‹¤.';
 
   @override
-  String get discordStatusTextApp => '앱 이름';
+  String get discordStatusTextApp => 'ì•± ì´ë¦„';
 
   @override
-  String get discordStatusTextArtist => '아티스트';
+  String get discordStatusTextArtist => 'ì•„í‹°ìŠ¤íŠ¸';
 
   @override
-  String get discordStatusTextSong => '곡 제목';
+  String get discordStatusTextSong => 'ê³¡ ì œëª©';
 
   @override
-  String get libraryReorderHint => '드래그하여 순서 변경';
+  String get libraryReorderHint => 'ë“œëž˜ê·¸í•˜ì—¬ ìˆœì„œ ë³€ê²½';
 
   @override
-  String get libraryReorderHintPinned => '드래그하여 순서 변경. 고정된 항목은 맨 위에 유지됩니다.';
+  String get libraryReorderHintPinned => 'ë“œëž˜ê·¸í•˜ì—¬ ìˆœì„œ ë³€ê²½. ê³ ì •ëœ í•­ëª©ì€ ë§¨ ìœ„ì— ìœ ì§€ë©ë‹ˆë‹¤.';
 
   @override
-  String get tooltipRemoveFromQueue => '대기열에서 제거';
+  String get tooltipRemoveFromQueue => 'ëŒ€ê¸°ì—´ì—ì„œ ì œê±°';
 
   @override
-  String get windowMinimize => '최소화';
+  String get windowMinimize => 'ìµœì†Œí™”';
 
   @override
-  String get windowMaximize => '최대화';
+  String get windowMaximize => 'ìµœëŒ€í™”';
 
   @override
-  String get windowRestore => '이전 크기로 복원';
+  String get windowRestore => 'ì´ì „ í¬ê¸°ë¡œ ë³µì›';
 
   @override
-  String get windowClose => '닫기';
+  String get windowClose => 'ë‹«ê¸°';
 
   @override
-  String get settingsWindow => '창 및 트레이';
+  String get settingsWindow => 'ì°½ ë° íŠ¸ë ˆì´';
 
   @override
-  String get settingsWindowSubtitle => '닫기 버튼, 트레이 아이콘 및 백그라운드 재생';
+  String get settingsWindowSubtitle => 'ë‹«ê¸° ë²„íŠ¼, íŠ¸ë ˆì´ ì•„ì´ì½˜ ë° ë°±ê·¸ë¼ìš´ë“œ ìž¬ìƒ';
 
   @override
-  String get windowCloseSection => '창을 닫을 때';
+  String get windowCloseSection => 'ì°½ì„ ë‹«ì„ ë•Œ';
 
   @override
-  String get windowCloseTray => '시스템 트레이에서 계속 재생';
+  String get windowCloseTray => 'ì‹œìŠ¤í…œ íŠ¸ë ˆì´ì—ì„œ ê³„ì† ìž¬ìƒ';
 
   @override
-  String get windowCloseTrayMac => '메뉴 막대에서 계속 재생';
+  String get windowCloseTrayMac => 'ë©”ë‰´ ë§‰ëŒ€ì—ì„œ ê³„ì† ìž¬ìƒ';
 
   @override
   String get windowCloseTraySubtitle =>
-      '창을 숨기고 음악은 계속 재생됩니다. 리소스를 가장 적게 사용합니다.';
+      'ì°½ì„ ìˆ¨ê¸°ê³  ìŒì•…ì€ ê³„ì† ìž¬ìƒë©ë‹ˆë‹¤. ë¦¬ì†ŒìŠ¤ë¥¼ ê°€ìž¥ ì ê²Œ ì‚¬ìš©í•©ë‹ˆë‹¤.';
 
   @override
-  String get windowCloseMinimize => '창 최소화';
+  String get windowCloseMinimize => 'ì°½ ìµœì†Œí™”';
 
   @override
-  String get windowCloseMinimizeSubtitle => '창을 작업 표시줄로 최소화한 채 계속 재생합니다.';
+  String get windowCloseMinimizeSubtitle => 'ì°½ì„ ìž‘ì—… í‘œì‹œì¤„ë¡œ ìµœì†Œí™”í•œ ì±„ ê³„ì† ìž¬ìƒí•©ë‹ˆë‹¤.';
 
   @override
-  String get windowCloseMinimizeSubtitleMac => '창을 Dock으로 최소화한 채 계속 재생합니다.';
+  String get windowCloseMinimizeSubtitleMac => 'ì°½ì„ Dockìœ¼ë¡œ ìµœì†Œí™”í•œ ì±„ ê³„ì† ìž¬ìƒí•©ë‹ˆë‹¤.';
 
   @override
-  String get windowCloseQuit => 'Bloomee 종료';
+  String get windowCloseQuit => 'Viberrr ì¢…ë£Œ';
 
   @override
-  String get windowCloseQuitSubtitle => '재생을 멈추고 앱을 완전히 종료합니다.';
+  String get windowCloseQuitSubtitle => 'ìž¬ìƒì„ ë©ˆì¶”ê³  ì•±ì„ ì™„ì „ížˆ ì¢…ë£Œí•©ë‹ˆë‹¤.';
 
   @override
-  String get windowTrayUnavailable => '시스템 트레이를 사용할 수 없어 닫으면 창이 최소화됩니다.';
+  String get windowTrayUnavailable => 'ì‹œìŠ¤í…œ íŠ¸ë ˆì´ë¥¼ ì‚¬ìš©í•  ìˆ˜ ì—†ì–´ ë‹«ìœ¼ë©´ ì°½ì´ ìµœì†Œí™”ë©ë‹ˆë‹¤.';
 
   @override
-  String get windowTrayMenuSection => '트레이 메뉴';
+  String get windowTrayMenuSection => 'íŠ¸ë ˆì´ ë©”ë‰´';
 
   @override
   String get windowTrayFootnote =>
-      '트레이 아이콘을 클릭하면 Bloomee로 돌아가고, 마우스 오른쪽 버튼으로 재생을 제어할 수 있습니다.';
+      'íŠ¸ë ˆì´ ì•„ì´ì½˜ì„ í´ë¦­í•˜ë©´ Viberrrë¡œ ëŒì•„ê°€ê³ , ë§ˆìš°ìŠ¤ ì˜¤ë¥¸ìª½ ë²„íŠ¼ìœ¼ë¡œ ìž¬ìƒì„ ì œì–´í•  ìˆ˜ ìžˆìŠµë‹ˆë‹¤.';
 
   @override
   String get windowTrayFootnoteMac =>
-      '메뉴 막대 아이콘을 클릭해 재생을 제어하거나 Bloomee로 돌아갈 수 있습니다.';
+      'ë©”ë‰´ ë§‰ëŒ€ ì•„ì´ì½˜ì„ í´ë¦­í•´ ìž¬ìƒì„ ì œì–´í•˜ê±°ë‚˜ Viberrrë¡œ ëŒì•„ê°ˆ ìˆ˜ ìžˆìŠµë‹ˆë‹¤.';
 
   @override
   String get windowTrayFootnoteLinux =>
-      '트레이 아이콘 메뉴에서 재생을 제어할 수 있습니다. GNOME에서는 AppIndicator 확장이 필요합니다.';
+      'íŠ¸ë ˆì´ ì•„ì´ì½˜ ë©”ë‰´ì—ì„œ ìž¬ìƒì„ ì œì–´í•  ìˆ˜ ìžˆìŠµë‹ˆë‹¤. GNOMEì—ì„œëŠ” AppIndicator í™•ìž¥ì´ í•„ìš”í•©ë‹ˆë‹¤.';
 
   @override
-  String get trayNothingPlaying => '재생 중인 항목 없음';
+  String get trayNothingPlaying => 'ìž¬ìƒ ì¤‘ì¸ í•­ëª© ì—†ìŒ';
 
   @override
-  String get trayPlay => '재생';
+  String get trayPlay => 'ìž¬ìƒ';
 
   @override
-  String get trayPause => '일시정지';
+  String get trayPause => 'ì¼ì‹œì •ì§€';
 
   @override
-  String get trayNext => '다음';
+  String get trayNext => 'ë‹¤ìŒ';
 
   @override
-  String get trayPrevious => '이전';
+  String get trayPrevious => 'ì´ì „';
 
   @override
-  String get trayShowWindow => 'Bloomee 표시';
+  String get trayShowWindow => 'Viberrr í‘œì‹œ';
 
   @override
-  String get trayHideWindow => 'Bloomee 숨기기';
+  String get trayHideWindow => 'Viberrr ìˆ¨ê¸°ê¸°';
 
   @override
-  String get trayQuit => 'Bloomee 종료';
+  String get trayQuit => 'Viberrr ì¢…ë£Œ';
 
   @override
-  String get feedKindAnnouncement => '소식';
+  String get feedKindAnnouncement => 'ì†Œì‹';
 
   @override
-  String get feedKindApp => '새 앱';
+  String get feedKindApp => 'ìƒˆ ì•±';
 
   @override
-  String get feedKindForm => '가입하기';
+  String get feedKindForm => 'ê°€ìž…í•˜ê¸°';
 
   @override
-  String get feedKindNotice => '중요';
+  String get feedKindNotice => 'ì¤‘ìš”';
 
   @override
-  String get feedKindUpdate => '업데이트';
+  String get feedKindUpdate => 'ì—…ë°ì´íŠ¸';
 
   @override
   String feedUpdateTitle(String version) {
-    return 'Bloomee $version 버전을 사용할 수 있습니다';
+    return 'Viberrr $version ë²„ì „ì„ ì‚¬ìš©í•  ìˆ˜ ìžˆìŠµë‹ˆë‹¤';
   }
 
   @override
-  String get feedUpdateBody => '새로운 기능을 확인하고 다운로드하세요.';
+  String get feedUpdateBody => 'ìƒˆë¡œìš´ ê¸°ëŠ¥ì„ í™•ì¸í•˜ê³  ë‹¤ìš´ë¡œë“œí•˜ì„¸ìš”.';
 
   @override
-  String get feedUpdateAction => '업데이트 보기';
+  String get feedUpdateAction => 'ì—…ë°ì´íŠ¸ ë³´ê¸°';
 
   @override
-  String get feedOpen => '열기';
+  String get feedOpen => 'ì—´ê¸°';
 
   @override
-  String get feedDismiss => '닫기';
+  String get feedDismiss => 'ë‹«ê¸°';
 
   @override
-  String get feedNew => '새 소식';
+  String get feedNew => 'ìƒˆ ì†Œì‹';
 
   @override
-  String get feedDraft => '초안';
+  String get feedDraft => 'ì´ˆì•ˆ';
 
   @override
-  String get feedPreview => '초안 미리보기';
+  String get feedPreview => 'ì´ˆì•ˆ ë¯¸ë¦¬ë³´ê¸°';
 
   @override
-  String get feedEmpty => '모두 확인했습니다';
+  String get feedEmpty => 'ëª¨ë‘ í™•ì¸í–ˆìŠµë‹ˆë‹¤';
 
   @override
-  String get feedEmptySubtitle => '소식, 새 앱, 업데이트가 여기에 표시됩니다.';
+  String get feedEmptySubtitle => 'ì†Œì‹, ìƒˆ ì•±, ì—…ë°ì´íŠ¸ê°€ ì—¬ê¸°ì— í‘œì‹œë©ë‹ˆë‹¤.';
 
   @override
-  String get settingsNotifications => '업데이트 및 소식';
+  String get settingsNotifications => 'ì—…ë°ì´íŠ¸ ë° ì†Œì‹';
 
   @override
-  String get settingsNotificationsSubtitle => '업데이트 알림, 소식 및 공지';
+  String get settingsNotificationsSubtitle => 'ì—…ë°ì´íŠ¸ ì•Œë¦¼, ì†Œì‹ ë° ê³µì§€';
 
   @override
-  String get feedSection => '소식 및 공지';
+  String get feedSection => 'ì†Œì‹ ë° ê³µì§€';
 
   @override
-  String get feedOnHome => '홈에 표시';
+  String get feedOnHome => 'í™ˆì— í‘œì‹œ';
 
   @override
-  String get feedOnHomeSubtitle => '소식과 새 앱을 작은 카드로 보여줍니다. 중요한 공지는 항상 표시됩니다.';
+  String get feedOnHomeSubtitle => 'ì†Œì‹ê³¼ ìƒˆ ì•±ì„ ìž‘ì€ ì¹´ë“œë¡œ ë³´ì—¬ì¤ë‹ˆë‹¤. ì¤‘ìš”í•œ ê³µì§€ëŠ” í•­ìƒ í‘œì‹œë©ë‹ˆë‹¤.';
 }

@@ -1,4 +1,4 @@
-import 'package:Bloomee/l10n/app_localizations.dart';
+﻿import 'package:Viberrr/l10n/app_localizations.dart';
 import 'package:flutter/widgets.dart';
 
 class LanguageOption {
@@ -27,24 +27,24 @@ String languageLabelForCode(String code) {
     case 'en':
       return 'English';
     case 'hi':
-      return 'हिन्दी';
+      return 'à¤¹à¤¿à¤¨à¥à¤¦à¥€';
     case 'de':
       return 'Deutsch';
     case 'es':
-      return 'Español';
+      return 'EspaÃ±ol';
     case 'tr':
-      return 'Türkçe';
+      return 'TÃ¼rkÃ§e';
     case 'pt':
     case 'pt_br':
-      return 'Português';
+      return 'PortuguÃªs';
     case 'fr':
-      return 'Français';
+      return 'FranÃ§ais';
     case 'ja':
-      return '日本語';
+      return 'æ—¥æœ¬èªž';
     case 'ko':
-      return '한국어';
+      return 'í•œêµ­ì–´';
     case 'zh':
-      return '中文';
+      return 'ä¸­æ–‡';
     default:
       return code.toUpperCase();
   }

@@ -1,4 +1,4 @@
-import 'dart:async';
+﻿import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
@@ -54,12 +54,12 @@ import 'app_localizations_zh.dart';
 ///
 /// iOS applications define key application metadata, including supported
 /// locales, in an Info.plist file that is built into the application bundle.
-/// To configure the locales supported by your app, you’ll need to edit this
+/// To configure the locales supported by your app, youâ€™ll need to edit this
 /// file.
 ///
-/// First, open your project’s ios/Runner.xcworkspace Xcode workspace file.
+/// First, open your projectâ€™s ios/Runner.xcworkspace Xcode workspace file.
 /// Then, in the Project Navigator, open the Info.plist file under the Runner
-/// project’s Runner folder.
+/// projectâ€™s Runner folder.
 ///
 /// Next, select the Information Property List item, select Add Item from the
 /// Editor menu, then select Localizations from the pop-up menu.
@@ -117,7 +117,7 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingTitle.
   ///
   /// In en, this message translates to:
-  /// **'Welcome to Bloomee'**
+  /// **'Welcome to Viberrr'**
   String get onboardingTitle;
 
   /// No description provided for @onboardingSubtitle.
@@ -201,7 +201,7 @@ abstract class AppLocalizations {
   /// No description provided for @playerLyricsNoPlugin.
   ///
   /// In en, this message translates to:
-  /// **'No lyrics provider configured. Go to Settings → Plugins to install one.'**
+  /// **'No lyrics provider configured. Go to Settings â†’ Plugins to install one.'**
   String get playerLyricsNoPlugin;
 
   /// No description provided for @localMusicTitle.
@@ -1221,7 +1221,7 @@ abstract class AppLocalizations {
   /// No description provided for @localSettingScanInProgress.
   ///
   /// In en, this message translates to:
-  /// **'Scanning in progress…'**
+  /// **'Scanning in progressâ€¦'**
   String get localSettingScanInProgress;
 
   /// No description provided for @localSettingScanNowSubtitle.
@@ -1353,7 +1353,7 @@ abstract class AppLocalizations {
   /// No description provided for @playerSettingEqualizerActivePreset.
   ///
   /// In en, this message translates to:
-  /// **'Enabled — {preset} preset'**
+  /// **'Enabled â€” {preset} preset'**
   String playerSettingEqualizerActivePreset(String preset);
 
   /// No description provided for @playerSettingEqualizerSubtitle.
@@ -1515,7 +1515,7 @@ abstract class AppLocalizations {
   /// No description provided for @storageResetApp.
   ///
   /// In en, this message translates to:
-  /// **'Reset Bloomee App'**
+  /// **'Reset Viberrr App'**
   String get storageResetApp;
 
   /// No description provided for @storageResetConfirmTitle.
@@ -1557,7 +1557,7 @@ abstract class AppLocalizations {
   /// No description provided for @storageRestoring.
   ///
   /// In en, this message translates to:
-  /// **'Restoring selected data…\nPlease wait until the operation completes.'**
+  /// **'Restoring selected dataâ€¦\nPlease wait until the operation completes.'**
   String get storageRestoring;
 
   /// No description provided for @storageRestoreFailedTitle.
@@ -1581,7 +1581,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateCheckSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'See if a newer version of Bloomee is available.'**
+  /// **'See if a newer version of Viberrr is available.'**
   String get updateCheckSubtitle;
 
   /// No description provided for @updateAutoNotify.
@@ -1605,7 +1605,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateUpToDate.
   ///
   /// In en, this message translates to:
-  /// **'Bloomee is up to date'**
+  /// **'Viberrr is up to date'**
   String get updateUpToDate;
 
   /// No description provided for @updateViewPreRelease.
@@ -1623,7 +1623,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateNewVersionAvailable.
   ///
   /// In en, this message translates to:
-  /// **'A new version of Bloomee is available'**
+  /// **'A new version of Viberrr is available'**
   String get updateNewVersionAvailable;
 
   /// No description provided for @updateVersion.
@@ -1641,7 +1641,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateChecking.
   ///
   /// In en, this message translates to:
-  /// **'Checking for updates…'**
+  /// **'Checking for updatesâ€¦'**
   String get updateChecking;
 
   /// No description provided for @timerTitle.
@@ -1653,7 +1653,7 @@ abstract class AppLocalizations {
   /// No description provided for @timerInterludeMessage.
   ///
   /// In en, this message translates to:
-  /// **'Playback will stop in…'**
+  /// **'Playback will stop inâ€¦'**
   String get timerInterludeMessage;
 
   /// No description provided for @timerHours.
@@ -2139,7 +2139,7 @@ abstract class AppLocalizations {
   /// No description provided for @aboutTipQuote.
   ///
   /// In en, this message translates to:
-  /// **'Enjoying Bloomee? You can support its development.'**
+  /// **'Enjoying Viberrr? You can support its development.'**
   String get aboutTipQuote;
 
   /// No description provided for @aboutTipButton.
@@ -2151,7 +2151,7 @@ abstract class AppLocalizations {
   /// No description provided for @aboutTipDesc.
   ///
   /// In en, this message translates to:
-  /// **'Your contribution helps improve Bloomee.'**
+  /// **'Your contribution helps improve Viberrr.'**
   String get aboutTipDesc;
 
   /// No description provided for @aboutGitHub.
@@ -2289,19 +2289,19 @@ abstract class AppLocalizations {
   /// No description provided for @songInfoSearchTitle.
   ///
   /// In en, this message translates to:
-  /// **'Search for this song in Bloomee'**
+  /// **'Search for this song in Viberrr'**
   String get songInfoSearchTitle;
 
   /// No description provided for @songInfoSearchArtist.
   ///
   /// In en, this message translates to:
-  /// **'Search for this artist in Bloomee'**
+  /// **'Search for this artist in Viberrr'**
   String get songInfoSearchArtist;
 
   /// No description provided for @songInfoSearchAlbum.
   ///
   /// In en, this message translates to:
-  /// **'Search for this album in Bloomee'**
+  /// **'Search for this album in Viberrr'**
   String get songInfoSearchAlbum;
 
   /// No description provided for @eqTitle.
@@ -2454,11 +2454,11 @@ abstract class AppLocalizations {
   /// **'No content-importer plugins loaded.\nInstall an importer plugin to import playlists from external services.'**
   String get importNoPluginsLoaded;
 
-  /// No description provided for @importBloomeeFiles.
+  /// No description provided for @importViberrrFiles.
   ///
   /// In en, this message translates to:
-  /// **'Import Bloomee Files'**
-  String get importBloomeeFiles;
+  /// **'Import Viberrr Files'**
+  String get importViberrrFiles;
 
   /// No description provided for @importM3UFiles.
   ///
@@ -2493,7 +2493,7 @@ abstract class AppLocalizations {
   /// No description provided for @importNoteMessage.
   ///
   /// In en, this message translates to:
-  /// **'You can only import files created by Bloomee.\nIf your file is from another source, it will not work. Continue anyway?'**
+  /// **'You can only import files created by Viberrr.\nIf your file is from another source, it will not work. Continue anyway?'**
   String get importNoteMessage;
 
   /// No description provided for @importTitle.
@@ -3027,7 +3027,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateAvailableBody.
   ///
   /// In en, this message translates to:
-  /// **'A new version of Bloomee is available.\n\nVersion: {ver}+{build}'**
+  /// **'A new version of Viberrr is available.\n\nVersion: {ver}+{build}'**
   String updateAvailableBody(String ver, String build);
 
   /// No description provided for @pluginSnackbarInstalled.
@@ -3045,7 +3045,7 @@ abstract class AppLocalizations {
   /// No description provided for @pluginBootstrapTitle.
   ///
   /// In en, this message translates to:
-  /// **'Setting up Bloomee'**
+  /// **'Setting up Viberrr'**
   String get pluginBootstrapTitle;
 
   /// No description provided for @pluginBootstrapProgress.
@@ -3141,7 +3141,7 @@ abstract class AppLocalizations {
   /// No description provided for @backupResetPending.
   ///
   /// In en, this message translates to:
-  /// **'Reset scheduled. Close and reopen Bloomee to complete it.'**
+  /// **'Reset scheduled. Close and reopen Viberrr to complete it.'**
   String get backupResetPending;
 
   /// No description provided for @backupPreviewCounts.
@@ -3160,7 +3160,7 @@ abstract class AppLocalizations {
   /// No description provided for @backupRefreshFailed.
   ///
   /// In en, this message translates to:
-  /// **'Data was imported. Close and reopen Bloomee to refresh all preferences.'**
+  /// **'Data was imported. Close and reopen Viberrr to refresh all preferences.'**
   String get backupRefreshFailed;
 
   /// No description provided for @backupRecoveryCopies.
@@ -3257,7 +3257,7 @@ abstract class AppLocalizations {
   /// No description provided for @backupStartupFailed.
   ///
   /// In en, this message translates to:
-  /// **'Bloomee could not start'**
+  /// **'Viberrr could not start'**
   String get backupStartupFailed;
 
   /// No description provided for @backupStartupFailedDetails.
@@ -3395,7 +3395,7 @@ abstract class AppLocalizations {
   /// No description provided for @searchSearching.
   ///
   /// In en, this message translates to:
-  /// **'Searching…'**
+  /// **'Searchingâ€¦'**
   String get searchSearching;
 
   /// No description provided for @searchSuggestions.
@@ -3461,7 +3461,7 @@ abstract class AppLocalizations {
   /// No description provided for @pluginBootstrapInternetBody.
   ///
   /// In en, this message translates to:
-  /// **'Bloomee needs an internet connection once to detect your country and set up the plugin engine.'**
+  /// **'Viberrr needs an internet connection once to detect your country and set up the plugin engine.'**
   String get pluginBootstrapInternetBody;
 
   /// No description provided for @buttonExit.
@@ -3755,7 +3755,7 @@ abstract class AppLocalizations {
   /// No description provided for @lastfmStatusSending.
   ///
   /// In en, this message translates to:
-  /// **'Sending…'**
+  /// **'Sendingâ€¦'**
   String get lastfmStatusSending;
 
   /// No description provided for @lastfmStatusQueued.
@@ -3767,13 +3767,13 @@ abstract class AppLocalizations {
   /// No description provided for @lastfmStatusRetrying.
   ///
   /// In en, this message translates to:
-  /// **'Offline · will retry shortly'**
+  /// **'Offline Â· will retry shortly'**
   String get lastfmStatusRetrying;
 
   /// No description provided for @lastfmStatusAuthPaused.
   ///
   /// In en, this message translates to:
-  /// **'Paused · sign in again'**
+  /// **'Paused Â· sign in again'**
   String get lastfmStatusAuthPaused;
 
   /// No description provided for @lastfmStatusOff.
@@ -3905,7 +3905,7 @@ abstract class AppLocalizations {
   /// No description provided for @discordStatusConnecting.
   ///
   /// In en, this message translates to:
-  /// **'Connecting to Discord…'**
+  /// **'Connecting to Discordâ€¦'**
   String get discordStatusConnecting;
 
   /// No description provided for @discordStatusConnected.
@@ -3965,7 +3965,7 @@ abstract class AppLocalizations {
   /// No description provided for @discordKindListening.
   ///
   /// In en, this message translates to:
-  /// **'Listening to Bloomee'**
+  /// **'Listening to Viberrr'**
   String get discordKindListening;
 
   /// No description provided for @discordWhenPaused.
@@ -4211,7 +4211,7 @@ abstract class AppLocalizations {
   /// No description provided for @windowCloseQuit.
   ///
   /// In en, this message translates to:
-  /// **'Quit Bloomee'**
+  /// **'Quit Viberrr'**
   String get windowCloseQuit;
 
   /// No description provided for @windowCloseQuitSubtitle.
@@ -4235,13 +4235,13 @@ abstract class AppLocalizations {
   /// No description provided for @windowTrayFootnote.
   ///
   /// In en, this message translates to:
-  /// **'Click the tray icon to bring Bloomee back, or right-click it for playback controls.'**
+  /// **'Click the tray icon to bring Viberrr back, or right-click it for playback controls.'**
   String get windowTrayFootnote;
 
   /// No description provided for @windowTrayFootnoteMac.
   ///
   /// In en, this message translates to:
-  /// **'Click the menu bar icon for playback controls or to bring Bloomee back.'**
+  /// **'Click the menu bar icon for playback controls or to bring Viberrr back.'**
   String get windowTrayFootnoteMac;
 
   /// No description provided for @windowTrayFootnoteLinux.
@@ -4283,19 +4283,19 @@ abstract class AppLocalizations {
   /// No description provided for @trayShowWindow.
   ///
   /// In en, this message translates to:
-  /// **'Show Bloomee'**
+  /// **'Show Viberrr'**
   String get trayShowWindow;
 
   /// No description provided for @trayHideWindow.
   ///
   /// In en, this message translates to:
-  /// **'Hide Bloomee'**
+  /// **'Hide Viberrr'**
   String get trayHideWindow;
 
   /// No description provided for @trayQuit.
   ///
   /// In en, this message translates to:
-  /// **'Quit Bloomee'**
+  /// **'Quit Viberrr'**
   String get trayQuit;
 
   /// No description provided for @feedKindAnnouncement.
@@ -4331,7 +4331,7 @@ abstract class AppLocalizations {
   /// No description provided for @feedUpdateTitle.
   ///
   /// In en, this message translates to:
-  /// **'Bloomee {version} is available'**
+  /// **'Viberrr {version} is available'**
   String feedUpdateTitle(String version);
 
   /// No description provided for @feedUpdateBody.
