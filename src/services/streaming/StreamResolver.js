@@ -13,10 +13,44 @@ import { offlineStore } from '../offline/OfflineStore';
  * 3. YouTube / Invidious Live Search & Stream Extraction
  * 4. 24/7 Global Live Radio Web Streams (SomaFM, Nightride, Phonk)
  */
+const PERSISTENT_CACHE_KEY = 'viberr_stream_cache_v1';
+const MAX_PERSISTED_STREAMS = 100;
+
 class StreamResolver {
   constructor() {
     this.streamCache = new Map(); // Cached resolved streams with timestamps
     this.expiryWindowMs = 2 * 60 * 60 * 1000; // 2 hours expiry for streams
+    this.hydrateCache();
+  }
+
+  hydrateCache() {
+    try {
+      if (typeof localStorage === 'undefined') return;
+      const raw = localStorage.getItem(PERSISTENT_CACHE_KEY);
+      if (!raw) return;
+      const entries = JSON.parse(raw);
+      const now = Date.now();
+      for (const [k, v] of entries) {
+        if (v?.timestamp && now - v.timestamp < this.expiryWindowMs) {
+          this.streamCache.set(k, v);
+        }
+      }
+    } catch {}
+  }
+
+  saveCacheEntry(key, data) {
+    this.streamCache.set(key, { data, timestamp: Date.now() });
+    try {
+      if (typeof localStorage === 'undefined') return;
+      if (this.streamCache.size > MAX_PERSISTED_STREAMS) {
+        const oldestKey = this.streamCache.keys().next().value;
+        this.streamCache.delete(oldestKey);
+      }
+      localStorage.setItem(
+        PERSISTENT_CACHE_KEY,
+        JSON.stringify(Array.from(this.streamCache.entries()))
+      );
+    } catch {}
   }
 
   /**
@@ -188,7 +222,7 @@ class StreamResolver {
         isYouTubeEngine: false,
         isFullTrack: true
       };
-      this.streamCache.set(cacheKey, { data: result, timestamp: Date.now() });
+      this.saveCacheEntry(cacheKey, result);
       return result;
     }
 
@@ -208,7 +242,7 @@ class StreamResolver {
             duration: directAudio.duration || trackItem.duration || 210,
             thumbnail: directAudio.thumbnail || trackItem.thumbnail
           };
-          this.streamCache.set(cacheKey, { data: result, timestamp: Date.now() });
+          this.saveCacheEntry(cacheKey, result);
           return result;
         }
       } catch (e) {
@@ -223,7 +257,7 @@ class StreamResolver {
         isFullTrack: true,
         duration: trackItem.duration || 210
       };
-      this.streamCache.set(cacheKey, { data: result, timestamp: Date.now() });
+      this.saveCacheEntry(cacheKey, result);
       return result;
     }
 

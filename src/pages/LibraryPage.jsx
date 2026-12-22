@@ -617,8 +617,17 @@ export default function LibraryPage() {
                                 style={{ width: `${Math.max(4, dl.progress || 0)}%` }}
                               />
                             </div>
-                            <div className="text-[11px] font-mono text-zinc-500">
-                              {totalMb ? `${loadedMb} MB / ${totalMb} MB` : `${loadedMb} MB downloaded`}
+                            <div className="flex items-center justify-between text-[11px] font-mono text-zinc-500">
+                              <span>
+                                {totalMb ? `${loadedMb} MB / ${totalMb} MB` : `${loadedMb} MB downloaded`}
+                              </span>
+                              {dl.bytesPerSec > 0 && (
+                                <span className="text-cyan-400/90">
+                                  {dl.bytesPerSec >= 1024 * 1024
+                                    ? `${(dl.bytesPerSec / (1024 * 1024)).toFixed(2)} MB/s`
+                                    : `${Math.round(dl.bytesPerSec / 1024)} KB/s`}
+                                </span>
+                              )}
                             </div>
                           </>
                         )}

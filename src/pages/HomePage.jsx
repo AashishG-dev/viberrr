@@ -304,6 +304,51 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Recently Played Shelf (BloomeeTunes Recents) */}
+      {history && history.length > 0 && (
+        <section className="space-y-3">
+          <div className="flex items-center justify-between">
+            <h2 className="font-space text-lg sm:text-xl font-semibold text-white">
+              Recently Played
+            </h2>
+            <button
+              onClick={() => navigate('/library')}
+              className="text-xs text-zinc-400 hover:text-white transition-colors cursor-pointer"
+            >
+              See all
+            </button>
+          </div>
+          <div className="flex items-stretch gap-3 overflow-x-auto pb-2 scrollbar-none">
+            {history.slice(0, 12).map((item, idx) => {
+              const isCurrent = currentTrack?.id === item.id;
+              return (
+                <button
+                  key={`${item.id || item.title}_${idx}`}
+                  onMouseEnter={() => preloadTrack(item)}
+                  onClick={() => handlePlayTrack(item, history)}
+                  className={`flex-shrink-0 w-32 sm:w-36 p-2.5 rounded-xl border text-left transition-all cursor-pointer active:scale-95 ${
+                    isCurrent
+                      ? 'bg-white/[0.09] border-white/20'
+                      : 'bg-[#111114] hover:bg-[#18181d] border-white/[0.06]'
+                  }`}
+                >
+                  <div className="w-full aspect-square rounded-lg bg-zinc-900 overflow-hidden mb-2">
+                    <img
+                      src={item.thumbnail || '/viberr-icon.svg'}
+                      alt={item.title}
+                      className="w-full h-full object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="text-xs font-medium text-zinc-100 truncate">{item.title}</div>
+                  <div className="text-[11px] text-zinc-400 truncate mt-0.5">{item.artist}</div>
+                </button>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
       {/* Made For You */}
       <section className="space-y-4">
         <div className="flex items-center justify-between">

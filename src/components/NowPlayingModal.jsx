@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import {
   ChevronDown,
   Play,
@@ -112,12 +113,10 @@ export default function NowPlayingModal({ isOpen, onClose }) {
     }
   }, [activeLyricIdx, activeView]);
 
-  if (!isOpen || !currentTrack) return null;
-
   const safeDuration = duration > 0 ? duration : 100;
   const progressPct = Math.min(100, Math.max(0, (currentTime / safeDuration) * 100));
   const artworkUrl =
-    currentTrack.thumbnail ||
+    currentTrack?.thumbnail ||
     'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&q=80';
 
   const handleSeekBarClick = (e) => {
@@ -133,7 +132,16 @@ export default function NowPlayingModal({ isOpen, onClose }) {
     .slice(0, 20);
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#09090b] text-zinc-100 flex flex-col overflow-hidden select-none">
+    <AnimatePresence>
+      {isOpen && currentTrack && (
+        <motion.div
+          key="now-playing-modal"
+          initial={{ y: '100%', opacity: 0.6 }}
+          animate={{ y: 0, opacity: 1 }}
+          exit={{ y: '100%', opacity: 0.6 }}
+          transition={{ type: 'spring', damping: 30, stiffness: 280 }}
+          className="fixed inset-0 z-50 bg-[#09090b] text-zinc-100 flex flex-col overflow-hidden select-none"
+        >
       {/* Bloomee-style Ambient Blurred Artwork Background */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <img
@@ -507,6 +515,8 @@ export default function NowPlayingModal({ isOpen, onClose }) {
           </div>
         )}
       </div>
-    </div>
+        </motion.div>
+      )}
+    </AnimatePresence>
   );
 }

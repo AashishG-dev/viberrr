@@ -63,6 +63,7 @@ class OfflineStore {
     this.progressListeners = new Set();
     this.activeDownloads = new Map();
     this.downloadPayloads = new Map();
+    this.speedSamples = new Map();
     this.webAbortControllers = new Map();
 
     if (typeof window !== 'undefined') {
@@ -123,6 +124,7 @@ class OfflineStore {
     if (status === 'completed') {
       this.activeDownloads.delete(id);
       this.downloadPayloads.delete(id);
+      this.speedSamples.delete(id);
       this.notifyProgress();
       this.notify();
       return;
@@ -130,19 +132,37 @@ class OfflineStore {
     if (status === 'cancelled') {
       this.activeDownloads.delete(id);
       this.downloadPayloads.delete(id);
+      this.speedSamples.delete(id);
       this.notifyProgress();
       return;
     }
     if (status === 'error') {
+      this.speedSamples.delete(id);
       const savedTrack = this.downloadPayloads.get(id) || null;
       this.activeDownloads.set(id, {
         ...payload,
         track: savedTrack,
         progress: 0,
+        bytesPerSec: 0,
         status: 'error'
       });
       this.notifyProgress();
       return;
+    }
+
+    const now = Date.now();
+    const loadedBytes = Number(payload.loadedBytes) || 0;
+    const prevSample = this.speedSamples.get(id);
+    let bytesPerSec = this.activeDownloads.get(id)?.bytesPerSec || 0;
+    if (prevSample && now > prevSample.time && loadedBytes >= prevSample.bytes) {
+      const dtSec = (now - prevSample.time) / 1000;
+      if (dtSec >= 0.2) {
+        const instant = (loadedBytes - prevSample.bytes) / dtSec;
+        bytesPerSec = bytesPerSec > 0 ? bytesPerSec * 0.65 + instant * 0.35 : instant;
+        this.speedSamples.set(id, { time: now, bytes: loadedBytes });
+      }
+    } else if (!prevSample) {
+      this.speedSamples.set(id, { time: now, bytes: loadedBytes });
     }
 
     this.activeDownloads.set(id, {
@@ -151,8 +171,9 @@ class OfflineStore {
       artist: payload.artist || 'Viberrr',
       thumbnail: payload.thumbnail || '',
       progress: Number(payload.progress) || 0,
-      loadedBytes: Number(payload.loadedBytes) || 0,
+      loadedBytes,
       totalBytes: Number(payload.totalBytes) || 0,
+      bytesPerSec: Math.round(bytesPerSec),
       status: status || 'downloading',
       error: null
     });
