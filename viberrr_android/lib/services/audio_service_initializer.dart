@@ -79,7 +79,7 @@ class PlayerInitializer {
     final player = await AudioService.init(
       builder: () => BloomeeMusicPlayer(),
       config: const AudioServiceConfig(
-        androidNotificationChannelId: 'com.BloomeePlayer.notification.status',
+        androidNotificationChannelId: 'com.aashish.viberrr.notification.status',
         androidNotificationChannelName: 'Viberrr',
         androidNotificationIcon: 'mipmap/ic_launcher',
         androidResumeOnClick: true,

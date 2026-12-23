@@ -209,10 +209,10 @@ class BackupRepository {
   Future<String> export({String? playlistName}) => _operations.run(() async {
         final document = await dao.snapshot(playlistName: playlistName);
         final directory = await Directory(
-                p.join((await getTemporaryDirectory()).path, 'bloomee_exports'))
+                p.join((await getTemporaryDirectory()).path, 'viberrr_exports'))
             .create(recursive: true);
         final name = playlistName == null
-            ? 'Bloomee_Backup'
+            ? 'Viberrr_Backup'
             : BackupFiles.safeName(playlistName);
         final target = File(p.join(directory.path, '${name}_${_id()}.json'));
         final temporary = File('${target.path}.partial');

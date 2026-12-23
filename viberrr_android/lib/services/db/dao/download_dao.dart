@@ -223,7 +223,7 @@ class DownloadDAO {
   Future<String?> _runtimeArtworkCacheDir() async {
     try {
       final tempDir = await getTemporaryDirectory();
-      return p.join(tempDir.path, 'bloomee_runtime_embedded_art');
+      return p.join(tempDir.path, 'viberrr_runtime_embedded_art');
     } catch (error) {
       log('Artwork cache unavailable; using persisted artwork',
           error: error, name: 'DownloadDAO');

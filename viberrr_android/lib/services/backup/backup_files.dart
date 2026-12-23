@@ -115,7 +115,7 @@ class BackupFiles {
       return '$prefix$extension';
     }
     return cleaned.isEmpty || cleaned == '.' || cleaned == '..'
-        ? 'bloomee.json'
+        ? 'viberrr.json'
         : cleaned;
   }
 

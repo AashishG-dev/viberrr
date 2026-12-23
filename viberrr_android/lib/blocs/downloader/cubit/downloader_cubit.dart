@@ -189,7 +189,7 @@ class DownloaderCubit extends Cubit<DownloaderState> {
     await _downloadService.initialize(
       pluginManager: _pluginService.manager,
       stateDir: path.join(supportDirectory.path, 'download_manager'),
-      tempDir: path.join(tempDirectory.path, 'bloomee_downloads'),
+      tempDir: path.join(tempDirectory.path, 'viberrr_downloads'),
     );
 
     _downloadSubscription ??= _downloadService.events.listen(

@@ -1,5 +1,5 @@
 name: Bloomee
-description: A Cross-Platform Music Player. Bloomee is a music player that supports local music playback, online music streaming, and more. It is designed to be fast, lightweight, and easy to use.
+description: Viberrr — A fast, minimal, ad-free music player supporting local music playback, online streaming, and offline downloads.
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
@@ -193,9 +193,9 @@ flutter:
 # taken from `version:` above as MAJOR.MINOR.PATCH.0 (the Store requires the
 # fourth part to be 0).
 msix_config:
-  display_name: Bloomee
-  publisher_display_name: BloomeeX
-  identity_name: BloomeeX.BloomeeTunes
+  display_name: Viberrr
+  publisher_display_name: Aashish
+  identity_name: Aashish.Viberrr
   publisher: CN=D8C27799-3849-4699-88A1-CF0F0D632062
   logo_path: assets/icons/bloomee_new_logo_c.png
   capabilities: internetClient

@@ -16,8 +16,7 @@ import 'package:path_provider/path_provider.dart';
 /// - Concurrent refreshes share one request.
 /// - A response that is not a feed never replaces the cached copy.
 class FeedService {
-  static const defaultUrl =
-      'https://hemantkarya.github.io/BloomeeTunes/feed.json';
+  static const defaultUrl = '';
 
   /// `--dart-define=BLOOMEE_FEED=<url or file path>` previews another feed,
   /// e.g. `ghpage/feed.json` while editing it. Drafts are shown then.
@@ -45,13 +44,14 @@ class FeedService {
   /// Reading a feed other than the published one, to preview it.
   bool get isPreviewSource => source != defaultUrl;
 
-  bool get _isFile => !source.startsWith('http');
+  bool get _isFile => source.isNotEmpty && !source.startsWith('http');
 
   _CacheEntry? _memory;
   Future<List<FeedItem>?>? _inflight;
 
   /// The last good feed, or an empty list. A previewed file is read as is.
   Future<List<FeedItem>> cached() async {
+    if (source.isEmpty) return const [];
     if (_isFile) return await _refresh(true) ?? const [];
     final entry = await _readCache();
     if (entry == null) return const [];
@@ -68,6 +68,7 @@ class FeedService {
       _inflight ??= _refresh(force).whenComplete(() => _inflight = null);
 
   Future<List<FeedItem>?> _refresh(bool force) async {
+    if (source.isEmpty) return const [];
     try {
       if (_isFile) {
         return FeedItem.parseFeed(jsonDecode(await File(source).readAsString()));
