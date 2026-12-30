@@ -54,138 +54,29 @@ bool isUpdateAvailable(
   return false;
 }
 
-Future<Map<String, dynamic>> sourceforgeUpdate(
-    {Duration timeout = const Duration(seconds: 6)}) async {
-  String platform = Platform.operatingSystem;
-  if (platform != 'linux' && platform != 'android' && platform != 'win') {
-    // normalize unknowns to win for SourceForge naming
-    platform = 'win';
-  }
-  const url = 'https://sourceforge.net/projects/bloomee/best_release.json';
-  final userAgent = {
-    'win':
-        'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36',
-    'linux':
-        'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3868.146 Safari/537.36 OPR/54.0.4087.46',
-    'android':
-        'Mozilla/5.0 (Linux; Android 13;) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36',
-  };
-
-  // Use a single known-working header set (desktop UA + accept + referer).
-  final headers = {
-    'user-agent': userAgent['win']!,
-    'accept': 'application/json, text/javascript, */*; q=0.01',
-    'referer': 'https://sourceforge.net',
-  };
-  PackageInfo packageInfo = await PackageInfo.fromPlatform();
-  try {
-    final response =
-        await http.get(Uri.parse(url), headers: headers).timeout(timeout);
-    log("SourceForge response status code: ${response.statusCode}",
-        name: 'UpdaterTools');
-    if (response.statusCode == 403) {
-      try {
-        final snippet = response.body.length > 200
-            ? response.body.substring(0, 200)
-            : response.body;
-        log('SourceForge 403 response snippet: $snippet', name: 'UpdaterTools');
-      } catch (_) {}
-      throw Exception('SourceForge returned 403');
-    }
-
-    if (response.statusCode == 200) {
-      final data = json.decode(response.body);
-      // Prefer platform-specific release entry when available
-      String platformKey = 'windows';
-      if (Platform.isLinux) {
-        platformKey = 'linux';
-      } else if (Platform.isMacOS) {
-        platformKey = 'mac';
-      } else if (Platform.isAndroid) {
-        platformKey = 'android';
-      }
-
-      Map? entry = (data['platform_releases'] is Map)
-          ? (data['platform_releases'] as Map)[platformKey]
-          : null;
-      entry ??= data['release'];
-
-      // extract url/filename from the chosen entry first, fall back to release
-      final releaseUrl = (entry != null && entry['url'] != null)
-          ? entry['url'] as String
-          : (data['release']?['url'] ?? '');
-      String filename = (entry != null && entry['filename'] != null)
-          ? entry['filename'] as String
-          : (data['release']?['filename'] ?? '');
-
-      // decode percent-encoding and normalize
-      try {
-        filename = Uri.decodeFull(filename);
-      } catch (_) {}
-      String decodedUrl = releaseUrl;
-      try {
-        decodedUrl = Uri.decodeFull(releaseUrl);
-      } catch (_) {}
-
-      // try to find version/build in filename, then url
-      final versionRegex = RegExp(r'v(\d+(?:\.\d+)*)');
-      final buildRegex = RegExp(r'\+(\d+)');
-
-      Match? versionMatch = versionRegex.firstMatch(filename);
-      versionMatch ??= versionRegex.firstMatch(decodedUrl);
-      Match? buildMatch = buildRegex.firstMatch(filename);
-      buildMatch ??= buildRegex.firstMatch(decodedUrl);
-
-      final version = versionMatch?.group(1) ?? '';
-      final build = buildMatch?.group(1) ?? '';
-
-      return {
-        'source': 'sourceforge',
-        'newVer': version,
-        'newBuild': build,
-        'download_url': releaseUrl,
-        'currVer': packageInfo.version,
-        'currBuild': (int.tryParse(packageInfo.buildNumber) ?? 0) > 1000
-            ? ((int.tryParse(packageInfo.buildNumber) ?? 0) % 1000).toString()
-            : packageInfo.buildNumber,
-        'results': isUpdateAvailable(
-          packageInfo.version,
-          packageInfo.buildNumber,
-          version.isNotEmpty ? version : '0.0.0',
-          build.isNotEmpty ? build : '0',
-          checkBuild: platform == 'linux' ? false : true,
-        ),
-      };
-    } else {
-      throw Exception('SourceForge returned ${response.statusCode}');
-    }
-  } catch (e, st) {
-    log('SourceForge update check failed: $e\n$st', name: 'UpdaterTools');
-    rethrow;
-  }
-}
-
 Future<Map<String, dynamic>> githubUpdate(
     {Duration timeout = const Duration(seconds: 6)}) async {
   final url =
       'https://api.github.com/repos/AashishG-dev/viberrr/releases/latest';
   PackageInfo packageInfo = await PackageInfo.fromPlatform();
   try {
-    final response = await http.get(Uri.parse(url)).timeout(timeout);
+    final response = await http
+        .get(Uri.parse(url), headers: {'Accept': 'application/vnd.github+json'})
+        .timeout(timeout);
     log("GitHub response status code: ${response.statusCode}",
         name: 'UpdaterTools');
     if (response.statusCode == 200) {
       final Map<String, dynamic> data = json.decode(response.body);
       final tag = (data['tag_name'] as String?) ?? '';
-      // tag might be like v2.7.11+12 or v2.7.11
+      // Tag format: v1.0.15 or v1.0.15+15
       final tagParts = tag.split('+');
       final versionPart =
           tagParts.isNotEmpty ? tagParts[0].replaceFirst('v', '') : '';
       final buildPart = tagParts.length > 1 ? tagParts[1] : '';
 
-      // Attempt to extract download url from assets if possible
       String? download = extractUpUrl(data);
-      download ??= data['html_url'] ?? '';
+      download ??= (data['html_url'] as String?) ??
+          'https://github.com/AashishG-dev/viberrr/releases';
 
       return {
         'source': 'github',
@@ -201,7 +92,7 @@ Future<Map<String, dynamic>> githubUpdate(
           packageInfo.buildNumber,
           versionPart.isNotEmpty ? versionPart : '0.0.0',
           buildPart.isNotEmpty ? buildPart : '0',
-          checkBuild: true,
+          checkBuild: buildPart.isNotEmpty,
         ),
       };
     } else {
@@ -223,9 +114,8 @@ Future<Map<String, dynamic>> getAppUpdates({bool force = false}) {
   return _sessionCheck!;
 }
 
-/// Tries GitHub first, then SourceForge; returns a consistent map.
+/// Checks GitHub Releases for AashishG-dev/viberrr and returns a consistent map.
 Future<Map<String, dynamic>> _checkForUpdates() async {
-  // Try GitHub first, then SourceForge, produce an `updates` map and attach changelogs.
   Map<String, dynamic> updates;
   if (AppDistribution.updatesManagedExternally) {
     // Store installs update through the Store; never point at other builds.
@@ -298,20 +188,15 @@ Future<String?> fetchChangelog(
 }
 
 String? extractUpUrl(Map<String, dynamic> data) {
-  // List<String> urls = [];
-
-  for (var element in (data["assets"] as List)) {
-    // urls.add(element["browser_download_url"]);
-    if (element["browser_download_url"].toString().contains("windows")) {
-      if (Platform.isWindows) {
-        return element["browser_download_url"].toString();
-      }
-    } else if (element["browser_download_url"].toString().contains("android")) {
-      if (Platform.isAndroid) {
-        return element["browser_download_url"].toString();
-      }
-    } else {
-      continue;
+  final assets = data["assets"];
+  if (assets is! List) return null;
+  for (final element in assets) {
+    final url = element["browser_download_url"]?.toString() ?? '';
+    final lower = url.toLowerCase();
+    if (Platform.isWindows && (lower.contains("windows") || lower.endsWith(".exe"))) {
+      return url;
+    } else if (Platform.isAndroid && (lower.contains("android") || lower.endsWith(".apk"))) {
+      return url;
     }
   }
   return null;
